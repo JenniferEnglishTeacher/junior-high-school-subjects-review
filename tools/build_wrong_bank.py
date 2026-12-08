@@ -14,6 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANK = os.path.join(ROOT, 'wrong-bank')
 SUBJ = {
     'chinese': ('國文', 'chinese/grade-7/first-midterm-wrong-questions.html'),
+    'math': ('數學', 'math/wrong-questions.html'),
     'geography': ('地理', 'geography/wrong-questions.html'),
     'history': ('歷史', 'history/wrong-questions.html'),
     'civics': ('公民', 'civics/wrong-questions.html'),
@@ -59,12 +60,17 @@ def card(q, num, prefix, week, chapter_title=''):
         f'<label class="option"><input type="radio" name="{q["id"]}" value="{L[i]}"><span class="letter">{L[i]}</span><span>{e(o)}</span></label>'
         for i, o in enumerate(q['opts']))
     mine = q.get('mine', '')
+    guide = ''
+    if q.get('guide'):
+        guide = ('<details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary>'
+                 f'<div class="gsteps" data-steps="{e(json.dumps(q["guide"], ensure_ascii=False))}"></div></details>')
+    steps = f'<p class="steps">{"<br>".join(e(x) for x in q["steps"])}</p>' if q.get('steps') else ''
     return (f'<article class="card" id="{q["id"]}" data-answer="{q["ans"]}" data-week="{week}"'
             + (f' data-chapter="{e(chapter_title)}"' if chapter_title else '') + '>\n'
             f'  <div class="q-head"><span class="num">{num:02d}</span><div><span class="source">{e(q["src"])}・📅 {week}</span><h2>{e(q.get("topic", ""))}</h2></div></div>\n'
-            f'  {figs(q.get("qfig"), prefix, "figure q")}{ctx}<p class="stem">{e(q["stem"])}</p>\n'
+            f'  {figs(q.get("qfig"), prefix, "figure q")}{ctx}<p class="stem">{e(q["stem"])}</p>{guide}\n'
             f'  <div class="options">{opts}</div>\n'
-            f'  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：{q["ans"]}</p><p>{e(q["exp"])}</p>'
+            f'  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：{q["ans"]}</p><p>{e(q["exp"])}</p>{steps}'
             f'<p class="key"><strong>解題關鍵：</strong>{e(q.get("key", ""))}</p>'
             + (f'<p class="adapted">考卷上原本選：{e(mine)}</p>' if mine else '')
             + f'{figs(q.get("efig"), prefix)}</div>\n</article>\n')
@@ -90,6 +96,9 @@ def build_week(w, chapters):
     head = head.replace('<title>地理錯題互動測驗</title>', f'<title>{week} 錯題檢討</title>')
     head += ('<style>.subj{margin-top:26px;padding:12px 18px;border-radius:16px;background:#244b5a;color:#fff;scroll-margin-top:70px}'
              '.subj h2{margin:0;font-size:1.6rem;color:#fff}.subj p{margin:2px 0 0;color:#dbe7ea}</style>')
+    G = os.path.join(ROOT, 'tools', 'guide_assets')
+    head += '<style>' + open(os.path.join(G, 'guide.css'), encoding='utf-8').read() + '</style>'
+    tail = tail.replace('</body>', open(os.path.join(G, 'guide.js'), encoding='utf-8').read() + '</body>', 1)
     tail = tail.replace("'地理錯題詳解'", f"'{week} 錯題詳解（{w['range']}）'").replace("a.download='地理錯題詳解.docx'", f"a.download='{week}錯題詳解.docx'")
     qs = w['questions']
     body, nav, num = [], [], 0
@@ -202,9 +211,15 @@ def build_chinese(weeks):
             if q['subject'] != 'chinese':
                 continue
             gid = 'wb-' + re.sub(r'\W+', '-', q['group']).strip('-')
-            g = groups.setdefault(gid, {'id': gid, 'sec': '二、字形', 'title': q['group'], 'long': False, 'items': []})
-            g['items'].append({'kind': 'row', 'word': q['word'], 'opts': q['opts'], 'ans': q['ans'], 'mine': q['mine'],
-                               'exp': q['exp'], 'src': f"{q['src']}・{w['week']}"})
+            g = groups.setdefault(gid, {'id': gid, 'sec': q.get('sec', '二、字形'), 'title': q['group'], 'long': False, 'items': []})
+            if q.get('kind') == 'mcq':
+                i = L.index(q['ans']); mi = L.index(q['mine']) if q['mine'] in L else None
+                g['items'].append({'kind': 'mcq', 'stem': q['stem'], 'ctx': q.get('ctx', []), 'opts': q['opts'], 'ans': q['opts'][i],
+                                   'letter': q['ans'], 'mine': f"({q['mine']}) {q['opts'][mi]}" if mi is not None else q['mine'],
+                                   'exp': q['exp'] + '　解題關鍵：' + q.get('key', ''), 'src': f"{q['src']}・{w['week']}"})
+            else:
+                g['items'].append({'kind': 'row', 'word': q['word'], 'opts': q['opts'], 'ans': q['ans'], 'mine': q['mine'],
+                                   'exp': q['exp'], 'src': f"{q['src']}・{w['week']}"})
     for g in groups.values():
         last = max(i for i, x in enumerate(G) if x['sec'] == g['sec'])
         G.insert(last + 1, g)
