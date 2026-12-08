@@ -2,6 +2,14 @@
 
 國中國文、數學、地理、歷史、公民、理化與地科的分年級互動題庫 dashboard。
 
+## 錯題兩區（單一資料來源）
+
+- 題目只寫一次：`wrong-bank/<週次>.json`（如 `2026-W50.json`）＋章節重點 `wrong-bank/chapters.json`
+- 執行 `python3 tools/build_wrong_bank.py` 會同時產生：
+  - **週次區**：`weekly/<週次>.html`（當週上課檢討用）與 `weekly/index.html`（所有週次）
+  - **累積區**：自動併入各科 `wrong-questions.html` 對應章節（國文併入國文錯題題庫 JSON）
+- 累積頁中 `WRONG-BANK:START`～`END` 之間是自動產生的區塊，請勿手改
+
 ## 已上線題庫
 
 - 國文｜跨七、八、九年級｜形音義比較
