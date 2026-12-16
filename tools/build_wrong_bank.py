@@ -22,7 +22,7 @@ SUBJ = {
     'biology': ('生物', 'biology/wrong-questions.html'),
 }
 ORDER = list(SUBJ)
-L = 'ABCD'
+L = 'ABCDE'
 e = html.escape
 
 
