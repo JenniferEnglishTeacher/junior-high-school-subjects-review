@@ -22,7 +22,7 @@ SUBJ = {
     'biology': ('生物', 'biology/wrong-questions.html'),
 }
 ORDER = list(SUBJ)
-L = 'ABCDE'
+L = 'ABCDEFGH'
 e = html.escape
 
 
@@ -114,6 +114,9 @@ def build_week(w, chapters):
             k = q.get('chapter') or q.get('group')
             if k not in keys:
                 keys.append(k)
+        if sub == 'geography':  # 地理依均一章節順序（chapters.json 的順序）
+            order = list(chapters.get(sub, {}))
+            keys.sort(key=lambda k: order.index(k) if k in order else len(order))
         for i, k in enumerate(keys, 1):
             group = [q for q in sq if (q.get('chapter') or q.get('group')) == k]
             meta = chapters.get(sub, {}).get(k, {})
@@ -173,6 +176,7 @@ def build_cumulative(sub, weeks, chapters):
     path = os.path.join(ROOT, SUBJ[sub][1])
     s = open(path, encoding='utf-8').read()
     s = strip(strip(s, START, END), NS, NE)
+    s = re.sub(r'\n\n+</main>', '\n</main>', s, count=1)
     qs = [(w['week'], q) for w in weeks for q in w['questions'] if q['subject'] == sub]
     base = len(re.findall(r'<article class="card"', s))
     nch = len(re.findall(r'<section class="sec-head" id="ch\d+"', s))
@@ -180,6 +184,9 @@ def build_cumulative(sub, weeks, chapters):
     for _, q in qs:
         if q['chapter'] not in keys:
             keys.append(q['chapter'])
+    if sub == 'geography':  # 地理依均一章節順序（chapters.json 的順序）
+        order = list(chapters[sub])
+        keys.sort(key=lambda k: order.index(k) if k in order else len(order))
     block, nav, num = [START + '\n'], [], base
     for i, k in enumerate(keys, 1):
         group = [(wk, q) for wk, q in qs if q['chapter'] == k]
