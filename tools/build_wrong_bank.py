@@ -114,7 +114,7 @@ def build_week(w, chapters):
             k = q.get('chapter') or q.get('group')
             if k not in keys:
                 keys.append(k)
-        if sub in ('geography', 'history'):  # 地理、歷史依章節順序（chapters.json 的順序）
+        if sub in ('geography', 'history', 'civics'):  # 地理、歷史、公民依章節順序（chapters.json 的順序）
             order = list(chapters.get(sub, {}))
             keys.sort(key=lambda k: order.index(k) if k in order else len(order))
         for i, k in enumerate(keys, 1):
@@ -184,7 +184,7 @@ def build_cumulative(sub, weeks, chapters):
     for _, q in qs:
         if q['chapter'] not in keys:
             keys.append(q['chapter'])
-    if sub in ('geography', 'history'):  # 地理、歷史依章節順序（chapters.json 的順序）
+    if sub in ('geography', 'history', 'civics'):  # 地理、歷史、公民依章節順序（chapters.json 的順序）
         order = list(chapters[sub])
         keys.sort(key=lambda k: order.index(k) if k in order else len(order))
     block, nav, num = [START + '\n'], [], base
