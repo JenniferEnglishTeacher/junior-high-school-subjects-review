@@ -1,0 +1,8 @@
+// 公民會考總複習：章節清單（READY = 已上線章節）
+const TOPICS=[["自我成長與人性尊嚴", 0], ["家庭與親屬", 1], ["性別平等", 1], ["社會團體、志願服務與公民參與", 0], ["社會規範與社會化", 1], ["多元文化與文化差異", 1], ["國家與民主政治", 1], ["憲法與人權保障", 1], ["中央政府組織", 1], ["地方自治", 1], ["政黨、選舉與公共意見", 1], ["法律的基本概念", 1], ["民法與日常生活", 1], ["刑法與少年事件", 1], ["行政法與權利救濟", 1], ["經濟的基本概念：選擇與機會成本", 1], ["市場、價格與競爭", 1], ["貨幣、金融與理財", 1], ["政府的經濟角色", 1], ["分工、貿易與全球化", 1]];
+const READY=new Set([1]);
+const GROUPS=[["一、個人、家庭與社會（七年級）", 1, 6], ["二、民主政治（八年級上）", 7, 11], ["三、法律（八年級下）", 12, 15], ["四、經濟（九年級）", 16, 20]];
+const CN_NUM=["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二", "十三", "十四", "十五", "十六", "十七", "十八", "十九", "二十"];
+function topicFile(i){return "c"+String(i).padStart(2,"0")+".html"}
+function pager(cur){const el=document.getElementById("pager");if(!el)return;let p=null,n=null;for(let i=cur-1;i>=1;i--)if(READY.has(i)){p=i;break}for(let i=cur+1;i<=TOPICS.length;i++)if(READY.has(i)){n=i;break}el.innerHTML=(p?`<a href="${topicFile(p)}">← 第${CN_NUM[p-1]}章 ${TOPICS[p-1][0]}</a>`:`<a class="off">←</a>`)+`<a href="index.html">總目錄</a>`+(n?`<a href="${topicFile(n)}">第${CN_NUM[n-1]}章 ${TOPICS[n-1][0]} →</a>`:`<a class="off">→</a>`)}
+function buildIndex(){const box=document.getElementById("groups");for(const [h,a,b] of GROUPS){let html=`<h2>${h}</h2><div class="list">`;for(let i=a;i<=b;i++){const [name,star]=TOPICS[i-1],r=READY.has(i);const inner=`<span class="n">${i}</span><span><b>第${CN_NUM[i-1]}章　${name}${star?' <span class="star">★</span>':''}</b><small>${r?'已上線・點開閱讀':'製作中'}</small></span>`;html+=r?`<a class="item" href="${topicFile(i)}">${inner}</a>`:`<div class="item wait">${inner}</div>`}box.insertAdjacentHTML("beforeend",html+"</div>")}}
