@@ -1,0 +1,50 @@
+:root{--ink:#17313a;--muted:#5f7178;--paper:#fffdf8;--line:#d8e2df;--geo:#795da3;--geo2:#3f2f63;--gold:#d39b36;--sea:#5b8fb9;--bad:#a33a35}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;color:var(--ink);line-height:1.7;
+background:radial-gradient(circle at 10% 4%,rgba(121,93,163,.13),transparent 26rem),radial-gradient(circle at 90% 10%,rgba(211,155,54,.12),transparent 22rem),#f1f3f0}
+a{color:var(--geo2)}
+.topbar{position:sticky;top:0;z-index:10;display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:9px 16px;background:rgba(255,253,248,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar a{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
+.topbar a:hover{border-color:var(--geo)}
+.topbar .grow{flex:1}
+header.hero{width:min(980px,calc(100% - 28px));margin:30px auto 8px}
+.eyebrow{margin:0;color:var(--geo);font-weight:900;letter-spacing:.14em}
+h1{margin:6px 0 10px;font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.15}
+.lead{margin:0;color:var(--muted);max-width:780px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.toc a{padding:5px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:.9rem}
+main{width:min(980px,calc(100% - 28px));margin:18px auto 70px;display:grid;gap:20px}
+.note{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3.5vw,32px);box-shadow:0 10px 30px rgba(22,49,58,.07);scroll-margin-top:64px}
+.note h2{margin:0 0 10px;font-size:1.35rem;display:flex;gap:10px;align-items:center}
+.note h2 .no{display:inline-grid;place-items:center;min-width:34px;height:34px;border-radius:10px;background:var(--geo);color:#fff;font-size:1rem}
+.note h3{margin:18px 0 6px;font-size:1.06rem;color:var(--geo2)}
+.note ul,.note ol{margin:6px 0;padding-left:1.35em}.note li{margin:3px 0}
+.tbl{width:100%;overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:520px;background:#fff;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#ece6f5;color:var(--geo2);font-weight:900}
+td.k{font-weight:800;background:#f6f3fa;white-space:nowrap}
+.fig{margin:14px 0;text-align:center}
+.fig svg{width:100%;height:auto;max-width:760px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.fig figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.box{background:#f4f8f6;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.box b{color:var(--geo2)}
+.tip{background:#fff6dc;border-left:5px solid var(--gold);border-radius:0 14px 14px 0;padding:10px 16px;margin-top:14px}
+.tip strong{color:#73581c}
+.trap{background:#fbecea;border-left:5px solid var(--bad);border-radius:0 14px 14px 0;padding:10px 16px;margin-top:14px}
+.trap strong{color:var(--bad)}
+mark{background:#fff0b8;padding:0 3px;border-radius:4px}
+.formula{font-weight:900;font-size:1.08rem;background:#eef5ff;border:1px dashed var(--sea);border-radius:12px;padding:10px 14px;margin:10px 0;text-align:center}
+details.q{border:1px solid var(--line);border-radius:14px;padding:10px 14px;background:#fff;margin:10px 0}
+details.q summary{cursor:pointer;font-weight:800}
+details.q .ans{margin-top:8px;color:var(--geo2)}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pager a{padding:10px 16px;border-radius:999px;background:var(--geo);color:#fff;text-decoration:none;font-weight:800}
+.pager a.off{visibility:hidden}
+footer{text-align:center;color:var(--muted);padding:0 0 30px;font-size:.9rem}
+@media print{.topbar,.pager{display:none}body{background:#fff}.note{break-inside:avoid;box-shadow:none}}
+.tl{list-style:none;padding:0;margin:10px 0;border-left:4px solid var(--geo);}
+.tl li{position:relative;padding:4px 0 4px 18px}
+.tl li::before{content:'';position:absolute;left:-9px;top:12px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--geo)}
+.tl b{color:var(--geo2)}
