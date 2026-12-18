@@ -1,0 +1,8 @@
+// 歷史會考總複習：章節清單（READY = 已上線章節）
+const TOPICS=[["史前臺灣與原住民族", 1], ["大航海時代：荷西與鄭氏", 1], ["清帝國統治前期", 1], ["清帝國統治後期：開港與建省", 1], ["日治時期（一）：殖民統治與經濟", 1], ["日治時期（二）：社會文化與政治運動", 1], ["戰後臺灣：政治與外交", 1], ["戰後臺灣：經濟、社會與文化", 1], ["先秦到秦漢", 1], ["魏晉南北朝到隋唐", 0], ["宋元時期", 1], ["明清時期與東亞交流", 1], ["晚清變局：鴉片戰爭到辛亥革命", 1], ["民國時期：北洋政府到國共內戰", 1], ["近代日韓與中華人民共和國", 1], ["古代文明", 1], ["宗教與中古世界", 1], ["近代歐洲的興起", 1], ["歐洲擴張、民主革命與工業革命", 1], ["帝國主義與兩次世界大戰", 1], ["冷戰與當代世界", 1]];
+const READY=new Set([1]);
+const GROUPS=[["一、臺灣史（七年級）", 1, 8], ["二、中國與東亞史（八年級）", 9, 15], ["三、世界史（九年級）", 16, 21]];
+const CN_NUM=["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二", "十三", "十四", "十五", "十六", "十七", "十八", "十九", "二十", "二十一"];
+function topicFile(i){return "c"+String(i).padStart(2,"0")+".html"}
+function pager(cur){const el=document.getElementById("pager");if(!el)return;let p=null,n=null;for(let i=cur-1;i>=1;i--)if(READY.has(i)){p=i;break}for(let i=cur+1;i<=TOPICS.length;i++)if(READY.has(i)){n=i;break}el.innerHTML=(p?`<a href="${topicFile(p)}">← 第${CN_NUM[p-1]}章 ${TOPICS[p-1][0]}</a>`:`<a class="off">←</a>`)+`<a href="index.html">總目錄</a>`+(n?`<a href="${topicFile(n)}">第${CN_NUM[n-1]}章 ${TOPICS[n-1][0]} →</a>`:`<a class="off">→</a>`)}
+function buildIndex(){const box=document.getElementById("groups");for(const [h,a,b] of GROUPS){let html=`<h2>${h}</h2><div class="list">`;for(let i=a;i<=b;i++){const [name,star]=TOPICS[i-1],r=READY.has(i);const inner=`<span class="n">${i}</span><span><b>第${CN_NUM[i-1]}章　${name}${star?' <span class="star">★</span>':''}</b><small>${r?'已上線・點開閱讀':'製作中'}</small></span>`;html+=r?`<a class="item" href="${topicFile(i)}">${inner}</a>`:`<div class="item wait">${inner}</div>`}box.insertAdjacentHTML("beforeend",html+"</div>")}}
