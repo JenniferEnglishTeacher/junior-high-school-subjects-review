@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地理會考總複習｜27 主題重點圖表</title>
+<link rel="stylesheet" href="review.css">
+<style>
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.item{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:#fff;text-decoration:none;color:var(--ink);transition:.15s}
+a.item:hover{border-color:var(--geo);transform:translateY(-2px)}
+.item .n{display:grid;place-items:center;min-width:46px;height:46px;border-radius:12px;background:var(--geo);color:#fff;font-weight:900}
+.item.wait{opacity:.55}.item.wait .n{background:#9fb3aa}
+.item b{display:block}.item small{color:var(--muted)}
+.star{color:var(--gold);font-weight:900}
+.groups h2{margin:18px 0 10px;font-size:1.15rem;color:var(--geo2)}
+</style>
+</head>
+<body>
+<div class="topbar"><a href="../../index.html">← 返回國中全科複習中心</a><span class="grow"></span><a href="../../social/huikao-past/index.html">會考社會歷屆試題 →</a></div>
+<header class="hero">
+<p class="eyebrow">國三會考總複習・地理</p>
+<h1>地理會考總複習<br>27 主題重點圖表</h1>
+<p class="lead">依會考地理範圍分成 27 個主題，每個主題用自製的比較表、示意圖與流程圖整理重點，最後附「易錯提醒」。<span class="star">★</span> 為會考高頻主題。建議先讀重點，再到「會考社會歷屆試題」練題。</p>
+</header>
+<main>
+<section class="note groups">
+<h2>一、地理基本概念（主題 1–4）</h2><div class="list" id="g1"></div>
+<h2>二、臺灣地理（主題 5–15）</h2><div class="list" id="g2"></div>
+<h2>三、中國地理（主題 16–18）</h2><div class="list" id="g3"></div>
+<h2>四、世界地理（主題 19–26）</h2><div class="list" id="g4"></div>
+<h2>五、綜合練習（主題 27）</h2><div class="list" id="g5"></div>
+</section>
+</main>
+<footer>內容為自行整理之重點圖表・持續更新中</footer>
+<script src="review.js"></script>
+<script>
+const groups=[[1,4,"g1"],[5,15,"g2"],[16,18,"g3"],[19,26,"g4"],[27,27,"g5"]];
+for(const [a,b,id] of groups){
+  const box=document.getElementById(id);
+  for(let i=a;i<=b;i++){
+    const [name,star]=GEO_TOPICS[i-1], ready=GEO_READY.has(i);
+    const inner=`<span class="n">${i}</span><span><b>${CN_NUM[i-1]}、${name}${star?' <span class="star">★</span>':''}</b><small>${ready?'已上線・點開閱讀':'製作中'}</small></span>`;
+    box.insertAdjacentHTML("beforeend",ready?`<a class="item" href="${geoFile(i)}">${inner}</a>`:`<div class="item wait">${inner}</div>`);
+  }
+}
+</script>
+</body>
+</html>
