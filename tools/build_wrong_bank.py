@@ -114,7 +114,7 @@ def build_week(w, chapters):
             k = q.get('chapter') or q.get('group')
             if k not in keys:
                 keys.append(k)
-        if sub in ('geography', 'history', 'civics', 'biology'):  # 地理、歷史、公民、生物依章節順序（chapters.json 的順序）
+        if sub in ('geography', 'history', 'civics', 'biology', 'physics-chemistry'):  # 社會科、生物、理化依章節順序（chapters.json 的順序）
             order = list(chapters.get(sub, {}))
             keys.sort(key=lambda k: order.index(k) if k in order else len(order))
         for i, k in enumerate(keys, 1):
@@ -184,7 +184,7 @@ def build_cumulative(sub, weeks, chapters):
     for _, q in qs:
         if q['chapter'] not in keys:
             keys.append(q['chapter'])
-    if sub in ('geography', 'history', 'civics', 'biology'):  # 地理、歷史、公民、生物依章節順序（chapters.json 的順序）
+    if sub in ('geography', 'history', 'civics', 'biology', 'physics-chemistry'):  # 社會科、生物、理化依章節順序（chapters.json 的順序）
         order = list(chapters[sub])
         keys.sort(key=lambda k: order.index(k) if k in order else len(order))
     block, nav, num = [START + '\n'], [], base
@@ -204,6 +204,53 @@ def build_cumulative(sub, weeks, chapters):
     s = re.sub(r'(id="score">已作答 0 / )\d+', lambda m: f'{m.group(1)}{num}', s, count=1)
     open(path, 'w', encoding='utf-8').write(s)
     return num
+
+
+# 理化累積頁：手寫章節（ch1～ch5）和自動產生的章節交錯，依 108 課綱順序排列
+PC_ORDER = ['wb-matter', 'ch5', 'ch4', 'ch1', 'ch2', 'ch3', 'wb-light', 'wb-heat', 'wb-elements', 'wb-water']
+PC_MERGE = {'wb-sound': 'ch3'}  # 自動產生的章節併入手寫章節（不另開章節標題）
+
+
+def reorder_pc(path):
+    s = open(path, encoding='utf-8').read()
+    a, b = s.index('<main>') + len('<main>'), s.index('</main>')
+    body = s[a:b]
+    gen = {}
+    for m in re.finditer(re.escape(START) + r'(.*?)' + re.escape(END), body, re.S):
+        for part in re.split(r'(?=<section class="sec-head")', m.group(1)):
+            mm = re.match(r'\s*<section class="sec-head" id="([^"]+)"', part)
+            if mm:
+                gen[mm.group(1)] = part.strip('\n')
+    static = re.sub(re.escape(START) + r'.*?' + re.escape(END) + r'\n?', '', body, flags=re.S)
+    chunks = {}
+    for part in re.split(r'(?=<section class="sec-head")', static):
+        mm = re.match(r'\s*<section class="sec-head" id="([^"]+)"', part)
+        if mm:
+            chunks[mm.group(1)] = part.strip('\n')
+    wrap = lambda x: START + '\n' + x + '\n' + END
+    out, nav = [], []
+    for cid in PC_ORDER + [k for k in list(chunks) + list(gen) if k not in PC_ORDER and k not in PC_MERGE]:
+        if cid in chunks:
+            c = chunks[cid]
+            extra = [k for k, v in PC_MERGE.items() if v == cid and k in gen]
+            if extra:
+                cards = ''.join(re.sub(r'^\s*<section class="sec-head".*?</section>\n?', '', gen[k], flags=re.S) for k in extra)
+                n = len(re.findall(r'<article class="card"', c)) + len(re.findall(r'<article class="card"', cards))
+                c = re.sub(r'(<section class="sec-head" id="' + re.escape(cid) + r'"><h3>[^<]*</h3><p>)\d+( 題</p>)', lambda m: f'{m.group(1)}{n}{m.group(2)}', c, count=1)
+                c = c + '\n' + wrap(cards.strip('\n'))
+            out.append(c); nav.append((cid, False))
+        elif cid in gen:
+            out.append(wrap(gen[cid])); nav.append((cid, True))
+    body = '\n' + '\n'.join(out) + '\n'
+    ch = iter(range(1, 999))
+    body = re.sub(r'(<section class="sec-head" id="[^"]+"><h3>)\d+\. ', lambda m: f'{m.group(1)}{next(ch)}. ', body)
+    no = iter(range(1, 9999))
+    body = re.sub(r'(<span class="num">)\d+(</span>)', lambda m: f'{m.group(1)}{next(no):02d}{m.group(2)}', body)
+    s = s[:a] + body + s[b:]
+    titles = dict(re.findall(r'<a href="#([^"]+)">([^<]*)</a>', re.search(r'<nav class="jump">(.*?)</nav>', s, re.S).group(1)))
+    links = ''.join((NS if g else '') + f'<a href="#{cid}">{titles.get(cid, cid)}</a>' + (NE if g else '') for cid, g in nav)
+    s = re.sub(r'(<nav class="jump">).*?(</nav>)', lambda m: m.group(1) + links + m.group(2), s, count=1, flags=re.S)
+    open(path, 'w', encoding='utf-8').write(s)
 
 
 def build_chinese(weeks):
@@ -258,6 +305,8 @@ def main():
         path = os.path.join(ROOT, SUBJ[sub][1])
         if any(q['subject'] == sub for w in weeks for q in w['questions']) or (os.path.exists(path) and START in open(path, encoding='utf-8').read()):
             print(SUBJ[sub][0], '累積', build_cumulative(sub, weeks, chapters), '題')
+            if sub == 'physics-chemistry':
+                reorder_pc(path)
 
 
 if __name__ == '__main__':
