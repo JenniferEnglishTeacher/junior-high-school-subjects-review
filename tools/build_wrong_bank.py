@@ -300,14 +300,14 @@ def main():
     build_index(weeks)
     print('國文累積', build_chinese(weeks), '題')
     for sub in SUBJ:
-        if sub == 'chinese':
+        if sub in ('chinese', 'physics-chemistry'):  # 理化頁改由 build_pc_junyi.py 依均一章節產生
             continue
         path = os.path.join(ROOT, SUBJ[sub][1])
         if any(q['subject'] == sub for w in weeks for q in w['questions']) or (os.path.exists(path) and START in open(path, encoding='utf-8').read()):
             print(SUBJ[sub][0], '累積', build_cumulative(sub, weeks, chapters), '題')
-            if sub == 'physics-chemistry':
-                reorder_pc(path)
 
 
 if __name__ == '__main__':
     main()
+    import build_pc_junyi
+    build_pc_junyi.main()
