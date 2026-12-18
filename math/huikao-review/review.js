@@ -1,0 +1,8 @@
+// 數學會考總複習：章節清單（READY = 已上線章節）
+const TOPICS=[["整數的運算", 1], ["分數的運算", 1], ["一元一次方程式", 1], ["二元一次聯立方程式", 1], ["直角坐標與二元一次方程式的圖形", 1], ["比與比例式", 1], ["一元一次不等式", 1], ["統計圖表與平均數", 0], ["生活中的幾何", 1], ["乘法公式與多項式", 1], ["平方根與畢氏定理", 1], ["因式分解", 1], ["一元二次方程式", 1], ["統計資料處理", 0], ["數列與級數", 1], ["函數", 0], ["三角形的基本性質", 1], ["平行與四邊形", 1], ["相似形", 1], ["圓", 1], ["幾何與證明", 1], ["二次函數", 1], ["統計與機率", 1], ["立體圖形", 1]];
+const READY=new Set([1]);
+const GROUPS=[["一、七上（第 1 冊）", 1, 3], ["二、七下（第 2 冊）", 4, 9], ["三、八上（第 3 冊）", 10, 14], ["四、八下（第 4 冊）", 15, 18], ["五、九上（第 5 冊）", 19, 21], ["六、九下（第 6 冊）", 22, 24]];
+const CN_NUM=["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二", "十三", "十四", "十五", "十六", "十七", "十八", "十九", "二十", "二十一", "二十二"];
+function topicFile(i){return "c"+String(i).padStart(2,"0")+".html"}
+function pager(cur){const el=document.getElementById("pager");if(!el)return;let p=null,n=null;for(let i=cur-1;i>=1;i--)if(READY.has(i)){p=i;break}for(let i=cur+1;i<=TOPICS.length;i++)if(READY.has(i)){n=i;break}el.innerHTML=(p?`<a href="${topicFile(p)}">← 第${CN_NUM[p-1]}章 ${TOPICS[p-1][0]}</a>`:`<a class="off">←</a>`)+`<a href="index.html">總目錄</a>`+(n?`<a href="${topicFile(n)}">第${CN_NUM[n-1]}章 ${TOPICS[n-1][0]} →</a>`:`<a class="off">→</a>`)}
+function buildIndex(){const box=document.getElementById("groups");for(const [h,a,b] of GROUPS){let html=`<h2>${h}</h2><div class="list">`;for(let i=a;i<=b;i++){const [name,star]=TOPICS[i-1],r=READY.has(i);const inner=`<span class="n">${i}</span><span><b>第${CN_NUM[i-1]}章　${name}${star?' <span class="star">★</span>':''}</b><small>${r?'已上線・點開閱讀':'製作中'}</small></span>`;html+=r?`<a class="item" href="${topicFile(i)}">${inner}</a>`:`<div class="item wait">${inner}</div>`}box.insertAdjacentHTML("beforeend",html+"</div>")}}
