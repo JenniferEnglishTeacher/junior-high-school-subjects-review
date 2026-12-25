@@ -21,7 +21,7 @@
 ## 步驟
 
 1. `pip install yt-dlp beautifulsoup4 lxml pillow`
-2. **找影片**：26 個指定頻道的完整清單已經抓好，在 `chapter-data/youtube/<代號>.json`（`t` 標題、`v` 約略觀看次數、`s` 秒數、`pl` 播放清單；`read_at` 是讀取日期），代號對照 `channels.json`。直接用標題和播放清單比對章節，不必再上 YouTube 搜尋。只選標題或播放清單看得出是這一節的影片；`v` 是 null 的多半是一分鐘短片，不放。整回的段考直播放在總複習頁。要重抓：`python3 tools/yt_catalog.py <代號>`。
+2. **找影片**：27 個頻道的完整清單已經抓好，在 `chapter-data/youtube/<代號>.json`（`t` 標題、`v` 約略觀看次數、`s` 秒數、`pl` 播放清單；`read_at` 是讀取日期），代號對照 `channels.json`。直接用標題和播放清單比對章節，不必再上 YouTube 搜尋。只選標題或播放清單看得出是這一節的影片；`v` 是 null 的多半是一分鐘短片，不放。整回的段考直播放在總複習頁。要重抓：`python3 tools/yt_catalog.py <代號>`。
    - YouTube 的影片頁（`/watch`）在這個環境會被擋下要求驗證，不要嘗試繞過；頻道頁、播放清單、搜尋結果頁和 oEmbed 可以正常讀。
    - 少數標題會變成英文翻譯；`--verify` 會從 oEmbed 取回原標題。
 3. **會考題分章**：題目是圖片。`python3 tools/past_contact_sheet.py science 理化 /tmp/sheets` 會拼成大圖，看圖後把題號填進 `past`。（國文題庫是文字，直接讀 `bank.json`。）
