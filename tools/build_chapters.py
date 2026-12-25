@@ -326,18 +326,38 @@ class Mock:
         self.pages = {}
         self.names = {it['href'][:-5]: (y['year'], r['exam']) for y in load(ROOT, 'mock-exams', 'catalog.json')['years'] for r in y['ranges'] for it in r['items'] if it.get('href')}
 
+    @staticmethod
+    def group(q):
+        """題組的選文、圖、表：往前跳過同組題目，取第一題前面那一段。回傳（元素, 第一題 id）"""
+        def tag_before(x):
+            x = x.previous_sibling
+            while x is not None and not getattr(x, 'name', None):
+                x = x.previous_sibling
+            return x
+        is_q = lambda x: 'q' in x.get('class', [])
+        first, x = q, tag_before(q)
+        while x is not None and is_q(x):
+            first, x = x, tag_before(x)
+        run = []
+        while x is not None and not is_q(x) and x.name in ('p', 'div', 'figure', 'table', 'ul', 'ol', 'img', 'blockquote') and 'section-head' not in x.get('class', []):
+            run.insert(0, x); x = tag_before(x)
+        if all('hint' in x.get('class', []) for x in run):
+            run = []  # 只有聽力之類的作答說明
+        return run, first.get('id')
+
     def card(self, ref, guides, seen):
         page, _, qid = ref.partition('#')
         if page not in self.pages:
             self.pages[page] = BeautifulSoup(open(os.path.join(ROOT, 'mock-exams', page + '.html'), encoding='utf-8').read(), 'lxml')
         q = self.pages[page].find(id=qid)
         base = os.path.join('mock-exams', os.path.dirname(page)); pre = ''
-        prev = q.find_previous(class_='passage')
-        if prev and 'passage' in prev.get('class', []):
-            m = re.search(r'(\d+)\s*[～~\-－–]\s*(\d+)', prev.get_text()[:80]); n = int(re.sub(r'\D', '', qid))
-            key = (page, m and m.group(1))
-            if m and int(m.group(1)) <= n <= int(m.group(2)) and key not in seen:
-                seen.add(key); p = BeautifulSoup(str(prev), 'html.parser'); fix_src(p, base); pre = str(p)
+        run, first = self.group(q); n = int(re.sub(r'\D', '', qid))
+        if run and (page, first) not in seen:
+            m = re.search(r'(?<!\d)(\d{1,2})\s*(?:[～~\-－–—至到]|、)\s*第?\s*(\d{1,2})(?!\d)\s*題?', ''.join(x.get_text() for x in run)[:80])
+            # 開頭寫的題號範圍要從第一題開始才算數（避免把時間、日期當成題號）
+            if not m or int(m.group(1)) != int(re.sub(r'\D', '', first)) or n <= int(m.group(2)):
+                seen.add((page, first)); p = BeautifulSoup('<div class="passage">' + ''.join(x.decode_contents() if 'passage' in x.get('class', []) else str(x) for x in run) + '</div>', 'html.parser')
+                fix_src(p, base); pre = str(p)
         q = BeautifulSoup(str(q), 'html.parser').div; fix_src(q, base)
         for im in q.find_all('img'):
             im['class'] = 'fig'
