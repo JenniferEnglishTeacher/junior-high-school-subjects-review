@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'chapter-data')
 e = lambda s: html.escape(str(s), quote=True)
 L = 'ABCDEFGH'
-VER = '20261226'
+VER = '20261226b'
 SUBJECTS = ['chinese', 'english', 'math', 'geography', 'history', 'civics', 'biology', 'physics-chemistry', 'earth-science']
 
 
@@ -153,6 +153,8 @@ def notes(path):
             buf = []
             while i < len(lines) and lines[i].strip():
                 buf.append(lines[i]); i += 1
+                if buf[-1].rstrip().endswith('</figure>'):
+                    break  # 圖後面緊接的表格或條列仍照標記處理
             out.append('\n'.join(buf)); continue
         else:
             out.append(f'<p>{inline(ln)}</p>')
