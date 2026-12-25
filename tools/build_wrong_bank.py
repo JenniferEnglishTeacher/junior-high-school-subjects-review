@@ -267,7 +267,7 @@ def build_chinese(weeks):
             gid = 'wb-' + re.sub(r'\W+', '-', q['group']).strip('-')
             g = groups.setdefault(gid, {'id': gid, 'sec': q.get('sec', '二、字形'), 'title': q['group'], 'long': False, 'items': []})
             if q.get('kind') == 'mcq':
-                i = L.index(q['ans']); mi = L.index(q['mine']) if q['mine'] in L else None
+                i = L.index(q['ans']); mi = L.index(q['mine']) if q['mine'] and q['mine'] in L else None
                 g['items'].append({'kind': 'mcq', 'stem': q['stem'], 'ctx': q.get('ctx', []), 'opts': q['opts'], 'ans': q['opts'][i],
                                    'letter': q['ans'], 'mine': f"({q['mine']}) {q['opts'][mi]}" if mi is not None else q['mine'],
                                    'exp': q['exp'] + '　解題關鍵：' + q.get('key', ''), 'src': f"{q['src']}・{w['week']}"})
