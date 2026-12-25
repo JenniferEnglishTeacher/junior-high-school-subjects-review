@@ -19,6 +19,7 @@
   - 舊的 29 個小單元網址會自動轉到新的小單元
 - 國文｜跨七、八、九年級｜語文常識（6 單元 340 題：詩詞中的季節、韻文常識、重要作家、歷代文學名著、會考基測題庫、搶鮮練習題；每區附重點整理）：`chinese/yuwen-changshi/`
 - 國文｜國文錯題（655 題，依題型分類：字音、字形、字義・詞語、成語運用、語文常識・文法修辭、課文理解、閱讀理解；一列一題、一點作答）：`chinese/grade-7/first-midterm-wrong-questions.html`
+- 英文｜115 年第二次模擬考（翰林，1～4 冊，43 題，附翻譯、逐項詳解與含圖錯題 DOCX；答案為本站自行解題）：`mock-exams/115/1-4/english-reading-hanlin.html`
 - 英文｜英文錯題，依單字、文法分類（3 題）：`english/wrong-questions.html`
 - 生物（自然）｜生物錯題，依章節概念分類（9 題：緒論、第 2 章 養分）：`biology/wrong-questions.html`
 - 歷史｜歷史錯題，依時代分章（51 題，6 章：先秦、秦漢、魏晉南北朝・隋唐、宋元、明清前期、清末；每章附重點整理與事件比較表）：`history/wrong-questions.html`

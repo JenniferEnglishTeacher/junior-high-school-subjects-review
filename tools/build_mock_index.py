@@ -16,9 +16,9 @@ for y in cat['years']:
         for it in sorted(r['items'], key=lambda i: ORDER.index(i['subject']) if i['subject'] in ORDER else 99):
             parts.append(f'<a class="card" href="./{it["href"]}"><span class="n">{it["n"]}</span><h3>{it["subject"]}</h3><p>{it["desc"]}</p><span class="go">開始作答 →</span></a>')
         parts.append('</div>')
-html = f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="國中教育會考各科模擬考 113～110 年，依年度、冊數與科目線上作答"><title>各科模擬考（113～110 年）</title><link rel="stylesheet" href="./mock.css?v=20261219"></head><body>
+html = f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="國中教育會考各科模擬考 115～110 年，依年度、冊數與科目線上作答"><title>各科模擬考（115～110 年）</title><link rel="stylesheet" href="./mock.css?v=20261219"></head><body>
 <div class="shell topbar"><a class="back" href="../index.html">← 返回全科總覽</a><div class="crumbs"><a href="../index.html">全科總覽</a><span>／</span><span>各科模擬考</span></div></div>
-<header class="shell hero"><p class="eyebrow">國中教育會考模擬測驗 · 年度 → 冊數 → 科目</p><h1>各科模擬考</h1><p>依年度與考試範圍（冊數）整理，每科一頁：題目文字化、圖表附原卷裁切圖，點選答案立即批改並看解析。依 113 → 112 → 111 → 110 年順序陸續上線。</p>
+<header class="shell hero"><p class="eyebrow">國中教育會考模擬測驗 · 年度 → 冊數 → 科目</p><h1>各科模擬考</h1><p>依年度與考試範圍（冊數）整理，每科一頁：題目文字化、圖表附原卷裁切圖，點選答案立即批改並看解析。依年度陸續上線。</p>
 <nav class="jump">{"".join(nav)}</nav></header>
 <main class="shell years">
 {chr(10).join(parts)}
