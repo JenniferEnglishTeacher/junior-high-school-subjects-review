@@ -18,14 +18,14 @@
   - 小單元由 `python3 tools/build_xyy_topics.py` 產生，設定與新題在 `tools/xyy-topics/`。國文錯題更新後（先跑 `build_wrong_bank.py`）再跑一次，新錯題會自動歸到對應的小單元
   - 舊的 29 個小單元網址會自動轉到新的小單元
 - 國文｜跨七、八、九年級｜語文常識（6 單元 340 題：詩詞中的季節、韻文常識、重要作家、歷代文學名著、會考基測題庫、搶鮮練習題；每區附重點整理）：`chinese/yuwen-changshi/`
-- 國文｜國文錯題（655 題，依題型分類：字音、字形、字義・詞語、成語運用、語文常識・文法修辭、課文理解、閱讀理解；一列一題、一點作答）：`chinese/grade-7/first-midterm-wrong-questions.html`
+- 國文｜國文錯題（668 題，依題型分類：字音、字形、字義・詞語、成語運用、語文常識・文法修辭、課文理解、閱讀理解；一列一題、一點作答）：`chinese/grade-7/first-midterm-wrong-questions.html`
 - 英文｜115 年第二次模擬考（翰林，1～4 冊，43 題，附翻譯、逐項詳解與含圖錯題 DOCX；答案為本站自行解題）：`mock-exams/115/1-4/english-reading-hanlin.html`
 - 英文｜英文錯題，依單字、文法分類（3 題）：`english/wrong-questions.html`
-- 生物（自然）｜生物錯題，依章節概念分類（9 題：緒論、第 2 章 養分）：`biology/wrong-questions.html`
+- 生物（自然）｜生物錯題，依章節概念分類（58 題，依章節分類）：`biology/wrong-questions.html`
 - 歷史｜歷史錯題，依時代分章（51 題，6 章：先秦、秦漢、魏晉南北朝・隋唐、宋元、明清前期、清末；每章附重點整理與事件比較表）：`history/wrong-questions.html`
 - 理化｜九上第二次段考（仁愛國中 113 上，35 題，依章節分 5 區，附引導解題與含圖錯題 DOCX）：`physics-chemistry/grade-9/second-midterm-renai113.html`
 - 地理｜九上第二次段考（仁愛國中 113 上，40 題，依主題分 5 區，附引導解題與含圖錯題 DOCX）：`geography/grade-9/second-midterm-renai113.html`
 - 歷史｜九上第二次段考（仁愛國中 113 上，40 題，依主題分 6 章，附重點整理表、原卷圖與含圖錯題 DOCX）：`history/grade-9/second-midterm-renai113.html`
-- 公民｜公民錯題，依章節概念分類（29 題，8 個概念）：`civics/wrong-questions.html`
+- 公民｜公民錯題，依章節概念分類（84 題）：`civics/wrong-questions.html`
 
 學生可在完成測驗後下載個人錯題、答案與詳解 DOCX（形音義每個小單元、書本單元的每一區做完後皆可下載；共用程式：`shared/mistake-docx.js`）。
