@@ -3,7 +3,7 @@
 
 資料：wrong-bank/pc-junyi.json（章節重點表、每章錯題編號、每題 3 個類似題）
       wrong-bank/pc-static-cards.json（第 1～24 題的原始卡片 HTML）
-      wrong-bank/2026-W50.json 等週次檔（第 57～69 題）
+      wrong-bank/2026-W50.json 等週次檔（第 57～69 題；第 70 題起見 pc-junyi.json 的 weekly）
 產生：physics-chemistry/wrong-questions.html
 題號和 Google Doc「國中理化錯題本」的 理化-NN 相同。
 """
@@ -53,6 +53,9 @@ def main():
             return st.get(f'q{n}')
         if 57 <= n <= 69:
             wk, q = weekq[f'w50-pc{n - 56}']
+            return B.card(q, 0, '../', wk)
+        if num in data.get('weekly', {}):  # 第 70 題起：週次檔的題目 id
+            wk, q = weekq[data['weekly'][num]]
             return B.card(q, 0, '../', wk)
         if num in extra:
             q = dict(extra[num]); q.setdefault('id', f'pc{num}')

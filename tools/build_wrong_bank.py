@@ -20,6 +20,7 @@ SUBJ = {
     'civics': ('公民', 'civics/wrong-questions.html'),
     'physics-chemistry': ('理化', 'physics-chemistry/wrong-questions.html'),
     'biology': ('生物', 'biology/wrong-questions.html'),
+    'english': ('英文', 'english/wrong-questions.html'),
 }
 ORDER = list(SUBJ)
 L = 'ABCDEFGH'
@@ -114,7 +115,7 @@ def build_week(w, chapters):
             k = q.get('chapter') or q.get('group')
             if k not in keys:
                 keys.append(k)
-        if sub in ('geography', 'history', 'civics', 'biology', 'physics-chemistry'):  # 社會科、生物、理化依章節順序（chapters.json 的順序）
+        if sub in ('geography', 'history', 'civics', 'biology', 'physics-chemistry', 'english'):  # 社會科、生物、理化依章節順序（chapters.json 的順序）
             order = list(chapters.get(sub, {}))
             keys.sort(key=lambda k: order.index(k) if k in order else len(order))
         for i, k in enumerate(keys, 1):
@@ -184,7 +185,7 @@ def build_cumulative(sub, weeks, chapters):
     for _, q in qs:
         if q['chapter'] not in keys:
             keys.append(q['chapter'])
-    if sub in ('geography', 'history', 'civics', 'biology', 'physics-chemistry'):  # 社會科、生物、理化依章節順序（chapters.json 的順序）
+    if sub in ('geography', 'history', 'civics', 'biology', 'physics-chemistry', 'english'):  # 社會科、生物、理化依章節順序（chapters.json 的順序）
         order = list(chapters[sub])
         keys.sort(key=lambda k: order.index(k) if k in order else len(order))
     block, nav, num = [START + '\n'], [], base

@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-W52 錯題檢討</title>
+<style>
+:root{--ink:#1f3a2c;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#4a8465;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#e8f2ec;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}.figure.q img{max-width:460px;margin:0 auto}</style></head><body>
+<a class="dashboard-link" href="../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<style>.subj{margin-top:26px;padding:12px 18px;border-radius:16px;background:#244b5a;color:#fff;scroll-margin-top:70px}.subj h2{margin:0;font-size:1.6rem;color:#fff}.subj p{margin:2px 0 0;color:#dbe7ea}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}</style><header><h1>2026-W52 錯題檢討</h1><p>2026/12/21～12/27，共 113 題（國文、數學、地理、歷史、公民、理化、英文）。本週上課只檢討這一頁；同樣的題目也已併入各科「錯題」累積區的對應章節。每題選擇答案後立即顯示正確答案與詳解，作答完可下載錯題詳解 DOCX（含圖）。</p><nav class="jump"><a href="./index.html">← 所有週次</a><a href="#s-chinese">國文（76）</a><a href="#s-math">數學（3）</a><a href="#s-geography">地理（10）</a><a href="#s-history">歷史（11）</a><a href="#s-civics">公民（8）</a><a href="#s-physics-chemistry">理化（2）</a><a href="#s-english">英文（3）</a></nav></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 113</span></div>
+<main>
+<section class="subj" id="s-chinese"><h2>國文</h2><p>76 題</p></section>
+<section class="sec-head" id="chinese-1"><h3>1. 國文第一週基本練習：字形（2026-W52）</h3><p>18 題</p></section>
+<article class="card" id="w52-zh1" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">01</span><div><span class="source">國文第一週基本練習(一) p.23・字形第4題・📅 2026-W52</span><h2>負「ㄐㄧˊ」求學</h2></div></div>
+  <p class="stem">選出正確的字：負「ㄐㄧˊ」求學</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh1" value="A"><span class="letter">A</span><span>笈</span></label><label class="option"><input type="radio" name="w52-zh1" value="B"><span class="letter">B</span><span>及</span></label><label class="option"><input type="radio" name="w52-zh1" value="C"><span class="letter">C</span><span>級</span></label><label class="option"><input type="radio" name="w52-zh1" value="D"><span class="letter">D</span><span>岌</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「笈」是竹字頭，指古人背的書箱；背著書箱出門，所以「負笈求學」是到外地求學。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：負笈求學</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh2" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">02</span><div><span class="source">國文第一週基本練習(一) p.23・字形第6題・📅 2026-W52</span><h2>「ㄐㄧˊ」目眺望</h2></div></div>
+  <p class="stem">選出正確的字：「ㄐㄧˊ」目眺望</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh2" value="A"><span class="letter">A</span><span>極</span></label><label class="option"><input type="radio" name="w52-zh2" value="B"><span class="letter">B</span><span>及</span></label><label class="option"><input type="radio" name="w52-zh2" value="C"><span class="letter">C</span><span>急</span></label><label class="option"><input type="radio" name="w52-zh2" value="D"><span class="letter">D</span><span>疾</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「極目」：用盡目力往遠處看，「極」是「窮盡」的意思。「及、急、疾」沒有窮盡的意思。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：極目眺望</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh3" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">03</span><div><span class="source">國文第一週基本練習(一) p.23・字形第8題・📅 2026-W52</span><h2>「ㄐㄧˊ ㄐㄧˊ」可危</h2></div></div>
+  <p class="stem">選出正確的字：「ㄐㄧˊ ㄐㄧˊ」可危</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh3" value="A"><span class="letter">A</span><span>岌岌</span></label><label class="option"><input type="radio" name="w52-zh3" value="B"><span class="letter">B</span><span>笈笈</span></label><label class="option"><input type="radio" name="w52-zh3" value="C"><span class="letter">C</span><span>汲汲</span></label><label class="option"><input type="radio" name="w52-zh3" value="D"><span class="letter">D</span><span>急急</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「岌」是山字頭，山很高、快要倒的樣子，所以「岌岌可危」形容非常危險。「笈」是竹字頭的書箱；「汲汲營營」是急著求名利。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：岌岌可危</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-zh4" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">04</span><div><span class="source">國文第一週基本練習(二) p.24・字形第1題・📅 2026-W52</span><h2>無的放「ㄕˇ」</h2></div></div>
+  <p class="stem">選出正確的字：無的放「ㄕˇ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh4" value="A"><span class="letter">A</span><span>矢</span></label><label class="option"><input type="radio" name="w52-zh4" value="B"><span class="letter">B</span><span>使</span></label><label class="option"><input type="radio" name="w52-zh4" value="C"><span class="letter">C</span><span>吏</span></label><label class="option"><input type="radio" name="w52-zh4" value="D"><span class="letter">D</span><span>始</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「矢」就是箭，「的」是箭靶。沒有靶就亂射箭，比喻說話、做事沒有目標。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：無的放矢</p><p class="adapted">考卷上原本選：寫成像「吏／更」的字</p></div>
+</article>
+<article class="card" id="w52-zh5" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">05</span><div><span class="source">國文第一週基本練習(二) p.24・字形第2題・📅 2026-W52</span><h2>魯魚亥「ㄕˇ」</h2></div></div>
+  <p class="stem">選出正確的字：魯魚亥「ㄕˇ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh5" value="A"><span class="letter">A</span><span>豕</span></label><label class="option"><input type="radio" name="w52-zh5" value="B"><span class="letter">B</span><span>始</span></label><label class="option"><input type="radio" name="w52-zh5" value="C"><span class="letter">C</span><span>矢</span></label><label class="option"><input type="radio" name="w52-zh5" value="D"><span class="letter">D</span><span>史</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「豕」是豬。「魯」和「魚」、「亥」和「豕」字形很像，抄書容易抄錯，所以「魯魚亥豕」指文字傳寫的錯誤。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：魯魚亥豕</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-zh6" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">06</span><div><span class="source">國文第一週基本練習(二) p.24・字形第5題・📅 2026-W52</span><h2>為人「ㄐㄧㄢˋ」行</h2></div></div>
+  <p class="stem">選出正確的字：為人「ㄐㄧㄢˋ」行</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh6" value="A"><span class="letter">A</span><span>餞</span></label><label class="option"><input type="radio" name="w52-zh6" value="B"><span class="letter">B</span><span>踐</span></label><label class="option"><input type="radio" name="w52-zh6" value="C"><span class="letter">C</span><span>健</span></label><label class="option"><input type="radio" name="w52-zh6" value="D"><span class="letter">D</span><span>賤</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「餞」是食字旁，準備酒菜請人吃飯送行，所以「餞行」用食字旁。「踐」是足字旁，用在實踐、踐踏。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：為人餞行</p><p class="adapted">考卷上原本選：寫成像「健」的字</p></div>
+</article>
+<article class="card" id="w52-zh7" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">07</span><div><span class="source">國文第一週基本練習(三) p.25・字形第2題・📅 2026-W52</span><h2>「ㄌㄧˋ」精圖治</h2></div></div>
+  <p class="stem">選出正確的字：「ㄌㄧˋ」精圖治</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh7" value="A"><span class="letter">A</span><span>勵</span></label><label class="option"><input type="radio" name="w52-zh7" value="B"><span class="letter">B</span><span>厲</span></label><label class="option"><input type="radio" name="w52-zh7" value="C"><span class="letter">C</span><span>礪</span></label><label class="option"><input type="radio" name="w52-zh7" value="D"><span class="letter">D</span><span>力</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「勵」有「力」，是振作、努力的意思：「勵精圖治」＝振作精神，努力把國家治理好。比較：再接再「厲」、砥「礪」（磨刀石）。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：勵精圖治</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh8" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">08</span><div><span class="source">國文第一週基本練習(三) p.25・字形第4題・📅 2026-W52</span><h2>飛沙走「ㄌㄧˋ」</h2></div></div>
+  <p class="stem">選出正確的字：飛沙走「ㄌㄧˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh8" value="A"><span class="letter">A</span><span>礫</span></label><label class="option"><input type="radio" name="w52-zh8" value="B"><span class="letter">B</span><span>粒</span></label><label class="option"><input type="radio" name="w52-zh8" value="C"><span class="letter">C</span><span>礪</span></label><label class="option"><input type="radio" name="w52-zh8" value="D"><span class="letter">D</span><span>爍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「礫」是石字旁，指小石頭。風大到沙子飛、小石頭滾。「粒」是米字旁，是一粒一粒的量詞。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：飛沙走礫</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-zh9" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">09</span><div><span class="source">國文第一週基本練習(三) p.25・字形第6題・📅 2026-W52</span><h2>「ㄌㄧˋ」臨指導</h2></div></div>
+  <p class="stem">選出正確的字：「ㄌㄧˋ」臨指導</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh9" value="A"><span class="letter">A</span><span>蒞</span></label><label class="option"><input type="radio" name="w52-zh9" value="B"><span class="letter">B</span><span>立</span></label><label class="option"><input type="radio" name="w52-zh9" value="C"><span class="letter">C</span><span>歷</span></label><label class="option"><input type="radio" name="w52-zh9" value="D"><span class="letter">D</span><span>厲</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「蒞臨」：來到現場，是對貴賓的敬詞。寫法是草字頭加「氵、位」，不要漏掉三點水。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：蒞臨指導</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh10" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">10</span><div><span class="source">國文第一週基本練習(四) p.26・字形第5題・📅 2026-W52</span><h2>水乳交「ㄖㄨㄥˊ」</h2></div></div>
+  <p class="stem">選出正確的字：水乳交「ㄖㄨㄥˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh10" value="A"><span class="letter">A</span><span>融</span></label><label class="option"><input type="radio" name="w52-zh10" value="B"><span class="letter">B</span><span>溶</span></label><label class="option"><input type="radio" name="w52-zh10" value="C"><span class="letter">C</span><span>容</span></label><label class="option"><input type="radio" name="w52-zh10" value="D"><span class="letter">D</span><span>熔</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「交融」＝融合在一起，用「融」。「溶」是固體在液體中化開（溶解）；「熔」是金屬加熱變成液體。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：水乳交融</p><p class="adapted">考卷上原本選：寫成像「容」的字</p></div>
+</article>
+<article class="card" id="w52-zh11" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">11</span><div><span class="source">國文第一週基本練習(四) p.26・字形第8題・📅 2026-W52</span><h2>毛「ㄖㄨㄥˊ ㄖㄨㄥˊ」</h2></div></div>
+  <p class="stem">選出正確的字：毛「ㄖㄨㄥˊ ㄖㄨㄥˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh11" value="A"><span class="letter">A</span><span>茸茸</span></label><label class="option"><input type="radio" name="w52-zh11" value="B"><span class="letter">B</span><span>絨絨</span></label><label class="option"><input type="radio" name="w52-zh11" value="C"><span class="letter">C</span><span>融融</span></label><label class="option"><input type="radio" name="w52-zh11" value="D"><span class="letter">D</span><span>容容</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「毛茸茸」形容毛多又細軟，用草字頭的「茸」。「絨」是布料：絨毛玩具。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：毛茸茸</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh12" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">12</span><div><span class="source">國文第一週基本練習(四) p.26・字形第9題・📅 2026-W52</span><h2>真正有內「ㄏㄢˊ」的人</h2></div></div>
+  <p class="stem">選出正確的字：真正有內「ㄏㄢˊ」的人</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh12" value="A"><span class="letter">A</span><span>涵</span></label><label class="option"><input type="radio" name="w52-zh12" value="B"><span class="letter">B</span><span>含</span></label><label class="option"><input type="radio" name="w52-zh12" value="C"><span class="letter">C</span><span>函</span></label><label class="option"><input type="radio" name="w52-zh12" value="D"><span class="letter">D</span><span>寒</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「內涵」：內在的修養、涵養，用三點水的「涵」。「函」是信件；「內含」是裡面包含。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：真正有內涵的人</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w52-zh13" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">13</span><div><span class="source">國文第一週基本練習(四) p.26・字形第10題・📅 2026-W52</span><h2>營業稅改為內「ㄏㄢˊ」方式徵收</h2></div></div>
+  <p class="stem">選出正確的字：營業稅改為內「ㄏㄢˊ」方式徵收</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh13" value="A"><span class="letter">A</span><span>含</span></label><label class="option"><input type="radio" name="w52-zh13" value="B"><span class="letter">B</span><span>涵</span></label><label class="option"><input type="radio" name="w52-zh13" value="C"><span class="letter">C</span><span>函</span></label><label class="option"><input type="radio" name="w52-zh13" value="D"><span class="letter">D</span><span>寒</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「內含」：價格裡面已經「包含」稅金，用「含」。講人的修養才用「內涵」。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：營業稅改為內含方式徵收</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh14" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">14</span><div><span class="source">國文第一週基本練習(四) p.26・字形第11題・📅 2026-W52</span><h2>發「ㄏㄢˊ」給有關單位</h2></div></div>
+  <p class="stem">選出正確的字：發「ㄏㄢˊ」給有關單位</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh14" value="A"><span class="letter">A</span><span>函</span></label><label class="option"><input type="radio" name="w52-zh14" value="B"><span class="letter">B</span><span>涵</span></label><label class="option"><input type="radio" name="w52-zh14" value="C"><span class="letter">C</span><span>含</span></label><label class="option"><input type="radio" name="w52-zh14" value="D"><span class="letter">D</span><span>寒</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「函」是信件、公文，「發函」＝寄出書信公文。「涵」是包容、修養（內涵、涵養）。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：發函給有關單位</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-zh15" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">15</span><div><span class="source">國文第一週基本練習(五) p.27・字形第8題・📅 2026-W52</span><h2>「ㄑㄩ」痰潤肺</h2></div></div>
+  <p class="stem">選出正確的字：「ㄑㄩ」痰潤肺</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh15" value="A"><span class="letter">A</span><span>祛</span></label><label class="option"><input type="radio" name="w52-zh15" value="B"><span class="letter">B</span><span>驅</span></label><label class="option"><input type="radio" name="w52-zh15" value="C"><span class="letter">C</span><span>曲</span></label><label class="option"><input type="radio" name="w52-zh15" value="D"><span class="letter">D</span><span>屈</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「祛」是「去除」的意思，「祛痰」＝去除痰液。「驅」是趕走、駕駛（驅逐、並駕齊驅）。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：祛痰潤肺</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh16" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">16</span><div><span class="source">國文第一週基本練習(五) p.27・字形第9題・📅 2026-W52</span><h2>被警察取「ㄉㄧˋ」</h2></div></div>
+  <p class="stem">選出正確的字：被警察取「ㄉㄧˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh16" value="A"><span class="letter">A</span><span>締</span></label><label class="option"><input type="radio" name="w52-zh16" value="B"><span class="letter">B</span><span>諦</span></label><label class="option"><input type="radio" name="w52-zh16" value="C"><span class="letter">C</span><span>帝</span></label><label class="option"><input type="radio" name="w52-zh16" value="D"><span class="letter">D</span><span>蒂</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「取締」：依法禁止違法行為，用糸字旁的「締」。「諦」是言字旁，指道理或仔細（真諦、諦聽）。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：被警察取締</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-zh17" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">17</span><div><span class="source">國文第一週基本練習(五) p.27・字形第10題・📅 2026-W52</span><h2>愛的真「ㄉㄧˋ」在於付出</h2></div></div>
+  <p class="stem">選出正確的字：愛的真「ㄉㄧˋ」在於付出</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh17" value="A"><span class="letter">A</span><span>諦</span></label><label class="option"><input type="radio" name="w52-zh17" value="B"><span class="letter">B</span><span>締</span></label><label class="option"><input type="radio" name="w52-zh17" value="C"><span class="letter">C</span><span>蒂</span></label><label class="option"><input type="radio" name="w52-zh17" value="D"><span class="letter">D</span><span>帝</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「真諦」：真正的道理，用言字旁的「諦」。「締」用在取締、締結、締造。第 9、10 題剛好寫反了。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：愛的真諦在於付出</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-zh18" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字形（2026-W52）">
+  <div class="q-head"><span class="num">18</span><div><span class="source">國文第一週基本練習(五) p.27・字形第12題・📅 2026-W52</span><h2>煮豆燃「ㄑㄧˊ」</h2></div></div>
+  <p class="stem">選出正確的字：煮豆燃「ㄑㄧˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh18" value="A"><span class="letter">A</span><span>萁</span></label><label class="option"><input type="radio" name="w52-zh18" value="B"><span class="letter">B</span><span>箕</span></label><label class="option"><input type="radio" name="w52-zh18" value="C"><span class="letter">C</span><span>旗</span></label><label class="option"><input type="radio" name="w52-zh18" value="D"><span class="letter">D</span><span>期</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「萁」是草字頭，指豆子的莖。燒豆莖來煮豆子，比喻兄弟互相傷害。「箕」是竹字頭的畚箕，讀 ㄐㄧ。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：煮豆燃萁</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-2"><h3>2. 國文第一週基本練習：字音（2026-W52）</h3><p>22 題</p></section>
+<article class="card" id="w52-zh19" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">19</span><div><span class="source">國文第一週基本練習(一) p.23・字音第4題・📅 2026-W52</span><h2>戍守</h2></div></div>
+  <p class="stem">戍守：「戍」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh19" value="A"><span class="letter">A</span><span>ㄕㄨˋ</span></label><label class="option"><input type="radio" name="w52-zh19" value="B"><span class="letter">B</span><span>ㄒㄩ</span></label><label class="option"><input type="radio" name="w52-zh19" value="C"><span class="letter">C</span><span>ㄨˋ</span></label><label class="option"><input type="radio" name="w52-zh19" value="D"><span class="letter">D</span><span>ㄒㄩˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「戍」是防守（人拿著戈，字裡是一「點」）。「戌」是一「橫」，讀 ㄒㄩ，是晚上七點到九點；「戊」裡面空的，讀 ㄨˋ。口訣：橫戌點戍戊中空。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄕㄨˋ。</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh20" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">20</span><div><span class="source">國文第一週基本練習(一) p.23・字音第8題・📅 2026-W52</span><h2>羸弱</h2></div></div>
+  <p class="stem">羸弱：「羸」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh20" value="A"><span class="letter">A</span><span>ㄌㄟˊ</span></label><label class="option"><input type="radio" name="w52-zh20" value="B"><span class="letter">B</span><span>ㄧㄥˊ</span></label><label class="option"><input type="radio" name="w52-zh20" value="C"><span class="letter">C</span><span>ㄌㄨㄛˇ</span></label><label class="option"><input type="radio" name="w52-zh20" value="D"><span class="letter">D</span><span>ㄌㄧˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「羸」下面中間是「羊」，讀 ㄌㄟˊ，瘦弱。「贏」中間是「貝」，輸贏；「嬴」中間是「女」，秦王姓嬴，兩個都讀 ㄧㄥˊ。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄌㄟˊ。</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh21" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">21</span><div><span class="source">國文第一週基本練習(一) p.23・字音第9題・📅 2026-W52</span><h2>河床上的石礫</h2></div></div>
+  <p class="stem">河床上的石礫：「礫」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh21" value="A"><span class="letter">A</span><span>ㄌㄧˋ</span></label><label class="option"><input type="radio" name="w52-zh21" value="B"><span class="letter">B</span><span>ㄕㄨㄛˋ</span></label><label class="option"><input type="radio" name="w52-zh21" value="C"><span class="letter">C</span><span>ㄌㄜˋ</span></label><label class="option"><input type="radio" name="w52-zh21" value="D"><span class="letter">D</span><span>ㄌㄧˊ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「礫」是小石頭，讀 ㄌㄧˋ。同樣有「樂」的「爍、鑠」讀 ㄕㄨㄛˋ（閃爍、眾口鑠金）。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄌㄧˋ。</p><p class="adapted">考卷上原本選：空白（只寫了後面「閃爍」的音）</p></div>
+</article>
+<article class="card" id="w52-zh22" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">22</span><div><span class="source">國文第一週基本練習(一) p.23・字音第12題・📅 2026-W52</span><h2>每逢朔望</h2></div></div>
+  <p class="stem">每逢朔望：「朔」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh22" value="A"><span class="letter">A</span><span>ㄕㄨㄛˋ</span></label><label class="option"><input type="radio" name="w52-zh22" value="B"><span class="letter">B</span><span>ㄙㄨˋ</span></label><label class="option"><input type="radio" name="w52-zh22" value="C"><span class="letter">C</span><span>ㄙㄨㄛˋ</span></label><label class="option"><input type="radio" name="w52-zh22" value="D"><span class="letter">D</span><span>ㄕㄨˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「朔」是農曆每月初一，讀 ㄕㄨㄛˋ；「望」是十五。加了偏旁的「塑、溯」才讀 ㄙㄨˋ。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄕㄨㄛˋ。</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh23" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">23</span><div><span class="source">國文第一週基本練習(二) p.24・字音第1題・📅 2026-W52</span><h2>無垠無涯</h2></div></div>
+  <p class="stem">無垠無涯：「垠」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh23" value="A"><span class="letter">A</span><span>ㄧㄣˊ</span></label><label class="option"><input type="radio" name="w52-zh23" value="B"><span class="letter">B</span><span>ㄎㄣˇ</span></label><label class="option"><input type="radio" name="w52-zh23" value="C"><span class="letter">C</span><span>ㄍㄣ</span></label><label class="option"><input type="radio" name="w52-zh23" value="D"><span class="letter">D</span><span>ㄏㄣˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「垠」是邊界，讀 ㄧㄣˊ，「無垠」＝沒有邊際。不要看到右邊的「艮」就讀成「根、墾」的音。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄧㄣˊ。</p><p class="adapted">考卷上原本選：寫成別的音（被打叉）</p></div>
+</article>
+<article class="card" id="w52-zh24" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">24</span><div><span class="source">國文第一週基本練習(二) p.24・字音第2題・📅 2026-W52</span><h2>重新省視</h2></div></div>
+  <p class="stem">重新省視：「省」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh24" value="A"><span class="letter">A</span><span>ㄒㄧㄥˇ</span></label><label class="option"><input type="radio" name="w52-zh24" value="B"><span class="letter">B</span><span>ㄕㄥˇ</span></label><label class="option"><input type="radio" name="w52-zh24" value="C"><span class="letter">C</span><span>ㄒㄧㄥˋ</span></label><label class="option"><input type="radio" name="w52-zh24" value="D"><span class="letter">D</span><span>ㄕㄥˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「省」作「檢查、察看」讀 ㄒㄧㄥˇ：省視、反省、省親。作「減少、節約」或行政區讀 ㄕㄥˇ：節省、省刑薄斂。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄒㄧㄥˇ。</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh25" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">25</span><div><span class="source">國文第一週基本練習(二) p.24・字音第4題・📅 2026-W52</span><h2>共工（神話人物）</h2></div></div>
+  <p class="stem">共工（神話人物）：「共」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh25" value="A"><span class="letter">A</span><span>ㄍㄨㄥ</span></label><label class="option"><input type="radio" name="w52-zh25" value="B"><span class="letter">B</span><span>ㄍㄨㄥˋ</span></label><label class="option"><input type="radio" name="w52-zh25" value="C"><span class="letter">C</span><span>ㄍㄨㄥˇ</span></label><label class="option"><input type="radio" name="w52-zh25" value="D"><span class="letter">D</span><span>ㄏㄨㄥˊ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「共工」是撞倒不周山的神話人物，這裡讀一聲 ㄍㄨㄥ，是人名的特別讀音。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄍㄨㄥ。</p><p class="adapted">考卷上原本選：ㄍㄨㄥˋ</p></div>
+</article>
+<article class="card" id="w52-zh26" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">26</span><div><span class="source">國文第一週基本練習(二) p.24・字音第6題・📅 2026-W52</span><h2>龔先生</h2></div></div>
+  <p class="stem">龔先生：「龔」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh26" value="A"><span class="letter">A</span><span>ㄍㄨㄥ</span></label><label class="option"><input type="radio" name="w52-zh26" value="B"><span class="letter">B</span><span>ㄌㄨㄥˊ</span></label><label class="option"><input type="radio" name="w52-zh26" value="C"><span class="letter">C</span><span>ㄍㄨㄥˋ</span></label><label class="option"><input type="radio" name="w52-zh26" value="D"><span class="letter">D</span><span>ㄍㄨㄥˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>姓氏「龔」讀一聲 ㄍㄨㄥ，下面的「共」提示讀音，不要讀成「龍」。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄍㄨㄥ。</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh27" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">27</span><div><span class="source">國文第一週基本練習(二) p.24・字音第8題・📅 2026-W52</span><h2>內訌</h2></div></div>
+  <p class="stem">內訌：「訌」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh27" value="A"><span class="letter">A</span><span>ㄏㄨㄥˊ</span></label><label class="option"><input type="radio" name="w52-zh27" value="B"><span class="letter">B</span><span>ㄍㄨㄥ</span></label><label class="option"><input type="radio" name="w52-zh27" value="C"><span class="letter">C</span><span>ㄏㄨㄥˋ</span></label><label class="option"><input type="radio" name="w52-zh27" value="D"><span class="letter">D</span><span>ㄍㄤ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「內訌」：團體內部爭權奪利，「訌」讀 ㄏㄨㄥˊ。意思相同的「內鬨」則讀 ㄏㄨㄥˋ。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄏㄨㄥˊ。</p><p class="adapted">考卷上原本選：寫成ㄍ開頭的音</p></div>
+</article>
+<article class="card" id="w52-zh28" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">28</span><div><span class="source">國文第一週基本練習(二) p.24・字音第9題・📅 2026-W52</span><h2>烘焙</h2></div></div>
+  <p class="stem">烘焙：「烘」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh28" value="A"><span class="letter">A</span><span>ㄏㄨㄥ</span></label><label class="option"><input type="radio" name="w52-zh28" value="B"><span class="letter">B</span><span>ㄏㄨㄥˇ</span></label><label class="option"><input type="radio" name="w52-zh28" value="C"><span class="letter">C</span><span>ㄅㄟˋ</span></label><label class="option"><input type="radio" name="w52-zh28" value="D"><span class="letter">D</span><span>ㄍㄨㄥˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>題目畫線的是「烘」，讀一聲 ㄏㄨㄥ；「焙」才讀 ㄅㄟˋ。比較：「哄」騙 ㄏㄨㄥˇ、「哄」堂大笑 ㄏㄨㄥ。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄏㄨㄥ。</p><p class="adapted">考卷上原本選：ㄅㄟˋ（寫成「焙」的音）</p></div>
+</article>
+<article class="card" id="w52-zh29" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">29</span><div><span class="source">國文第一週基本練習(三) p.25・字音第6題・📅 2026-W52</span><h2>孰輕孰重</h2></div></div>
+  <p class="stem">孰輕孰重：「孰」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh29" value="A"><span class="letter">A</span><span>ㄕㄨˊ</span></label><label class="option"><input type="radio" name="w52-zh29" value="B"><span class="letter">B</span><span>ㄕㄡˊ</span></label><label class="option"><input type="radio" name="w52-zh29" value="C"><span class="letter">C</span><span>ㄕㄨˇ</span></label><label class="option"><input type="radio" name="w52-zh29" value="D"><span class="letter">D</span><span>ㄉㄨㄣ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「孰」＝誰、哪一個，讀 ㄕㄨˊ。「孰輕孰重」＝哪個輕、哪個重。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄕㄨˊ。</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh30" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">30</span><div><span class="source">國文第一週基本練習(四) p.26・字音第1題・📅 2026-W52</span><h2>引吭高歌</h2></div></div>
+  <p class="stem">引吭高歌：「吭」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh30" value="A"><span class="letter">A</span><span>ㄏㄤˊ</span></label><label class="option"><input type="radio" name="w52-zh30" value="B"><span class="letter">B</span><span>ㄎㄥ</span></label><label class="option"><input type="radio" name="w52-zh30" value="C"><span class="letter">C</span><span>ㄎㄤˋ</span></label><label class="option"><input type="radio" name="w52-zh30" value="D"><span class="letter">D</span><span>ㄎㄤ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「吭」當「喉嚨」讀 ㄏㄤˊ：拉開喉嚨高聲唱歌。當「出聲」才讀 ㄎㄥ：悶不吭聲。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄏㄤˊ。</p><p class="adapted">考卷上原本選：ㄎㄤˋ</p></div>
+</article>
+<article class="card" id="w52-zh31" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">31</span><div><span class="source">國文第一週基本練習(四) p.26・字音第2題・📅 2026-W52</span><h2>悶不吭聲</h2></div></div>
+  <p class="stem">悶不吭聲：「吭」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh31" value="A"><span class="letter">A</span><span>ㄎㄥ</span></label><label class="option"><input type="radio" name="w52-zh31" value="B"><span class="letter">B</span><span>ㄏㄤˊ</span></label><label class="option"><input type="radio" name="w52-zh31" value="C"><span class="letter">C</span><span>ㄎㄤˋ</span></label><label class="option"><input type="radio" name="w52-zh31" value="D"><span class="letter">D</span><span>ㄏㄥ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「吭聲」＝出聲，讀 ㄎㄥ。和「引吭高歌」（ㄏㄤˊ，喉嚨）是同一個字、不同讀音。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄎㄥ。</p><p class="adapted">考卷上原本選：寫錯（紅筆改ㄎㄥ）</p></div>
+</article>
+<article class="card" id="w52-zh32" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">32</span><div><span class="source">國文第一週基本練習(四) p.26・字音第5題・📅 2026-W52</span><h2>沆瀣一氣</h2></div></div>
+  <p class="stem">「沆瀣一氣」的「沆瀣」讀音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh32" value="A"><span class="letter">A</span><span>ㄏㄤˋ ㄒㄧㄝˋ</span></label><label class="option"><input type="radio" name="w52-zh32" value="B"><span class="letter">B</span><span>ㄎㄤˋ ㄒㄧㄝˋ</span></label><label class="option"><input type="radio" name="w52-zh32" value="C"><span class="letter">C</span><span>ㄏㄤˊ ㄐㄧㄝˋ</span></label><label class="option"><input type="radio" name="w52-zh32" value="D"><span class="letter">D</span><span>ㄎㄥ ㄒㄧㄝˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「沆」讀 ㄏㄤˋ、「瀣」讀 ㄒㄧㄝˋ。「沆瀣一氣」比喻壞朋友氣味相投，多用在貶義。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄏㄤˋ ㄒㄧㄝˋ。</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh33" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">33</span><div><span class="source">國文第一週基本練習(四) p.26・字音第6題・📅 2026-W52</span><h2>睡炕</h2></div></div>
+  <p class="stem">睡炕：「炕」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh33" value="A"><span class="letter">A</span><span>ㄎㄤˋ</span></label><label class="option"><input type="radio" name="w52-zh33" value="B"><span class="letter">B</span><span>ㄎㄥ</span></label><label class="option"><input type="radio" name="w52-zh33" value="C"><span class="letter">C</span><span>ㄏㄤˊ</span></label><label class="option"><input type="radio" name="w52-zh33" value="D"><span class="letter">D</span><span>ㄎㄤˊ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「炕」是北方下面可以燒火取暖的磚床，讀 ㄎㄤˋ。土字旁的「坑」才讀 ㄎㄥ（焚書坑儒）。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄎㄤˋ。</p><p class="adapted">考卷上原本選：ㄎㄥ</p></div>
+</article>
+<article class="card" id="w52-zh34" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">34</span><div><span class="source">國文第一週基本練習(四) p.26・字音第9題・📅 2026-W52</span><h2>「禁」止出門</h2></div></div>
+  <p class="stem">「禁」止出門：「禁」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh34" value="A"><span class="letter">A</span><span>ㄐㄧㄣˋ</span></label><label class="option"><input type="radio" name="w52-zh34" value="B"><span class="letter">B</span><span>ㄐㄧㄣ</span></label><label class="option"><input type="radio" name="w52-zh34" value="C"><span class="letter">C</span><span>ㄐㄧㄣˇ</span></label><label class="option"><input type="radio" name="w52-zh34" value="D"><span class="letter">D</span><span>ㄐㄧㄥˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「禁止」＝不准，讀四聲 ㄐㄧㄣˋ。「禁不起、弱不禁風」＝承受不住，讀一聲 ㄐㄧㄣ。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄐㄧㄣˋ。</p><p class="adapted">考卷上原本選：空白（只寫了前面「禁不起」的音）</p></div>
+</article>
+<article class="card" id="w52-zh35" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">35</span><div><span class="source">國文第一週基本練習(四) p.26・字音第10題・📅 2026-W52</span><h2>廣播</h2></div></div>
+  <p class="stem">廣播：「播」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh35" value="A"><span class="letter">A</span><span>ㄅㄛˋ</span></label><label class="option"><input type="radio" name="w52-zh35" value="B"><span class="letter">B</span><span>ㄅㄛ</span></label><label class="option"><input type="radio" name="w52-zh35" value="C"><span class="letter">C</span><span>ㄆㄛ</span></label><label class="option"><input type="radio" name="w52-zh35" value="D"><span class="letter">D</span><span>ㄅㄛˊ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「播」不管在「廣播」或「播放」都讀四聲 ㄅㄛˋ；平常說話容易念成一聲，考試要寫四聲。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄅㄛˋ。</p><p class="adapted">考卷上原本選：寫錯聲調（紅筆改ㄅㄛˋ）</p></div>
+</article>
+<article class="card" id="w52-zh36" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">36</span><div><span class="source">國文第一週基本練習(四) p.26・字音第11題・📅 2026-W52</span><h2>刊載</h2></div></div>
+  <p class="stem">刊載：「載」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh36" value="A"><span class="letter">A</span><span>ㄗㄞˋ</span></label><label class="option"><input type="radio" name="w52-zh36" value="B"><span class="letter">B</span><span>ㄗㄞˇ</span></label><label class="option"><input type="radio" name="w52-zh36" value="C"><span class="letter">C</span><span>ㄗㄞ</span></label><label class="option"><input type="radio" name="w52-zh36" value="D"><span class="letter">D</span><span>ㄘㄞˊ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「刊載」＝登出來，讀 ㄗㄞˋ；「載譽歸國」也讀 ㄗㄞˋ。只有當「年」的時候才讀三聲 ㄗㄞˇ。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄗㄞˋ。</p><p class="adapted">考卷上原本選：ㄗㄞˇ</p></div>
+</article>
+<article class="card" id="w52-zh37" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">37</span><div><span class="source">國文第一週基本練習(四) p.26・字音第12題・📅 2026-W52</span><h2>一年半載</h2></div></div>
+  <p class="stem">一年半載：「載」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh37" value="A"><span class="letter">A</span><span>ㄗㄞˇ</span></label><label class="option"><input type="radio" name="w52-zh37" value="B"><span class="letter">B</span><span>ㄗㄞˋ</span></label><label class="option"><input type="radio" name="w52-zh37" value="C"><span class="letter">C</span><span>ㄗㄞ</span></label><label class="option"><input type="radio" name="w52-zh37" value="D"><span class="letter">D</span><span>ㄉㄞˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「載」當「年」的意思讀三聲 ㄗㄞˇ：一年半載、千載難逢、億載金城。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄗㄞˇ。</p><p class="adapted">考卷上原本選：ㄗㄞˋ</p></div>
+</article>
+<article class="card" id="w52-zh38" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">38</span><div><span class="source">國文第一週基本練習(五) p.27・字音第6題・📅 2026-W52</span><h2>甑塵釜魚</h2></div></div>
+  <p class="stem">甑塵釜魚：「甑」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh38" value="A"><span class="letter">A</span><span>ㄗㄥˋ</span></label><label class="option"><input type="radio" name="w52-zh38" value="B"><span class="letter">B</span><span>ㄗㄥ</span></label><label class="option"><input type="radio" name="w52-zh38" value="C"><span class="letter">C</span><span>ㄘㄥˊ</span></label><label class="option"><input type="radio" name="w52-zh38" value="D"><span class="letter">D</span><span>ㄙㄥ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「甑」是蒸飯的器具，讀 ㄗㄥˋ。甑裡積灰塵、鍋子裡長魚，比喻窮到很久沒煮飯。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄗㄥˋ。</p><p class="adapted">考卷上原本選：空白（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh39" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">39</span><div><span class="source">國文第一週基本練習(五) p.27・字音第9題・📅 2026-W52</span><h2>纏綿悱惻</h2></div></div>
+  <p class="stem">纏綿悱惻：「悱」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh39" value="A"><span class="letter">A</span><span>ㄈㄟˇ</span></label><label class="option"><input type="radio" name="w52-zh39" value="B"><span class="letter">B</span><span>ㄈㄟ</span></label><label class="option"><input type="radio" name="w52-zh39" value="C"><span class="letter">C</span><span>ㄈㄟˊ</span></label><label class="option"><input type="radio" name="w52-zh39" value="D"><span class="letter">D</span><span>ㄆㄞˊ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「悱惻」形容悲傷動人，「悱」讀三聲 ㄈㄟˇ。「窗扉」的扉讀一聲 ㄈㄟ。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄈㄟˇ。</p><p class="adapted">考卷上原本選：空白（只寫了後面「窗扉」的音）</p></div>
+</article>
+<article class="card" id="w52-zh40" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字音（2026-W52）">
+  <div class="q-head"><span class="num">40</span><div><span class="source">國文第一週基本練習(五) p.27・字音第12題・📅 2026-W52</span><h2>蜚短流長</h2></div></div>
+  <p class="stem">蜚短流長：「蜚」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh40" value="A"><span class="letter">A</span><span>ㄈㄟ</span></label><label class="option"><input type="radio" name="w52-zh40" value="B"><span class="letter">B</span><span>ㄈㄟˇ</span></label><label class="option"><input type="radio" name="w52-zh40" value="C"><span class="letter">C</span><span>ㄈㄟˊ</span></label><label class="option"><input type="radio" name="w52-zh40" value="D"><span class="letter">D</span><span>ㄈㄟˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「蜚短流長」＝散布謠言，「蜚」通「飛」，讀一聲 ㄈㄟ。「匪夷所思」的匪讀 ㄈㄟˇ。</p><p class="key"><strong>解題關鍵：</strong>正確讀音：ㄈㄟ。</p><p class="adapted">考卷上原本選：空白（只寫了後面「匪夷所思」的音）</p></div>
+</article>
+<section class="sec-head" id="chinese-3"><h3>3. 國文第一週基本練習：字義（2026-W52）</h3><p>4 題</p></section>
+<article class="card" id="w52-zh41" data-answer="D" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字義（2026-W52）">
+  <div class="q-head"><span class="num">41</span><div><span class="source">國文第一週基本練習(三) p.25・字義「見」第1題・📅 2026-W52</span><h2>官物「見」餉、敬請「見」諒</h2></div></div>
+  <p class="stem">「官物見餉」、「敬請見諒」的「見」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh41" value="A"><span class="letter">A</span><span>（ㄐㄧㄢˋ）看到</span></label><label class="option"><input type="radio" name="w52-zh41" value="B"><span class="letter">B</span><span>（ㄐㄧㄢˋ）看法、主張</span></label><label class="option"><input type="radio" name="w52-zh41" value="C"><span class="letter">C</span><span>（ㄐㄧㄢˋ）被。用在動詞前，表示被動</span></label><label class="option"><input type="radio" name="w52-zh41" value="D"><span class="letter">D</span><span>（ㄐㄧㄢˋ）用在動詞前，為代詞性助詞（代稱「我」）</span></label><label class="option"><input type="radio" name="w52-zh41" value="E"><span class="letter">E</span><span>（ㄒㄧㄢˋ）顯露、出現。同「現」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「見諒」＝原諒「我」；「見餉」＝送東西給「我」。這裡的「見」放在動詞前面，代替「我」，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>檢查方法：把「見＋動詞」換成「動詞＋我」，說得通就是 (D)。</p><p class="adapted">考卷上原本選：A 或 C（字跡被紅筆蓋住）</p></div>
+</article>
+<article class="card" id="w52-zh42" data-answer="C" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字義（2026-W52）">
+  <div class="q-head"><span class="num">42</span><div><span class="source">國文第一週基本練習(三) p.25・字義「見」第4題・📅 2026-W52</span><h2>信而「見」疑、「見」重學界</h2></div></div>
+  <p class="stem">「信而見疑」、「見重學界」的「見」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh42" value="A"><span class="letter">A</span><span>（ㄐㄧㄢˋ）看到</span></label><label class="option"><input type="radio" name="w52-zh42" value="B"><span class="letter">B</span><span>（ㄐㄧㄢˋ）看法、主張</span></label><label class="option"><input type="radio" name="w52-zh42" value="C"><span class="letter">C</span><span>（ㄐㄧㄢˋ）被。用在動詞前，表示被動</span></label><label class="option"><input type="radio" name="w52-zh42" value="D"><span class="letter">D</span><span>（ㄐㄧㄢˋ）用在動詞前，為代詞性助詞（代稱「我」）</span></label><label class="option"><input type="radio" name="w52-zh42" value="E"><span class="letter">E</span><span>（ㄒㄧㄢˋ）顯露、出現。同「現」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「信而見疑」＝誠信卻「被」懷疑；「見重學界」＝「被」學界看重，都是被動，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>檢查方法：把「見」換成「被」，說得通就是 (C)。「被諒」說不通，所以見諒不是被動。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w52-zh43" data-answer="B" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字義（2026-W52）">
+  <div class="q-head"><span class="num">43</span><div><span class="source">國文第一週基本練習(五) p.27・字義「輾」第1題・📅 2026-W52</span><h2>「輾」斃、「輾」傷、「輾」碎</h2></div></div>
+  <p class="stem">「輾斃、輾傷、輾碎」的「輾」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh43" value="A"><span class="letter">A</span><span>（ㄋㄧㄢˇ）以旋轉輪子軋碎、壓平。通「碾」</span></label><label class="option"><input type="radio" name="w52-zh43" value="B"><span class="letter">B</span><span>（ㄋㄧㄢˇ）專指車輪的軋壓</span></label><label class="option"><input type="radio" name="w52-zh43" value="C"><span class="letter">C</span><span>（ㄓㄢˇ）間接的</span></label><label class="option"><input type="radio" name="w52-zh43" value="D"><span class="letter">D</span><span>（ㄓㄢˇ）翻來覆去</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>這三個詞都是被「車輪」壓過去，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>車子壓人、壓東西 → (B)；用工具轉動壓碎穀物 → (A)。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-zh44" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週基本練習：字義（2026-W52）">
+  <div class="q-head"><span class="num">44</span><div><span class="source">國文第一週基本練習(五) p.27・字義「輾」第3題・📅 2026-W52</span><h2>「輾」穀</h2></div></div>
+  <p class="stem">「輾穀」的「輾」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh44" value="A"><span class="letter">A</span><span>（ㄋㄧㄢˇ）以旋轉輪子軋碎、壓平。通「碾」</span></label><label class="option"><input type="radio" name="w52-zh44" value="B"><span class="letter">B</span><span>（ㄋㄧㄢˇ）專指車輪的軋壓</span></label><label class="option"><input type="radio" name="w52-zh44" value="C"><span class="letter">C</span><span>（ㄓㄢˇ）間接的</span></label><label class="option"><input type="radio" name="w52-zh44" value="D"><span class="letter">D</span><span>（ㄓㄢˇ）翻來覆去</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>輾穀是用石輪轉動，把穀物的殼壓碎，和「碾」相通，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>穀物是用工具旋轉壓碎，不是被車子壓到。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-4"><h3>4. 國文第一週統整練習（2026-W52）</h3><p>4 題</p></section>
+<article class="card" id="w52-zh45" data-answer="B" data-week="2026-W52" data-chapter="國文・國文第一週統整練習（2026-W52）">
+  <div class="q-head"><span class="num">45</span><div><span class="source">國文第一週統整練習 p.29・第1題・📅 2026-W52</span><h2>用字完全正確（及／惱／恥／疾）</h2></div></div>
+  <p class="stem">下列文句，何者用字完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh45" value="A"><span class="letter">A</span><span>為了知道選舉結果，大家迫不急待的打開電視觀看選情報導</span></label><label class="option"><input type="radio" name="w52-zh45" value="B"><span class="letter">B</span><span>大家一再的拿她的糗事開玩笑，使她不禁惱羞成怒</span></label><label class="option"><input type="radio" name="w52-zh45" value="C"><span class="letter">C</span><span>為學若能不齒下問，必有長足的進步</span></label><label class="option"><input type="radio" name="w52-zh45" value="D"><span class="letter">D</span><span>他大聲急呼，希望全民都加入保護稀有動物的行列</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>(A) 迫不「及」待；(C) 不「恥」下問；(D) 大聲「疾」呼。只有 (B)「惱羞成怒」全對。</p><p class="key"><strong>解題關鍵：</strong>迫不及待＝來不及等；不恥下問＝不覺得丟臉；大聲疾呼的「疾」是「用力、急切」。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w52-zh46" data-answer="D" data-week="2026-W52" data-chapter="國文・國文第一週統整練習（2026-W52）">
+  <div class="q-head"><span class="num">46</span><div><span class="source">國文第一週統整練習 p.29・第8題・📅 2026-W52</span><h2>字音前後相同（稱／愴／涎／悶）</h2></div></div>
+  <p class="stem">下列各組「 」中的字，何者字音前後相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh46" value="A"><span class="letter">A</span><span>「稱」兄道弟／表現「稱」職</span></label><label class="option"><input type="radio" name="w52-zh46" value="B"><span class="letter">B</span><span>獨「愴」然而涕下／百孔千「瘡」</span></label><label class="option"><input type="radio" name="w52-zh46" value="C"><span class="letter">C</span><span>垂「涎」三尺／「筵」席</span></label><label class="option"><input type="radio" name="w52-zh46" value="D"><span class="letter">D</span><span>「悶」悶不樂／「燜」燒鍋</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>(A) ㄔㄥ／ㄔㄥˋ；(B) ㄔㄨㄤˋ／ㄔㄨㄤ；(C) ㄒㄧㄢˊ／ㄧㄢˊ；(D) 都讀 ㄇㄣˋ。</p><p class="key"><strong>解題關鍵：</strong>「稱」當「叫、讚美」讀 ㄔㄥ；當「適合、勝任」讀 ㄔㄥˋ（稱職、對稱）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-zh47" data-answer="D" data-week="2026-W52" data-chapter="國文・國文第一週統整練習（2026-W52）">
+  <div class="q-head"><span class="num">47</span><div><span class="source">國文第一週統整練習 p.30・第11題・📅 2026-W52</span><h2>字音前後相同（播／吭／載／亢）</h2></div></div>
+  <p class="stem">下列各組「 」中的字，何者字音前後相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh47" value="A"><span class="letter">A</span><span>大眾傳「播」／「撥」雲見日</span></label><label class="option"><input type="radio" name="w52-zh47" value="B"><span class="letter">B</span><span>引「吭」高歌／悶不「吭」聲</span></label><label class="option"><input type="radio" name="w52-zh47" value="C"><span class="letter">C</span><span>億「載」金城／網路下「載」</span></label><label class="option"><input type="radio" name="w52-zh47" value="D"><span class="letter">D</span><span>情緒高「亢」／賢「伉」儷</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>(A) ㄅㄛˋ／ㄅㄛ；(B) ㄏㄤˊ／ㄎㄥ；(C) ㄗㄞˇ／ㄗㄞˋ；(D) 都讀 ㄎㄤˋ。</p><p class="key"><strong>解題關鍵：</strong>「億載金城」的載是「年」，讀三聲；「下載」是裝載，讀四聲。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w52-zh48" data-answer="A" data-week="2026-W52" data-chapter="國文・國文第一週統整練習（2026-W52）">
+  <div class="q-head"><span class="num">48</span><div><span class="source">國文第一週統整練習 p.30・第13題・📅 2026-W52</span><h2>沒有錯別字（諦／趨／驅／首）</h2></div></div>
+  <p class="stem">下列選項何者沒有錯別字？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh48" value="A"><span class="letter">A</span><span>清晨諦聽林間的鳥語，是人生的一大樂事</span></label><label class="option"><input type="radio" name="w52-zh48" value="B"><span class="letter">B</span><span>凡事謹慎小心，才能驅吉避凶</span></label><label class="option"><input type="radio" name="w52-zh48" value="C"><span class="letter">C</span><span>我國整體工業水準將邁入先進國家之列，和各國並駕齊軀</span></label><label class="option"><input type="radio" name="w52-zh48" value="D"><span class="letter">D</span><span>她是本公司手屈一指的業務員，業績無人能及</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>(B)「趨」吉避凶；(C) 並駕齊「驅」；(D)「首」屈一指。只有 (A)「諦聽」（仔細聽）全對。</p><p class="key"><strong>解題關鍵：</strong>「首屈一指」：彎手指數東西時，第一個先彎大拇指，所以是「首」＝第一，不是「手」。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="chinese-5"><h3>5. 翰林國文模擬考：字形（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh49" data-answer="B" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：字形（2026-W52）">
+  <div class="q-head"><span class="num">49</span><div><span class="source">翰林國文模擬考・第7題・📅 2026-W52</span><h2>用字完全正確（憾／湮／燎／瑕）</h2></div></div>
+  <p class="stem">下列文句，何者用字完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh49" value="A"><span class="letter">A</span><span>在遺撼中擱淺過的人，為了得到那一點點幸福，只能奮不顧身</span></label><label class="option"><input type="radio" name="w52-zh49" value="B"><span class="letter">B</span><span>人類的文明在地上展現，乃至於湮滅，歷史卻必然在地底集結</span></label><label class="option"><input type="radio" name="w52-zh49" value="C"><span class="letter">C</span><span>身上帶著層層疊疊的傷口，只要輕輕觸碰，就會引發遼原之火</span></label><label class="option"><input type="radio" name="w52-zh49" value="D"><span class="letter">D</span><span>坦然地做一個有暇疵的平凡人吧！能力有限並不等於人格缺陷</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>(A) 遺「憾」；(C)「燎」原之火；(D)「瑕」疵。只有 (B) 全對。</p><p class="key"><strong>解題關鍵：</strong>憾＝心裡難過（心字旁），撼＝搖動（手字旁）；燎＝火燒（火字旁）；瑕＝玉上的斑點（玉字旁），暇＝空閒（日字旁）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="chinese-6"><h3>6. 翰林國文模擬考：字音（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh50" data-answer="A" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：字音（2026-W52）">
+  <div class="q-head"><span class="num">50</span><div><span class="source">翰林國文模擬考・第8題・📅 2026-W52</span><h2>讀音正確（蛇／捩／朔／詣）</h2></div></div>
+  <p class="stem">下列文句「 」中的字，何者讀音正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh50" value="A"><span class="letter">A</span><span>網路上看似親暱的人際互動，大半只是虛與委「蛇」：ㄧˊ</span></label><label class="option"><input type="radio" name="w52-zh50" value="B"><span class="letter">B</span><span>其實人生並不是贏在起跑點，而是贏在轉「捩」點：ㄌㄟˋ</span></label><label class="option"><input type="radio" name="w52-zh50" value="C"><span class="letter">C</span><span>這個歷史謎團撲「朔」迷離，正靜待世人一一解開：ㄙㄨˋ</span></label><label class="option"><input type="radio" name="w52-zh50" value="D"><span class="letter">D</span><span>這位國畫大師當眾揮毫，展現出高超的藝術造「詣」：ㄓˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>(B) 轉捩點 ㄌㄧㄝˋ；(C) 撲朔迷離 ㄕㄨㄛˋ；(D) 造詣 ㄧˋ。只有 (A) 正確。</p><p class="key"><strong>解題關鍵：</strong>「虛與委蛇」＝假意應付，「蛇」讀 ㄧˊ；「造詣」＝學問技藝的程度，「詣」讀 ㄧˋ，不要念成「旨」。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="chinese-7"><h3>7. 翰林國文模擬考：語文常識・修辭（2026-W52）</h3><p>2 題</p></section>
+<article class="card" id="w52-zh51" data-answer="C" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：語文常識・修辭（2026-W52）">
+  <div class="q-head"><span class="num">51</span><div><span class="source">翰林國文模擬考・第9題・📅 2026-W52</span><h2>敘述最簡潔（刪除重複的詞）</h2></div></div>
+  <div class="context"><p>就讀中學時，張元植在啟蒙導師的嚴格教導下，(甲)【在充斥著高難度攀登地形的聖稜線一帶訓練，這是他認識山林的開端起點】。幾年下來，漸漸滋長出對登山的激情。</p><p>國中畢業後，當其他人在網咖打電動時，他已登上北美第一高峰──德納利峰，(乙)【從此，這位青年便與高山結下了難以分開的不解之緣】。</p><p>高中時，為了平撫母親的擔憂，他帶著她走了趟雪山，使母親相信：(丙)【眼前的他已不再是個孩子，而是一位遊走山林的專業嚮導】。</p><p>大學畢業後，他以打工、當管理員、寫專欄賺取生活費，並儲存遠赴國外攀登八千米高山的資金，於 2013 年成功攀登布羅德峰。(丁)【每一次的攀登，他一定搜索資料，擬定周全完備的計畫】。他告訴母親：「相較於登頂，安全地回家是更重要的事。」</p></div><p class="stem">上文內容中畫雙線處的文句，何者敘述最為簡潔？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh51" value="A"><span class="letter">A</span><span>(甲)</span></label><label class="option"><input type="radio" name="w52-zh51" value="B"><span class="letter">B</span><span>(乙)</span></label><label class="option"><input type="radio" name="w52-zh51" value="C"><span class="letter">C</span><span>(丙)</span></label><label class="option"><input type="radio" name="w52-zh51" value="D"><span class="letter">D</span><span>(丁)</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>(甲)「開端」和「起點」重複；(乙)「難以分開」和「不解之緣」重複；(丁)「周全」和「完備」重複。(丙) 沒有多餘的詞，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>找「簡潔」的句子，就是找有沒有兩個意思一樣的詞放在一起。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-zh54" data-answer="A" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：語文常識・修辭（2026-W52）">
+  <div class="q-head"><span class="num">52</span><div><span class="source">翰林國文模擬考・第15題・📅 2026-W52</span><h2>敬詞、謙詞用得最恰當</h2></div></div>
+  <p class="stem">聖誕佳節前夕，親朋好友歡聚暢談。下列選項中的對話，何者用語最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh54" value="A"><span class="letter">A</span><span>「林校長，聽說貴校辦學績優，身為同窗的我真感到與有榮焉。」／「承蒙謬獎了！明日適逢敝校校慶，期待閣下蒞臨，不吝給予指教。」</span></label><label class="option"><input type="radio" name="w52-zh54" value="B"><span class="letter">B</span><span>「歡迎大駕光臨，真令貴府蓬蓽生輝啊！怎不見尊夫人一起前來呢？」／「唉！不巧，家夫人甫從西班牙回來，正展開為期一週的自主防疫。」</span></label><label class="option"><input type="radio" name="w52-zh54" value="C"><span class="letter">C</span><span>「疫情下許多店家慘澹經營，不知貴大號有什麼因應對策呢？還請指點。」／「小號目前推動網路宅配販售，略有成效，提供一點高見給閣下參考。」</span></label><label class="option"><input type="radio" name="w52-zh54" value="D"><span class="letter">D</span><span>「賢弟開設的補習班經營有成，還培育出優秀的高足，令賢兄佩服。」／「這全要感謝賢夫婦在小弟創業時鼎力相助，大恩大德永銘於心。」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>(A) 稱對方用「貴校、閣下」，稱自己用「敝校」，謙虛說「謬獎」，全部正確。</p><p class="key"><strong>解題關鍵：</strong>(B) 稱自己家要說「寒舍蓬蓽生輝」，稱自己太太用「內人、拙荊」；(C) 說自己的意見要用「淺見」，「高見」是稱別人的；(D) 稱自己要用「愚兄」，「賢兄」是稱別人的。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-8"><h3>8. 翰林國文模擬考：閱讀理解（2026-W52）</h3><p>2 題</p></section>
+<article class="card" id="w52-zh52" data-answer="D" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：閱讀理解（2026-W52）">
+  <div class="q-head"><span class="num">53</span><div><span class="source">翰林國文模擬考・第10題・📅 2026-W52</span><h2>瑪肯西對婚姻的觀點</h2></div></div>
+  <div class="context"><p>亞馬遜創辦人貝佐斯的前妻瑪肯西，其離婚宣言是這麼寫的：「經過一段長時間的愛情探索和嘗試分居後，我們決定離婚，並以朋友關係繼續相處。我們對彼此相遇感到無比幸運，並深深感激結婚以來的每一年。如果早就知道 25 年後會分開，我們仍然會選擇在一起。</p><p>婚姻就是一場漫長的馬拉松，需要衡量配速，有時並肩同行，有時迎頭趕上，或者緩下腳步等待對方。無須時時深情相望，而是能望著同一方向前行，才能把路走得更長。更大的勇氣是，當雙方目標不同時，是否有足夠的氣度告別，祝福對方踏上更好的旅程？」</p></div><p class="stem">根據這段文字，關於瑪肯西對於婚姻的觀點，下列何者最符合？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh52" value="A"><span class="letter">A</span><span>婚姻關係一旦無法繼續，彼此應該勇敢告別，從此形同陌路</span></label><label class="option"><input type="radio" name="w52-zh52" value="B"><span class="letter">B</span><span>婚姻就像賭注，一開始就要選擇正確，否則最終將徒留懊悔</span></label><label class="option"><input type="radio" name="w52-zh52" value="C"><span class="letter">C</span><span>婚姻中仍應忠於自我，保有自己的生活步調，無須配合對方</span></label><label class="option"><input type="radio" name="w52-zh52" value="D"><span class="letter">D</span><span>婚姻能夠維持長久的關鍵，在於彼此擁有共同的目標與願景</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>文中說「能望著同一方向前行，才能把路走得更長」＝有共同的目標，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>(A) 文中說會「以朋友關係繼續相處」，不是陌路；(B) 文中說早知道會分開也仍會在一起，沒有懊悔；(C) 文中說要「等待對方」，不是無須配合。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w52-zh57" data-answer="C" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：閱讀理解（2026-W52）">
+  <div class="q-head"><span class="num">54</span><div><span class="source">翰林國文模擬考・第30題・📅 2026-W52</span><h2>咖啡店圖表：美崙喝哪一種</h2></div></div>
+  <div class="figure q"><img src="../chinese/img/w52-coffee.png" alt="咖啡品項成分圖（取自原卷）" loading="lazy"></div><div class="context"><p>新開幕的咖啡店，牆上張貼圖表說明各種咖啡品項的內容成分（由下往上）：</p><p>濃縮咖啡：只有濃縮咖啡｜瑪琪雅朵：濃縮咖啡＋奶泡｜濃縮康保藍：濃縮咖啡＋打發鮮奶油｜拿鐵：濃縮咖啡＋大量牛奶＋一層奶泡</p><p>白咖啡：濃縮咖啡＋牛奶｜卡布奇諾：濃縮咖啡＋牛奶＋厚厚的奶泡｜摩卡：濃縮咖啡＋巧克力糖漿＋牛奶＋打發鮮奶油｜美式咖啡：濃縮咖啡＋水</p></div><p class="stem">美崙每天上午習慣喝一杯咖啡，提振一天的活力。她不喜歡奶油的黏膩口感，最愛大量香濃綿密的奶泡，加上少許牛奶，與濃縮咖啡融合而成的美妙滋味。下列何者最有可能是她偏好的品項？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh57" value="A"><span class="letter">A</span><span>摩卡咖啡</span></label><label class="option"><input type="radio" name="w52-zh57" value="B"><span class="letter">B</span><span>拿鐵咖啡</span></label><label class="option"><input type="radio" name="w52-zh57" value="C"><span class="letter">C</span><span>卡布奇諾咖啡</span></label><label class="option"><input type="radio" name="w52-zh57" value="D"><span class="letter">D</span><span>瑪琪雅朵咖啡</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>三個條件：不要奶油、奶泡很多、牛奶少許。卡布奇諾是「濃縮咖啡＋牛奶＋很多奶泡」，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>(A) 摩卡有打發鮮奶油；(B) 拿鐵牛奶很多、奶泡只有薄薄一層；(D) 瑪琪雅朵只有奶泡，沒有牛奶。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-9"><h3>9. 翰林國文模擬考：詞語填空（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh53" data-answer="A" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：詞語填空（2026-W52）">
+  <div class="q-head"><span class="num">55</span><div><span class="source">翰林國文模擬考・第11題・📅 2026-W52</span><h2>新發現和新謎題的關係</h2></div></div>
+  <p class="stem">「身為一位科學家，最高境界的樂趣總來自於發現和解謎。發現新現象或新原理令人無比興奮，而解開謎題也帶來無可替代的快樂。新發現會帶來新謎題，而解開謎題又會帶來新發現，兩者之間＿＿＿＿。」根據文意脈絡，畫線處應填入下列何者最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh53" value="A"><span class="letter">A</span><span>互為因果</span></label><label class="option"><input type="radio" name="w52-zh53" value="B"><span class="letter">B</span><span>彼此牽制</span></label><label class="option"><input type="radio" name="w52-zh53" value="C"><span class="letter">C</span><span>大相逕庭</span></label><label class="option"><input type="radio" name="w52-zh53" value="D"><span class="letter">D</span><span>殊途同歸</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>新發現 → 新謎題，解開謎題 → 新發現，一個引出另一個，互相是原因也是結果，所以是「互為因果」。</p><p class="key"><strong>解題關鍵：</strong>(B) 牽制＝互相限制；(C) 大相逕庭＝差很多；(D) 殊途同歸＝方法不同、結果相同，都不合。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-10"><h3>10. 翰林國文模擬考：文言閱讀（2026-W52）</h3><p>4 題</p></section>
+<article class="card" id="w52-zh55" data-answer="C" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">56</span><div><span class="source">翰林國文模擬考・第16題・📅 2026-W52</span><h2>《淮南子》：美與惡的特性</h2></div></div>
+  <div class="context"><p>《淮南子・說山訓》：「美之所在，雖汙辱，世不能賤；惡之所在，雖高隆，世不能貴。」</p><p>高隆：抬高它的身價。</p></div><p class="stem">根據這段文字，「美」與「惡」所具有的特性，用下列哪一段話形容最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh55" value="A"><span class="letter">A</span><span>如人飲水，冷暖自知</span></label><label class="option"><input type="radio" name="w52-zh55" value="B"><span class="letter">B</span><span>樂山樂水，氣類相合</span></label><label class="option"><input type="radio" name="w52-zh55" value="C"><span class="letter">C</span><span>清渭濁涇，本質不易</span></label><label class="option"><input type="radio" name="w52-zh55" value="D"><span class="letter">D</span><span>變動不居，並無定性</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>美的東西就算被弄髒、被汙辱，世人也不能看輕它；壞的東西就算被抬高身價，世人也不能看重它。也就是本質不會改變，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>「易」＝改變，「本質不易」＝本質不變。渭水清、涇水濁，也是分得清清楚楚、不會改變。</p><p class="adapted">考卷上原本選：未作答（紅筆補答案）</p></div>
+</article>
+<article class="card" id="w52-zh56" data-answer="D" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">57</span><div><span class="source">翰林國文模擬考・第21題・📅 2026-W52</span><h2>魯恭治理中牟</h2></div></div>
+  <div class="context"><p>魯恭為中牟令，重德化，不任刑罰。袁安聞之，疑其不實，陰使人往視之。隨恭行阡陌，俱坐桑下。有雉過，止其旁，旁有兒童。其人曰：「兒何不捕之？」兒言雉方雛，不得捕。其人訝而起，與恭決曰：「所以來者，欲察君之政績也。今蝗不犯境，此一異也；愛及鳥獸，此二異也；童有仁心，此三異也。久留徒擾賢者耳，吾將速反，以狀白安。」</p><p>決：通「訣」，此指辭別。</p></div><p class="stem">文中袁安派遣使者視察魯恭的政績，「其人訝而起」並決定告辭返京，其理由最接近下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh56" value="A"><span class="letter">A</span><span>魯恭待人謙恭仁厚，使者深感百聞不如一見</span></label><label class="option"><input type="radio" name="w52-zh56" value="B"><span class="letter">B</span><span>魯恭轄境內天有異象，不速離去恐災禍及身</span></label><label class="option"><input type="radio" name="w52-zh56" value="C"><span class="letter">C</span><span>幼童不敢捕捉野雉，足見苛政之下人人自危</span></label><label class="option"><input type="radio" name="w52-zh56" value="D"><span class="letter">D</span><span>幼童竟有仁心，由此可知魯恭仁德教化之功</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>使者問小孩為什麼不抓野雞，小孩說野雞正在帶小雞，不可以抓。連小孩都有仁心，使者很驚訝，證明魯恭用道德教化人民很成功，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>「此三異也」的「異」是「特別的好事」，不是天災異象：蝗蟲不來、愛護鳥獸、小孩有仁心，都是在稱讚魯恭。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-zh58" data-answer="C" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">58</span><div><span class="source">翰林國文模擬考・第34題・📅 2026-W52</span><h2>《列子・力命》：命運的質疑</h2></div></div>
+  <div class="context"><p>力謂命曰：「若之功奚若我哉？」命曰：「汝奚功於物而欲比朕？」力曰：「壽夭、窮達、貴賤、貧富，我力之所能也。」</p><p>命曰：「彭祖之智不出堯舜之上，而壽八百；顏淵之才不出眾人之下，而壽四八。仲尼之德不出諸侯之下，而困於陳蔡；殷紂之行不出三仁之上，而居君位。季札無爵於吳，田恆專有齊國。夷齊餓於首陽，季氏富於展禽。若是汝力之所能，奈何壽彼而夭此，窮聖而達逆，賤賢而貴愚，貧善而富惡邪？」</p><p>力曰：「若如若言，我固無功於物，而物若此邪，此則若之所制邪？」命曰：「既謂之命，奈何有制之者邪？朕直而推之，曲而任之。自壽自夭，自窮自達，自貴自賤，自富自貧，朕豈能識之哉？朕豈能識之哉？」──《列子・力命》</p><p>若：你。朕：我。三仁：殷朝微子、箕子、比干三個賢人。</p></div><p class="stem">文中，「命運」對「力量」提出質疑：「若是汝力之所能，奈何壽彼而夭此，窮聖而達逆，賤賢而貴愚，貧善而富惡邪？」關於這段話的文意說明，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh58" value="A"><span class="letter">A</span><span>壽彼而夭此──使那些賢者長壽，而使不賢者早夭</span></label><label class="option"><input type="radio" name="w52-zh58" value="B"><span class="letter">B</span><span>窮聖而達逆──使聖賢能夠通達，而逆臣賊子窮困</span></label><label class="option"><input type="radio" name="w52-zh58" value="C"><span class="letter">C</span><span>賤賢而貴愚──使賢人地位卑賤，愚者卻地位尊貴</span></label><label class="option"><input type="radio" name="w52-zh58" value="D"><span class="letter">D</span><span>貧善而富惡──使貧窮者更善良，使富貴者更邪惡</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>這裡的「壽、夭、窮、達、賤、貴、貧、富」都當動詞，是「使……變成」：使賢人卑賤、使愚人尊貴，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>「貧善而富惡」＝使善人貧窮、使惡人富有。順序是「使＋後面的人＋變成前面的字」，(D) 剛好顛倒了。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w52-zh59" data-answer="A" data-week="2026-W52" data-chapter="國文・翰林國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">59</span><div><span class="source">翰林國文模擬考・第40題・📅 2026-W52</span><h2>《搜神記》壽光侯：寫作手法</h2></div></div>
+  <div class="context"><p>壽光侯者，漢章帝時人也。能劾百鬼眾魅，令自縛見形。其鄉人有婦為魅所病，侯為劾之，得大蛇數丈，死於門外，婦因以安。又有大樹，樹有精，人止其下者死，鳥過之亦墜。侯劾之，樹盛夏枯落，有大蛇，長七八丈，懸死樹間。</p><p>章帝聞之，徵問。對曰：「有之。」帝曰：「殿下有怪，夜半後，常有數人，絳衣，披髮，持火相隨。豈能劾之？」侯曰：「此小怪，易消耳。」帝偽使三人為之。侯乃設法，三人登時仆地，無氣。帝驚曰：「非魅也，朕相試耳。」即使解之。──《搜神記》</p><p>劾：這裡指制伏。徵問：詢問。</p></div><p class="stem">關於本文的寫作手法，下列說明何者最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh59" value="A"><span class="letter">A</span><span>透過具體事例及人物對話，凸顯壽光侯法術高強</span></label><label class="option"><input type="radio" name="w52-zh59" value="B"><span class="letter">B</span><span>運用多種摹寫法，細膩地描寫壽光侯降妖的過程</span></label><label class="option"><input type="radio" name="w52-zh59" value="C"><span class="letter">C</span><span>以倒敘手法，述說壽光侯如何使章帝相信其法力</span></label><label class="option"><input type="radio" name="w52-zh59" value="D"><span class="letter">D</span><span>以先敘後議的寫作方式，總結壽光侯的神異事蹟</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>文章寫了制伏大蛇、樹精、三個假鬼的「事例」，加上壽光侯和章帝的「對話」，表現他法術高強，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>(B) 降妖過程寫得很簡單，沒有細膩摹寫；(C) 事情是照時間順序寫的，不是倒敘；(D) 最後沒有作者的議論。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="chinese-11"><h3>11. 翰林112年國文模擬考：字形（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh60" data-answer="D" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：字形（2026-W52）">
+  <div class="q-head"><span class="num">60</span><div><span class="source">翰林112年國文模擬考・第2題・📅 2026-W52</span><h2>用字完全正確（鑑／峻／粱／訖）</h2></div></div>
+  <p class="stem">下列文句，何者用字完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh60" value="A"><span class="letter">A</span><span>只要把挫敗當作前車之檻，相信成功就在不遠的前方</span></label><label class="option"><input type="radio" name="w52-zh60" value="B"><span class="letter">B</span><span>維護社會安定，不能單靠嚴刑竣法，更需要道德教育</span></label><label class="option"><input type="radio" name="w52-zh60" value="C"><span class="letter">C</span><span>這場金融風暴，使他的企業有如黃梁一夢般瞬間成空</span></label><label class="option"><input type="radio" name="w52-zh60" value="D"><span class="letter">D</span><span>網購陷阱多，銀貨兩訖前，得先確認網購平臺的商譽</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>(A) 前車之「鑑」（鏡子，引申為教訓）；(B) 嚴刑「峻」法（嚴厲）；(C) 黃「粱」一夢（下面是「米」，指小米飯）；只有 (D) 全對。</p><p class="key"><strong>解題關鍵：</strong>「銀貨兩訖」＝錢付清、貨交清，「訖」是完結。注意：黃粱的「粱」下面是米，橋梁、棟梁的「梁」下面是木。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="chinese-12"><h3>12. 翰林112年國文模擬考：閱讀理解（2026-W52）</h3><p>3 題</p></section>
+<article class="card" id="w52-zh61" data-answer="A" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：閱讀理解（2026-W52）">
+  <div class="q-head"><span class="num">61</span><div><span class="source">翰林112年國文模擬考・第5題・📅 2026-W52</span><h2>陸游詩句的涵義：實踐</h2></div></div>
+  <p class="stem">陸游在〈冬夜讀書示子聿〉一詩中說：「紙上得來終覺淺，絕知此事要躬行」，這段話的涵義和下列哪一句名言最接近？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh61" value="A"><span class="letter">A</span><span>有知識的人不實踐，等於一隻蜜蜂不釀蜜</span></label><label class="option"><input type="radio" name="w52-zh61" value="B"><span class="letter">B</span><span>內在的開悟，比起外在的教育來得更重要</span></label><label class="option"><input type="radio" name="w52-zh61" value="C"><span class="letter">C</span><span>書本真正的目的，是誘導頭腦自己去思考</span></label><label class="option"><input type="radio" name="w52-zh61" value="D"><span class="letter">D</span><span>好書開卷時引人入勝，在終卷時使人獲益</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「躬行」＝親自去做。只從書上學還不夠，要親自實踐，和「不實踐，等於蜜蜂不釀蜜」意思相同，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>關鍵字「躬行」＝親身實行。(B) 開悟、(C) 思考、(D) 讀書有益，都沒有講到「做」。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-zh67" data-answer="C" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：閱讀理解（2026-W52）">
+  <div class="q-head"><span class="num">62</span><div><span class="source">翰林112年國文模擬考・第20題・📅 2026-W52</span><h2>螢火蟲與高樓燈火（找不正確）</h2></div></div>
+  <p class="stem">「年少時，夏夜一到，滿天都是螢火蟲，如萬盞天燈，在天空浮浮沉沉；排列成一道銀河，閃閃發光。現在年長了，螢火蟲卻不見了。夜晚依舊提著萬盞天燈，卻動也不動，那是高樓大廈的萬家燈火，不再是我青澀的年少回憶。」關於這段文字的寫作分析，下列敘述何者不正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh67" value="A"><span class="letter">A</span><span>融入切身體驗，以第一人稱角度訴說情感</span></label><label class="option"><input type="radio" name="w52-zh67" value="B"><span class="letter">B</span><span>以天燈、銀河比喻漫天的螢火蟲閃閃發亮</span></label><label class="option"><input type="radio" name="w52-zh67" value="C"><span class="letter">C</span><span>以高樓萬家燈火凸顯螢火蟲不及燈光璀璨</span></label><label class="option"><input type="radio" name="w52-zh67" value="D"><span class="letter">D</span><span>透過今昔對比，含蓄表達物換星移的惆悵</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>作者懷念以前的螢火蟲，現在只剩不會動的燈火，覺得可惜；不是說螢火蟲比不上燈光，所以 (C) 不正確。</p><p class="key"><strong>解題關鍵：</strong>題目問「不正確」。文中有「我青澀的年少回憶」，是第一人稱，所以 (A) 正確。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-zh70" data-answer="B" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：閱讀理解（2026-W52）">
+  <div class="q-head"><span class="num">63</span><div><span class="source">翰林112年國文模擬考・第30題・📅 2026-W52</span><h2>阿美族野菜文章的開頭句</h2></div></div>
+  <div class="context"><p>＿＿＿＿＿＿＿＿＿＿。當都市人在超市與食譜上認識蔬菜時，阿美族人卻是在植物生長的自然環境中認識它們。在阿美族人的眼裡，每一種植物都有自己的特性，它們的花朵、嫩芽，植物被摘下時汁液的氣味，都是都市人難以體會的。對阿美族人來說，採野菜、吃野菜就是生活的一部分。</p><p>在花蓮有「野菜教母」之稱的阿美族人吳雪月，與花蓮縣政府合作成立原住民族野菜學校，希望藉由推動保種工作以及食農教育，傳承野菜文化。所謂「保種」，是指在收成時，選取表現優良的植株，保留種子，以便之後繼續繁衍。──改寫自環境資訊中心（節錄）</p></div><p class="stem">根據文意脈絡，文章開頭的畫線處，填入下列哪一句話最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh70" value="A"><span class="letter">A</span><span>阿美族的野菜文化，近年來逐漸式微</span></label><label class="option"><input type="radio" name="w52-zh70" value="B"><span class="letter">B</span><span>阿美族人的食物來自後院，而非市場</span></label><label class="option"><input type="radio" name="w52-zh70" value="C"><span class="letter">C</span><span>飲食對原住民而言，是一種社會儀式</span></label><label class="option"><input type="radio" name="w52-zh70" value="D"><span class="letter">D</span><span>靠山吃山、靠海吃海，各族差異頗大</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>下一句說「都市人在超市認識蔬菜，阿美族人在自然環境中認識它們」，和「來自後院，而非市場」正好對應，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>填開頭句，要看「緊接在後面的那一句」在比較什麼：超市 ↔ 自然環境。文中沒有講儀式，也沒有比較各族。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="chinese-13"><h3>13. 翰林112年國文模擬考：字義（2026-W52）</h3><p>2 題</p></section>
+<article class="card" id="w52-zh62" data-answer="C" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：字義（2026-W52）">
+  <div class="q-head"><span class="num">64</span><div><span class="source">翰林112年國文模擬考・第6題・📅 2026-W52</span><h2>「九國之師」的「師」</h2></div></div>
+  <div class="context"><p>逡巡：向後退。</p><p>無亡矢遺鏃之費：指不費一箭一鏃。鏃，箭頭。</p></div><p class="stem">「秦人開關延敵，九國之師，逡巡遁逃而不敢進。秦無亡矢遺鏃之費，而天下諸侯已困矣。」以上這段內容中，「師」字的意義與下列何者相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh62" value="A"><span class="letter">A</span><span>無「師」自通</span></label><label class="option"><input type="radio" name="w52-zh62" value="B"><span class="letter">B</span><span>建築大「師」</span></label><label class="option"><input type="radio" name="w52-zh62" value="C"><span class="letter">C</span><span>出「師」不利</span></label><label class="option"><input type="radio" name="w52-zh62" value="D"><span class="letter">D</span><span>「師」法古人</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「九國之師」是九個國家的「軍隊」。「出師不利」＝軍隊出征不順利，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>(A) 老師；(B) 專精某種技藝的人；(C) 軍隊；(D) 效法、學習。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-zh64" data-answer="D" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：字義（2026-W52）">
+  <div class="q-head"><span class="num">65</span><div><span class="source">翰林112年國文模擬考・第16題・📅 2026-W52</span><h2>同音詞的使用（防制／防治）</h2></div></div>
+  <p class="stem">生活中有許多詞語，因為「同音異義」而容易被誤用。下列文句「 」中的同音詞，何者使用正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh64" value="A"><span class="letter">A</span><span>小小年紀的他，竟能堅定「心智」，努力向學，「心志」比起同齡玩伴成熟許多</span></label><label class="option"><input type="radio" name="w52-zh64" value="B"><span class="letter">B</span><span>你做人未免太「勢力」了，百般地討好上司，又仗著上司的「勢利」來欺壓新人</span></label><label class="option"><input type="radio" name="w52-zh64" value="C"><span class="letter">C</span><span>孔明以一人之智，解空城之危，令「一斑」文官嘆服不已，其智謀可見「一班」</span></label><label class="option"><input type="radio" name="w52-zh64" value="D"><span class="letter">D</span><span>空氣品質惡化，環境部針對空汙「防制」召開會議，以「防治」氣喘等肺部疾病</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>(D) 空汙「防制」（防備、管制）、「防治」疾病（預防、治療），正確。</p><p class="key"><strong>解題關鍵：</strong>(A)(B)(C) 都是前後寫反：堅定「心志」、「心智」成熟；做人「勢利」、仗著「勢力」；「一班」文官、可見「一斑」（豹身上的一個斑點）。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="chinese-14"><h3>14. 翰林112年國文模擬考：文言閱讀（2026-W52）</h3><p>5 題</p></section>
+<article class="card" id="w52-zh63" data-answer="D" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">66</span><div><span class="source">翰林112年國文模擬考・第14題・📅 2026-W52</span><h2>儉和讓的處世之道</h2></div></div>
+  <div class="context"><p>慳吝、鄙嗇：吝嗇。足（ㄐㄩˋ）：過度。曲謹：委婉謹慎。</p></div><p class="stem">「儉，美德也，過則為慳吝，為鄙嗇，反傷雅道；讓，懿行也，過則為足恭，為曲謹，多出機心。」這段內容所傳達的「處世之道」，最接近下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh63" value="A"><span class="letter">A</span><span>儉則足用，儉則寡求</span></label><label class="option"><input type="radio" name="w52-zh63" value="B"><span class="letter">B</span><span>委曲謙下，寬以居之</span></label><label class="option"><input type="radio" name="w52-zh63" value="C"><span class="letter">C</span><span>不存機心，忘身物外</span></label><label class="option"><input type="radio" name="w52-zh63" value="D"><span class="letter">D</span><span>恪守中庸，過猶不及</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>節儉是好的，但「過」了就變小氣；謙讓是好的，但「過」了就變虛偽。重點是不可以過頭，要剛剛好，就是中庸，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>文中出現兩次「過則為……」，「過」＝太超過 → 過猶不及。(A) 只講了儉的好處。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-zh66" data-answer="D" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">67</span><div><span class="source">翰林112年國文模擬考・第18題・📅 2026-W52</span><h2>韓信評論項羽</h2></div></div>
+  <div class="context"><p>嘔嘔（ㄒㄩ ㄒㄩ）：和悅的樣子。</p><p>印刓敝：意指把官印撫摩直到損壞。刓（ㄨㄢˊ），損壞的。</p></div><p class="stem">韓信曾評論項羽：「項王見人，恭敬慈愛，言語嘔嘔；人有疾病，涕泣分食飲。至使人有功，當封爵者，印刓敝，忍不能予，此所謂婦人之仁也。」根據這段文字，下列何者最符合韓信對於項羽的看法？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh66" value="A"><span class="letter">A</span><span>對於他人疾苦感同身受，具有博施濟眾的胸懷</span></label><label class="option"><input type="radio" name="w52-zh66" value="B"><span class="letter">B</span><span>軍紀嚴明，唯恐下屬驕慢，故不輕易授予官爵</span></label><label class="option"><input type="radio" name="w52-zh66" value="C"><span class="letter">C</span><span>為人城府深密，常以象徵權力的官印籠絡人心</span></label><label class="option"><input type="radio" name="w52-zh66" value="D"><span class="letter">D</span><span>好施小惠，其實器量狹隘，對有功者吝於封賞</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>前半：對生病的人很好（小恩惠）；後半：部下有功該封官時，把官印摸到壞了還捨不得給（小氣）。合起來是 (D)。</p><p class="key"><strong>解題關鍵：</strong>重點在後半句的轉折「至使人有功……忍不能予」和結論「婦人之仁」，這是批評，不是稱讚，所以不選 (A)。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-zh68" data-answer="D" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">68</span><div><span class="source">翰林112年國文模擬考・第21題・📅 2026-W52</span><h2>《聊齋・諸城某甲》</h2></div></div>
+  <div class="context"><p>諸城孫景夏學師言：「其邑中某甲，值流寇亂，被殺，首墜胸前。寇退，家人得尸，將舁瘞之，聞其氣縷縷然，審視之，咽不斷者盈指。遂扶其頭，荷之以歸。經一晝夜能呻，以匕箸稍哺飲食，半年竟愈。又十餘年，與二三人聚談，或作一解頤語，眾為哄堂，甲亦鼓掌。一俯仰間，刀痕暴裂，頭墮血流，共視之，已死。父訟笑者，眾斂金賂之，乃葬甲。」──《聊齋・諸城某甲》</p><p>尸：通「屍」。舁瘞：抬屍埋葬。匕箸：進食用的羹匙和筷子。愈：指傷勢好轉。斂金賂之：湊了一些錢，送給某甲的父親。</p></div><p class="stem">關於本文的內容與寫法，下列敘述何者最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh68" value="A"><span class="letter">A</span><span>描寫某甲被殺後奇蹟式生還，卻又隨即頭墮而死</span></label><label class="option"><input type="radio" name="w52-zh68" value="B"><span class="letter">B</span><span>暗指說笑者居心不良，刻意笑鬧使某甲舊傷暴裂</span></label><label class="option"><input type="radio" name="w52-zh68" value="C"><span class="letter">C</span><span>透過人物間的對話，使事件的過程更加生動傳神</span></label><label class="option"><input type="radio" name="w52-zh68" value="D"><span class="letter">D</span><span>作者藉他人口述，記述一樁因一笑而頭落的訟案</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>開頭「諸城孫景夏學師言」＝這是聽孫景夏說的（他人口述）；某甲大笑後刀痕裂開、頭掉下來，父親告了說笑的人（訟案），選 (D)。</p><p class="key"><strong>解題關鍵：</strong>(A) 錯在「隨即」：文中是「又十餘年」以後才死；(B) 說笑的人不是故意的；(C) 文中沒有人物對話。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-zh69" data-answer="A" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">69</span><div><span class="source">翰林112年國文模擬考・第22題・📅 2026-W52</span><h2>孟子評伯夷、伊尹、孔子</h2></div></div>
+  <p class="stem">孟子曾經品評伯夷、伊尹、孔子三位聖人：「非其君不事，非其民不使；治則進，亂則退，伯夷也。何事非君，何使非民；治亦進，亂亦進，伊尹也。可以仕則仕，可以止則止，可以久則久，可以速則速，孔子也。皆古聖人也，吾未能有行焉。乃所願，則學孔子也。」根據這段內容，下列對於伯夷、伊尹、孔子三人的形容，何者最接近孟子的觀點？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh69" value="A"><span class="letter">A</span><span>伯夷：守節不移／伊尹：任重道遠／孔子：順時達變</span></label><label class="option"><input type="radio" name="w52-zh69" value="B"><span class="letter">B</span><span>伯夷：任重道遠／伊尹：順時達變／孔子：守節不移</span></label><label class="option"><input type="radio" name="w52-zh69" value="C"><span class="letter">C</span><span>伯夷：順時達變／伊尹：守節不移／孔子：任重道遠</span></label><label class="option"><input type="radio" name="w52-zh69" value="D"><span class="letter">D</span><span>伯夷：任重道遠／伊尹：守節不移／孔子：順時達變</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>伯夷：不是理想的君主就不做官，亂世就退隱 → 守節不移。伊尹：治世、亂世都出來做事 → 任重道遠。孔子：該做就做、該停就停 → 順時達變。選 (A)。</p><p class="key"><strong>解題關鍵：</strong>抓三組關鍵句：「亂則退」（伯夷）、「亂亦進」（伊尹）、「可以……則……」（孔子）。學生把伯夷和伊尹弄反了。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w52-zh71" data-answer="C" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">70</span><div><span class="source">翰林112年國文模擬考・第39題・📅 2026-W52</span><h2>安陵君不願易地的理由</h2></div></div>
+  <div class="context"><p>秦王使人謂安陵君曰：「寡人欲以五百里之地易安陵，安陵君其許寡人！」安陵君曰：「大王加惠，以大易小，甚善；雖然，受地於先王，願終守之，弗敢易！」秦王不悅。安陵君因使唐雎使於秦。</p><p>秦王謂唐雎曰：「寡人以五百里之地易安陵，安陵君不聽寡人，何也？且秦滅韓亡魏，而君以五十里之地存者，以君為長者，故不錯意也。今吾以十倍之地，請廣於君，而君逆寡人者，輕寡人與？」唐雎對曰：「否，非若是也。安陵君受地於先王而守之，雖千里不敢易也，豈直五百里哉？」……──節錄自《戰國策・魏策四》</p><p>錯意：注意，指打他的主意。直：只，僅僅。</p></div><p class="stem">根據上文內容，安陵君不願與秦王易地，理由主要為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh71" value="A"><span class="letter">A</span><span>衡量若以大換小，將會損及自身利益</span></label><label class="option"><input type="radio" name="w52-zh71" value="B"><span class="letter">B</span><span>不畏強權脅迫，不惜與強秦決一死戰</span></label><label class="option"><input type="radio" name="w52-zh71" value="C"><span class="letter">C</span><span>守護先王所留下的基業，不敢有二心</span></label><label class="option"><input type="radio" name="w52-zh71" value="D"><span class="letter">D</span><span>若失去戰略要地，恐步上韓、魏後塵</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>安陵君自己說：「受地於先王，願終守之，弗敢易。」＝土地是先王給的，願意一直守著，不敢交換，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>直接找當事人說的話。五百里換五十里，對安陵君其實是「小換大」，(A) 說反了。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="chinese-15"><h3>15. 翰林112年國文模擬考：成語（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh65" data-answer="C" data-week="2026-W52" data-chapter="國文・翰林112年國文模擬考：成語（2026-W52）">
+  <div class="q-head"><span class="num">71</span><div><span class="source">翰林112年國文模擬考・第17題・📅 2026-W52</span><h2>成語使用最恰當（一）</h2></div></div>
+  <p class="stem">下列文句「 」中的成語，何者使用最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh65" value="A"><span class="letter">A</span><span>同窗三年的同學，在畢業後「勞燕分飛」，為各自的夢想努力</span></label><label class="option"><input type="radio" name="w52-zh65" value="B"><span class="letter">B</span><span>他們兩人不曾正面衝突，但私下不合的傳聞早已「不翼而飛」</span></label><label class="option"><input type="radio" name="w52-zh65" value="C"><span class="letter">C</span><span>應景產品得趁早推出，否則成了「明日黃花」，就乏人問津了</span></label><label class="option"><input type="radio" name="w52-zh65" value="D"><span class="letter">D</span><span>這張網路圖片看似真實，但其實經過「移山填海」的合成技術</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「明日黃花」＝重陽節過後的菊花，比喻過時的事物。應景產品過了節日就沒人買，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>(A) 勞燕分飛：夫妻、情侶分離；(B) 不翼而飛：東西突然不見，消息傳很快要用「不脛而走」；(D) 移山填海：力量很大，圖片合成要用「移花接木」。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-16"><h3>16. 國文模擬考（12/18 訂正）：字音（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh72" data-answer="A" data-week="2026-W52" data-chapter="國文・國文模擬考（12/18 訂正）：字音（2026-W52）">
+  <div class="q-head"><span class="num">72</span><div><span class="source">國文模擬考（12/18 訂正）・第7題・📅 2026-W52</span><h2>形近字讀音相同（中／仲）</h2></div></div>
+  <p class="stem">下列選項「 」中的形近字，何組讀音前後相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh72" value="A"><span class="letter">A</span><span>極為「中」意／非法「仲」介</span></label><label class="option"><input type="radio" name="w52-zh72" value="B"><span class="letter">B</span><span>自「貶」身價／寒風「砭」骨</span></label><label class="option"><input type="radio" name="w52-zh72" value="C"><span class="letter">C</span><span>唯唯「諾」諾／「偌」大空間</span></label><label class="option"><input type="radio" name="w52-zh72" value="D"><span class="letter">D</span><span>設立宗「祠」／「伺」探敵情</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>(A) 都讀 ㄓㄨㄥˋ；(B) ㄅㄧㄢˇ／ㄅㄧㄢ；(C) ㄋㄨㄛˋ／ㄖㄨㄛˋ；(D) ㄘˊ／ㄙˋ。</p><p class="key"><strong>解題關鍵：</strong>「中」當「符合」讀四聲 ㄓㄨㄥˋ：中意、中獎。「伺」探讀 ㄙˋ，只有「伺候」讀 ㄘˋ。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="chinese-17"><h3>17. 國文模擬考（12/18 訂正）：成語（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh73" data-answer="B" data-week="2026-W52" data-chapter="國文・國文模擬考（12/18 訂正）：成語（2026-W52）">
+  <div class="q-head"><span class="num">73</span><div><span class="source">國文模擬考（12/18 訂正）・第8題・📅 2026-W52</span><h2>成語使用最恰當（二）</h2></div></div>
+  <p class="stem">下列文句「 」中的成語，何者使用最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh73" value="A"><span class="letter">A</span><span>這名官員「臨財不苟」，時常利用職務之便詐取財物，惡行重大</span></label><label class="option"><input type="radio" name="w52-zh73" value="B"><span class="letter">B</span><span>因氣候異常，導致特級品質的水果產量「青黃不接」，供應不足</span></label><label class="option"><input type="radio" name="w52-zh73" value="C"><span class="letter">C</span><span>顧客使用產品後認為保健效果「無出其右」，紛紛批評廣告不實</span></label><label class="option"><input type="radio" name="w52-zh73" value="D"><span class="letter">D</span><span>經過激烈交戰，折損許多人員後，警方終於將匪徒「打道回府」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「青黃不接」：舊的吃完、新的還沒成熟，比喻暫時缺乏。水果供應不足，用得正確，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>(A) 臨財不苟：看到錢財不隨便拿，是稱讚廉潔；(C) 無出其右：沒有人能勝過，是稱讚；(D) 打道回府：回家，抓到匪徒要用「繩之以法」。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="chinese-18"><h3>18. 國文模擬考（12/18 訂正）：字形（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh74" data-answer="B" data-week="2026-W52" data-chapter="國文・國文模擬考（12/18 訂正）：字形（2026-W52）">
+  <div class="q-head"><span class="num">74</span><div><span class="source">國文模擬考（12/18 訂正）・第11題・📅 2026-W52</span><h2>用字完全正確（待／茅／厚）</h2></div></div>
+  <p class="stem">下列文句，何者用字完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh74" value="A"><span class="letter">A</span><span>本屆世界盃籃球賽，我方具有以逸代勞的地主優勢</span></label><label class="option"><input type="radio" name="w52-zh74" value="B"><span class="letter">B</span><span>面對人工智慧浪潮，我們要有新思維，勿故步自封</span></label><label class="option"><input type="radio" name="w52-zh74" value="C"><span class="letter">C</span><span>這首新曲頗受好評，點閱率名列前矛，締造新紀錄</span></label><label class="option"><input type="radio" name="w52-zh74" value="D"><span class="letter">D</span><span>他這麼做也是出於無奈，無可後非，別再苛責他了</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>(A) 以逸「待」勞；(C) 名列前「茅」；(D) 無可「厚」非。只有 (B)「故步自封」全對。</p><p class="key"><strong>解題關鍵：</strong>以逸待勞＝養足精神「等待」疲勞的敵人；故步自封的「故」是「舊」，比喻守著老方法不進步。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="chinese-19"><h3>19. 國文模擬考（12/18 訂正）：文言閱讀（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh75" data-answer="D" data-week="2026-W52" data-chapter="國文・國文模擬考（12/18 訂正）：文言閱讀（2026-W52）">
+  <div class="q-head"><span class="num">75</span><div><span class="source">國文模擬考（12/18 訂正）・第13題・📅 2026-W52</span><h2>《太平廣記》杜生：代詞指誰</h2></div></div>
+  <div class="context"><p>許州杜生善卜筮，言走失、官祿，皆驗如神。有亡奴者，造杜問之，生曰：「汝但尋驛路歸，道逢驛使有好鞭者，叩頭乞之，彼若不與，以情告云，杜生教乞，如是必得。」如其言，果遇驛使，以杜生語告乞鞭。其使異之曰：「鞭吾不惜，然無以撾馬，汝可道左折一枝見代，予與汝鞭。」遂往折之，乃見亡奴伏於樹下，擒之。──《太平廣記》</p><p>驛使：驛站上替人傳遞書信或物件的人。撾（ㄓㄨㄚ）：鞭打。見代：替代鞭子。</p></div><p class="stem">根據這段文字，下列文句「 」中的代詞，何者所指稱的對象說明正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh75" value="A"><span class="letter">A</span><span>「汝」但尋驛路歸：驛使</span></label><label class="option"><input type="radio" name="w52-zh75" value="B"><span class="letter">B</span><span>「彼」若不與：杜生</span></label><label class="option"><input type="radio" name="w52-zh75" value="C"><span class="letter">C</span><span>「汝」可道左折一枝見代：亡奴</span></label><label class="option"><input type="radio" name="w52-zh75" value="D"><span class="letter">D</span><span>予與「汝」鞭：亡奴者</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「亡奴者」是走失奴僕的主人。驛使對他說：「我給你鞭子。」「予」是驛使，「汝」是亡奴者，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>先問「誰在跟誰說話」：(A)(C)(D) 的「汝」都是亡奴者；(B)「彼」（他）是驛使。「亡奴」是逃走的奴僕，「亡奴者」是丟了奴僕的人，差一個字就不同。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-20"><h3>20. 國文模擬考（12/18 訂正）：閱讀理解（2026-W52）</h3><p>1 題</p></section>
+<article class="card" id="w52-zh76" data-answer="A" data-week="2026-W52" data-chapter="國文・國文模擬考（12/18 訂正）：閱讀理解（2026-W52）">
+  <div class="q-head"><span class="num">76</span><div><span class="source">國文模擬考（12/18 訂正）・第28題・📅 2026-W52</span><h2>2022 年影視收看管道圖表</h2></div></div>
+  <div class="figure q"><img src="../chinese/img/w52-ott.png" alt="圖一：2022 年民眾收看影視節目管道長條圖（取自原卷）" loading="lazy"></div><div class="context"><p>圖一（2022 年）「所有收看管道（複選）／主要收看管道（單選）」：社群網路平臺 69%／29%；一般電視 66%／31%；影視串流 OTT 51%／23%；MOD 27%／9%；智慧電視盒 21%／7%；遊戲主機 8%／1%。──改寫自文化內容策進院《2022 年臺灣文化內容消費趨勢調查報告》</p></div><p class="stem">根據圖一，下列解讀何者最恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-zh76" value="A"><span class="letter">A</span><span>以一般電視為主要收看管道的民眾比例最高</span></label><label class="option"><input type="radio" name="w52-zh76" value="B"><span class="letter">B</span><span>逾七成的民眾會使用社群網路平臺收看影視節目</span></label><label class="option"><input type="radio" name="w52-zh76" value="C"><span class="letter">C</span><span>超過半數民眾將影視串流 OTT 作為收看節目的首選管道</span></label><label class="option"><input type="radio" name="w52-zh76" value="D"><span class="letter">D</span><span>會使用一般電視作為收看管道的民眾也都會使用 MOD 收看節目</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>看「主要收看管道（單選）」：一般電視 31% 最高，社群網路 29%、OTT 23%，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>(B) 社群網路是 69%，不到七成；(C) OTT 首選只有 23%，51% 是「複選」；(D) 複選資料看不出兩者的關係。先分清楚深色是複選、淺色是單選。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="subj" id="s-math"><h2>數學</h2><p>3 題</p></section>
+<section class="sec-head" id="math-1"><h3>1. 線型函數與應用（8下）</h3><p>1 題</p><p class="kw">關鍵字：線型函數、每單位變化量、來回距離</p><div class="summary"><h4>📊 線型函數應用</h4><div class="table-wrap"><table><tr><th>要求</th><th>做法</th></tr><tr><td>每小時變化多少</td><td>兩點的 y 差 ÷ x 差</td></tr><tr><td>一開始的量</td><td>往回推到 x＝0</td></tr><tr><td>最遠可離開多少</td><td>總路程 ÷ 2（要來回）</td></tr></table></div></div></section>
+<article class="card" id="w52-m1" data-answer="B" data-week="2026-W52" data-chapter="數學・線型函數與應用（8下）">
+  <div class="q-head"><span class="num">77</span><div><span class="source">追分數學模擬題本第7回 12/20・非選第1題・📅 2026-W52</span><h2>警車巡邏：油量與距離</h2></div></div>
+  <div class="figure q"><img src="../math/img/w52-fuel.png" alt="剩餘油量與行駛時間的直線圖：1 小時 28 公升、3 小時 24 公升（取自原卷）" loading="lazy"></div><p class="stem">一輛警車從警察局開出進行夜間巡邏，附圖表示警車剩餘油量與行駛時間的線型函數關係圖，行駛 1 小時後剩餘油量為 28 公升；行駛 3 小時後剩餘油量為 24 公升，且規定警車返回警察局時的剩餘油量不可低於 10 公升。已知該輛警車夜間巡邏以時速 25 公里等速行駛。該輛警車夜間巡邏，若不加油，最遠可離警察局多少公里？（原題為非選擇題，第 (1) 小題求開出時的油量，第 (2) 小題即本題，選項為改編）</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;從第 1 小時到第 3 小時，油從 28 變成 24，每小時用幾公升？&quot;, [&quot;4 公升&quot;, &quot;2 公升&quot;], 1, &quot;2 個小時用了 4 公升。&quot;, &quot;每小時用 2 公升&quot;], [&quot;開出時（0 小時）的油量是多少？&quot;, [&quot;30 公升&quot;, &quot;26 公升&quot;], 0, &quot;第 1 小時剩 28，往回推 1 小時要加回去。&quot;, &quot;28＋2＝30 公升&quot;], [&quot;回到警察局至少要剩 10 公升，可以用掉幾公升？&quot;, [&quot;30 公升&quot;, &quot;20 公升&quot;], 1, &quot;30－10。&quot;, &quot;可以用 20 公升&quot;], [&quot;20 公升可以開幾小時？&quot;, [&quot;10 小時&quot;, &quot;20 小時&quot;], 0, &quot;每小時用 2 公升，20÷2。&quot;, &quot;10 小時&quot;], [&quot;時速 25 公里，10 小時共開幾公里？&quot;, [&quot;35 公里&quot;, &quot;250 公里&quot;], 1, &quot;距離＝速率×時間。&quot;, &quot;總路程 250 公里&quot;], [&quot;車子要「開出去再開回來」，最遠離警察局多少公里？&quot;, [&quot;250 公里&quot;, &quot;125 公里&quot;], 1, &quot;去和回各一半。&quot;, &quot;250÷2＝125，選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w52-m1" value="A"><span class="letter">A</span><span>100 公里</span></label><label class="option"><input type="radio" name="w52-m1" value="B"><span class="letter">B</span><span>125 公里</span></label><label class="option"><input type="radio" name="w52-m1" value="C"><span class="letter">C</span><span>250 公里</span></label><label class="option"><input type="radio" name="w52-m1" value="D"><span class="letter">D</span><span>375 公里</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>每小時用油 2 公升，開出時有 30 公升，可以用 20 公升，能開 10 小時、共 250 公里。但是要「回到」警察局，所以最遠只能離開 125 公里。</p><p class="steps">每小時用油：(28－24)÷(3－1)＝2（公升）<br>開出時油量：28＋2＝30（公升）……第 (1) 小題答案<br>可以用掉的油：30－10＝20（公升）<br>可以行駛：20÷2＝10（小時）<br>總路程：25×10＝250（公里）<br>要來回，最遠離警察局：250÷2＝125（公里），選 (B)</p><p class="key"><strong>解題關鍵：</strong>「返回警察局」＝去＋回，最遠距離是總路程的一半。</p><p class="adapted">考卷上原本選：第 (1) 小題 30 公升正確，第 (2) 小題沒有寫出來</p></div>
+</article>
+<section class="sec-head" id="math-2"><h3>2. 一元一次方程式與不等式（7下）</h3><p>1 題</p><p class="kw">關鍵字：移項、解為正數、不等式</p><div class="summary"><h4>📊 解題重點</h4><div class="table-wrap"><table><tr><th>情況</th><th>做法</th></tr><tr><td>移項</td><td>加變減、減變加</td></tr><tr><td>分數＞0，分子是正數</td><td>分母也要＞0</td></tr><tr><td>不等式兩邊乘、除負數</td><td>不等號要反過來</td></tr></table></div></div></section>
+<article class="card" id="w52-m2" data-answer="B" data-week="2026-W52" data-chapter="數學・一元一次方程式與不等式（7下）">
+  <div class="q-head"><span class="num">78</span><div><span class="source">追分數學模擬題本第7回 12/20・第13題・📅 2026-W52</span><h2>解為正數，求 m 的範圍</h2></div></div>
+  <p class="stem">已知 x 的方程式 mx－2＝x＋3 中，x 的解為正數，判斷下列敘述何者一定正確？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;把有 x 的放左邊，數字放右邊，會得到？&quot;, [&quot;mx－x＝5&quot;, &quot;mx＋x＝1&quot;], 0, &quot;移項要變號：x 變－x，－2 變＋2。&quot;, &quot;mx－x＝5&quot;], [&quot;左邊提出 x，變成？&quot;, [&quot;(m－1)x＝5&quot;, &quot;(m＋1)x＝5&quot;], 0, &quot;mx－x＝m·x－1·x。&quot;, &quot;(m－1)x＝5，x＝5/(m－1)&quot;], [&quot;5/(m－1) 是正數，分子 5 是正的，分母要是？&quot;, [&quot;正數&quot;, &quot;負數&quot;], 0, &quot;正÷正＝正；正÷負＝負。&quot;, &quot;m－1＞0&quot;], [&quot;m－1＞0，所以 m 的範圍是？&quot;, [&quot;m＜6&quot;, &quot;m＞1&quot;], 1, &quot;兩邊同加 1。&quot;, &quot;m＞1，選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w52-m2" value="A"><span class="letter">A</span><span>m＜－1</span></label><label class="option"><input type="radio" name="w52-m2" value="B"><span class="letter">B</span><span>m＞1</span></label><label class="option"><input type="radio" name="w52-m2" value="C"><span class="letter">C</span><span>m＞2</span></label><label class="option"><input type="radio" name="w52-m2" value="D"><span class="letter">D</span><span>m＞5</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>移項得 (m－1)x＝5，x＝5/(m－1)。要讓 x 是正數，分母 m－1 也要是正數，所以 m＞1，選 (B)。</p><p class="steps">mx－2＝x＋3<br>把 x 移到左邊、－2 移到右邊：mx－x＝3＋2<br>(m－1)x＝5<br>x＝5/(m－1)<br>x＞0，且 5＞0 → m－1＞0<br>m＞1，選 (B)</p><p class="key"><strong>解題關鍵：</strong>分數大於 0，且分子 5 是正的 → 分母一定要是正的。不是拿 5 和 m－1 比大小（學生寫成 5＞m－1）。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="math-3"><h3>3. 二元一次方程式與應用（7下）</h3><p>1 題</p><p class="kw">關鍵字：x 截距、y 截距、聯立求交點、年齡差不變、連比、無條件進位與捨去</p><div class="summary"><h4>📊 直線 ax＋by＝c 的重點</h4><div class="table-wrap"><table><tr><th>要求</th><th>做法</th></tr><tr><td>與 x 軸交點</td><td>令 y＝0</td></tr><tr><td>與 y 軸交點</td><td>令 x＝0</td></tr><tr><td>與兩軸圍成面積</td><td>½×|x 截距|×|y 截距|</td></tr><tr><td>兩直線交點</td><td>兩式聯立求解</td></tr></table></div><h4>📊 應用題陷阱</h4><div class="table-wrap"><table><tr><th>題型</th><th>關鍵</th></tr><tr><td>年齡問題</td><td>兩人年齡差永遠不變</td></tr><tr><td>每次能裝幾個</td><td>無條件捨去</td></tr><tr><td>需要幾次</td><td>無條件進位；來回次數要分開算</td></tr><tr><td>連比</td><td>先算出實際人數再相比</td></tr></table></div></div></section>
+<article class="card" id="w52-m3" data-answer="A" data-week="2026-W52" data-chapter="數學・二元一次方程式與應用（7下）">
+  <div class="q-head"><span class="num">79</span><div><span class="source">追分數學模擬題本第7回 12/20・第22題・📅 2026-W52</span><h2>兩杯水互倒，求原本水量比</h2></div></div>
+  <p class="stem">桌面上有甲、乙兩個大小相同的杯子，各裝入不等量的水，高恩將甲杯中 1/4 的水倒入乙杯後，再將乙杯中 1/3 的水倒入甲杯，過程中沒有水溢出，此時甲、乙兩杯的水量相等，則原本甲、乙兩杯的水量比為何？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;設甲有 x、乙有 y。甲倒出 1/4 後，甲剩多少？&quot;, [&quot;(1/4)x&quot;, &quot;(3/4)x&quot;], 1, &quot;倒掉 1/4，剩下 1－1/4。&quot;, &quot;甲＝(3/4)x&quot;], [&quot;這時候乙有多少？&quot;, [&quot;y＋(1/4)x&quot;, &quot;y&quot;], 0, &quot;甲倒出來的水跑到乙杯。&quot;, &quot;乙＝y＋(1/4)x&quot;], [&quot;乙再倒出 1/3。是「誰」的 1/3？&quot;, [&quot;原本 y 的 1/3&quot;, &quot;現在整杯 y＋(1/4)x 的 1/3&quot;], 1, &quot;倒水的時候，杯子裡是混在一起的水。&quot;, &quot;倒出 (1/3)[y＋(1/4)x]&quot;], [&quot;最後兩杯相等。乙剩下 2/3 杯，甲得到 1/3 杯，所以甲原來的 (3/4)x 等於乙杯的幾分之幾？&quot;, [&quot;1/3&quot;, &quot;2/3&quot;], 0, &quot;(3/4)x＋1/3 杯＝2/3 杯，兩邊同減 1/3 杯。&quot;, &quot;(3/4)x＝(1/3)[y＋(1/4)x]&quot;], [&quot;兩邊乘以 3：(9/4)x＝y＋(1/4)x，y 等於？&quot;, [&quot;(5/2)x&quot;, &quot;2x&quot;], 1, &quot;(9/4)x－(1/4)x＝(8/4)x。&quot;, &quot;y＝2x，甲：乙＝1：2，選 (A)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w52-m3" value="A"><span class="letter">A</span><span>1：2</span></label><label class="option"><input type="radio" name="w52-m3" value="B"><span class="letter">B</span><span>2：3</span></label><label class="option"><input type="radio" name="w52-m3" value="C"><span class="letter">C</span><span>3：5</span></label><label class="option"><input type="radio" name="w52-m3" value="D"><span class="letter">D</span><span>1：3</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>第二次倒的是「已經加了甲水的乙杯」的 1/3，不是原本乙的 1/3。列式後得 y＝2x，甲：乙＝1：2，選 (A)。</p><p class="steps">設原本甲 x、乙 y<br>第一次倒水後：甲＝(3/4)x，乙＝y＋(1/4)x<br>第二次倒出乙的 1/3，乙剩 2/3；甲增加乙的 1/3<br>甲＝乙：(3/4)x＋(1/3)[y＋(1/4)x]＝(2/3)[y＋(1/4)x]<br>(3/4)x＝(1/3)[y＋(1/4)x]<br>兩邊乘以 3：(9/4)x＝y＋(1/4)x → y＝2x<br>x：y＝1：2，選 (A)。驗算：甲 4、乙 8 → 3、9 → 6、6 ✓</p><p class="key"><strong>解題關鍵：</strong>要一步一步記錄兩杯的量。學生把第二次倒水寫成 (1/3)y，漏掉了從甲杯倒過來的 (1/4)x。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="subj" id="s-geography"><h2>地理</h2><p>10 題</p></section>
+<section class="sec-head" id="geography-1"><h3>1. 等高線判讀：河谷與山脊（七年級）</h3><p>1 題</p><p class="kw">關鍵字：等高線、河谷、山脊、方位</p><div class="summary"><h4>📊 河谷和山脊</h4><div class="table-wrap"><table><tr><th>地形</th><th>等高線尖端</th><th>記法</th></tr><tr><td>河谷</td><td>指向高處</td><td>水往低處流，尖端朝上游</td></tr><tr><td>山脊</td><td>指向低處</td><td>像鼻子往外凸</td></tr></table></div><p>沒有特別說明時，地圖上方是北，右上方是東北。</p></div></section>
+<article class="card" id="w52-geo6" data-answer="B" data-week="2026-W52" data-chapter="地理・等高線判讀：河谷與山脊（七年級）">
+  <div class="q-head"><span class="num">80</span><div><span class="source">社會科模擬考（二）・第3題・📅 2026-W52</span><h2>等高線：沿河谷往東北方下山</h2></div></div>
+  <div class="figure q"><img src="../geography/img/w52-contour-hike.png" alt="等高線地形圖：山頂 1392 公尺，甲、乙往東北，丙、丁往西（取自原卷）" loading="lazy"></div><p class="stem">某登山社團安排 2 天 1 夜的縱走活動，附圖為其使用的等高線地形圖。該登山社預計第 2 天中午，自山頂沿河谷由東北方下山，根據上述，圖中何者最有可能為其下山路徑？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo6" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="w52-geo6" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="w52-geo6" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="w52-geo6" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>條件一：往東北方（右上方）下山 → 甲或乙。條件二：走河谷 → 等高線彎曲的尖端指向高處的是河谷，乙符合，選 (B)。</p><p class="steps">找山頂：1392 公尺的點<br>東北方在右上方 → 剩甲、乙；丙、丁往西走，刪掉<br>看等高線尖端：乙線上的等高線尖端朝向山頂（高處）→ 河谷<br>選 (B) 乙</p><p class="key"><strong>解題關鍵：</strong>河谷：等高線往「高處」凸；山脊：等高線往「低處」凸。甲也往東北，但走的是山脊。</p><p class="adapted">考卷上原本選：C</p><div class="figure"><img src="../geography/img/valley-ridge.png" alt="河谷與山脊的等高線比較圖" loading="lazy"></div></div>
+</article>
+<section class="sec-head" id="geography-2"><h3>2. 世界眼中的臺灣：經緯度、時區與海陸分布（七年級）</h3><p>1 題</p><p class="kw">關鍵字：赤道、緯線長短、經線、本初經線、換日線、時差、西風、北極海</p><div class="summary"><h4>📊 經緯線</h4><div class="table-wrap"><table><tr><th>線</th><th>重點</th></tr><tr><td>赤道（0°）</td><td>最長的緯線；在南北極正中間，到兩極距離相等</td></tr><tr><td>緯線長短</td><td>緯度越低越長、越高越短；同時間繞一圈，越靠赤道速度要越快</td></tr><tr><td>回歸線 23.5°</td><td>太陽直射的最北（北回歸線）、最南（南回歸線）位置；臺灣嘉義、花蓮有北回歸線經過</td></tr><tr><td>極圈 66.5°</td><td>極圈內才有永晝、永夜</td></tr><tr><td>經線</td><td>連接南北極的半圓，每條一樣長；本初經線 0°、國際換日線約 180°</td></tr></table></div><h4>📊 時區計算</h4><div class="table-wrap"><table><tr><th>項目</th><th>重點</th></tr><tr><td>經度與時差</td><td>每15°差1小時，東早西晚</td></tr><tr><td>臺灣</td><td>約120°E，UTC＋8</td></tr><tr><td>差12小時</td><td>相差180°經度</td></tr><tr><td>西風</td><td>由西往東吹，下風處在東邊</td></tr></table></div><h4>📊 海洋與周圍大洲</h4><div class="table-wrap"><table><tr><th>海洋</th><th>周圍大洲</th></tr><tr><td>北極海</td><td>歐、亞、北美</td></tr><tr><td>太平洋</td><td>亞、澳、南北美</td></tr><tr><td>大西洋</td><td>歐、非、南北美</td></tr><tr><td>印度洋</td><td>亞、非、澳</td></tr></table></div><h4>🗺️ 地球的經緯線</h4><div class="figure"><img src="../geography/img/earth-grid.png" alt="地球經緯線示意圖：赤道、南北回歸線、南北極圈與經線" loading="lazy"></div></div></section>
+<article class="card" id="w52-geo8" data-answer="A" data-week="2026-W52" data-chapter="地理・世界眼中的臺灣：經緯度、時區與海陸分布（七年級）">
+  <div class="q-head"><span class="num">81</span><div><span class="source">社會科模擬考（二）・第34題・📅 2026-W52</span><h2>郵輪停靠站的時差</h2></div></div>
+  <div class="figure q"><img src="../geography/img/w52-cruise.png" alt="郵輪路線圖：①W157.8583° ②E174.7633° ③E115.0919° ④E79.8612° ⑤E55.2962°（取自原卷）" loading="lazy"></div><p class="stem">郵輪旅遊的行程通常會規畫多個停靠站，讓旅客航程中能夠探索不同的地區風情。當旅客乘坐郵輪旅遊時，隨著郵輪的航行會穿越不同的時區，請參考附圖「南太平洋&amp;印度洋」之旅的路線圖，推測哪兩個郵輪停靠站間的時差最多？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;①是西經 157.9°，②是東經 174.8°。一個東經、一個西經，經度差要怎麼算？&quot;, [&quot;相加&quot;, &quot;相減&quot;], 0, &quot;東經和西經在 0° 的兩邊，距離要加起來。&quot;, &quot;157.9＋174.8＝332.7°&quot;], [&quot;地球每 15° 差 1 小時，332.7° 大約差幾小時？&quot;, [&quot;約 4 小時&quot;, &quot;約 22 小時&quot;], 1, &quot;332.7÷15。&quot;, &quot;①→② 約差 22 小時&quot;], [&quot;②E174.8° 到 ③E115.1°，都是東經，經度差是？&quot;, [&quot;相減，約 60°&quot;, &quot;相加，約 290°&quot;], 0, &quot;同一邊用減的。&quot;, &quot;60÷15＝4 小時&quot;], [&quot;③→④、④→⑤ 的經度差都不到 40°，時差大約？&quot;, [&quot;不到 3 小時&quot;, &quot;超過 10 小時&quot;], 0, &quot;40÷15 不到 3。&quot;, &quot;最多的是 ①→②，選 (A)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo8" value="A"><span class="letter">A</span><span>①→②</span></label><label class="option"><input type="radio" name="w52-geo8" value="B"><span class="letter">B</span><span>②→③</span></label><label class="option"><input type="radio" name="w52-geo8" value="C"><span class="letter">C</span><span>③→④</span></label><label class="option"><input type="radio" name="w52-geo8" value="D"><span class="letter">D</span><span>④→⑤</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>①在西經、②在東經，中間跨過國際換日線，日期差一天，時差最多，選 (A)。</p><p class="steps">①W157.9°，②E174.8°，③E115.1°，④E79.9°，⑤E55.3°<br>①→②：157.9＋174.8＝332.7°，332.7÷15 ≈ 22 小時<br>②→③：174.8－115.1＝59.7°，約 4 小時<br>③→④：約 35°，約 2 小時；④→⑤：約 25°，約 2 小時<br>最多的是 ①→②，選 (A)</p><p class="key"><strong>解題關鍵：</strong>地圖上①和②看起來很近，但是要看「西經／東經」：跨過 180° 換日線就差了快一天。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="geography-3"><h3>3. 臺灣的地形與海域（七年級）</h3><p>1 題</p><p class="kw">關鍵字：板塊交界、造山運動、河短流急、沖積扇、三角洲、中央山脈、分水嶺</p><div class="summary"><h4>📊 臺灣地形的成因</h4><div class="table-wrap"><table><tr><th>重點</th><th>說明</th></tr><tr><td>板塊位置</td><td>位於歐亞板塊與菲律賓海板塊交界，造山運動使山高谷深、地震多</td></tr><tr><td>河川特色</td><td>河短流急、坡陡落差大 → 水力資源豐富</td></tr><tr><td>荒溪型河川</td><td>流量季節差異大，乾季河床裸露，對發電、用水較不利</td></tr><tr><td>五大山脈</td><td>中央山脈（東西分水嶺）、雪山、玉山、阿里山、海岸山脈</td></tr></table></div><h4>📊 河川地形</h4><div class="table-wrap"><table><tr><th>位置</th><th>地形</th></tr><tr><td>山區上游</td><td>侵蝕旺盛：V形谷、峽谷</td></tr><tr><td>出山口（山地與平原交界）</td><td>沖積扇</td></tr><tr><td>河口</td><td>三角洲</td></tr></table></div><h4>📊 重點</h4><div class="table-wrap"><table><tr><th>題目</th><th>答案</th></tr><tr><td>臺灣東西分水嶺</td><td>中央山脈</td></tr><tr><td>流域地勢最高</td><td>上游</td></tr></table></div><h4>🗺️ 臺灣地形分布</h4><div class="figure"><img src="../geography/img/taiwan-landforms.png" alt="臺灣地形分布圖：山脈、台地、丘陵、盆地與平原" loading="lazy"></div></div></section>
+<article class="card" id="w52-geo9" data-answer="A" data-week="2026-W52" data-chapter="地理・臺灣的地形與海域（七年級）">
+  <div class="q-head"><span class="num">82</span><div><span class="source">社會科模擬考（二）・第53題・📅 2026-W52</span><h2>林田山在哪座山脈</h2></div></div>
+  <div class="context"><p>花蓮縣鳳林鎮位於花東縱谷平原。……林田山位在鳳林鎮西側，當日本人發現這裡有豐富的森林資源，便成立東臺灣木材合資會社（次年改組為花蓮港木材株式會社）進行伐木，採伐樹種以臺灣紅檜與扁柏為主。現今的林田山林業文化園區為目前保留最完整的伐木基地，是臺灣林業開發史上重要的據點與見證。</p></div><p class="stem">林田山的林業資源豐富，曾是臺灣第四大林場，其位屬於哪座山脈？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo9" value="A"><span class="letter">A</span><span>中央山脈東側</span></label><label class="option"><input type="radio" name="w52-geo9" value="B"><span class="letter">B</span><span>中央山脈西側</span></label><label class="option"><input type="radio" name="w52-geo9" value="C"><span class="letter">C</span><span>海岸山脈東側</span></label><label class="option"><input type="radio" name="w52-geo9" value="D"><span class="letter">D</span><span>海岸山脈西側</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>花東縱谷西邊是中央山脈，東邊是海岸山脈。林田山在鳳林鎮的「西側」，所以在中央山脈的東側，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>在紙上畫出來：中央山脈｜花東縱谷（鳳林鎮）｜海岸山脈。鳳林往西走 → 碰到中央山脈的東坡。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="geography-4"><h3>4. 臺灣的氣候與水文（七年級）</h3><p>1 題</p><p class="kw">關鍵字：氣候圖、季風、迎風背風、天氣圖、鋒面、風向標、揚塵、海水淡化</p><div class="summary"><h4>📊 讀氣候圖</h4><div class="table-wrap"><table><tr><th>項目</th><th>算法／判斷</th></tr><tr><td>年均溫</td><td>12個月平均</td></tr><tr><td>年溫差</td><td>最熱月－最冷月</td></tr><tr><td>冬季雨多</td><td>北部、東北部（東北季風迎風）</td></tr><tr><td>夏雨冬乾</td><td>中南部</td></tr></table></div><h4>📊 風向</h4><div class="table-wrap"><table><tr><th>觀念</th><th>說明</th></tr><tr><td>風向</td><td>風的來向</td></tr><tr><td>風向標</td><td>箭頭指向風吹來的方向</td></tr></table></div><h4>📊 季風與天氣</h4><div class="table-wrap"><table><tr><th>季節</th><th>特色</th></tr><tr><td>冬、春季</td><td>東北季風強；北部、東北部多雨，中南部乾季，河床裸露易起揚塵（河口西南方受影響大）</td></tr><tr><td>夏、秋季</td><td>西南季風、颱風；中午高溫易有午後雷陣雨，早上較穩定</td></tr><tr><td>天氣圖</td><td>高壓中心數值最大，往外遞減；鋒面通過常伴隨降雨、降溫</td></tr></table></div><h4>📊 水資源</h4><div class="table-wrap"><table><tr><th>地區／問題</th><th>原因與對策</th></tr><tr><td>澎湖、金門、馬祖缺水</td><td>地勢低平、河短、難建水庫 → 海水淡化廠</td></tr><tr><td>臺灣降雨多仍缺水</td><td>降雨季節、地區分布不均，河短流急留不住水</td></tr></table></div><h4>🗺️ 臺灣的季風與降雨</h4><div class="figure"><img src="../geography/img/taiwan-monsoon.png" alt="臺灣季風示意圖：冬季東北季風、夏季西南季風與颱風" loading="lazy"></div></div></section>
+<article class="card" id="w52-geo7" data-answer="C" data-week="2026-W52" data-chapter="地理・臺灣的氣候與水文（七年級）">
+  <div class="q-head"><span class="num">83</span><div><span class="source">社會科模擬考（二）・第20題・📅 2026-W52</span><h2>「溪底寮」地名的分布</h2></div></div>
+  <div class="figure q"><img src="../geography/img/w52-xidiliao.png" alt="四張臺灣聚落分布圖：(A)集中在桃竹苗 (B)零星分布北中南 (C)集中在彰化、雲嘉南 (D)集中在北部與中部（取自原卷）" loading="lazy"></div><p class="stem">臺灣地名中「寮」指簡易搭建的非永久性房子，一個地方在開發過程中常會搭建許多「寮」；而「溪底」則是河道或河床之意。地名「溪底寮」多源自於早年當地有民眾利用河川枯水期在乾涸河床從事開墾，並在其地搭建簡單工作寮房，以便勞作。僅考量臺灣的氣候與河川特色，下列哪張圖最可能是以「溪底寮」為名的聚落分布圖？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo7" value="A"><span class="letter">A</span><span>圖(A)</span></label><label class="option"><input type="radio" name="w52-geo7" value="B"><span class="letter">B</span><span>圖(B)</span></label><label class="option"><input type="radio" name="w52-geo7" value="C"><span class="letter">C</span><span>圖(C)</span></label><label class="option"><input type="radio" name="w52-geo7" value="D"><span class="letter">D</span><span>圖(D)</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>河床要能乾到可以種田，代表那裡冬天很少下雨、枯水期很明顯，就是臺灣中南部平原（彰化、雲林、嘉義、臺南），選 (C)。</p><p class="key"><strong>解題關鍵：</strong>北部和宜蘭冬天有東北季風的雨，河水不會乾。中南部在東北季風的背風側，乾季長。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="geography-5"><h3>5. 中國：自然環境、維生方式與產業（八年級）</h3><p>1 題</p><p class="kw">關鍵字：面海背陸、西高東低、三級階梯、東部平原農業、黃土高原、地上河、世界市場</p><div class="summary"><h4>📊 中國疆域與地勢</h4><div class="table-wrap"><table><tr><th>特色</th><th>影響</th></tr><tr><td>面海背陸</td><td>陸上絲路、海上貿易與移民</td></tr><tr><td>地勢西高東低</td><td>海洋水氣深入內地、河川多向東流</td></tr><tr><td>經濟成長、生產毛額增加</td><td>所得與購買力提高→世界市場</td></tr></table></div><h4>📊 地勢、河川與農業</h4><div class="table-wrap"><table><tr><th>重點</th><th>說明</th></tr><tr><td>三級階梯</td><td>第一階梯青藏高原；第二階梯內蒙古、黃土、雲貴高原與四川、塔里木盆地；第三階梯東部平原與丘陵</td></tr><tr><td>農業分布</td><td>集中在東部低平的平原（東北、華北、長江中下游平原）</td></tr><tr><td>黃河</td><td>流經黃土高原後含沙量大增；下游泥沙堆積成懸河（地上河）</td></tr><tr><td>交通與工商業</td><td>西部乾燥、人口少：發展工商業先要克服缺水；上海位長江口，腹地廣大</td></tr></table></div><h4>🗺️ 中國地勢三級階梯</h4><div class="figure"><img src="../geography/img/china-staircase.png" alt="中國地勢三級階梯剖面示意圖" loading="lazy"></div></div></section>
+<article class="card" id="w52-geo1" data-answer="C" data-week="2026-W52" data-chapter="地理・中國：自然環境、維生方式與產業（八年級）">
+  <div class="q-head"><span class="num">84</span><div><span class="source">翰林111年社會模擬考・第1題・📅 2026-W52</span><h2>甲系統：內蒙古的農業特色</h2></div></div>
+  <div class="figure q"><img src="../geography/img/w52-china-gihas.png" alt="中國地圖：甲系統在內蒙古東部，石堰梯田系統在華北，鐵觀音茶文化系統在福建（取自原卷）" loading="lazy"></div><p class="stem">「全球重要農業文化遺產」是聯合國糧食及農業組織為保護和傳承世界獨特農業系統所推動的一項創制，2022 年 10 月正式認定中國三個傳統農業系統為全球重要農業文化遺產，附圖為其分布圖。依中國各地傳統農業特色判斷，圖中甲系統入選全球重要農業文化遺產的原因最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo1" value="A"><span class="letter">A</span><span>世界最早的稻作栽培遺址</span></label><label class="option"><input type="radio" name="w52-geo1" value="B"><span class="letter">B</span><span>與水患共生的低窪地農業</span></label><label class="option"><input type="radio" name="w52-geo1" value="C"><span class="letter">C</span><span>全球可持續性牧業的典範</span></label><label class="option"><input type="radio" name="w52-geo1" value="D"><span class="letter">D</span><span>陸上絲綢之路的綠洲農業</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>甲在中國北方偏東的內蒙古草原，雨量少，不適合種稻，傳統上以畜牧為主，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>(A) 稻作在南方長江流域；(B) 低窪水患在長江中下游；(D) 綠洲農業在西北的新疆。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="geography-6"><h3>6. 大洋洲與兩極地區（八年級）</h3><p>1 題</p><p class="kw">關鍵字：大洋洲、太平洋島國、萬那杜、火山島、珊瑚礁、北極海、南極洲</p><div class="summary"><h4>📊 區域重點</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>大洋洲</td><td>澳洲、紐西蘭與太平洋島嶼（美拉尼西亞、密克羅尼西亞、玻里尼西亞）</td></tr><tr><td>太平洋島國</td><td>多火山島、珊瑚礁島；熱帶海洋氣候；觀光、漁業為主</td></tr><tr><td>北極海</td><td>被歐洲、亞洲、北美洲包圍</td></tr><tr><td>南極洲</td><td>冰雪覆蓋的大陸，南極條約：和平、科學研究</td></tr></table></div></div></section>
+<article class="card" id="w52-geo3" data-answer="B" data-week="2026-W52" data-chapter="地理・大洋洲與兩極地區（八年級）">
+  <div class="q-head"><span class="num">85</span><div><span class="source">翰林111年社會模擬考・第20題・📅 2026-W52</span><h2>中國禁止進口哪一國的產品</h2></div></div>
+  <p class="stem">中國因某國堅持國際社會應針對新型冠狀病毒疫情的源頭進行調查，而與該國發生貿易衝突。由於該國出口貿易嚴重依賴中國市場，因此中國自 2020 年起展開對該國煤炭、鐵礦、葡萄酒和牛肉等一系列產品的進口禁令，欲藉此打擊該國的出口貿易及經濟。依上述判斷，中國採取進口禁令的國家最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo3" value="A"><span class="letter">A</span><span>印尼</span></label><label class="option"><input type="radio" name="w52-geo3" value="B"><span class="letter">B</span><span>澳洲</span></label><label class="option"><input type="radio" name="w52-geo3" value="C"><span class="letter">C</span><span>日本</span></label><label class="option"><input type="radio" name="w52-geo3" value="D"><span class="letter">D</span><span>紐西蘭</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>同時出口煤炭、鐵礦、葡萄酒、牛肉的國家是「澳洲」：礦產多、牧場大、南部有地中海型氣候可以種葡萄，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>印尼有煤，但是熱帶，不產葡萄酒；日本缺礦產；紐西蘭以乳製品、羊毛為主，不是煤鐵出口國。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="geography-7"><h3>7. 季風亞洲—東北亞：日本（八年級）</h3><p>2 題</p><p class="kw">關鍵字：太平洋沿岸工業帶、原料進口、加工出口、京濱、阪神、中京、北九州、西風、輻射擴散</p><div class="summary"><h4>📊 日本工業區</h4><div class="table-wrap"><table><tr><th>項目</th><th>重點</th></tr><tr><td>先天條件</td><td>礦產、能源缺乏，原料靠進口</td></tr><tr><td>發展方式</td><td>加工出口：進口原料→製成產品→出口</td></tr><tr><td>分布</td><td>太平洋沿岸工業帶（關東→瀨戶內海→九州北部）</td></tr><tr><td>原因</td><td>港口多、平原大、人口與市場集中、海運方便</td></tr><tr><td>四大工業區</td><td>京濱（東京、橫濱）、中京（名古屋）、阪神（大阪、神戶）、北九州</td></tr></table></div><h4>📊 東北亞補充</h4><div class="table-wrap"><table><tr><th>觀念</th><th>說明</th></tr><tr><td>盛行西風</td><td>中緯度地區風由西往東吹 → 污染物、輻射往下風處（東邊）擴散</td></tr></table></div></div></section>
+<article class="card" id="w52-geo4" data-answer="D" data-week="2026-W52" data-chapter="地理・季風亞洲—東北亞：日本（八年級）">
+  <div class="q-head"><span class="num">86</span><div><span class="source">翰林111年社會模擬考・第31題・📅 2026-W52</span><h2>RCEP 與日本的出口產品</h2></div></div>
+  <p class="stem">區域全面經濟夥伴協定（RCEP）為一涵蓋 15 個國家的自由貿易協定，於 2022 年 1 月 1 日正式啟動。聯合國發布的預測報告指出，隨著各項產品削減關稅，會促進該協定簽約國家對日本產品的進口，日本貿易額將增加 200 億美元。依上述判斷，下列何項產品的關稅調降，是日本出口貿易額增加的主要因素之一？（RCEP 的成員包含東協會員國，以及日本、南韓、中國、澳洲、紐西蘭。）</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo4" value="A"><span class="letter">A</span><span>稻米及米製食品</span></label><label class="option"><input type="radio" name="w52-geo4" value="B"><span class="letter">B</span><span>天然橡膠加工品</span></label><label class="option"><input type="radio" name="w52-geo4" value="C"><span class="letter">C</span><span>紡織及成衣產品</span></label><label class="option"><input type="radio" name="w52-geo4" value="D"><span class="letter">D</span><span>汽車及相關零件</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>日本缺原料，靠「加工出口」賺錢，主要賣高附加價值的工業產品，例如汽車和零件，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>(A) 日本稻米成本高，不是主要出口品；(B) 天然橡膠在東南亞；(C) 紡織成衣已移到工資低的國家。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-geo5" data-answer="C" data-week="2026-W52" data-chapter="地理・季風亞洲—東北亞：日本（八年級）">
+  <div class="q-head"><span class="num">87</span><div><span class="source">翰林111年社會模擬考・第32題・📅 2026-W52</span><h2>日本冬季的盛行風</h2></div></div>
+  <div class="figure q"><img src="../geography/img/w52-pahs.png" alt="日本輪島位置圖與 2018～2020 年 1～4 月 PAHs 濃度長條圖（取自原卷）" loading="lazy"></div><p class="stem">多環芳香烴（PAHs）為一種空氣汙染物，主要是由化石燃料、木材、垃圾等有機物的不完全燃燒所產生。附圖為日本金澤大學輪島空氣監測站在 2018～2020 年相同月分測得的多環芳香烴濃度統計圖，圖中 2020 年當地多環芳香烴濃度的變化，與中國在新型冠狀病毒疫情下，多數工廠停工，使盛行風帶來的汙染源減少有關。上文提及的盛行風為下列何種風向？（箭頭表示風吹去的方向）</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo5" value="A"><span class="letter">A</span><span>↙</span></label><label class="option"><input type="radio" name="w52-geo5" value="B"><span class="letter">B</span><span>↖</span></label><label class="option"><input type="radio" name="w52-geo5" value="C"><span class="letter">C</span><span>↘</span></label><label class="option"><input type="radio" name="w52-geo5" value="D"><span class="letter">D</span><span>↗</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>圖中是 1～4 月，冬季風從亞洲大陸（西北方）吹向海洋（東南方），汙染從中國吹到日本，箭頭往右下 ↘，是西北風，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>風向是「風從哪裡來」。同樣是冬季風，到日本是西北風，到臺灣受地球自轉影響變成東北風。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="geography-8"><h3>8. 季風亞洲—東南亞和南亞（八年級）</h3><p>1 題</p><p class="kw">關鍵字：南亞、喜馬拉雅山、緬甸、阿富汗、中南半島、山河南北並列、中寮鐵路</p><div class="summary"><h4>📊 區域重點</h4><div class="table-wrap"><table><tr><th>區域</th><th>重點</th></tr><tr><td>南亞鄰國</td><td>東：緬甸；北：中國；西北：阿富汗（不鄰哈薩克）</td></tr><tr><td>中南半島</td><td>山脈、河流南北走向並列</td></tr><tr><td>中寮鐵路</td><td>昆明→寮國永珍，一帶一路</td></tr></table></div></div></section>
+<article class="card" id="w52-geo2" data-answer="D" data-week="2026-W52" data-chapter="地理・季風亞洲—東南亞和南亞（八年級）">
+  <div class="q-head"><span class="num">88</span><div><span class="source">翰林111年社會模擬考・第3題・📅 2026-W52</span><h2>巴基斯坦洪災與農作物</h2></div></div>
+  <div class="figure q"><img src="../geography/img/w52-pakistan.png" alt="巴基斯坦地圖：西鄰阿富汗、東鄰印度，斜線為洪災受災區（取自原卷）" loading="lazy"></div><p class="stem">2022 年 6 月以來，附圖中的國家多處地區遭遇季風帶來的強降雨，導致該國境內引發洪災，約 1/3 土地被洪水淹沒。根據報導顯示，這場持續兩個多月的暴雨打破了一個世紀以來的紀錄，部分地區降水量是該國 30 年間平均降水量的五倍多，超過 200 萬英畝農田被大水淹沒，當地農民無法及時種植該國主要農作物。上文中提及的農作物最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo2" value="A"><span class="letter">A</span><span>橄欖</span></label><label class="option"><input type="radio" name="w52-geo2" value="B"><span class="letter">B</span><span>葡萄</span></label><label class="option"><input type="radio" name="w52-geo2" value="C"><span class="letter">C</span><span>橡膠</span></label><label class="option"><input type="radio" name="w52-geo2" value="D"><span class="letter">D</span><span>小麥</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>圖中的國家在印度西邊、阿富汗東邊，是巴基斯坦。印度河流域氣候乾燥，靠河水灌溉種「小麥」，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>(A) 橄欖、(B) 葡萄是地中海型氣候的作物；(C) 橡膠要終年高溫多雨，在東南亞。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="geography-9"><h3>9. 西亞與北非：北非（九年級）</h3><p>1 題</p><p class="kw">關鍵字：副熱帶高壓、撒哈拉沙漠、尼羅河、地中海沿岸、拉丁文化、法語</p><div class="summary"><h4>📊 北非重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>撒哈拉沙漠成因</td><td>位於北緯 20°～30°，終年受「副熱帶高壓」籠罩，空氣下沉不易成雲 → 乾燥少雨</td></tr><tr><td>地中海沿岸（摩洛哥、阿爾及利亞、突尼西亞）</td><td>隔地中海與南歐相望，靠近拉丁文化區；曾受法國殖民 → 通行法語，文化受歐洲影響深</td></tr><tr><td>尼羅河</td><td>夏季定期氾濫帶來沃土；中下游為綠洲農業；上游有衣索比亞復興大壩</td></tr></table></div></div></section>
+<article class="card" id="w52-geo10" data-answer="A" data-week="2026-W52" data-chapter="地理・西亞與北非：北非（九年級）">
+  <div class="q-head"><span class="num">89</span><div><span class="source">翰林社會科模擬考・第19題・📅 2026-W52</span><h2>摩洛哥觀光行程</h2></div></div>
+  <div class="figure q"><img src="../geography/img/w52-africa-tour.png" alt="非洲地圖：甲在西北角，乙在東北角，丙在幾內亞灣，丁在南端（取自原卷）" loading="lazy"></div><div class="context"><p>卡薩布蘭加：哈桑二世清真寺</p><p>撒哈拉沙漠：騎駱駝看夕陽</p><p>馬拉喀什：搭乘熱氣球飛越亞特拉斯山</p><p>梅克內斯：葡萄酒酒莊</p></div><p class="stem">有旅行社推出下列某國觀光行程，除了讓遊客感受當地多樣的文化景觀外，還能體驗別具特色的自然風光。該國最可能位於附圖中何處？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-geo10" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="w52-geo10" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="w52-geo10" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="w52-geo10" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>清真寺 → 伊斯蘭教；撒哈拉沙漠、亞特拉斯山 → 非洲西北角；葡萄酒 → 地中海型氣候。三個條件都符合的是摩洛哥（甲），選 (A)。</p><p class="key"><strong>解題關鍵：</strong>亞特拉斯山在非洲「西北角」是關鍵。乙是埃及（尼羅河、金字塔）；丙是奈及利亞（幾內亞灣，熱帶）；丁是南非。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="subj" id="s-history"><h2>歷史</h2><p>11 題</p></section>
+<section class="sec-head" id="history-1"><h3>1. 清帝國統治時期的臺灣（七年級）</h3><p>1 題</p><p class="kw">關鍵字：朱一貴、林爽文、戴潮春、大甲西社事件、福建省、建省、三府一直隸州、開港通商、德記洋行</p><div class="summary"><h4>📊 清領重大事件</h4><div class="table-wrap"><table><tr><th>皇帝</th><th>事件</th></tr><tr><td>康熙</td><td>朱一貴事件</td></tr><tr><td>雍正</td><td>大甲西社事件（原住民不堪勞役）</td></tr><tr><td>乾隆</td><td>林爽文事件</td></tr><tr><td>同治</td><td>戴潮春事件</td></tr></table></div><h4>📊 行政區變化</h4><div class="table-wrap"><table><tr><th>時間</th><th>行政</th></tr><tr><td>建省前</td><td>臺灣府隸屬福建省，科舉鄉試要去福建省城</td></tr><tr><td>1874 牡丹社事件</td><td>沈葆楨來臺，積極治臺</td></tr><tr><td>1884～1885 清法戰爭</td><td>法軍攻臺 → 戰後 1885 年臺灣建省（因列強入侵），劉銘傳任首任巡撫</td></tr><tr><td>光緒建省後</td><td>三府一直隸州：臺北府、臺灣府（中部）、臺南府、臺東直隸州</td></tr></table></div><p>開港通商（1860 年代，天津條約、北京條約後）：淡水、雞籠、安平、打狗；安平有德記洋行、東興洋行。</p></div></section>
+<article class="card" id="w52-his2" data-answer="A" data-week="2026-W52" data-chapter="歷史・清帝國統治時期的臺灣（七年級）">
+  <div class="q-head"><span class="num">90</span><div><span class="source">翰林111年社會模擬考・第8題・📅 2026-W52</span><h2>大庄萬善堂：19 世紀抵禦外國的戰爭</h2></div></div>
+  <div class="context"><p>大庄萬善堂：此廟宇原先是一間鄉野小廟，因在廟宇附近挖出大量中國湖南與安徽籍軍人遺骸，由當地士紳集資翻修此廟宇，而成此地的信仰重心。廟裡祭祀的軍人是因 19 世紀時由中國派來臺灣抵禦外國勢力入侵而陣亡……，臺灣也在此役後建省。</p></div><p class="stem">附圖為嵐嵐在網路上看到某一廟宇的介紹。根據圖中內容判斷，這些軍人最可能是因為下列哪一戰爭而陣亡？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his2" value="A"><span class="letter">A</span><span>清法戰爭</span></label><label class="option"><input type="radio" name="w52-his2" value="B"><span class="letter">B</span><span>鴉片戰爭</span></label><label class="option"><input type="radio" name="w52-his2" value="C"><span class="letter">C</span><span>英法聯軍</span></label><label class="option"><input type="radio" name="w52-his2" value="D"><span class="letter">D</span><span>八國聯軍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>關鍵句：「臺灣也在此役後建省」。清法戰爭（1884～1885）法軍攻打臺灣，戰後清廷才讓臺灣建省（1885），選 (A)。</p><p class="key"><strong>解題關鍵：</strong>英法聯軍沒有打到臺灣，結果是臺灣開港通商；記「清法戰爭 → 臺灣建省 → 劉銘傳」。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="history-2"><h3>2. 日治時期的臺灣（七年級）</h3><p>2 題</p><p class="kw">關鍵字：霧社事件、勞役、教化、總督下臺、二戰空襲、盟軍空投傳單、皇民化</p><div class="summary"><h4>📊 霧社事件</h4><div class="table-wrap"><table><tr><th>項目</th><th>內容</th></tr><tr><td>族群</td><td>賽德克族（莫那魯道）</td></tr><tr><td>原因</td><td>勞役過多、待遇不公</td></tr><tr><td>影響</td><td>輿論批評鎮壓，臺灣總督下臺；之後改採「教化」原住民</td></tr></table></div><p>二戰後期盟軍空襲臺灣，美國和中華民國飛機空投傳單，用中文和日文對臺灣人喊話。</p></div></section>
+<article class="card" id="w52-his5" data-answer="A" data-week="2026-W52" data-chapter="歷史・日治時期的臺灣（七年級）">
+  <div class="q-head"><span class="num">91</span><div><span class="source">社會科模擬考（二）・第6題・📅 2026-W52</span><h2>臺灣第一次的空間革命</h2></div></div>
+  <p class="stem">由於臺灣主要山脈為南北走向，河流多為東西向，導致西部的南北交通往來極為不便。為此，1896 年，當時統治者派人進行臺灣交通路線的探勘調查，而後分別自南部與北部開始興建此交通工程。1908 年，統治者在現今的臺中公園舉行此建設全線通車啟用典禮。此建設的完工，使臺灣南北距離不再遙遠，人們和貨運的南北往來可在一日內達成，不需辛苦的跨過數條大河，也不用沿著西部海岸以水路進行運輸，因此被後人視為是臺灣第一次的空間革命。根據上述，造就這個革命的是指哪一建設？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his5" value="A"><span class="letter">A</span><span>西部縱貫鐵路</span></label><label class="option"><input type="radio" name="w52-his5" value="B"><span class="letter">B</span><span>中正國際機場</span></label><label class="option"><input type="radio" name="w52-his5" value="C"><span class="letter">C</span><span>中山高速公路</span></label><label class="option"><input type="radio" name="w52-his5" value="D"><span class="letter">D</span><span>臺灣高速鐵路</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>1908 年是日治時期（1895～1945），全線通車的是西部縱貫鐵路，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>先用年代刪：中山高速公路、中正國際機場是 1970 年代十大建設；高鐵是 2007 年通車。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w52-his10" data-answer="D" data-week="2026-W52" data-chapter="歷史・日治時期的臺灣（七年級）">
+  <div class="q-head"><span class="num">92</span><div><span class="source">翰林社會科模擬考・第21題・📅 2026-W52</span><h2>日治時期報刊的創刊詞</h2></div></div>
+  <div class="context"><p>我們歸屬這帝國版圖將近三十年了。歐洲戰後，思潮大變，世界上人人都曉得追求自由平等，不受其他民族不平等的對待，我們臺灣同胞若沉醉不醒，深迷不悟，恐怕將無顏可見世界上的文明人了。我們今日要求平等，需要趕緊創設民眾的言論機關，喚醒民心。這回新刊本報，宗旨不外啟發臺灣的文化，振起同胞的元氣，以謀臺灣的幸福。</p></div><p class="stem">下面文字是節錄自臺灣史上某報刊創刊詞，根據內容判斷，該報刊創立的背景應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his10" value="A"><span class="letter">A</span><span>新航路開通之後，傳教士引進西方新知</span></label><label class="option"><input type="radio" name="w52-his10" value="B"><span class="letter">B</span><span>臺灣戰後初期，政府致力清除日本影響</span></label><label class="option"><input type="radio" name="w52-his10" value="C"><span class="letter">C</span><span>提倡自由與民主，呼籲政府應開放黨禁</span></label><label class="option"><input type="radio" name="w52-his10" value="D"><span class="letter">D</span><span>受世界風潮影響，提升臺人的知識水準</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「歸屬帝國版圖將近三十年」＝1895 年＋快 30 年，約 1923 年，是日治時期。「歐洲戰後，思潮大變」＝第一次世界大戰後的世界風潮；「啟發臺灣的文化」＝提升臺人知識，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>先算年代：1895＋將近 30 → 1920 年代。開放黨禁是 1980 年代戒嚴時期的訴求。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="history-3"><h3>3. 戰後臺灣（七年級）</h3><p>1 題</p><p class="kw">關鍵字：進口替代、出口導向、十大建設、產業升級、戒嚴、查禁、解嚴、政黨輪替、反六輕</p><div class="summary"><h4>📊 戰後經濟政策</h4><div class="table-wrap"><table><tr><th>年代</th><th>政策</th><th>重點</th></tr><tr><td>民國 40 年代</td><td>進口替代</td><td>發展民生輕工業，自給自足</td></tr><tr><td>民國 50 年代</td><td>出口導向</td><td>加工出口區，輸出輕工業產品</td></tr><tr><td>民國 60 年代</td><td>十大建設</td><td>重工業、交通建設</td></tr><tr><td>民國 70 年代</td><td>產業升級</td><td>高科技（新竹科學園區）；環保運動興起</td></tr></table></div><h4>📊 政黨輪替</h4><div class="table-wrap"><table><tr><th>次數</th><th>年份</th><th>總統</th></tr><tr><td>第一次</td><td>民國 89 年</td><td>陳水扁</td></tr><tr><td>第二次</td><td>民國 97 年</td><td>馬英九</td></tr><tr><td>第三次</td><td>民國 105 年</td><td>蔡英文</td></tr></table></div><p>戒嚴時期（民國 38～76 年）：政府查禁出版品（例如提到「中華人民共和國」的書）；民國 76 年解嚴後，社會運動、環保運動興起（例如反六輕）。</p></div></section>
+<article class="card" id="w52-his6" data-answer="B" data-week="2026-W52" data-chapter="歷史・戰後臺灣（七年級）">
+  <div class="q-head"><span class="num">93</span><div><span class="source">社會科模擬考（二）・第7題・📅 2026-W52</span><h2>寧靜革命的政治改革</h2></div></div>
+  <p class="stem">1980 年代後期，我國政府因順應時代的趨勢及回應人民的訴求，進行了一系列的政治改革與民主化運動，主要的改革措施在李登輝擔任總統期間推動。改革過程中，未發生流血衝突、軍事政變、外國入侵等，而是透過修憲、國會改革等溫和的方式進行，因此被稱為「寧靜革命」。請問：下列何者應是在寧靜革命期間開始推行的政治改革？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his6" value="A"><span class="letter">A</span><span>推動內地延長主義</span></label><label class="option"><input type="radio" name="w52-his6" value="B"><span class="letter">B</span><span>宣布終止動員戡亂</span></label><label class="option"><input type="radio" name="w52-his6" value="C"><span class="letter">C</span><span>派軍隊在各地進行清鄉</span></label><label class="option"><input type="radio" name="w52-his6" value="D"><span class="letter">D</span><span>舉辦首次地方議員選舉</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>李登輝總統在 1991 年回應野百合學運的訴求，宣布終止動員戡亂時期，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>(A) 是日治時期 1920 年代；(C) 是二二八事件後（1947）；(D) 首次地方議員選舉在日治時期 1935 年。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="history-4"><h3>4. 魏晉南北朝到隋唐（八年級）</h3><p>1 題</p><p class="kw">關鍵字：東晉、門第政治、王與馬共天下、胡漢融合、可汗、天可汗</p><div class="summary"><h4>📊 魏晉南北朝到隋唐</h4><div class="table-wrap"><table><tr><th>重點</th><th>說明</th></tr><tr><td>東晉門第政治</td><td>皇帝有名無實，世家大族掌權（王與馬，共天下）</td></tr><tr><td>胡漢融合</td><td>北朝到隋唐皇室多有胡人血統；「可汗」是北方民族對君主的尊稱</td></tr><tr><td>天可汗</td><td>唐太宗 630 年擊敗東突厥，被西北各族尊為「天可汗」</td></tr></table></div></div></section>
+<article class="card" id="w52-his7" data-answer="B" data-week="2026-W52" data-chapter="歷史・魏晉南北朝到隋唐（八年級）">
+  <div class="q-head"><span class="num">94</span><div><span class="source">社會科模擬考（二）・第23題・📅 2026-W52</span><h2>299 年的官員擔心什麼</h2></div></div>
+  <p class="stem">中國歷史上，長城興築後，成為游牧民族與漢民族之間的界線。東漢中期以後，大量游牧民族遷入長城以南居住。西元 299 年，一位官員在著作中提到：「非我族類，其心必異，戎狄志態，不與華同。」認為胡人過多，將危害政權的穩定，因此主張將胡人遷回原居地，以確保國家安全；但他的言論並未受到中央的重視。數年後，胡人於四世紀初攻陷王朝首都，俘虜了皇帝。不久，王朝滅亡，其餘王室成員最後遷至南方長江流域建立政權，北方則是胡人政權林立，也驗證了這位官員的擔憂。上文提到滅亡的王朝應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his7" value="A"><span class="letter">A</span><span>西周</span></label><label class="option"><input type="radio" name="w52-his7" value="B"><span class="letter">B</span><span>西晉</span></label><label class="option"><input type="radio" name="w52-his7" value="C"><span class="letter">C</span><span>北宋</span></label><label class="option"><input type="radio" name="w52-his7" value="D"><span class="letter">D</span><span>明朝</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>四世紀初＝西元 301 年以後，胡人攻陷洛陽、俘虜皇帝（永嘉之禍），西晉滅亡；王室到江南建立東晉，北方是五胡十六國，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>「胡人政權林立」＝很多胡人國家 → 五胡十六國 → 西晉滅亡之後。北宋滅亡（1127）是十二世紀，北方只有一個金。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="history-5"><h3>5. 宋元明：對外關係與交流（八年級）</h3><p>1 題</p><p class="kw">關鍵字：澶淵之盟、驛站、寶鈔、市舶司、泉州、流寇、倭寇、鄭和下西洋</p><div class="summary"><h4>📊 宋元</h4><div class="table-wrap"><table><tr><th>事件</th><th>重點</th></tr><tr><td>澶淵之盟</td><td>宋真宗親征，對遼，北宋給歲幣，百年和平</td></tr><tr><td>元朝驛站</td><td>交通便利，商旅往來</td></tr><tr><td>寶鈔</td><td>元代紙幣通行</td></tr><tr><td>市舶司</td><td>管理海外貿易，設在廣州、泉州等港口</td></tr><tr><td>泉州</td><td>元代國際大港，伊斯蘭商人聚集</td></tr><tr><td>阿拉伯商人</td><td>宋元海上貿易主角，帶香料、象牙到廣州、泉州，買絲、茶、瓷器回去</td></tr></table></div><h4>📊 明</h4><div class="table-wrap"><table><tr><th>事件</th><th>重點</th></tr><tr><td>鄭和下西洋</td><td>宣揚國威、朝貢，促成漢人移民東南亞</td></tr><tr><td>明末內憂</td><td>流寇（李自成、張獻忠）</td></tr><tr><td>明末外患</td><td>女真（後金）、蒙古、倭寇</td></tr></table></div></div></section>
+<article class="card" id="w52-his4" data-answer="D" data-week="2026-W52" data-chapter="歷史・宋元明：對外關係與交流（八年級）">
+  <div class="q-head"><span class="num">95</span><div><span class="source">翰林111年社會模擬考・第35題・📅 2026-W52</span><h2>以中國為中心的朝貢、冊封關係</h2></div></div>
+  <div class="context"><p>安全保障：以中國為中心，透過冊封方式，與周邊國家建立友善往來關係，以保障國家安全</p><p>外交優勢：中國的派外使節可以為朝廷蒐集情報，幫助了解各國資源</p><p>貿易往來：來到中國的外國使節團藉進貢的名義通商，雙方互惠交流</p></div><p class="stem">附表是某書中分析中國古代某種對外關係模式的優點。根據表中內容判斷，此種模式應為下列哪一時期所採取的對外政策？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his4" value="A"><span class="letter">A</span><span>秦代</span></label><label class="option"><input type="radio" name="w52-his4" value="B"><span class="letter">B</span><span>唐代</span></label><label class="option"><input type="radio" name="w52-his4" value="C"><span class="letter">C</span><span>宋代</span></label><label class="option"><input type="radio" name="w52-his4" value="D"><span class="letter">D</span><span>明代</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>外國使節「藉進貢的名義通商」，是明代的朝貢（貢舶）貿易：想和中國做生意，要先接受冊封、來進貢，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>三個關鍵詞：冊封、進貢、藉進貢通商 → 明代朝貢貿易。宋代民間海上貿易發達，設市舶司收稅，不必藉進貢名義。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="history-6"><h3>6. 清代對外貿易到晚清、民初外患（八年級）</h3><p>2 題</p><p class="kw">關鍵字：一口通商、廣州、白銀、鴉片戰爭、南京條約、馬關條約、二十一條</p><div class="summary"><h4>📊 時間線</h4><div class="table-wrap"><table><tr><th>時間</th><th>重點</th></tr><tr><td>明末清初</td><td>白銀大量流入</td></tr><tr><td>1757～1842</td><td>一口通商（只開廣州）</td></tr><tr><td>道光年間</td><td>鴉片走私→白銀外流</td></tr><tr><td>1842</td><td>南京條約，開五口，近代開端</td></tr><tr><td>1895</td><td>馬關條約，外國可在通商口岸設廠</td></tr><tr><td>1915</td><td>日本趁一戰提出二十一條（繼承德國山東利益）</td></tr></table></div></div></section>
+<article class="card" id="w52-his1" data-answer="A" data-week="2026-W52" data-chapter="歷史・清代對外貿易到晚清、民初外患（八年級）">
+  <div class="q-head"><span class="num">96</span><div><span class="source">翰林社會科模擬考 p.9・第35題・📅 2026-W52</span><h2>巴黎和會與五四運動</h2></div></div>
+  <div class="context"><p>一位外交官員曾在其回憶錄中提到：「……當時，我們作為戰勝國參與國際會議，對於會議決定感到失望，……此消息傳出後，在巴黎的政界、學生群體與華僑每日必前往中國代表團的住所，不斷要求代表團拒絕簽字，表示如果代表團簽字，他們將會採取行動，加以制止。……，當我向他們保證中國不會簽署這項和約時，抗議的群眾才逐漸散去。」</p></div><p class="stem">上文提及的「會議決定」對中國產生何種影響？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his1" value="A"><span class="letter">A</span><span>學生發起遊行示威，引發國內各地的響應</span></label><label class="option"><input type="radio" name="w52-his1" value="B"><span class="letter">B</span><span>張學良要求國民政府停止內戰，一致抗日</span></label><label class="option"><input type="radio" name="w52-his1" value="C"><span class="letter">C</span><span>政府接受二十一條要求，引發反日的聲浪</span></label><label class="option"><input type="radio" name="w52-his1" value="D"><span class="letter">D</span><span>港灣被迫租借給列強並畫分各國勢力範圍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>戰勝國、巴黎、拒絕簽字 → 這是第一次世界大戰後的巴黎和會（1919 年）。和會決定把德國在山東的權利交給日本，北京學生上街抗議，各地響應，就是五四運動，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>(B) 是西安事變（1936）；(C) 是 1915 年，在和會之前；(D) 是甲午戰爭之後（1898 年前後）。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w52-his9" data-answer="C" data-week="2026-W52" data-chapter="歷史・清代對外貿易到晚清、民初外患（八年級）">
+  <div class="q-head"><span class="num">97</span><div><span class="source">社會科模擬考（二）・第38題・📅 2026-W52</span><h2>清帝國的諭旨：朝鮮與倭人</h2></div></div>
+  <div class="context"><p>朝鮮為我大清藩屬，二百餘年，歲修職貢，為中外所共知。近十數年，該國時多內亂，朝廷字小為懷，疊次派兵前往戡定，並派員駐紮該國都城，隨時保護。本年四月間，朝鮮又有土匪變亂，該國王請兵援剿，情詞迫切，當即諭令李鴻章撥兵赴援，甫抵牙山，匪徒星散。乃倭人無故派兵，突入漢城，嗣又增兵萬餘，迫令朝鮮更改國政，種種要挾，難以理喻……。遇有倭人輪船駛入各口，即行迎頭痛擊，悉數殲除，毋得稍有退縮，致干罪戾。將此通諭知之，欽此。</p></div><p class="stem">諭旨敘述的內容，與哪場戰爭的爆發有關？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his9" value="A"><span class="letter">A</span><span>鴉片戰爭</span></label><label class="option"><input type="radio" name="w52-his9" value="B"><span class="letter">B</span><span>英法聯軍</span></label><label class="option"><input type="radio" name="w52-his9" value="C"><span class="letter">C</span><span>甲午戰爭</span></label><label class="option"><input type="radio" name="w52-his9" value="D"><span class="letter">D</span><span>八國聯軍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「倭人」是日本人，「漢城」在朝鮮。清、日兩國為了朝鮮打仗，是 1894 年的甲午戰爭，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>看到「朝鮮＋倭人＋李鴻章」就是甲午戰爭，結果簽《馬關條約》，割讓臺灣。八國聯軍是因為義和團。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="history-7"><h3>7. 中華民國：抗日戰爭與國共內戰（八年級）</h3><p>2 題</p><p class="kw">關鍵字：九一八事變、滿洲國（傀儡政權）、七七事變、平等新約、領事裁判權、開羅會議、雅爾達密約、國共內戰、惡性通膨</p><div class="summary"><h4>📊 日本侵華到戰後</h4><div class="table-wrap"><table><tr><th>時間</th><th>事件</th><th>影響</th></tr><tr><td>民國 20 年</td><td>九一八事變（瀋陽）</td><td>東北淪陷</td></tr><tr><td>民國 21 年</td><td>日本扶植「滿洲國」</td><td>傀儡政權，鞏固在東北的勢力</td></tr><tr><td>民國 25 年</td><td>西安事變</td><td>停止剿共、一致抗日</td></tr><tr><td>民國 26 年</td><td>七七事變（盧溝橋）</td><td>八年抗戰開始；第二次國共合作</td></tr><tr><td>民國 32 年</td><td>美、英與中華民國簽訂平等新約；開羅會議</td><td>廢除領事裁判權、交還租界；國際地位提升</td></tr><tr><td>民國 34 年</td><td>日本投降</td><td>抗戰勝利</td></tr><tr><td>民國 34～38 年</td><td>國共內戰</td><td>惡性通膨、民心流失 → 國民政府退守臺灣</td></tr></table></div><h4>📊 不平等條約權益「何時收回」</h4><div class="table-wrap"><table><tr><th>權益</th><th>收回時期</th></tr><tr><td>關稅自主</td><td>十年建設期間</td></tr><tr><td>山東權益</td><td>民國 11 年華盛頓會議</td></tr><tr><td>領事裁判權、租界</td><td>抗戰期間（民國 32 年平等新約）</td></tr></table></div></div></section>
+<article class="card" id="w52-his8" data-answer="A" data-week="2026-W52" data-chapter="歷史・中華民國：抗日戰爭與國共內戰（八年級）">
+  <div class="q-head"><span class="num">98</span><div><span class="source">社會科模擬考（二）・第36題・📅 2026-W52</span><h2>1932 年成立、和日本關係密切的國家</h2></div></div>
+  <div class="figure q"><img src="../history/img/w52-manchukuo.png" alt="東亞地圖：甲為中國東北，乙為朝鮮半島，丙為中南半島東部，丁為緬甸（取自原卷）" loading="lazy"></div><p class="stem">日治時期的臺灣人，由於發展受到諸多限制，為了理想並追求更好的生活，許多臺灣人只能離開故鄉，前往其他地區發展。1932 年，一個與日本關係密切的國家成立，因為文化背景相似，成為當時臺灣人追尋夢想的地方。曾有在此地發展的臺灣人提到：「同樣的學歷與工作，在這個國家比起在臺灣可以獲得更好的待遇。」請問：當時欲前往這個國家發展的臺灣人，應是去附圖中的哪個地方？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his8" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="w52-his8" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="w52-his8" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="w52-his8" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>1932 年日本在中國東北扶植溥儀成立「滿洲國」，圖中甲是中國東北，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>乙是朝鮮半島，1910 年就被日本併吞，不是 1932 年成立的國家。九一八事變（1931）→ 滿洲國（1932）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-his11" data-answer="D" data-week="2026-W52" data-chapter="歷史・中華民國：抗日戰爭與國共內戰（八年級）">
+  <div class="q-head"><span class="num">99</span><div><span class="source">翰林社會科模擬考・第24題・📅 2026-W52</span><h2>中英平等新約</h2></div></div>
+  <div class="context"><p>第一條：規定本條約適用於大英帝國與中華民國的所有領土。</p><p>第二條：廢除所有英國在中國領土內對英國人民及公司之管轄權。</p><p>第四條：承諾終止英國在上海、廈門、天津和廣州（當時均處於日本占領下）四個租界之行政與管理……。</p></div><p class="stem">小維查詢中國外交史的資料時，看到下列國際條約的部分條款。根據內容判斷，當時該條約的簽訂，最可能與下列何者有關？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his11" value="A"><span class="letter">A</span><span>中華民國建立後，廢除清政府簽訂的條約</span></label><label class="option"><input type="radio" name="w52-his11" value="B"><span class="letter">B</span><span>十年建設期間，國民政府展開改革與建設</span></label><label class="option"><input type="radio" name="w52-his11" value="C"><span class="letter">C</span><span>第一次世界大戰時，中國正式加入作戰陣營</span></label><label class="option"><input type="radio" name="w52-his11" value="D"><span class="letter">D</span><span>第二次世界大戰時，中國與美、英共同抗日</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>關鍵句：四個租界「當時均處於日本占領下」→ 抗日戰爭期間。1943 年中國和美、英是同盟國，英國放棄在中國的特權，簽訂平等新約，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>日本占領上海、廣州、天津是 1937 年以後的事，所以不會是一戰（1914～1918），也不會是民國剛建立時。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="history-8"><h3>8. 世界史：冷戰時期（九年級）</h3><p>1 題</p><p class="kw">關鍵字：冷戰、美國、蘇聯、韓戰、越戰</p><div class="summary"><h4>📊 冷戰重點</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>時間</td><td>二戰結束後到 1991 年蘇聯解體</td></tr><tr><td>兩大陣營</td><td>美國（民主、資本主義）↔ 蘇聯（共產主義）</td></tr><tr><td>熱戰</td><td>韓戰（1950～1953）、越戰（1975 年結束）</td></tr></table></div></div></section>
+<article class="card" id="w52-his3" data-answer="C" data-week="2026-W52" data-chapter="歷史・世界史：冷戰時期（九年級）">
+  <div class="q-head"><span class="num">100</span><div><span class="source">翰林111年社會模擬考・第23題・📅 2026-W52</span><h2>越戰與冷戰</h2></div></div>
+  <div class="context"><p>資料一：越南人多年來一直被蒙在鼓裡，以為美國到越南為的是幫助越南人。事實上，美國只是把越南當作一個平臺，用以對抗在國際上不斷擴張的對立勢力。</p><p>資料二：1969 年，越南共產黨主席胡志明對人民進行春節祝賀時，以一首詩作為結尾：「今年春光勝往年，勝利捷報四處傳，南北競賽打美國，穩操勝券勇向前。」</p></div><p class="stem">附資料為小貞蒐集與某場戰爭有關的兩則資料。由內容判斷，該場戰爭發生時的世界局勢，最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-his3" value="A"><span class="letter">A</span><span>國際間興起區域合作的趨勢</span></label><label class="option"><input type="radio" name="w52-his3" value="B"><span class="letter">B</span><span>「民族自決」思潮風行全球</span></label><label class="option"><input type="radio" name="w52-his3" value="C"><span class="letter">C</span><span>冷戰時期美、蘇兩大集團的對峙</span></label><label class="option"><input type="radio" name="w52-his3" value="D"><span class="letter">D</span><span>二戰期間共產勢力在東亞的發展</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>1969 年、胡志明、打美國 → 越戰。美國要對抗「國際上不斷擴張的對立勢力」，也就是蘇聯帶領的共產集團，這是冷戰，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>先看年代：二戰 1945 年就結束了，1969 年不可能是二戰期間。冷戰時期的熱戰：韓戰、越戰。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="subj" id="s-civics"><h2>公民</h2><p>8 題</p></section>
+<section class="sec-head" id="civics-1"><h3>1. 政治參與：選舉、公投、民意與社會責任（八年級）</h3><p>1 題</p><p class="kw">關鍵字：參政權、選舉權、公民投票、複決憲法修正案、立法院職權、民意調查、企業社會責任</p><div class="summary"><h4>📊 誰來投票決定？</h4><div class="table-wrap"><table><tr><th>事項</th><th>由誰表決</th></tr><tr><td>複決《憲法》修正案</td><td>全體公民投票</td></tr><tr><td>覆議案、不信任案、追認緊急命令</td><td>立法委員（立法院職權）</td></tr></table></div><h4>📊 易混淆的權利</h4><div class="table-wrap"><table><tr><th>權利</th><th>意思</th></tr><tr><td>選舉權（參政權）</td><td>投票選出公職人員</td></tr><tr><td>公民投票</td><td>人民直接對政策、法律表示同意或反對</td></tr><tr><td>創制</td><td>人民主動提出法律或政策</td></tr><tr><td>受益權</td><td>要求國家有所作為，享受利益</td></tr></table></div><h4>📊 民意與社會責任</h4><div class="table-wrap"><table><tr><th>名詞</th><th>重點</th></tr><tr><td>利益團體</td><td>為特定群體爭取利益，向立法院遊說、請願（不是政黨，不推候選人）</td></tr><tr><td>民意調查</td><td>了解民眾想法的方法，結果只供參考，不等於公民投票</td></tr><tr><td>企業社會責任</td><td>企業除了賺錢，也要照顧員工、環境與社會（例如堅決不用童工）</td></tr></table></div></div></section>
+<article class="card" id="w52-civ1" data-answer="D" data-week="2026-W52" data-chapter="公民・政治參與：選舉、公投、民意與社會責任（八年級）">
+  <div class="q-head"><span class="num">101</span><div><span class="source">翰林111年社會模擬考・第12題・📅 2026-W52</span><h2>部落議會和公約</h2></div></div>
+  <div class="context"><p>政府為協助原住民族尋求土地永續發展，加上族人多年來的爭取，內政部已通過新竹地區鎮西堡部落和司馬庫斯（新光）部落的土地使用計畫，目前兩部落都已成立部落議會和公約，除了凝聚族人對土地利用的共識外，也逐步實踐此計畫案的內容。</p></div><p class="stem">瑞安在準備公民專題報告時，整理出一則相關時事並作成簡報。根據內容判斷，他的報告主題最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-civ1" value="A"><span class="letter">A</span><span>部落文化認同危機的發現與解決</span></label><label class="option"><input type="radio" name="w52-civ1" value="B"><span class="letter">B</span><span>部落領袖產生方式的比較與探討</span></label><label class="option"><input type="radio" name="w52-civ1" value="C"><span class="letter">C</span><span>部落與社區的差異及共同點分析</span></label><label class="option"><input type="radio" name="w52-civ1" value="D"><span class="letter">D</span><span>部落自治精神及公民參與的研究</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「成立部落議會和公約」＝自己管理自己（自治）；「凝聚族人對土地利用的共識」＝大家一起參與公共事務（公民參與），選 (D)。</p><p class="key"><strong>解題關鍵：</strong>把文中的動作換成公民課的名詞：議會、公約 → 自治；討論、共識 → 公民參與。文中沒有提到文化認同危機。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="civics-2"><h3>2. 中央政府的權力制衡與民意政治（八年級）</h3><p>2 題</p><p class="kw">關鍵字：立法權、行政權、同意權、質詢、彈劾、糾舉、糾正、請願、訴願、民意政治</p><div class="summary"><h4>📊 容易混淆的名詞</h4><div class="table-wrap"><table><tr><th>名詞</th><th>意思</th></tr><tr><td>質詢</td><td>立法委員向行政院院長和部會首長提問</td></tr><tr><td>同意權</td><td>總統提名司法、考試、監察院重要人員，要立法院同意</td></tr><tr><td>彈劾／糾舉</td><td>監察院針對違法失職的「公務人員」</td></tr><tr><td>糾正</td><td>監察院針對「行政機關的施政」</td></tr><tr><td>請願</td><td>向政府表達意見、希望</td></tr><tr><td>訴願</td><td>不服行政處分（例如罰單），要求撤銷或變更</td></tr></table></div></div></section>
+<article class="card" id="w52-civ3" data-answer="C" data-week="2026-W52" data-chapter="公民・中央政府的權力制衡與民意政治（八年級）">
+  <div class="q-head"><span class="num">102</span><div><span class="source">翰林111年社會模擬考・第42題・📅 2026-W52</span><h2>立法權制衡行政權</h2></div></div>
+  <div class="context"><p>小娜：總統向立法院提出施政方針與施政報告並定期接受質詢</p><p>小翰：大法官組成憲法法庭審理立法院決議的正副總統彈劾案</p><p>小莎：總統提名考試院院長與司法院院長，經立法院同意後任命</p><p>小彬：鄉長涉嫌圖利業者非法傾倒廢棄物，監察院對其提出彈劾</p></div><p class="stem">老師在課堂介紹我國中央政府後，以「立法權制衡行政權」為主題，請學生舉例說明。附表中哪一位同學的舉例內容，最符合我國憲政體制及老師的要求？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-civ3" value="A"><span class="letter">A</span><span>小娜</span></label><label class="option"><input type="radio" name="w52-civ3" value="B"><span class="letter">B</span><span>小翰</span></label><label class="option"><input type="radio" name="w52-civ3" value="C"><span class="letter">C</span><span>小莎</span></label><label class="option"><input type="radio" name="w52-civ3" value="D"><span class="letter">D</span><span>小彬</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>總統提名院長是行政權；要「立法院同意」才能任命，立法院可以說不，就是立法權制衡行政權，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>(A) 向立法院報告並接受質詢的是「行政院院長」，不是總統；(B) 是司法權審理彈劾案；(D) 是監察權彈劾。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w52-civ7" data-answer="C" data-week="2026-W52" data-chapter="公民・中央政府的權力制衡與民意政治（八年級）">
+  <div class="q-head"><span class="num">103</span><div><span class="source">社會科模擬考（二）・第47題・📅 2026-W52</span><h2>行人安全：政府和民間團體的作法</h2></div></div>
+  <div class="context"><p>（題組文章沒有拍到。從題目可知：文章在談行人安全，監察院要求行政機關改善，民間團體向政府表達訴求，交通部承諾改善，警方加強取締違規不停讓的駕駛。）</p></div><p class="stem">若依我國相關法令判斷，下列對於上述文中政府及民間團體各種作法的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-civ7" value="A"><span class="letter">A</span><span>監察院是提出糾舉，以監督行政機關施政情形</span></label><label class="option"><input type="radio" name="w52-civ7" value="B"><span class="letter">B</span><span>民間團體是透過訴願方式，向政府表達其訴求</span></label><label class="option"><input type="radio" name="w52-civ7" value="C"><span class="letter">C</span><span>交通部的承諾，體現出民主政治中的民意政治</span></label><label class="option"><input type="radio" name="w52-civ7" value="D"><span class="letter">D</span><span>透過修法與警察加強取締，即可保障行人安全</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>政府聽到人民的意見後承諾改善，就是「民意政治」，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>(A) 監督行政機關施政用「糾正」，「糾舉」是針對違法失職的公務員個人；(B) 向政府表達意見是「請願」，「訴願」是不服行政處分（例如罰單）；(D) 還需要人民守法和道路改善，不能說「即可」。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="civics-3"><h3>3. 法律位階與自治法規（八年級）</h3><p>2 題</p><p class="kw">關鍵字：憲法、法律、命令、施行細則、自治條例、行政處分</p><div class="summary"><h4>📊 法律位階</h4><div class="table-wrap"><table><tr><th>位階</th><th>誰制定</th><th>常見名稱</th></tr><tr><td>憲法</td><td>修憲：立法院提案、公民複決</td><td>憲法、增修條文</td></tr><tr><td>法律</td><td>立法院通過、總統公布</td><td>法、律、條例、通則</td></tr><tr><td>命令</td><td>行政機關訂定</td><td>規程、規則、細則、辦法</td></tr></table></div><p>自治條例由地方立法機關（議會、代表會）通過；市政府罰錢是行政處分，不是刑事處罰。</p></div></section>
+<article class="card" id="w52-civ2" data-answer="C" data-week="2026-W52" data-chapter="公民・法律位階與自治法規（八年級）">
+  <div class="q-head"><span class="num">104</span><div><span class="source">翰林111年社會模擬考・第27題・📅 2026-W52</span><h2>《性別平等教育法施行細則》的位階</h2></div></div>
+  <div class="context"><p>《性別平等教育法施行細則》修改內容</p><p>★教導孩子：尊重其他人、保護好自己、防治性騷擾</p><p>★落實基本精神：不歧視、不霸凌性別氣質差異的人；男生溫柔、女生剛強，都應予以尊重</p></div><p class="stem">下圖資料為我國修改某法規的相關資訊，且依據《性別平等教育法》規定，國民中小學性別平等教育的課程內涵應該納入性侵害、性騷擾、性霸凌的防治。根據上述及資料判斷，下列敘述何者最正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-civ2" value="A"><span class="letter">A</span><span>該法規修改的主要目的是為了推行校園的學生自治活動</span></label><label class="option"><input type="radio" name="w52-civ2" value="B"><span class="letter">B</span><span>文中防治項目的事件發生在校園時將由輔導室進行調查</span></label><label class="option"><input type="radio" name="w52-civ2" value="C"><span class="letter">C</span><span>期望能藉由修法落實性別平權的精神與公民德性的實踐</span></label><label class="option"><input type="radio" name="w52-civ2" value="D"><span class="letter">D</span><span>圖中修改的法規與《性別平等教育法》的法律位階相同</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>教孩子尊重他人、不歧視性別氣質不同的人，就是性別平權和公民德性，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>「○○法」是法律，「○○施行細則」是命令，命令的位階比法律低，所以 (D) 錯。位階：憲法 ＞ 法律 ＞ 命令。(B) 校園性平事件由「性別平等教育委員會」調查。</p><p class="adapted">考卷上原本選：D</p><div class="figure"><img src="../civics/img/law-pyramid.png" alt="法律位階金字塔：憲法、法律、命令" loading="lazy"></div></div>
+</article>
+<article class="card" id="w52-civ8" data-answer="C" data-week="2026-W52" data-chapter="公民・法律位階與自治法規（八年級）">
+  <div class="q-head"><span class="num">105</span><div><span class="source">翰林社會科模擬考・第12題・📅 2026-W52</span><h2>自治條例由誰制定、罰鍰是什麼處分</h2></div></div>
+  <div class="context"><p>第一條：○市（以下簡稱本市）為強化外送平臺業者之管理，特制定本自治條例。</p><p>第二條：本自治條例之主管機關為○市政府（以下簡稱市政府）。本自治條例所定事項涉及市政府所屬各目的事業主管機關權責者，市政府得委任各該目的事業主管機關執行之。</p></div><p class="stem">近年由於外送行業發展快速，同時衍生出交通事故、消費糾紛、勞資爭議等問題。對此，某市制定相關法規如下表，並在通過後正式實施。該市勞工局對外送平臺業者展開不定期訪查，發現有 3 家業者未依規定為其外送員投保傷害保險，總計裁罰 9 萬元。根據上文及表中內容判斷，有關此法規的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-civ8" value="A"><span class="letter">A</span><span>由地方行政機關制定，市政府依此對違規業者處以行政處分</span></label><label class="option"><input type="radio" name="w52-civ8" value="B"><span class="letter">B</span><span>由地方行政機關制定，市政府依此對違規業者處以刑事處罰</span></label><label class="option"><input type="radio" name="w52-civ8" value="C"><span class="letter">C</span><span>由地方立法機關制定，市政府依法對違規業者處以行政處分</span></label><label class="option"><input type="radio" name="w52-civ8" value="D"><span class="letter">D</span><span>由地方立法機關制定，市政府依法對違規業者處以刑事處罰</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「自治條例」要由地方立法機關（市議會）通過；市政府（勞工局）開罰單罰錢是行政處分，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>兩個關鍵：①「自治條例」→ 市議會制定；②罰錢的是「市政府」→ 行政處分。刑事處罰（坐牢、罰金）只有法院才能判。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="civics-4"><h3>4. 法律：訴訟程序、少年事件與檢察官（八年級）</h3><p>1 題</p><p class="kw">關鍵字：告訴乃論、非告訴乃論、告訴、告發、自首、自訴、檢察官、保護處分、保護管束、訴願</p><div class="summary"><h4>📊 刑事案件的開始</h4><div class="table-wrap"><table><tr><th>名稱</th><th>誰去做</th></tr><tr><td>告訴</td><td>被害人報案</td></tr><tr><td>告發</td><td>被害人以外的第三人報案</td></tr><tr><td>自首</td><td>犯罪的人自己投案</td></tr><tr><td>自訴</td><td>被害人委任律師直接向法院起訴</td></tr></table></div><h4>📊 保護處分（由輕到重）</h4><div class="table-wrap"><table><tr><th>處分</th><th>重點</th></tr><tr><td>訓誡</td><td>法官當庭告誡，可併假日生活輔導</td></tr><tr><td>假日生活輔導</td><td>只在假日，由少年保護官輔導</td></tr><tr><td>保護管束</td><td>平時由少年保護官監督輔導，最長 3 年</td></tr><tr><td>安置輔導</td><td>送福利或教養機構</td></tr><tr><td>感化教育</td><td>送感化教育機構，限制自由</td></tr></table></div><h4>📊 告訴乃論 vs 非告訴乃論</h4><div class="table-wrap"><table><tr><th>比較</th><th>告訴乃論</th><th>非告訴乃論</th></tr><tr><td>要不要被害人提告</td><td>要，被害人提出告訴才辦</td><td>不用，檢察官知道就主動偵查</td></tr><tr><td>和解或撤回</td><td>可撤回告訴，程序停止</td><td>和解也不會停止偵查</td></tr></table></div><p>檢察官代表「國家」偵查、起訴犯罪；非告訴乃論罪和解也不會停止偵查。</p><p>訴願：人民不服「行政處分」，向行政機關提出（不是向立法院）；法律由立法院通過、總統公布。</p></div></section>
+<article class="card" id="w52-civ5" data-answer="B" data-week="2026-W52" data-chapter="公民・法律：訴訟程序、少年事件與檢察官（八年級）">
+  <div class="q-head"><span class="num">106</span><div><span class="source">社會科模擬考（二）・第28題・📅 2026-W52</span><h2>法庭上的檢察官</h2></div></div>
+  <div class="context"><p>甲（坐在被告旁邊）：「庭上，被告因不堪長期受到被害人家暴，持刀殺死對方，犯行後第一時間主動通知警方，並對犯罪事實坦承不諱，且於犯案現場等候警方逮捕，符合《刑法》減刑之規定。」</p><p>乙：「經我方犯罪調查結果顯示，被告之行為構成《刑法》殺人罪之要件，殺人乃重罪，請求庭上斟酌量刑。」</p></div><p class="stem">小林想了解法庭審理實際執行的方式，特別到法院旁聽正在公開審理的案件，下面是法庭上人員間的部分對話。上述案件若依據我國法令判斷，下列推論敘述何者最為正確？（無罪推定原則：指被告未經審判證明有罪前，推定其為無罪。）</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-civ5" value="A"><span class="letter">A</span><span>甲所陳述的內容應是強調無罪推定原則</span></label><label class="option"><input type="radio" name="w52-civ5" value="B"><span class="letter">B</span><span>乙為檢察官，負責偵查犯罪並提起公訴</span></label><label class="option"><input type="radio" name="w52-civ5" value="C"><span class="letter">C</span><span>本案是被告透過告訴向警察承認其犯行</span></label><label class="option"><input type="radio" name="w52-civ5" value="D"><span class="letter">D</span><span>本案應屬於告訴乃論之罪可經調解解決</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>乙說「經我方犯罪調查結果」、「請求庭上斟酌量刑」，是檢察官；檢察官負責偵查犯罪、提起公訴，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>(A) 甲是律師，已經承認殺人，是在爭取減刑；(C) 犯人主動向警方承認是「自首」，「告訴」是被害人報案；(D) 殺人罪是非告訴乃論。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="civics-5"><h3>5. 勞動法規與社會福利（八・九年級）</h3><p>2 題</p><p class="kw">關鍵字：童工、限制行為能力人、法定代理人、就業服務、長期照顧</p><div class="summary"><h4>📊 年齡整理</h4><div class="table-wrap"><table><tr><th>年齡</th><th>規定</th></tr><tr><td>15 歲以上、未滿 16 歲</td><td>受僱者是童工，不能做危險或有害的工作</td></tr><tr><td>7 歲以上、未滿 18 歲</td><td>限制行為能力人，訂契約要法定代理人同意</td></tr><tr><td>滿 18 歲</td><td>成年，完全行為能力人</td></tr></table></div><p>長照制度是「協助」家庭照顧長者，不是「取代」家庭。</p></div></section>
+<article class="card" id="w52-civ4" data-answer="C" data-week="2026-W52" data-chapter="公民・勞動法規與社會福利（八・九年級）">
+  <div class="q-head"><span class="num">107</span><div><span class="source">社會科模擬考（二）・第26題・📅 2026-W52</span><h2>未成年人打工</h2></div></div>
+  <div class="context"><p>大武：「我高職即將畢業，趁今天有空檔去了就業服務站進行就業諮詢，但是因為還沒滿 18 歲，法令似乎規定我不能從事某些有害性或危險性的工作，我得好好過濾工作才行。」</p><p>小武：「我剛滿 15 歲，我也想打工累積工作經驗，但我這個年紀可以打工嗎？」</p><p>大武：「你才國中畢業，年紀還太小，要不要去擔任義工服務人群，也是一種累積社會經驗的方式。」</p></div><p class="stem">若依據對話內容及我國相關法令判斷，下列針對兄弟二人的推論何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-civ4" value="A"><span class="letter">A</span><span>大武依法規屬於完全行為能力人，可自行購買昂貴電競手機</span></label><label class="option"><input type="radio" name="w52-civ4" value="B"><span class="letter">B</span><span>大武進行就業諮詢屬於政府社會福利政策中的福利服務措施</span></label><label class="option"><input type="radio" name="w52-civ4" value="C"><span class="letter">C</span><span>小武依規定屬於童工，若要簽訂勞動契約須法定代理人同意</span></label><label class="option"><input type="radio" name="w52-civ4" value="D"><span class="letter">D</span><span>大武對小武的建議，是期盼他能落實尊重與包容的公民德性</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>《勞動基準法》：15 歲以上、未滿 16 歲的受僱者是童工。小武剛滿 15 歲，是限制行為能力人，簽契約要法定代理人（父母）同意，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>(A) 滿 18 歲才是完全行為能力人；(B) 就業諮詢屬於「就業服務」，不是福利服務；(D) 當義工是關懷、服務社會，不是尊重包容。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-civ6" data-answer="B" data-week="2026-W52" data-chapter="公民・勞動法規與社會福利（八・九年級）">
+  <div class="q-head"><span class="num">108</span><div><span class="source">社會科模擬考（二）・第41題・📅 2026-W52</span><h2>長照政策與照護機構</h2></div></div>
+  <div class="figure q"><img src="../civics/img/w52-longcare.png" alt="2022 年長照機構概況圖：臺北市 91%、基隆市 70% 等各縣市可供進住人數與進住率（取自原卷）" loading="lazy"></div><p class="stem">我國邁入高齡社會，由於現代家庭對長者照顧的人力明顯不足，使得長期照顧的需求持續增加，政府除積極設立長照及安養機構，更規畫建立以社區為基礎的多元長照服務體系，以維持受照顧者的尊嚴與自主生活，附圖為 2022 年全國長期照護、安養機構概況圖。根據圖文判斷，下列關於我國長照政策與照護機構的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-civ6" value="A"><span class="letter">A</span><span>直轄市提供床數多，故其進住率均較低</span></label><label class="option"><input type="radio" name="w52-civ6" value="B"><span class="letter">B</span><span>政府關心長照議題有助於健全社會福利</span></label><label class="option"><input type="radio" name="w52-civ6" value="C"><span class="letter">C</span><span>長照制度旨在取代家庭保護與照顧功能</span></label><label class="option"><input type="radio" name="w52-civ6" value="D"><span class="letter">D</span><span>進住率最低的地方政府層級與鄉鎮同級</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>政府蓋機構、建立長照體系，是在照顧需要幫助的長者，能讓社會福利更健全，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>(A) 看到「均」要小心：臺北市 91% 是最高的；(C) 長照是「協助」家庭，不是「取代」；(D) 最低的是基隆市 70%，和「縣」同級，比鄉鎮高。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="subj" id="s-physics-chemistry"><h2>理化</h2><p>2 題</p></section>
+<section class="sec-head" id="physics-chemistry-1"><h3>1. 元素與週期表</h3><p>1 題</p><p class="kw">關鍵字：元素、化合物、純物質、原子、鹼金屬（第 1 族）、鹼土金屬（第 2 族）</p><div class="summary"><h4>📊 物質的分類</h4><div class="table-wrap"><table><tr><th>名稱</th><th>定義</th><th>例子</th></tr><tr><td>元素</td><td>用普通化學方法（加熱、通電、照光）無法再分解的純物質</td><td>氧、鐵、碳、鈉</td></tr><tr><td>化合物</td><td>由兩種以上元素組成，可用化學方法分解</td><td>水、氯化鈉、二氧化碳</td></tr><tr><td>原子</td><td>構成物質的基本「粒子」，不是物質的分類名稱</td><td>—</td></tr></table></div><h4>📊 第 1 族 vs 第 2 族</h4><div class="table-wrap"><table><tr><th>族</th><th>名稱</th><th>代表元素</th><th>特性</th></tr><tr><td>第 1 族</td><td>鹼金屬</td><td>鋰、鈉、鉀</td><td>質軟可用刀切、很活潑、存放在礦物油中；與水反應產生氫氣，水溶液呈鹼性</td></tr><tr><td>第 2 族</td><td>鹼土金屬</td><td>鎂、鈣</td><td>活性比第 1 族小</td></tr></table></div></div></section>
+<article class="card" id="w52-pc1" data-answer="C" data-week="2026-W52" data-chapter="理化・元素與週期表">
+  <div class="q-head"><span class="num">109</span><div><span class="source">翰林自然科模擬考・第16題・📅 2026-W52</span><h2>粒子圖：元素和化合物的種類</h2></div></div>
+  <div class="figure q"><img src="../physics-chemistry/img/w52-particles.png" alt="圖(四)A、A、BB → 圖(五)AB、AB；圖(六)AB、AB、CCC → 圖(七)ABC、ABC、C（取自原卷）" loading="lazy"></div><p class="stem">小風進行一個連續的實驗，實驗包含兩個步驟。步驟 1：在一個密閉的容器中放入反應物，使圖(四)物質反應生成圖(五)物質。步驟 2：在反應完的密閉容器中再加入反應物 C，使圖(六)物質反應生成圖(七)物質。試問有關小風實驗過程中所涉及的物質種類，下列敘述何者正確？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;一個粒子裡「只有一種原子」，例如 BB，是什麼？&quot;, [&quot;元素&quot;, &quot;化合物&quot;], 0, &quot;化合物要兩種以上的原子結合。&quot;, &quot;BB、CCC、A 都是元素&quot;], [&quot;AB 是 A 和 B 兩種原子結合，是什麼？&quot;, [&quot;元素&quot;, &quot;化合物&quot;], 1, &quot;兩種不同原子連在一起。&quot;, &quot;AB 是化合物&quot;], [&quot;圖(四)有 A 和 BB，是幾種元素、幾種化合物？&quot;, [&quot;2 種元素、0 種化合物&quot;, &quot;1 種元素、1 種化合物&quot;], 0, &quot;A 和 BB 都只有一種原子。&quot;, &quot;(A) 錯&quot;], [&quot;圖(五)只有 AB，裡面有元素嗎？&quot;, [&quot;有 2 種元素&quot;, &quot;沒有，只有 1 種化合物&quot;], 1, &quot;A 和 B 已經結合在一起了。&quot;, &quot;(B) 錯&quot;], [&quot;圖(六)有 AB 和 CCC，是？&quot;, [&quot;1 種元素、1 種化合物&quot;, &quot;2 種化合物&quot;], 0, &quot;CCC 只有 C 一種原子。&quot;, &quot;(C) 正確&quot;], [&quot;圖(七)有 2 個 ABC 和 1 個 C，(D) 說「2 個元素、1 個化合物」，對嗎？&quot;, [&quot;對&quot;, &quot;不對，剛好相反&quot;], 1, &quot;ABC 是化合物，有 2 個；C 是元素，有 1 個。&quot;, &quot;(D) 錯，選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w52-pc1" value="A"><span class="letter">A</span><span>圖(四)中共有 1 種元素及 1 種化合物</span></label><label class="option"><input type="radio" name="w52-pc1" value="B"><span class="letter">B</span><span>圖(五)中共有 2 種元素</span></label><label class="option"><input type="radio" name="w52-pc1" value="C"><span class="letter">C</span><span>圖(六)中共有 1 種元素及 1 種化合物</span></label><label class="option"><input type="radio" name="w52-pc1" value="D"><span class="letter">D</span><span>圖(七)中共有 2 個元素及 1 個化合物</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>圖(六)有 AB（兩種原子結合＝化合物）和 CCC（只有一種原子＝元素），所以是 1 種元素、1 種化合物，選 (C)。</p><p class="steps">圖(四)：A、BB → 2 種元素，(A) 錯<br>圖(五)：只有 AB → 1 種化合物，(B) 錯<br>圖(六)：AB 是化合物、CCC 是元素 → 各 1 種，(C) 對<br>圖(七)：ABC 有 2 個（1 種化合物）、C 有 1 個（1 種元素），(D) 錯</p><p class="key"><strong>解題關鍵：</strong>只有一種原子 → 元素（A、BB、CCC、C 都是）；兩種以上原子結合 → 化合物（AB、ABC）。算「種類」時，一樣的只算一次。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<section class="sec-head" id="physics-chemistry-2"><h3>2. 電解質和酸鹼鹽：常見的鹽類（八年級下）</h3><p>1 題</p><p class="kw">關鍵字：氯化鈉、碳酸鈣、硫酸鈣、鹽酸、二氧化碳</p><div class="summary"><h4>📊 三種白色粉末</h4><div class="table-wrap"><table><tr><th>粉末</th><th>溶於水</th><th>加鹽酸</th></tr><tr><td>氯化鈉</td><td>易溶</td><td>不反應</td></tr><tr><td>碳酸鈣</td><td>難溶</td><td>冒 CO₂ 氣泡</td></tr><tr><td>硫酸鈣</td><td>溶很少</td><td>不反應</td></tr></table></div></div></section>
+<article class="card" id="w52-pc2" data-answer="D" data-week="2026-W52" data-chapter="理化・電解質和酸鹼鹽：常見的鹽類（八年級下）">
+  <div class="q-head"><span class="num">110</span><div><span class="source">翰林自然科模擬考・第19題・📅 2026-W52</span><h2>用水和鹽酸分辨三種白色粉末</h2></div></div>
+  <div class="figure q"><img src="../physics-chemistry/img/w52-powders.png" alt="實驗 1：甲、乙不溶於水，丙溶於水；實驗 2：甲加鹽酸無反應，乙冒出泡泡（取自原卷）" loading="lazy"></div><p class="stem">實驗桌上有三種粉末：氯化鈉、碳酸鈣、硫酸鈣，光憑外觀不易判斷三種粉末的種類。小強為了分辨這三種粉末，將三者以甲、乙、丙代號隨機命名，做了下列實驗。實驗 1：將三種粉末各取一勺分別放入一個裝有適量純水的試管內，加以攪拌，發現只有丙粉末可溶於水。實驗 2：將甲、乙粉末分別放入一個裝有鹽酸溶液的試管內，觀察到乙試管開始冒出泡泡。關於甲、乙、丙三種粉末名稱的判斷，下列何者正確？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;三種粉末中，哪一種很容易溶在水裡？&quot;, [&quot;氯化鈉（食鹽）&quot;, &quot;碳酸鈣（貝殼、大理石的成分）&quot;], 0, &quot;煮湯加鹽，鹽會不見；貝殼泡在水裡不會溶化。&quot;, &quot;丙是氯化鈉&quot;], [&quot;碳酸鈣碰到鹽酸會怎樣？&quot;, [&quot;沒有反應&quot;, &quot;產生二氧化碳氣泡&quot;], 1, &quot;大理石碰到酸會冒泡。&quot;, &quot;CaCO₃＋2HCl → CaCl₂＋H₂O＋CO₂&quot;], [&quot;所以冒泡的乙是？&quot;, [&quot;碳酸鈣&quot;, &quot;硫酸鈣&quot;], 0, &quot;名字裡有「碳酸」的，遇到鹽酸才會冒 CO₂。&quot;, &quot;乙是碳酸鈣&quot;], [&quot;剩下的甲是？&quot;, [&quot;氯化鈉&quot;, &quot;硫酸鈣&quot;], 1, &quot;三種裡面還沒用到的那一種。&quot;, &quot;甲是硫酸鈣，選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w52-pc2" value="A"><span class="letter">A</span><span>甲為碳酸鈣、乙為硫酸鈣、丙為氯化鈉</span></label><label class="option"><input type="radio" name="w52-pc2" value="B"><span class="letter">B</span><span>甲為碳酸鈣、乙為氯化鈉、丙為硫酸鈣</span></label><label class="option"><input type="radio" name="w52-pc2" value="C"><span class="letter">C</span><span>甲為氯化鈉、乙為硫酸鈣、丙為碳酸鈣</span></label><label class="option"><input type="radio" name="w52-pc2" value="D"><span class="letter">D</span><span>甲為硫酸鈣、乙為碳酸鈣、丙為氯化鈉</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>丙溶於水 → 氯化鈉（食鹽）。乙加鹽酸冒泡 → 碳酸鈣（產生二氧化碳）。剩下的甲 → 硫酸鈣，選 (D)。</p><p class="steps">實驗 1：氯化鈉易溶於水，碳酸鈣難溶、硫酸鈣溶很少 → 丙是氯化鈉<br>實驗 2：CaCO₃＋2HCl → CaCl₂＋H₂O＋CO₂↑，會冒泡 → 乙是碳酸鈣<br>甲沒有反應 → 硫酸鈣<br>選 (D)</p><p class="key"><strong>解題關鍵：</strong>碳酸鹽＋鹽酸 → 產生 CO₂ 氣泡；硫酸鈣和鹽酸不反應。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="subj" id="s-english"><h2>英文</h2><p>3 題</p></section>
+<section class="sec-head" id="english-1"><h3>1. 單字選擇</h3><p>2 題</p><p class="kw">關鍵字：stranger、foreigner、services、reasons</p><div class="summary"><h4>📊 單字比較</h4><div class="table-wrap"><table><tr><th>單字</th><th>意思</th><th>例子</th></tr><tr><td>stranger</td><td>陌生人</td><td>He is a stranger to everyone.</td></tr><tr><td>foreigner</td><td>外國人</td><td>a foreigner from Japan</td></tr><tr><td>service</td><td>服務、幫助</td><td>Thank you for your service.</td></tr><tr><td>reason</td><td>理由</td><td>the reason for being late</td></tr></table></div></div></section>
+<article class="card" id="w52-en1" data-answer="D" data-week="2026-W52" data-chapter="英文・單字選擇">
+  <div class="q-head"><span class="num">111</span><div><span class="source">翰林113年英語科模擬考・第2題・📅 2026-W52</span><h2>單字：安靜度假的明星</h2></div></div>
+  <p class="stem">When the movie star took a walk in this small town, he was glad to find that he was a(n) ______ to everyone. He finally could enjoy a quiet holiday.</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-en1" value="A"><span class="letter">A</span><span>actor</span></label><label class="option"><input type="radio" name="w52-en1" value="B"><span class="letter">B</span><span>foreigner</span></label><label class="option"><input type="radio" name="w52-en1" value="C"><span class="letter">C</span><span>member</span></label><label class="option"><input type="radio" name="w52-en1" value="D"><span class="letter">D</span><span>stranger</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>小鎮上沒有人認識這位電影明星，所以他可以安靜度假。stranger＝陌生人，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>線索是 enjoy a quiet holiday：沒人認識他 → stranger。foreigner 是「外國人」，題目沒有提到國籍。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w52-en2" data-answer="C" data-week="2026-W52" data-chapter="英文・單字選擇">
+  <div class="q-head"><span class="num">112</span><div><span class="source">翰林113年英語科模擬考・第7題・📅 2026-W52</span><h2>單字：感謝別人的什麼</h2></div></div>
+  <p class="stem">You should thank these people for many ______. For example, they help you go through difficult times. They also raise money for you to finish school.</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-en2" value="A"><span class="letter">A</span><span>points</span></label><label class="option"><input type="radio" name="w52-en2" value="B"><span class="letter">B</span><span>reasons</span></label><label class="option"><input type="radio" name="w52-en2" value="C"><span class="letter">C</span><span>services</span></label><label class="option"><input type="radio" name="w52-en2" value="D"><span class="letter">D</span><span>topics</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>後面舉的例子是「幫你度過難關、幫你籌學費」，都是別人為你做的事，services＝服務、幫助，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>thank 人 for 某件事：感謝的是「他們做的事」（services）。reasons 是「理由」，不能感謝別人的理由。</p><p class="adapted">考卷上原本選：B（考卷上沒有批改）</p></div>
+</article>
+<section class="sec-head" id="english-2"><h3>2. 文法：代名詞</h3><p>1 題</p><p class="kw">關鍵字：me、my、mine、myself</p><div class="summary"><h4>📊 代名詞</h4><div class="table-wrap"><table><tr><th>主格</th><th>受格</th><th>所有格＋名詞</th><th>所有格代名詞</th><th>反身代名詞</th></tr><tr><td>I</td><td>me</td><td>my car</td><td>mine</td><td>myself</td></tr><tr><td>you</td><td>you</td><td>your car</td><td>yours</td><td>yourself</td></tr></table></div></div></section>
+<article class="card" id="w52-en3" data-answer="C" data-week="2026-W52" data-chapter="英文・文法：代名詞">
+  <div class="q-head"><span class="num">113</span><div><span class="source">翰林113年英語科模擬考・第10題・📅 2026-W52</span><h2>代名詞的格</h2></div></div>
+  <p class="stem">Sir, your car is in my way. I cannot drive ______ out of the drive. Could you please move your car a few feet?</p>
+  <div class="options"><label class="option"><input type="radio" name="w52-en3" value="A"><span class="letter">A</span><span>me</span></label><label class="option"><input type="radio" name="w52-en3" value="B"><span class="letter">B</span><span>myself</span></label><label class="option"><input type="radio" name="w52-en3" value="C"><span class="letter">C</span><span>mine</span></label><label class="option"><input type="radio" name="w52-en3" value="D"><span class="letter">D</span><span>my</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>要開出去的是「我的車」my car，前面已經說過 car，所以用 mine 代替 my car，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>mine＝my＋名詞，後面不再接名詞。(D) my 後面一定要有名詞；(B) myself 是「我自己」，不能開「我自己」。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.textContent.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('2026-W52 錯題詳解（2026/12/21～12/27）',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='2026-W52錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+hint}});
+  }
+  show();
+});
+</script></body></html>
+
