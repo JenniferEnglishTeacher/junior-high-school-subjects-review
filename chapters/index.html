@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>各科章節影片與重點</title><meta name="description" content="國中各科每一章節的老師講解影片、重點整理、會考歷屆試題與錯題">
+<link rel="stylesheet" href="../shared/chapter.css?v=20261226"><style>:root{--c1:#08796a;--c2:#244c5a;--c0:#e3f0ed}
+.subs{display:flex;flex-wrap:wrap;gap:10px}.subs a{padding:12px 20px;border-radius:12px;color:#fff;text-decoration:none;font-weight:900;font-size:1.1rem}.subs .wait{padding:12px 20px;border-radius:12px;border:1px dashed #b8c8c2;color:var(--muted)}
+.sub{--c0:color-mix(in srgb,var(--c1) 14%,white)}.grp{margin-top:6px}.sub h3{margin:16px 0 0;color:var(--c2)}</style></head><body>
+<div class="topbar"><a href="../index.html">← 全科總覽</a></div>
+<header class="hero"><h1>各科章節影片與重點</h1><p class="lead">選科目，再選章節。每一頁依序是：老師講解影片（依觀看次數排列）、重點整理、會考歷屆試題和錯題。</p>
+<div class="subs" id="subs"></div><p><input id="q" type="search" placeholder="找章節或關鍵字，例如：光合作用" aria-label="找章節或關鍵字"></p></header>
+<main id="list"></main>
+<script>
+// 每科的資料在 ./<科>/summary.json，由 tools/build_chapters.py 產生；沒有這個檔案就顯示「製作中」
+(async()=>{const S=[['chinese','國文'],['english','英文'],['math','數學'],['geography','地理'],['history','歷史'],['civics','公民'],['biology','生物'],['physics-chemistry','理化'],['earth-science','地科']];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const D=await Promise.all(S.map(async([k,n])=>{try{const r=await fetch(`./${k}/summary.json?t=${Date.now()}`);return r.ok?await r.json():null}catch(e){return null}}));
+subs.innerHTML=S.map(([k,n],i)=>D[i]?`<a style="background:${D[i].color2}" href="./${k}/index.html">${n}</a>`:`<span class="wait">${n}　製作中</span>`).join('');
+const ALL=D.flatMap((d,i)=>d?d.groups.flatMap(g=>g.items.map(x=>({...x,d,k:S[i][0],n:S[i][1],g:g.title}))):[]);
+q.style.cssText='width:100%;max-width:520px;padding:12px 16px;border:1px solid #c4d2cd;border-radius:12px;font:inherit';
+q.addEventListener('input',()=>{const t=q.value.trim().toLowerCase();if(!t){list.innerHTML='';return}
+ const hit=ALL.filter(x=>(x.n+x.g+x.no+x.title+x.kw).toLowerCase().includes(t));
+ list.innerHTML=hit.length?`<div class="chs">${hit.map(x=>`<a class="ch" style="--c1:${x.d.color}" href="./${x.k}/${x.id}.html"><span class="n">${esc(x.no)}</span><span><b>${esc(x.title)}</b><small>${x.n}・${esc(x.g)}</small></span></a>`).join('')}</div>`:'<p class="none">找不到，換個關鍵字試試。</p>'})})();
+</script></body></html>
