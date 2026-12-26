@@ -209,7 +209,7 @@ def dur(s):
     return f'{h}:{m:02d}:{x:02d}' if h else f'{m}:{x:02d}'
 
 
-def video_cards(ids, pinned, cat, ok, warn):
+def video_cards(ids, pinned, cat, ok, warn, top=None):
     rows = []
     for vid in dict.fromkeys(ids):
         c, o = cat.get(vid), ok.get(vid)
@@ -219,6 +219,8 @@ def video_cards(ids, pinned, cat, ok, warn):
             warn(f'影片 {vid} 不在指定頻道的清單裡，已略過'); continue
         rows.append({'id': vid, 'title': o['title'], 'ch': o['author'], 'v': c['v'], 's': c['s']})
     rows.sort(key=lambda r: -(r['v'] if r['v'] is not None else -1))
+    if top:
+        rows = rows[:top]
     pins = [{'id': p['id'], 'title': ok[p['id']]['title'], 'ch': ok[p['id']]['author'], 'v': None, 's': None, 'note': p.get('note', '老師指定')}
             for p in pinned if p['id'] in ok]
     out = []
@@ -368,7 +370,41 @@ class Mock:
         return pre + qcard('mock', f'模擬考｜{y} 年 {ex} 第 {re.sub(chr(92)+"D", "", qid)} 題', q['data-ans'], opts, stem.decode_contents(), fb.decode_contents(), guide_html(guides.get(ref)))
 
 
+class Practice:
+    """題庫練習卷（數學 math/practice）。編號：g7a-2-2#q3。選擇題可以批改；非選擇題和題組只附答案與解析。"""
+    def __init__(self, folder):
+        self.f, self.pages = folder, {}
+        self.t = {s['slug']: s['title'] for s in load(ROOT, folder, 'sets.json')}
+
+    def key(self, ref):
+        """同一題出現在不同卷：用題幹文字去重"""
+        return re.sub(r'\s+', '', self.q(ref).select_one('.stem').get_text())
+
+    def q(self, ref):
+        page, _, qid = ref.partition('#')
+        if page not in self.pages:
+            self.pages[page] = BeautifulSoup(open(os.path.join(ROOT, self.f, page + '.html'), encoding='utf-8').read(), 'lxml')
+        return self.pages[page].find(id=qid)
+
+    def card(self, ref, guides, seen):
+        page, _, qid = ref.partition('#')
+        q = BeautifulSoup(str(self.q(ref)), 'html.parser').div; fix_src(q, self.f)
+        src = f'練習卷｜{self.t.get(page, page)} 第 {re.sub(chr(92)+"D", "", qid)} 題'
+        stem = q.select_one('.stem'); exp = q.select_one('.sol .exp')
+        expl = exp.decode_contents() if exp else ''
+        opts = q.select('.opts')
+        if q.get('data-ans') and len(opts) == 1:
+            n = len(opts[0].select('.opt'))
+            return qcard('practice', src, q['data-ans'], [''] * n, stem.decode_contents(), f'<div class="pexp">{expl}</div>', guide_html(guides.get(ref)))
+        return (f'<article class="pq"><div class="src">{e(src)}</div>{stem.decode_contents()}'
+                f'<details class="psol"><summary>看答案與解析</summary>{expl}</details></article>')
+
+
 # ───────────── 頁面 ─────────────
+PQCSS = ('<style>article.pq{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(14px,3vw,24px)}'
+         'article.pq img{display:block;max-width:100%;height:auto;margin:10px 0;border-radius:8px;background:#fff}'
+         '.psol{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}.psol summary{cursor:pointer;font-weight:800;color:var(--c2)}'
+         'article.q.practice .stem img,.pexp img{max-width:100%;height:auto}</style>')
 HEAD = '''<!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="stylesheet" href="../../shared/chapter.css?v={ver}">
@@ -397,6 +433,9 @@ def build(sub, do_verify=False):
     past = Past(M['past']) if M.get('past') else None
     wrong = (WrongChinese if M.get('wrong_type') == 'chinese' else Wrong)(M['wrong']) if M.get('wrong') else None
     mock = Mock()
+    six = M.get('layout') == 'math6'
+    prac = Practice(M['practice']) if M.get('practice') else None
+    used_r = set()
     out = os.path.join(ROOT, 'chapters', sub)
     os.makedirs(out, exist_ok=True)
     order = [c for g in M['groups'] for c in g['chapters']]
@@ -409,7 +448,7 @@ def build(sub, do_verify=False):
     for n, cid in enumerate(order):
         c = C[cid]; seen = set()
         full = f'{c["no"]} {c["title"]}'
-        vhtml, nv = video_cards(V.get(cid, []), pinned.get(cid, []), cat, ok, warn)
+        vhtml, nv = video_cards(V.get(cid, []), pinned.get(cid, []), cat, ok, warn, M.get('video_top'))
         nhtml, heads = notes(os.path.join(D, 'notes', cid + '.md'))
         if not nhtml:
             warn(f'{cid} {c["title"]}：還沒有重點整理')
@@ -426,26 +465,46 @@ def build(sub, do_verify=False):
             quiz += sec('past', '會考歷屆試題', f'{len(P)} 題，由新到舊', ''.join(past.card(x, G, seen) for x in P))
         if W:
             quiz += sec('wrong', '錯題', f'{len(W)} 題', ''.join(wrong.card(x, G, seen) for x in W))
-        if K:
+        R, rk = [], set()
+        for x in c.get('practice', []) if prac else []:
+            k = prac.key(x)
+            if k not in rk:
+                rk.add(k); R.append(x)
+        used_r |= set(c.get('practice', []))
+        if six:
+            quiz = ''
+            if P:
+                quiz += sec('past', '④ 會考歷屆試題', f'{len(P)} 題，由新到舊，每題標出年份與題號', ''.join(past.card(x, G, seen) for x in P))
+            if K:
+                quiz += sec('mock', '⑤ 模擬考試題', f'{len(K)} 題，每題標出年度、場次與題號', ''.join(mock.card(x, G, seen) for x in K))
+            if R:
+                quiz += sec('practice', '⑥ 題庫練習卷', f'{len(R)} 題，每題標出練習卷名稱與題號', ''.join(prac.card(x, G, seen) for x in R))
+            if W:
+                quiz += sec('wrong', '錯題', f'{len(W)} 題', ''.join(wrong.card(x, G, seen) for x in W))
+        elif K:
             quiz += sec('mock', '模擬考補充題', f'{len(K)} 題', ''.join(mock.card(x, G, seen) for x in K))
-        tot = len(P) + len(W) + len(K)
+        tot = len(P) + len(W) + len(K) + sum(1 for x in R if prac.q(x).get('data-ans') and len(prac.q(x).select('.opts')) == 1)
         none = [t for t, l in (('會考歷屆試題（單題）', P), ('錯題', W)) if not l] if (past or wrong) and not c.get('review') else []
         if none:
             quiz += f'<p class="none">目前題庫裡沒有對應這一節的{"和".join(none)}。</p>'
         links = ''.join(f'<li><a href="{e(x["u"])}"{"" if x["u"].startswith(".") else " target=_blank rel=noopener"}>{e(x["t"])}</a>{"　" + e(x["d"]) if x.get("d") else ""}</li>' for x in c.get('links', []))
+        ppts = ''.join(f'<li><a href="{e(x["u"])}" target=_blank rel=noopener>{e(x["t"])}</a>{"　" + e(x["d"]) if x.get("d") else ""}</li>' for x in c.get('ppt', []))
         related = ''.join(f'<a href="./{r}.html">{e(C[r]["no"])} {e(C[r]["title"])}</a>' for r in c.get('chapters', []))
         toc = (f'<a href="#videos">▶ 影片 {nv}</a>' if nv else '') + ''.join(f'<a href="#s{i+1}">{e(re.sub("[*=]{2}", "", h))}</a>' for i, h in enumerate(heads)) + \
               (f'<a href="#past">會考題 {len(P)}</a>' if P else '') + (f'<a href="#wrong">錯題 {len(W)}</a>' if W else '') + (f'<a href="#mock">模擬考 {len(K)}</a>' if K else '')
+        if six:
+            toc = ((f'<a href="#videos">① 影片 {nv}</a>' if nv else '') + ('<a href="#notes">② 概念講解</a>' if nhtml else '') + ('<a href="#ppt">③ PPT</a>' if c.get('ppt') else '') +
+                   (f'<a href="#past">④ 會考題 {len(P)}</a>' if P else '') + (f'<a href="#mock">⑤ 模擬考 {len(K)}</a>' if K else '') + (f'<a href="#practice">⑥ 練習卷 {len(R)}</a>' if R else '') + (f'<a href="#wrong">錯題 {len(W)}</a>' if W else ''))
         gname = next(g['title'] for g in M['groups'] if cid in g['chapters'])
         read = max([v['read_at'] for v in cat.values()] or [''])
         nav = lambda j, t: f'<a href="./{order[j]}.html">{t}</a>' if 0 <= j < len(order) else '<span></span>'
         page = HEAD.format(title=f'{e(full)}｜{M["name"]}章節影片與重點', desc=e(c.get('kw', c['title'])), ver=VER, c1=M['color'], c2=M['color2']) + f'''
 <div class="topbar"><a href="./index.html">← {M["name"]}所有章節</a><a href="../index.html">各科章節</a><a href="../../index.html">全科總覽</a></div>
 <header class="hero"><p class="eyebrow">{M["name"]}・{e(gname)}</p><h1>{e(full)}</h1>{f'<p class="lead">{inline(c["lead"])}</p>' if c.get("lead") else ''}<nav class="toc">{toc}</nav></header>
-<main>
-{f'<section class="videos" id="videos"><h2 class="part">影片講解<small>依觀看次數由高到低，點縮圖直接播放</small></h2><div class="vids">{vhtml}</div><p class="readat">觀看次數為 YouTube 顯示的約略值，讀取日期：{read}</p></section>' if nv else f'<p class="none" id="videos">指定的頻道（{e(chlist)}）目前找不到專講這一節的影片。</p>'}
-{f'<section class="note links"><h2>講義與連結</h2><ul>{links}</ul></section>' if links else ''}
-{f'<h2 class="part" id="notes">重點整理</h2>{nhtml}' if nhtml else ''}
+<main>{PQCSS if six else ''}
+{f'<section class="videos" id="videos"><h2 class="part">{"① 影片講解<small>觀看次數最多的 " + str(M["video_top"]) + " 部，點縮圖直接播放</small>" if six else "影片講解<small>依觀看次數由高到低，點縮圖直接播放</small>"}</h2><div class="vids">{vhtml}</div><p class="readat">觀看次數為 YouTube 顯示的約略值，讀取日期：{read}</p></section>' if nv else f'<p class="none" id="videos">指定的頻道（{e(chlist)}）目前找不到專講這一節的影片。</p>'}
+{'' if six else (f'<section class="note links"><h2>講義與連結</h2><ul>{links}</ul></section>' if links else '')}
+{f'<h2 class="part" id="notes">{"② 概念講解：公式與圖表" if six else "重點整理"}</h2>{nhtml}' if nhtml else ''}{(chr(10) + f'<section class="note links" id="ppt"><h2>③ PPT 互動複習</h2><p>點下面的連結開啟老師的總複習互動網頁，再從網頁上的「目錄」選這一節的單元。</p><ul>{ppts}</ul></section>' if ppts else '') + (f'<section class="note links"><h2>講義與連結</h2><ul>{links}</ul></section>' if links else '') if six else ''}
 {f'<section class="note"><h2>範圍內的章節</h2><nav class="toc">{related}</nav></section>' if related else ''}
 {f'<div class="bar"><span id="score" data-n="{tot}">已作答 0 / {tot}</span><button id="docx" hidden>下載錯題詳解 DOCX</button><button id="reset" class="sec">重新作答</button></div>' if tot else ''}
 {quiz}
@@ -455,7 +514,7 @@ def build(sub, do_verify=False):
 <script src="../../shared/mistake-docx.js?v={VER}"></script><script src="../../shared/chapter.js?v={VER}"></script></body></html>
 '''
         open(os.path.join(out, cid + '.html'), 'w', encoding='utf-8').write(page)
-        summary[cid] = {'id': cid, 'no': c['no'], 'title': c['title'], 'kw': c.get('kw', ''), 'v': nv, 'p': len(P), 'w': len(W), 'k': len(K)}
+        summary[cid] = {'id': cid, 'no': c['no'], 'title': c['title'], 'kw': c.get('kw', ''), 'v': nv, 'p': len(P), 'w': len(W), 'k': len(K), **({'r': len(R)} if R else {})}
     for f in glob.glob(os.path.join(out, '*.html')):
         if os.path.basename(f)[:-5] not in order + ['index']:
             os.remove(f); warn('刪除已不用的頁面 ' + os.path.basename(f))
@@ -463,10 +522,10 @@ def build(sub, do_verify=False):
          'groups': [{'title': g['title'], 'items': [summary[c] for c in g['chapters']]} for g in M['groups']]}
     json.dump(S, open(os.path.join(out, 'summary.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     item = lambda s: (f'<a class="ch" href="./{s["id"]}.html" data-s="{e(s["title"] + " " + s["kw"])}"><span class="n">{e(s["no"])}</span><span><b>{e(s["title"])}</b>'
-                      f'<small>影片 {s["v"]}' + (f'・會考 {s["p"]}' if s['p'] else '') + (f'・錯題 {s["w"]}' if s['w'] else '') + (f'・模擬考 {s["k"]}' if s['k'] else '') + '</small></span></a>')
+                      f'<small>影片 {s["v"]}' + (f'・會考 {s["p"]}' if s['p'] else '') + (f'・錯題 {s["w"]}' if s['w'] else '') + (f'・模擬考 {s["k"]}' if s['k'] else '') + (f'・練習卷 {s["r"]}' if s.get('r') else '') + '</small></span></a>')
     idx = HEAD.format(title=f'{M["name"]}章節影片與重點', desc=f'{M["name"]}各章節 YouTube 影片、重點整理、會考歷屆試題與錯題', ver=VER, c1=M['color'], c2=M['color2']) + f'''
 <div class="topbar"><a href="../index.html">← 各科章節</a><a href="../../index.html">全科總覽</a></div>
-<header class="hero"><p class="eyebrow">章節影片與重點</p><h1>{M["name"]}</h1><p class="lead">共 {len(order)} 頁。每一頁依序是：老師講解影片（依觀看次數排列）、重點整理、會考歷屆試題和錯題。{e(M.get("intro", ""))}</p>
+<header class="hero"><p class="eyebrow">章節影片與重點</p><h1>{M["name"]}</h1><p class="lead">共 {len(order)} 頁。{e(M["lead"]) if M.get("lead") else "每一頁依序是：老師講解影片（依觀看次數排列）、重點整理、會考歷屆試題和錯題。"}{e(M.get("intro", ""))}</p>
 <input id="find" type="search" placeholder="找章節或關鍵字" aria-label="找章節或關鍵字"></header>
 <main>{"".join(f'<section class="grp"><h2 class="part">{e(g["title"])}</h2><div class="chs">{"".join(item(s) for s in g["items"])}</div></section>' for g in S["groups"])}</main>
 <footer>影片來源頻道：{e(chlist)}</footer><script src="../../shared/chapter.js?v={VER}"></script></body></html>
@@ -476,6 +535,10 @@ def build(sub, do_verify=False):
         left = [q['id'] for q in past.q.values() if q['cat'] in M['past_cats'] and q['id'] not in used_p and q['id'] not in M.get('past_skip', [])]
         if left:
             warn(f'還沒分到章節的會考題 {len(left)} 題：' + ' '.join(left))
+    if prac:
+        left = [f"{s['slug']}#{q['id']}" for s in load(ROOT, M['practice'], 'sets.json') for q in BeautifulSoup(open(os.path.join(ROOT, M['practice'], s['slug'] + '.html'), encoding='utf-8').read(), 'lxml').select('main div.q') if f"{s['slug']}#{q['id']}" not in used_r]
+        if left:
+            warn(f'還沒分到章節的練習卷題目 {len(left)} 題：' + ' '.join(left))
     if wrong:
         left = [k for k in wrong.q if k not in used_w and k not in M.get('wrong_skip', [])]
         if left:
