@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 九上第三次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 九上第三次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 上 九年級第三次段考試題，收錄 50 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 50</span></div>
+<main>
+<article class="card" data-chapter="失業與勞工權益" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 1 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>美美將日常生活中看見的違規情形，與其可能違反的相關法律，整理如附表。根據表中內容判斷，美美所列出的配對項目何者最適當？〔111.補考修改〕項目違規情形適用法律甲網咖誠徵大夜班店員2名，年齡不拘《民法》雇主安排15歲工讀生從事工地搬運工《少年事件處理乙作法》公司因訂單暴增、業務繁忙，要求員《性別平等工作丙工不得請假法》學校棒球社男生可優先加入，女生加《性別平等教育丁入須經過老師體檢法》(Ａ)甲(Ｂ)乙(Ｃ)丙(Ｄ)丁。</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="貨幣的功能與支付工具" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 2 題</span><h2>九上 4-1　貨幣的功能與支付工具</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>某家速食店原本僅能現金支付，但在2018年始開放使用信用卡付款，並發行儲值卡（例如：點點卡），而後又陸續接受4大電子票證（悠遊卡、一卡通、icash、有錢卡）與LINE Pay交易，使交易方式多元、便利。請問：上述未提及下列何項交易方式？(Ａ)塑膠貨幣(Ｂ)電子支付(Ｃ)商品貨幣(Ｄ)法定貨幣。</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>塑膠貨幣</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>電子支付</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>商品貨幣</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>法定貨幣。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 3 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>某公司員工發現，公司加班費未依法律規定給付，甚至規定遲到1分鐘就扣100元。儘管老闆出面澄清，加班費都有照規定給付，而會對員工遲到行為作出懲處，是因為其出勤狀況不佳。但勞工局表示，遲到罰錢需按薪資比例計算，否則屬於違法。請問勞工局所說的法律是哪部法律？(Ａ)刑法(Ｂ)民法(Ｃ)性別工作平等法(Ｄ)勞動基準法。</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>刑法</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>民法</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>性別工作平等法</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>勞動基準法。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="貨幣的功能與支付工具" id="q4" data-answer="B">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 4 題</span><h2>九上 4-1　貨幣的功能與支付工具</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>小龍發現看的報紙標題缺了一角，只能看出「無現金社會不遠！○○○○比例逐年增，嗶經濟成市場主流」。請問：○○○○最可能為下列何項內容以及判斷理由？(Ａ)法定貨幣支付，因為現金使用增加(Ｂ)行動支付，因為塑膠貨幣使用增加(Ｃ)行動支付，因為商品貨幣使用減少(Ｄ)塑膠貨幣支付，因為電子支付減少使用。</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>法定貨幣支付，因為現金使用增加</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>行動支付，因為塑膠貨幣使用增加</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>行動支付，因為商品貨幣使用減少</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>塑膠貨幣支付，因為電子支付減少使用。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="勞動參與" id="q5" data-answer="D">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 5 題</span><h2>九上 7-1　勞動參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>我國西部許多沿海鄉鎮是養蚵的大本營，因此衍生了許多工作機會。有業者貼出徵人剝蚵的告示，寫著「徵有緣人，剝蚵人才，早班、中班、晚班和假日班，時薪30元」。下列哪位網友對此事件的評論較具保障市場勞動的觀念？(Ａ)小浚：根據契約自由原則，資方應可自訂時薪(Ｂ)香香：有緣人就是表示雙方同意契約，故合法(Ｃ)小迪：無年齡限制，國二生也可應徵假日班(Ｄ)小美：並不符合法定時薪，屬契約自由的限制</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>小浚：根據契約自由原則，資方應可自訂時薪</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>香香：有緣人就是表示雙方同意契約，故合法</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>小迪：無年齡限制，國二生也可應徵假日班</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>小美：並不符合法定時薪，屬契約自由的限制</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="勞動參與" id="q6" data-answer="C">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 6 題</span><h2>九上 7-1　勞動參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden> 2020年因防疫需求，有些家庭成員需要居家辦公，與家人的相處時間增加，但也導致原本在家擔任家管者的休息時間被縮短，且繼續伺候著居家辦公的配偶，而伴侶的耐心、溫和大多給了同事，使得這種「可以給工作夥伴而不能給家人」的失望被喚起。然而家管向家庭成員表達不滿時，他通常被認為是一個「歇斯底里的人」，而不是一位「正在向老闆抗爭的工人」。根據上述文章，請問下列何者描述正確？(Ａ)有酬勞動比無酬勞動更有價值(Ｂ)居家辦公縮短家管者的休息時間(Ｃ)家管者表達不滿可視同勞方需求(Ｄ)實質時薪是家管者的重要報酬。</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>有酬勞動比無酬勞動更有價值</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>居家辦公縮短家管者的休息時間</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>家管者表達不滿可視同勞方需求</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>實質時薪是家管者的重要報酬。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="貨幣的功能與支付工具" id="q7" data-answer="A">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 7 題</span><h2>九上 4-1　貨幣的功能與支付工具</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden> 2020年，政府因應新型冠狀病毒，推出振興經濟的「振興三倍券」（下列簡稱為：三倍券），可以紙本或數位方式領取，當年年末截止使用，經濟部表示三倍券目的是要刺激消費，希望民眾購物能超過三倍券上的面額，而且有不能繳水電費、健保費、繳稅、找零錢等多種限制，只不過並沒有明確寫商家是否能將三倍券當零錢找給客人，若有造假情況，可依刑法的偽造有價證券罪嫌移送法辦。有關政府的三倍券使用說明，下列何項敘述較為正確？(Ａ)現金比三倍券更好用於結帳(Ｂ)可使用三倍券來繳納所得稅(Ｃ)三倍券具有法定貨幣的所有功能(Ｄ)偽造三倍券會有行政處分。</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>現金比三倍券更好用於結帳</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>可使用三倍券來繳納所得稅</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>三倍券具有法定貨幣的所有功能</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>偽造三倍券會有行政處分。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 8 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>許多人會擔任國際志現金匯率工，在出國前可先至銀行幣別本行買入本行賣出兌換準備前往服務國家的30.315 30.985美金外幣。由於各家銀行給的3.773 3.977港幣匯率不同，在兌換前可以英鎊35.74 37.86先查看哪家最划算。盡量澳幣20.55 21.33不要在機場兌換，因為機日圓0.2227 0.2355場匯率通常較差。如果是泰幣0.779 0.969在國內先換好外幣帶在身上，就要注意各家銀行現金匯率。以附圖為例，若要換美金，1美金要用30.985元新臺幣兌換。依據上文推斷，下列敘述何者正確？(Ａ)各家銀行的匯率皆相同(Ｂ)機場匯率較銀行匯率好(Ｃ)若以台幣欲兌換日圓則匯率為0.2355 (Ｄ)澳幣匯率較美金匯率高。</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>各家銀行的匯率皆相同</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>機場匯率較銀行匯率好</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>若以台幣欲兌換日圓則匯率為0.2355</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>澳幣匯率較美金匯率高。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q9" data-answer="A">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 9 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>新北市勞工局自105年起，推出「新北勞動雲」網站，包括違法雇主查詢、勞資調解便利通、職訓補給站、資遣通報等多項線上申辦服務，轄內的勞工及事業單位皆可透過手機與行動裝置瀏覽使用。勞工局建議，盡量還是透過正規人力銀行平臺找工作較有保障，因為刊登在人力銀行的職缺，往來的企業至少有經濟部公司營業登記，客服人員會定期訪查，並有投訴管道，工作較有一定的保障。根據上文內容，下列敘述何者正確？(Ａ)受僱者可透過線上查詢違法雇主的資料(Ｂ)「新北勞動雲」是地方政府所新推出的APP (Ｃ)僅新北市勞工可使用「新北勞動雲」服務(Ｄ)登記在正規人力銀行內的企業不需被訪查。</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>受僱者可透過線上查詢違法雇主的資料</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>「新北勞動雲」是地方政府所新推出的APP</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>僅新北市勞工可使用「新北勞動雲」服務</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>登記在正規人力銀行內的企業不需被訪查。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="貨幣的功能與支付工具" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 10 題</span><h2>九上 4-1　貨幣的功能與支付工具</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>2010年，一位日本人做了一個「比特幣」實驗，在電腦程式中放置固定數量的比特幣，利用虛擬帳本記錄交易。目前全球有許多協助建立帳本的人，這些人被稱為「礦工」，他們的電腦稱為「礦機」，彼此間的帳本互相流通。即不管在何處使用比特幣，只要有變動，電腦會互傳資料更新帳本。消費者只需要用手機或電腦APP就可以使用比特幣來支付，只是帳本更新需要時間，會有交易速度緩慢和額外支付手續費的問題，不適合小額支付。而且比特幣不是商品貨幣，本身不具有價值，其價值取決於資料處理的速度和大眾願意花多少代價購買來做為交易的工具。根據上文內容，下列敘述何者正確？(Ａ)比特幣與黃金的貨幣屬性相同(Ｂ)比特幣的價值來自於大眾的購買意願(Ｃ)比特幣屬於虛擬交易有利於小額支付(Ｄ)比特幣是由礦區的特殊礦物製成。</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>比特幣與黃金的貨幣屬性相同</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>比特幣的價值來自於大眾的購買意願</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>比特幣屬於虛擬交易有利於小額支付</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>比特幣是由礦區的特殊礦物製成。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="通貨膨脹與中央銀行" id="q11" data-answer="A">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 11 題</span><h2>九上 4-2　通貨膨脹與中央銀行</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>阿霞欲購置新居，但看著房價一年比一年更高，不禁感嘆地說：「唉！錢愈來愈薄了，能買得起的坪數也愈來愈小了。」請問：阿霞的話是形容何種經濟現象？(Ａ)法定貨幣價值下降(Ｂ)貨幣能購買的商品數量增加(Ｃ)貧富差距擴大(Ｄ)匯率的變化過快。</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>法定貨幣價值下降</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>貨幣能購買的商品數量增加</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>貧富差距擴大</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>匯率的變化過快。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="貨幣的功能與支付工具" id="q12" data-answer="D">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 12 題</span><h2>九上 4-1　貨幣的功能與支付工具</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>19歲的羅拉想申辦人生中第一張信用卡，她上網搜尋資料發現，在2023年《民法》修正案通過後，已屬於完全行為能力人，可自行申辦信用卡。下列有關羅拉對信用卡的認知，何者正確？(Ａ)信用卡可以「先儲值後付款」(Ｂ)信用卡是由中央銀行審核個人財務狀況及信用記錄後核發(Ｃ)持卡人須以現金支付帳單，但無繳款期限(Ｄ)信用卡具有延遲支付的功能。</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>信用卡可以「先儲值後付款」</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>信用卡是由中央銀行審核個人財務狀況及信用記錄後核發</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>持卡人須以現金支付帳單，但無繳款期限</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>信用卡具有延遲支付的功能。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 13 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>附圖呈現甲、乙、丙三國的貿易情況。請問若甲國受匯率變動的影響，使得某段時間的進、出口商品數量皆大幅增加，請問有關於該段時間甲國人民生活的改變，最可能為下列何者描述？〔111.會考改編〕(Ａ)國內商品大量銷售到乙、丙兩國(Ｂ)超市多數為乙、丙兩國的進口商品(Ｃ)出國旅遊換幣，去丙國比去乙國划算(Ｄ)從乙國返鄉的民眾，現在換回本國貨幣較不利。</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>國內商品大量銷售到乙、丙兩國</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>超市多數為乙、丙兩國的進口商品</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>出國旅遊換幣，去丙國比去乙國划算</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>從乙國返鄉的民眾，現在換回本國貨幣較不利。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="貨幣的功能與支付工具" id="q14" data-answer="D">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 14 題</span><h2>九上 4-1　貨幣的功能與支付工具</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>根據《全球消費者洞察報告》顯示，新型冠狀病毒疫情讓消費行為改變，據統計2020年網購人數暴增5成以上，從實體消費轉移成線上購物，下列相關描述何者正確？(Ａ)使用的貨幣從法定貨幣轉變成塑膠貨幣(Ｂ)虛擬貨幣成為線上小額消費的主流方式(Ｃ)消費市場從商品市場變成無形市場(Ｄ)電子化的支付方式可促使網購更便利</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>使用的貨幣從法定貨幣轉變成塑膠貨幣</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>虛擬貨幣成為線上小額消費的主流方式</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>消費市場從商品市場變成無形市場</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>電子化的支付方式可促使網購更便利</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="通貨膨脹與中央銀行" id="q15" data-answer="A">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 15 題</span><h2>九上 4-2　通貨膨脹與中央銀行</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>公民課的課堂討論主題為「貨幣的發行」，下列哪位同學的回答內容正確？(Ａ)千千：貨幣發行量的多寡會影響物價的高低(Ｂ)魚乾：我國由各家銀行負責發行新臺幣(Ｃ)桃貴貨幣發行的數量愈多代表經濟發展愈好(Ｄ)阿滴：各國貨幣面額數字越大代表價值越高。</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>千千：貨幣發行量的多寡會影響物價的高低</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>魚乾：我國由各家銀行負責發行新臺幣</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>桃貴貨幣發行的數量愈多代表經濟發展愈好</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>阿滴：各國貨幣面額數字越大代表價值越高。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="貨幣的功能與支付工具" id="q16" data-answer="B">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 16 題</span><h2>九上 4-1　貨幣的功能與支付工具</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>我國歌手J去某小島表演，唱一首歌得到了5隻豬、25隻雞、40籃水果。若以我國的物價計算，這是他平常報酬的三倍；但是他無法把這些報酬換成任何形式的貨幣。在等待交通來回期間，他必須拿部分水果來餵豬、餵雞，眼看著他的報酬逐日減少，也只能就地消耗，無法把這些報酬帶回家鄉。有關歌手J獲得此報酬的敘述，下列何者錯誤？(Ａ)此報酬缺乏價值儲藏的功能(Ｂ)此報酬符合交易媒介的特性(Ｃ)歌手J是用以物易物的方式進行交易(Ｄ)此報酬不屬於商品貨幣。</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>此報酬缺乏價值儲藏的功能</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>此報酬符合交易媒介的特性</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>歌手J是用以物易物的方式進行交易</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>此報酬不屬於商品貨幣。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 17 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>下週要去東京旅遊的欣雅和同事本瑜的對話如附圖，請依現況為基準，判斷下列敘述何者正確？(Ａ)新臺幣貶值(Ｂ)日圓的購買力上升(Ｃ)有利我國出口商品到日本(Ｄ)有利我國進口日本商品。</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>新臺幣貶值</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>日圓的購買力上升</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>有利我國出口商品到日本</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>有利我國進口日本商品。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 18 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>小江一家四口寒假時至辛辛國觀光旅遊，發現當地餐廳的物價普遍變化如附圖。對於辛辛國面臨的狀況，小江一家人各自提出看法，請問何人的想法最適合當地居民的行動：(Ａ)爸爸：向政府請願讓中央銀行增印鈔票(Ｂ)媽媽：應該要暫時減少購買食物，降低商品需求量(Ｃ)姊姊：民眾會想要多儲蓄，以利未來的需求(Ｄ)小江：基於預期心理，考慮先囤積生活用品。</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>爸爸：向政府請願讓中央銀行增印鈔票</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>媽媽：應該要暫時減少購買食物，降低商品需求量</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>姊姊：民眾會想要多儲蓄，以利未來的需求</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>小江：基於預期心理，考慮先囤積生活用品。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q19" data-answer="B">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 19 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>又森和朋友喜歡到各國旅遊，最近一次回國，因為事前兌換的美金過多，想先把部分的錢換回成新台幣，並以匯率表現來決定何時兌換最划算。根據附圖中美金匯率的走勢判斷，又森應該選擇幾月將美金換回新台幣？(Ａ)1月(Ｂ)3月(Ｃ)5月(Ｄ)7月。現金匯率</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>1月</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>3月</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>5月</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>7月。現金匯率</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q20" data-answer="B">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 20 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>即將到英國旅遊的小宇至銀幣別本行本行行購買外幣。請參考附表的銀買入賣出行匯率告示牌，若小宇想跟銀美金30.315 30.985行買一千英鎊，在不考慮手續港幣3.773 3.977費的情況下，他需要準備多少英鎊35.74 37.86新臺幣？澳幣20.55 21.33 (Ａ)35,740元(Ｂ)37,860元日圓0.2227 0.2355 (Ｃ)30,985元(Ｄ)30,315元泰幣0.779 0.969</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>35,740元</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>37,860元日圓0.2227 0.2355</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>30,985元</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>30,315元泰幣0.779 0.969</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="勞動參與" id="q21" data-answer="C">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 21 題</span><h2>九上 7-1　勞動參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>勞動者可根據報酬的有無區分成不同類型，以下何人提供的勞動屬於「無酬勞動」？(Ａ) 66歲在加油站打工的方芳(Ｂ)18歲在醫院兼任護理師的永豪(Ｃ)14歲放學在家中幫忙顧店的承瀚(Ｄ)30歲在家中寫作出書的作家淑玫。</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>66歲在加油站打工的方芳</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>18歲在醫院兼任護理師的永豪</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>14歲放學在家中幫忙顧店的承瀚</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>30歲在家中寫作出書的作家淑玫。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="勞動參與" id="q22" data-answer="C">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 22 題</span><h2>九上 7-1　勞動參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>有關下列的相關新聞，哪位同學的解讀正確？臺灣女性勞動參與率在30歲之前近9成，但40～44歲下降到77.4％，50～54歲隨年齡上升而下滑。學者分析，我國的女性勞動參與率從30歲以後持續下降且無法回升，與生育、照顧家人有密切的關係，例如平均生育年齡為31歲、勞工50歲左右可能開始面臨家中長輩需要照顧等需求而離開職場。(Ａ)英玉：我國女性30歲之後，多數從事有酬勞動(Ｂ)曉彤：我國女性的勞動參與率隨年齡增長而上升(Ｃ)冠宇：30歲後的女性常需面對家庭與工作的抉擇(Ｄ)品叡：無論男女，30歲後常因追求自我理想而選擇離職。</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>英玉：我國女性30歲之後，多數從事有酬勞動</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>曉彤：我國女性的勞動參與率隨年齡增長而上升</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>冠宇：30歲後的女性常需面對家庭與工作的抉擇</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>品叡：無論男女，30歲後常因追求自我理想而選擇離職。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="勞動參與" id="q23" data-answer="D">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 23 題</span><h2>九上 7-1　勞動參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>家境清寒的大園高職畢業後，便投入就業市場，以下是他的條件，請問符合以下那些要件才可算就業者？甲_擁有電腦證照二張以上乙_英語會話能力佳丙_有高職畢業證書丁_獲得某間企業的任用戊_有投出履歷的行動(Ａ)甲乙丙(Ｂ)甲丙戊(Ｃ)甲乙丙戊(Ｄ)甲丙丁戊。</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>甲丙戊</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>甲乙丙戊</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>甲丙丁戊。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 24 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>以下是阿泰與他朋友的生活現況，請問下列人員中何者屬於「失業者」？(Ａ)林叔叔退休後，常到博物館擔任志工(Ｂ)阿泰因景氣不好，公司訂單驟減而被迫放兩個月無薪假(Ｃ)小王創業當老闆但生意失敗，已投履歷想找工作，目前石沉大海(Ｄ)阿欣為了專心參加歌唱比賽而辭掉美容院的工作每天練歌。</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>林叔叔退休後，常到博物館擔任志工</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>阿泰因景氣不好，公司訂單驟減而被迫放兩個月無薪假</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>小王創業當老闆但生意失敗，已投履歷想找工作，目前石沉大海</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>阿欣為了專心參加歌唱比賽而辭掉美容院的工作每天練歌。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="勞動參與" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 25 題</span><h2>九上 7-1　勞動參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>小美的外公生病了，因為家人工作繁忙，選擇以時薪的方式，在相關平台上雇用家務勞動者來協助照顧外公。上述現象稱為下列何者？(Ａ)家務勞動無酬化(Ｂ)家務勞動外聘化(Ｃ)家務勞動技術化(Ｄ)家務勞動市場化。</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>家務勞動無酬化</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>家務勞動外聘化</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>家務勞動技術化</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>家務勞動市場化。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 26 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>附表為民國98至110年就業保險育嬰留職停薪(育嬰假)津貼初次核付人數。根據表中內容判斷，請問下列何者正確？性別人數百分比男161,558 17.3％女774,384 82.7％合計935,942 100.0％資料來源：臺灣銀行、勞動部勞工保險局。(Ａ)女性從事無酬勞動較男性更佳(Ｂ)育嬰津貼屬於女性專屬的社會福利(Ｃ)男性受僱者申請人數已逐漸提升(Ｄ)育嬰假與育嬰津貼屬於受益權的類別。</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>女性從事無酬勞動較男性更佳</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>育嬰津貼屬於女性專屬的社會福利</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>男性受僱者申請人數已逐漸提升</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>育嬰假與育嬰津貼屬於受益權的類別。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 27 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>寶春段考前將重點統整成附表，根據表中的內容判斷，下列何者敘述錯誤？勞動基準法就業保險法(乙)促進就(甲)保障失業者的內容業，提升勞生存權工就業技能(丙)規範工資、工(丁)職業訓重要作時間、休假、職練生活津貼規定業災害補償及退休、失業給付等等保障(Ａ)甲(Ｂ)乙(Ｃ)丙(Ｄ)丁。</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q28" data-answer="B">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 28 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>「勞雇雙方協商減少工時」（俗稱無薪假）是指當企業受景氣因素影響，為避免資遣員工，造成更多社會問題，雇主與勞工先行協商減少工時。但實施無薪假並沒有強制通報機制，因此若企業實施無薪假卻未向地方勞政主管機關通報，也沒有違法，導致部分被放無薪假的勞工淪於黑數。請問根據上文判斷，下列敘述何者正確？(Ａ)企業未通報實施減班休息會遭行政處分(Ｂ)政府統計的減班休息人數可能有誤(Ｃ)雇主可單方面決定讓受僱者減少工時(Ｄ)政府應修改《民法》以改善基本問題。</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>企業未通報實施減班休息會遭行政處分</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>政府統計的減班休息人數可能有誤</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>雇主可單方面決定讓受僱者減少工時</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>政府應修改《民法》以改善基本問題。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="勞動參與" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 29 題</span><h2>九上 7-1　勞動參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>日劇《月薪嬌妻》的劇情描述單身又遭解僱的美栗，被父親介紹到單身上班族平匡家裡工作，擔任居家清潔員。某日美栗突然提議平匡僱用她當太太，一次解決就職的煩惱！於是兩人簽下以「結婚」為名的工作契約，開始了「雇主先生」、「員工妻子」的奇妙關係。請問文中畫雙線處，關於美栗的身分有何變化？(Ａ)未婚→已婚(Ｂ)失業者→就業者(Ｃ)有形的財貨→無形的勞務(Ｄ)非勞動力→勞動力。</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>未婚→已婚</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>失業者→就業者</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>有形的財貨→無形的勞務</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>非勞動力→勞動力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="勞動參與" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 30 題</span><h2>九上 7-1　勞動參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>幸福社區的居民們正在為新住戶舉辦新年聚餐，鄰居們分享自己的生活職業，如附表。請根據下表中內容判斷，何人屬於失業者？：同學職業內容我工作時間與所得收入不穩定，潘潘擺地攤希望能有機會去旅行。我在家從事股票買賣賺了一些凱倫股票族錢，但政府不把我視為勞動力。有尋職行動之退我退休後沒事做，目前正在找工冠廷休人員作，但一直找不到。在家照顧我的三個小孩和長輩，騰園家管每天都焦頭爛額。(Ａ)潘潘(Ｂ)凱倫(Ｃ)冠廷(Ｄ)騰園</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>潘潘</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>凱倫</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>冠廷</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>騰園</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 31 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>老李在某間貨運公司已經工作滿25年了，身體不甘負荷想要提出退休申請，但老闆卻說找不到人接替工作，故屢次拒絕他的退休，請問老闆的舉動可能已經違反何項法規? (Ａ)《就業保險法》(Ｂ)《勞動基準法》(Ｃ)《民法》(Ｄ)《性別平等工作法》。</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>《就業保險法》</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>《勞動基準法》</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>《民法》</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>《性別平等工作法》。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q32" data-answer="C">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 32 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>以下雇主所規定的內容中，何者並未違法?雇主內容本店員工採取月薪制，若有一次違規遲</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>儷儷到情形，則當月薪資打八折。主管及員工每天只能上三次洗手間，早</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>阿梅中午各一，每次時間不得超過10分鐘。若有偷竊公司財物者，一律報警處理，</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>東哥絕不寬貸。每日工時8小時，人手不足時須無償加</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>小福班，老闆也以身作則，屬於共同責任制。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 33 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>以下有關職場行為與相關法規的配對，何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>主管常在中午休息時間自願講《性騷擾防治笑話讓大家放鬆，但通常都是開黃法》腔。</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>李媽媽在受僱從事清潔工作《中華民國刑時，不慎將公司門口裝飾物打破。法》</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>小游從事高風險的工作，但老《勞動基準闆仍依最低基本工資給他薪水。法》</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>康康身為雇主他要求應徵者的《就業保險履歷上明寫出「年齡、婚姻狀況、法》過去病例」等資料，好讓他評估。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q34" data-answer="B">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 34 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>小黃想要在網站上購買一款電動遊戲，包含本國共有四個國家的網站有提供，其他分別是澳洲、美國及泰國，均可線上付款並會依照當天匯率換算金額，匯率如附表，請問小黃應該選擇到哪國網站，才能以最便宜的價格買到?(可線上下載故不需考量運費) </p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>美國美金:50元匯率:31</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>澳洲澳幣:60元匯率:22</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>泰國泰幣:1700元匯率:0.9</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>台灣台幣:1500元X</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="貨幣的功能與支付工具" id="q35" data-answer="C">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 35 題</span><h2>九上 4-1　貨幣的功能與支付工具</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>安安和媽媽一起逛大賣場，結帳時店員告知他現在因為是購物節期間，所以若選擇會員APP的電子支付方式會有減50元的優惠，但媽媽又想刷信用卡有點數回饋，安安則是有一張現金折價券，若用現金付款可打九折，請問以下關於他們付款的考量，何者描述正確? (Ａ)在支付方式中並無考量塑膠貨幣(Ｂ)店員建議的方式是以虛擬貨幣支付(Ｃ)媽媽選擇的方式具有延遲給付的特性(Ｄ)安安想要採用的屬於商品貨幣。</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>在支付方式中並無考量塑膠貨幣</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>店員建議的方式是以虛擬貨幣支付</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>媽媽選擇的方式具有延遲給付的特性</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>安安想要採用的屬於商品貨幣。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q36" data-answer="D">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 36 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>美美想購買某日本知名品牌的風衣外套3,600日圓，因此拜託日本的親戚幫忙購買。請根據附表判斷，若美美在今年12月時購買，會比去年12月時購買多付或少付新臺幣多少錢？年度新臺幣：日圓去年12月1：3.6今年12月1：4.8 (Ａ)多付約430元(Ｂ)少付約430元(Ｃ)多付約250元(Ｄ)少付約250元。</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>多付約430元</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>少付約430元</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>多付約250元</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>少付約250元。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="通貨膨脹與中央銀行" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 37 題</span><h2>九上 4-2　通貨膨脹與中央銀行</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>某官員在接受質詢時說︰「為避免新台幣過度升值對我國出口貿易產生不利影響，我們將會適時介入影響新臺幣的匯率、控制貨幣數量，以維持物價的穩定。」下列相關敘述何者正確？〔105.會考改編〕(Ａ)此為行政院經濟部長的發言(Ｂ)質詢他的應該是地方民意代表(Ｃ)該機關也可處理一般民眾的借貸(Ｄ)該機關負責發行法定貨幣。</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>此為行政院經濟部長的發言</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>質詢他的應該是地方民意代表</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>該機關也可處理一般民眾的借貸</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>該機關負責發行法定貨幣。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 38 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>附表是甲、乙兩國匯率變動的情形，以出口商品到乙國為主的甲國A企業，看到此變化後感到很憂心，但另一間B企業卻感到欣喜。根據附表內容判斷，若甲國的物價水準維持不變，下列何者描述正確？〔109.會考改編〕時間1甲幣可兌換的乙幣去年10今年20 (Ａ)甲國A企業煩惱僅是考量運費成本(Ｂ)甲國正面臨嚴重的通貨膨脹(Ｃ)甲國B企業可能為進口商(Ｄ)乙國人到甲國旅遊意願上升。</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>甲國A企業煩惱僅是考量運費成本</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>甲國正面臨嚴重的通貨膨脹</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>甲國B企業可能為進口商</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>乙國人到甲國旅遊意願上升。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q39" data-answer="C">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 39 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>幾個朋友分享自己工作的甘苦談，下列何人所任職的公司較能提高員工的向心力？(Ａ)小芙：「為了團隊溝通順利，通常升遷的都是老闆的親戚」(Ｂ)費倫：「公司讓我們每個月多休一天假，不過薪水比法定基本月薪少一點」(Ｃ)梅爾：「我們公司會讓我們依法請家庭照顧假，若有需要還可申請補助」(Ｄ)修塔：「主管認為組織工會會影響職場氣氛不佳，他說有困難提出個人建議就好。」</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>小芙：「為了團隊溝通順利，通常升遷的都是老闆的親戚」</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>費倫：「公司讓我們每個月多休一天假，不過薪水比法定基本月薪少一點」</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>梅爾：「我們公司會讓我們依法請家庭照顧假，若有需要還可申請補助」</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>修塔：「主管認為組織工會會影響職場氣氛不佳，他說有困難提出個人建議就好。」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q40" data-answer="A">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 40 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>交通部觀光局邀請日本知名藝人為臺灣拍攝觀光宣傳影片，以吸引日本人來臺旅遊，但在宣傳活動的某段期間，因匯率劇烈波動，反而導致當時日本人來臺旅遊人次呈現負成長。上述觀光局作法所希望影響的消費行為因素，與該段期間匯率變化的情況，最可能為下列何項組合？〔106.會考題〕(Ａ)個人偏好、新臺幣相對日幣升值(Ｂ)預期心理、新臺幣相對日幣升值(Ｃ)所得收入、新臺幣相對日幣貶值(Ｄ)商品價格、新臺幣相對日幣貶值。</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>個人偏好、新臺幣相對日幣升值</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>預期心理、新臺幣相對日幣升值</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>所得收入、新臺幣相對日幣貶值</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>商品價格、新臺幣相對日幣貶值。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q41" data-answer="A">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 41 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>請問若當事人在上述文章的行為皆為屬實，則何者並非畫線處所提及之其相關法規? (Ａ)《就業保險法》(Ｂ)《勞動基準法》(Ｃ)《民法》(Ｄ)《性別平等工作法》</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>《就業保險法》</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>《勞動基準法》</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>《民法》</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>《性別平等工作法》</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 42 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>若該員工因職場霸凌而被迫非自願離職，則下列何項為我國依法可給予的保障? (Ａ)可申請免費職業訓練(Ｂ)可依社會保險獲得失業給付(Ｃ)已符合社會救助的資格(Ｄ)依《憲法》可獲得醫療賠償</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>可申請免費職業訓練</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>可依社會保險獲得失業給付</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>已符合社會救助的資格</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>依《憲法》可獲得醫療賠償</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q43" data-answer="B">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 43 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>根據上述文章判斷，我國為何需要立法保障受雇者的勞動權益? (Ａ)因為貧富差距大影響就業環境(Ｂ)職場上的權力不對等容易影響受雇者權益(Ｃ)失業者也需要被保障工作權(Ｄ)就業歧視容易發生在身心障礙者身上</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>因為貧富差距大影響就業環境</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>職場上的權力不對等容易影響受雇者權益</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>失業者也需要被保障工作權</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>就業歧視容易發生在身心障礙者身上</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="匯率" id="q44" data-answer="D">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 44 題</span><h2>九上 5-3　匯率</h2></div></div>
+  <div class="context"><strong>題組（第 44～47 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-44-47.png" alt="第 44～47 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>阿牛經營一間販售進口牛乳的企業，對紐西蘭的匯率變化如附圖，請問在免關稅的條件下何時進口紐西蘭的牛乳能最有利?月份三月五月七月九月十二月匯率1:19.6 1:18.8 1:19.4 1:20.2 1:18.2 (紐幣:台幣) (Ａ)三月(Ｂ)五月(Ｃ)九月(Ｄ)十二月</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>三月</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>五月</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>九月</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>十二月</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q45" data-answer="A">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 45 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="context"><strong>題組（第 44～47 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-44-47.png" alt="第 44～47 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>凱凱是受這波影響而倒閉的酪農業受雇者，根據上述文章，若他希望能獲得政府提供的輔導與補助，應該是基於我國的何項法規而能獲得協助？(Ａ)《就業保險法》(Ｂ)《民法》(Ｃ)《性別工作平等法》(Ｄ)《消費者保護法》</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>《就業保險法》</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>《民法》</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>《性別工作平等法》</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>《消費者保護法》</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q46" data-answer="C">
+  <div class="q-head"><span class="num">46</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 46 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="context"><strong>題組（第 44～47 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-44-47.png" alt="第 44～47 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q46.png" alt="第 46 題題目"></div><p class="stem" hidden>小文是一間鮮乳農場的員工，但因為近期受到鮮乳市場變化的影響，老闆請他暫時先放三週的「無薪假」，請問關於他的現況描述，何者正確? (Ａ)非市場勞動力(Ｂ)無酬勞動者(Ｃ)屬於就業者(Ｄ)屬於失業者</p>
+  <div class="options"><label class="option"><input type="radio" name="q46" value="A"><span class="letter">A</span><span>非市場勞動力</span></label><label class="option"><input type="radio" name="q46" value="B"><span class="letter">B</span><span>無酬勞動者</span></label><label class="option"><input type="radio" name="q46" value="C"><span class="letter">C</span><span>屬於就業者</span></label><label class="option"><input type="radio" name="q46" value="D"><span class="letter">D</span><span>屬於失業者</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q47" data-answer="B">
+  <div class="q-head"><span class="num">47</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 47 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="context"><strong>題組（第 44～47 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-44-47.png" alt="第 44～47 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q47.png" alt="第 47 題題目"></div><p class="stem" hidden>從上述文章來看，等明年協定生效後，我國酪農市場勢必會產生變化，請問若以市場與消費者需求因素來說，何者描述正確? (Ａ)消費者會選擇我國鮮乳是基於商品價格的考量(Ｂ)標章的區隔是為了影響個人偏好(Ｃ)我國鮮乳市場會轉變成競爭程度較低市場(Ｄ)鮮乳</p>
+  <div class="options"><label class="option"><input type="radio" name="q47" value="A"><span class="letter">A</span><span>消費者會選擇我國鮮乳是基於商品價格的考量</span></label><label class="option"><input type="radio" name="q47" value="B"><span class="letter">B</span><span>標章的區隔是為了影響個人偏好</span></label><label class="option"><input type="radio" name="q47" value="C"><span class="letter">C</span><span>我國鮮乳市場會轉變成競爭程度較低市場</span></label><label class="option"><input type="radio" name="q47" value="D"><span class="letter">D</span><span>鮮乳</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="通貨膨脹與中央銀行" id="q48" data-answer="C">
+  <div class="q-head"><span class="num">48</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 48 題</span><h2>九上 4-2　通貨膨脹與中央銀行</h2></div></div>
+  <div class="context"><strong>題組（第 48～50 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-48-50.png" alt="第 48～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q48.png" alt="第 48 題題目"></div><p class="stem" hidden>關於土耳其的現況，以下何者描述錯誤? (Ａ)該國民眾儲蓄的動機下降(Ｂ)銀行發行信用卡不易獲利(Ｃ)政府補助有助於減緩國家通膨(Ｄ)此時機適合出口商品到美國</p>
+  <div class="options"><label class="option"><input type="radio" name="q48" value="A"><span class="letter">A</span><span>該國民眾儲蓄的動機下降</span></label><label class="option"><input type="radio" name="q48" value="B"><span class="letter">B</span><span>銀行發行信用卡不易獲利</span></label><label class="option"><input type="radio" name="q48" value="C"><span class="letter">C</span><span>政府補助有助於減緩國家通膨</span></label><label class="option"><input type="radio" name="q48" value="D"><span class="letter">D</span><span>此時機適合出口商品到美國</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="失業與勞工權益" id="q49" data-answer="B">
+  <div class="q-head"><span class="num">49</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 49 題</span><h2>九上 7-2　失業與勞工權益</h2></div></div>
+  <div class="context"><strong>題組（第 48～50 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-48-50.png" alt="第 48～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q49.png" alt="第 49 題題目"></div><p class="stem" hidden>有關文章中的男孩沙辛與其家庭現況的描述，若在我國發生，請問何者描述正確? (Ａ)男孩基於《勞動基準法》屬於童工，需監護人同意才可打工(Ｂ)沙辛家庭獲得的補助，是基於社會正義(Ｃ)沙辛父親從事的工作為非市場勞動(Ｄ)沙辛可以透過《就業保險法》尋求更好的職業訓練。</p>
+  <div class="options"><label class="option"><input type="radio" name="q49" value="A"><span class="letter">A</span><span>男孩基於《勞動基準法》屬於童工，需監護人同意才可打工</span></label><label class="option"><input type="radio" name="q49" value="B"><span class="letter">B</span><span>沙辛家庭獲得的補助，是基於社會正義</span></label><label class="option"><input type="radio" name="q49" value="C"><span class="letter">C</span><span>沙辛父親從事的工作為非市場勞動</span></label><label class="option"><input type="radio" name="q49" value="D"><span class="letter">D</span><span>沙辛可以透過《就業保險法》尋求更好的職業訓練。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="通貨膨脹與中央銀行" id="q50" data-answer="A">
+  <div class="q-head"><span class="num">50</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 50 題</span><h2>九上 4-2　通貨膨脹與中央銀行</h2></div></div>
+  <div class="context"><strong>題組（第 48～50 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-48-50.png" alt="第 48～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q50.png" alt="第 50 題題目"></div><p class="stem" hidden>在土耳其第一大城伊斯坦堡，小吃店裡的一碗羊肉湯約要270里拉（約台幣240元）、庶民美食土耳其沙威瑪（Döner）為355里拉（約台幣320元）、土耳其人生活中必備的紅茶也從一杯40里拉（台幣36元）起跳，但當地民眾仍然會掏錢消費，而支持他們購買力的主要原因是國內瘋狂的加薪制度。在土耳其，當政府調漲基本薪資時，所有受雇的勞工不論在私人企業或是公家機關，都會受益跟著調薪，再加上提前借貸消費的習慣，使得人民仍能在困境中繼續維持生活。請問關於土耳其貨幣的描述，何者正確? (Ａ)法定貨幣價值下降(Ｂ)法定貨幣價值上升(Ｃ)貨幣價值不變(Ｄ)已多改為以物易物的形式交易試題結束，請記得再次檢查，祝答題順利。</p>
+  <div class="options"><label class="option"><input type="radio" name="q50" value="A"><span class="letter">A</span><span>法定貨幣價值下降</span></label><label class="option"><input type="radio" name="q50" value="B"><span class="letter">B</span><span>法定貨幣價值上升</span></label><label class="option"><input type="radio" name="q50" value="C"><span class="letter">C</span><span>貨幣價值不變</span></label><label class="option"><input type="radio" name="q50" value="D"><span class="letter">D</span><span>已多改為以物易物的形式交易</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 上 九年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 九上第三次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 九上第三次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+

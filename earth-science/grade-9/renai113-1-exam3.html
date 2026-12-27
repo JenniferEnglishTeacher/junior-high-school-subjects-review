@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地科 九上第三次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>地科 九上第三次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 上 九年級第三次段考試題，收錄 50 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 50</span></div>
+<main>
+<article class="card" data-chapter="化石與地質年代" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 1 題</span><h2>6-2④　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>化石為古代生物的遺骸或活動所留下的痕跡，包括生理作用的排泄物等。下列岩石中，何組找到完整化石的機會最大？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>板岩、石灰岩</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>砂岩、花岡岩</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>大理岩、頁岩</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>砂岩、石灰岩【習題】()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地層的先後順序" id="q2" data-answer="B">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 2 題</span><h2>6-2③　地層的先後順序</h2></div></div>
+  <div class="context"><strong>題組（第 2～3 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-2-3.png" alt="第 2～3 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>我們可以從地層排列的順序，和其中所含的化石種類，判定下列哪些訊息？(甲)岩層的沉積環境、(乙)岩層形成的年代、(丙)地球形成的年代、(丁)生物演化的過程。【習題】</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>甲丙</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>甲乙丁</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>甲乙丙丁()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地層的先後順序" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 3 題</span><h2>6-2③　地層的先後順序</h2></div></div>
+  <div class="context"><strong>題組（第 2～3 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-2-3.png" alt="第 2～3 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>右圖是子郁在整理野外記錄的地質資料後，根據資料用鉛筆初步繪製但尚未完成的地層剖面示意圖。此外，資料上還記載著該地層存在斷層與岩脈，且由斷層與岩脈的關係可知：剖面中的岩脈是在斷層之後才形成。若岩脈以灰色表示，斷層以粗黑實線表示，則完成後的示意圖最接近下列何者？【習題】</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 4 題</span><h2>6-2④　化石與地質年代</h2></div></div>
+  <div class="context"><strong>題組（第 4～9 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-4-9.png" alt="第 4～9 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>右圖為甲、乙、丙、丁四種生物化石的生存年代，圖中黑色長條代表該生物生存的地質年代範圍。若在某地層中找到甲生物化石，卻找不到丁生物化石，則下列推論何者最合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>該地層的年代為寒武紀</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>該地層不會有乙生物化石</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>該地層可能有丙生物化石</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>甲、丁兩生物沒有生存在同一地質年代</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q5" data-answer="A">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 5 題</span><h2>6-2④　化石與地質年代</h2></div></div>
+  <div class="context"><strong>題組（第 4～9 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-4-9.png" alt="第 4～9 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>關於地質年代表的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>隱生元的時間較顯生元的時間長</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>隱生元沒有生命出現</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>目前發現最古老的化石出現在寒武紀</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>利用化石可以得知地層距今多少年前生成()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q6" data-answer="D">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 6 題</span><h2>6-2④　化石與地質年代</h2></div></div>
+  <div class="context"><strong>題組（第 4～9 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-4-9.png" alt="第 4～9 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>根據右表判斷下列敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>三葉蟲曾生活在志留紀的陸地上</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>二疊紀和三疊紀之間的生物滅絕事件，只促成大型爬蟲類生物的發展</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>若某地層內可找到三葉蟲、甲冑魚和鱗木的化石，則此地層最有可能形成於石炭紀</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>菊石類生物從古生代開始發展，在古生代晚期曾減少，直到中生代末期才滅絕()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q7" data-answer="D">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 7 題</span><h2>6-2④　化石與地質年代</h2></div></div>
+  <div class="context"><strong>題組（第 4～9 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-4-9.png" alt="第 4～9 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>某化石經鑑定得知已存在四千五百萬年之久，則該化石形成的地質年代為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>前寒武紀</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>古生代</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>中生代</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>新生代()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 8 題</span><h2>6-2④　化石與地質年代</h2></div></div>
+  <div class="context"><strong>題組（第 4～9 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-4-9.png" alt="第 4～9 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>下列哪一種生物是在極繁盛時突然滅絕的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>三葉蟲</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>甲冑魚</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>鱗木</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>筆石類()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地層的先後順序" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 9 題</span><h2>6-2③　地層的先後順序</h2></div></div>
+  <div class="context"><strong>題組（第 4～9 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-4-9.png" alt="第 4～9 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>右圖為某地的地質剖面示意圖，沉積岩層A內含四個火成岩碎屑(成分同火成岩層B)，請問形成火成岩碎屑的年代約為多少年前？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>1.3×10 7</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>1.4×10 7</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>1.5×10 7</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>1.6×10 7年前()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 10 題</span><h2>6-2④　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>在某地的同一岩層中找到暴龍和三觭龍的化石。依據前述地層中的化石證據，下列推論何者最合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>牠們的血緣關係相近</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>牠們的生存年代相近</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>牠們的食物種類相近</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>牠們的身體構造相近地球科學第1頁，共四頁()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地層的先後順序" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 11 題</span><h2>6-2③　地層的先後順序</h2></div></div>
+  <div class="context"><strong>題組（第 11～12 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-11-12.png" alt="第 11～12 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>右圖為某地的地層剖面示意圖，圖中的丁為斷層、己為岩脈、戊為侵蝕面。若此地地層未曾倒轉，則下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>己岩脈是火成岩</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>若乙礫岩發現三葉蟲化石，則甲砂岩一定是中生代岩層</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>戊侵蝕面代表沉積中斷</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>丁斷層為逆斷層()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地層的先後順序" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 12 題</span><h2>6-2③　地層的先後順序</h2></div></div>
+  <div class="context"><strong>題組（第 11～12 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-11-12.png" alt="第 11～12 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 11 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-1-exam3/q11.png" alt="第 11 題題目"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>承上題，關於該地層的地質事件發生的先後順序，下列何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>丁斷層的發生較己岩脈的侵入晚</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>甲砂岩的沉積較己岩脈的侵入晚</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>己岩脈的侵入較戊侵蝕面的形成晚</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>丁斷層的發生較戊侵蝕面的形成晚()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="宇宙的層級與距離" id="q13" data-answer="A">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 13 題</span><h2>7-1①　宇宙的層級與距離</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>用肉眼觀看夜空，數量最多的是下列哪一種星體？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>恆星</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>行星</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>衛星</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>流星()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽系與八大行星" id="q14" data-answer="A">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 14 題</span><h2>7-1②　太陽系與八大行星</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>太陽系有幾顆恆星？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>1顆</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>10顆</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>約十萬顆</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>約兩千億顆()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="宇宙的層級與距離" id="q15" data-answer="A">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 15 題</span><h2>7-1①　宇宙的層級與距離</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>明澤夜晚仰望星空，觀察到距離地球26光年遠的織女星。下列關於織女星的推論，何者最合理(光速為3×10 5公里／秒)？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>織女星距離地球約26×365×24×60×60×3×10 5公里</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>織女星的體積是地球的26倍</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>明澤觀察到的織女星是26年前形成的</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>織女星的直徑約為26光年()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽系與八大行星" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 16 題</span><h2>7-1②　太陽系與八大行星</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>甲)流星、(乙)冥王星、(丙)海王星、(丁)北極星、(戊)小行星。上述天體中，哪些必須靠反射別的星體光線才能讓我們看見？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>甲乙丙丁戊</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>乙丙丁戊</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>甲乙丙戊</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>乙丙戊()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽系與八大行星" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 17 題</span><h2>7-1②　太陽系與八大行星</h2></div></div>
+  <div class="context"><strong>題組（第 17～18 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-17-18.png" alt="第 17～18 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>在太陽系之中，地球獨具豐富生命現象，下列何者不是其主要原因？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>與太陽的距離適中，使地表的溫度適合生物生存</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>地表豐富的水可調節氣候，平衡能量</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>具有一顆天然衛星，其強大的磁力線可保護地球生命</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>大氣中的臭氧層阻隔大部分的紫外線進入地表()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="宇宙的層級與距離" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 18 題</span><h2>7-1①　宇宙的層級與距離</h2></div></div>
+  <div class="context"><strong>題組（第 17～18 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-17-18.png" alt="第 17～18 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>右圖是學生整理的宇宙組織關係圖，甲、乙、丙代表三個不同層級的結構，且三者在空間中的大小關係為甲＞乙＞丙。下列有關三者的敘述，何者最合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>若甲是太陽系，則乙可填入星系</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>若甲是銀河系，則乙可填入太陽</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>若乙是行星，則丙可填入恆星</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>若乙是銀河系，則丙可填入星系【習題】()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽系與八大行星" id="q19" data-answer="C">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 19 題</span><h2>7-1②　太陽系與八大行星</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>下表中有關類地行星與類木行星的比較，哪一選項是錯誤的？【習題】選項</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="宇宙的層級與距離" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 20 題</span><h2>7-1①　宇宙的層級與距離</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>下列何者與地球間的直線距離最遠？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>太陽</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>海王星</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>哈雷彗星</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>銀河系中心【習題】()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="宇宙的層級與距離" id="q21" data-answer="C">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 21 題</span><h2>7-1①　宇宙的層級與距離</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>已知甲恆星位於仙女座星系之內，因甲恆星離地球太遠，只能用望遠鏡觀察。關於甲恆星的推論，下列何者最合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>甲恆星位於銀河系內，但不位於太陽系內</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>甲恆星位於銀河系內，也位於太陽系內</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>甲恆星不位於銀河系內，也不位於太陽系內</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>甲恆星不位於銀河系內，但位於太陽系內()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽系與八大行星" id="q22" data-answer="B">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 22 題</span><h2>7-1②　太陽系與八大行星</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>右表為金星、地球、和火星的表面溫度、表面壓力和星球金星地球火星大氣主要成分的資料。下列關於三個星球的比較，表面溫度480℃15℃－100～0℃何者敘述正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>火星的大氣最稀薄，故流星發生表面氣壓90 atm 1 atm 0.007 atm的數量較多</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>火星的晝夜溫差最大</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>火星的水主大氣主要約95％78％N 2約95％要是以液態的水存在</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>金星和火星的主要大氣成分成分CO 2 21％O 2 CO 2都是二氧化碳，故溫室效應皆強()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽系與八大行星" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 23 題</span><h2>7-1②　太陽系與八大行星</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>若太空船航行到金星軌道附近，此時太空人用肉眼觀察到的天體與之前他在地球上看到的相比較，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>織女星看起來變暗</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>太陽看起來變大</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>月亮看起來變小</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>星座的形狀看起來相同()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球自轉與晝夜" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 24 題</span><h2>7-2①　地球自轉與晝夜</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>春分當天，由南極上空向下俯看地球，則下列哪一個圖形最能表示地球自轉與公轉的方向？（圖中黑點表示地球的南極點）</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球公轉與四季" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 25 題</span><h2>7-2②　地球公轉與四季</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>下列選項中，哪些是影響地球上季節變化的主要因素？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q26" data-answer="B">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 26 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>下列關於地球、月球的自轉、公轉一圈的時間，何者敘述是錯誤的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>地球自轉一圈為一天</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>月球自轉一圈為一小時</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>地球公轉一圈為一年</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>月球公轉一圈約為農曆一個月【習題】()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球自轉與晝夜" id="q27" data-answer="D">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 27 題</span><h2>7-2①　地球自轉與晝夜</h2></div></div>
+  <div class="context"><strong>題組（第 27～28 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-27-28.png" alt="第 27～28 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>甲)各國時間上的差異，即時差、(乙)四季變化、(丙)晝夜交替、(丁)天體的東升西落、(戊)一年中每天正午人影長度的變化。上述的自然現象中，有哪些純粹是由地球自轉所造成的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>甲乙丙丁戊</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>甲丙丁戊</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>丙丁</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>甲丙丁()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球公轉與四季" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 28 題</span><h2>7-2②　地球公轉與四季</h2></div></div>
+  <div class="context"><strong>題組（第 27～28 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-27-28.png" alt="第 27～28 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>右圖是某地在一年中，白晝與黑夜在一天中所占的時間關係圖，淺色區域表示白晝的時間範圍，深色區域表示黑夜的時間範圍，兩條黑色曲線由上至下分別是日出與日落時間變化。根據圖中資訊判斷，下列何者最合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>8月是晝長夜短，12月是晝短夜長</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>該地應該位在赤道以南的地區</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>不同月分的日落時間，最多相差約2個小時</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>不同月分的白晝長度，最多相差約10個小時【習題】</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球公轉與四季" id="q29" data-answer="C">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 29 題</span><h2>7-2②　地球公轉與四季</h2></div></div>
+  <div class="context"><strong>題組（第 29～32 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-29-32.png" alt="第 29～32 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>下列敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>地球在甲處時，太陽直射北回歸線</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>地球在乙處時，台灣的節氣接近秋分</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>地球在丙處時，地球在遠日點附近</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>地球在丁處時，北極圈為永晝、南極圈為永夜()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球公轉與四季" id="q30" data-answer="D">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 30 題</span><h2>7-2②　地球公轉與四季</h2></div></div>
+  <div class="context"><strong>題組（第 29～32 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-29-32.png" alt="第 29～32 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>住在台北市的君徳想在正午時，觀察到偏北方的竿影位置，則地球運行到下列哪一個位置時，他有可能觀察到此現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>甲處</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>乙處</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>丙處</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>甲、乙、丙處皆可以【習題】()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球公轉與四季" id="q31" data-answer="A">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 31 題</span><h2>7-2②　地球公轉與四季</h2></div></div>
+  <div class="context"><strong>題組（第 29～32 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-29-32.png" alt="第 29～32 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>當地球運行至甲處時，當天正午各處地表單位面積所接收的太陽輻射能量，下列何者最大？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>南回歸線</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>赤道</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>北回歸線</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>北極圈【習題】()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球自轉與晝夜" id="q32" data-answer="A">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 32 題</span><h2>7-2①　地球自轉與晝夜</h2></div></div>
+  <div class="context"><strong>題組（第 29～32 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-29-32.png" alt="第 29～32 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>右圖為某日、某時的地球晝夜示意圖，有關甲、乙、丙三個不同緯度的城市，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>甲城市現在的時間應該比乙城市現在的時間早</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>乙城市此日為晝夜等長</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>丙城市此時接近正午</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>此日甲城市的日照時間為三城市中最長【習題】()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽軌跡、竿影與晝夜長短" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 33 題</span><h2>7-2③　太陽軌跡、竿影與晝夜長短</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 32 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-1-exam3/q32.png" alt="第 32 題題目"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>承上題，下列何圖最能代表太陽光入射丙位置地面的方向? </p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>太陽光線</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>太陽光線</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>太陽光線</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>太陽光線南北南北南北南北()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球自轉與晝夜" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 34 題</span><h2>7-2①　地球自轉與晝夜</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>關於地球自轉與公轉的改變及其變化的敘述，下列何者較不合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>若地球不再公轉，其他維持現狀，則不再有四季變化</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>若地球不再公轉，其他維持現狀，則太陽仍會東升西落</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>若地球不再自轉，其他維持現狀，則不再有晝夜交替</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>若地球不再自轉，其他維持現狀，則月球仍有盈虧變化()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽軌跡、竿影與晝夜長短" id="q35" data-answer="B">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 35 題</span><h2>7-2③　太陽軌跡、竿影與晝夜長短</h2></div></div>
+  <div class="context"><strong>題組（第 35～36 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-35-36.png" alt="第 35～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>右圖為珊妮在住家附近，持續一年的時間，觀察太陽正午時在天空中位置的示意圖，珊妮發現太陽正午的位置只在圖中的甲、乙兩點之間移動，且乙在頭頂正上方。請問珊妮居住的地區，一年中被太陽直射幾次？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>0次</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>1次</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>2次</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>無法判斷()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽軌跡、竿影與晝夜長短" id="q36" data-answer="B">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 36 題</span><h2>7-2③　太陽軌跡、竿影與晝夜長短</h2></div></div>
+  <div class="context"><strong>題組（第 35～36 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-35-36.png" alt="第 35～36 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 35 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-1-exam3/q35.png" alt="第 35 題題目"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>承上題，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>當太陽正午位於甲點時，代表太陽直射赤道</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>珊妮居住的地點應該在南回歸線上</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>甲日的白晝長度是一年當中最長</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>當太陽正午位於乙點時，當天日出方位為東偏北，日落方位為西偏北()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="太陽軌跡、竿影與晝夜長短" id="q37" data-answer="C">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 37 題</span><h2>7-2③　太陽軌跡、竿影與晝夜長短</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>紹瑜和紹齊把每天正午時學校旗竿受日照所形成的竿影長度做成紀錄，發現竿影長度會隨時間而變化。今天天氣晴朗，他們發現正午時沒有竿影，表示陽光直射他們所在地，而此地緯度大約是北緯15度。若上一次正午沒有竿影之日距今恰好3個月。不考慮天氣的影響，未來半年內，下列四個地點，何者會先受到陽光直射？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>北緯23.5度</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>北緯20度</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>赤道</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>南緯23.5度地球科學第3頁，共四頁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球自轉與晝夜" id="q38" data-answer="B">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 38 題</span><h2>7-2①　地球自轉與晝夜</h2></div></div>
+  <div class="context"><strong>題組（第 38～42 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-38-42.png" alt="第 38～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>關於位於地表z處的人，其時間和看到太陽的位置，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>子夜，看不見太陽</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>清晨，東方地平線</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>正午，頭頂附近</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>黃昏，西方地平線()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q39" data-answer="D">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 39 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 38～42 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-38-42.png" alt="第 38～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>當月球運轉至丁處時，當天的月相為何？我們可以看見月球的哪個方位受光？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>上弦月，西方</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>上弦月，東方</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>下弦月，西方</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>下弦月，東方()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q40" data-answer="D">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 40 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 38～42 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-38-42.png" alt="第 38～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>當月球運轉至丙處時，月球東升的時間約為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>午夜</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>清晨</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>正午</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>黃昏()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q41" data-answer="A">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 41 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 38～42 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-38-42.png" alt="第 38～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>當月球由丙處運轉至甲處的過程中，地球自轉圈數最接近下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>15</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>22</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>30</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>180圈()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q42" data-answer="A">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 42 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 38～42 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-38-42.png" alt="第 38～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>月球由甲處運轉至丙處的過程中，關於月球表面的受光面積大小變化，下列敘述何者正確？(假設沒有日、月食的發生）</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>面積不變</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>面積越來越大</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>面積越來越小</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>先變大，再變小()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q43" data-answer="B">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 43 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>不同夜晚為何看到的月亮會有不同的形狀呢？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>地球自轉造成觀察月球的角度不同</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>日地月相對位置改變所造成</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>月球被地球陰影遮住的面積不同</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>月球被太陽照射到的表面積多寡【習題】()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q44" data-answer="B">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 44 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>理恬和芸竹某日傍晚散步時，看到西方天空的月亮如右圖所示，若她們想看到滿月，大約要再等多少時間？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>5</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>12</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>18</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>25天()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q45" data-answer="C">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 45 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>今年的國中教育會考第二天是五月十八日(農曆四月二十一日)，則住在澳洲的人看到的月相最接近下列何者？(若天氣是晴朗的) </p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>朔</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>上弦月</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>下弦月</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>滿月</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q46" data-answer="A">
+  <div class="q-head"><span class="num">46</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 46 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 46～48 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-46-48.png" alt="第 46～48 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q46.png" alt="第 46 題題目"></div><p class="stem" hidden>已知一圓周約360度，則地球在繞太陽公轉的軌道上，每日約前進多少度？</p>
+  <div class="options"><label class="option"><input type="radio" name="q46" value="A"><span class="letter">A</span><span>1</span></label><label class="option"><input type="radio" name="q46" value="B"><span class="letter">B</span><span>15</span></label><label class="option"><input type="radio" name="q46" value="C"><span class="letter">C</span><span>30</span></label><label class="option"><input type="radio" name="q46" value="D"><span class="letter">D</span><span>45度()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q47" data-answer="D">
+  <div class="q-head"><span class="num">47</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 47 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 46～48 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-46-48.png" alt="第 46～48 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q47.png" alt="第 47 題題目"></div><p class="stem" hidden>當月球繞地球公轉，從滿月到下一次滿月，表示圖中的月球要從何處轉到何處？</p>
+  <div class="options"><label class="option"><input type="radio" name="q47" value="A"><span class="letter">A</span><span>乙轉到丙</span></label><label class="option"><input type="radio" name="q47" value="B"><span class="letter">B</span><span>乙轉到丁</span></label><label class="option"><input type="radio" name="q47" value="C"><span class="letter">C</span><span>甲轉到丙</span></label><label class="option"><input type="radio" name="q47" value="D"><span class="letter">D</span><span>甲轉到丁()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q48" data-answer="C">
+  <div class="q-head"><span class="num">48</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 48 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 46～48 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-46-48.png" alt="第 46～48 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q48.png" alt="第 48 題題目"></div><p class="stem" hidden>當月相從滿月到下一次滿月，地球在繞太陽公轉的軌道上約前進多少度？</p>
+  <div class="options"><label class="option"><input type="radio" name="q48" value="A"><span class="letter">A</span><span>1</span></label><label class="option"><input type="radio" name="q48" value="B"><span class="letter">B</span><span>15</span></label><label class="option"><input type="radio" name="q48" value="C"><span class="letter">C</span><span>30</span></label><label class="option"><input type="radio" name="q48" value="D"><span class="letter">D</span><span>45度</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地球公轉與四季" id="q49" data-answer="D">
+  <div class="q-head"><span class="num">49</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 49 題</span><h2>7-2②　地球公轉與四季</h2></div></div>
+  <div class="context"><strong>題組（第 49～50 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-49-50.png" alt="第 49～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q49.png" alt="第 49 題題目"></div><p class="stem" hidden>根據右圖判斷雙子座流星雨發生時，地球所在位置約為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q49" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q49" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q49" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q49" value="D"><span class="letter">D</span><span>丁()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q50" data-answer="A">
+  <div class="q-head"><span class="num">50</span><div><span class="source">仁愛國中 113 上 九年級第三次段考 第 50 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 49～50 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-49-50.png" alt="第 49～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q50.png" alt="第 50 題題目"></div><p class="stem" hidden>下列何者是上表中影響觀賞條件的主要原因？</p>
+  <div class="options"><label class="option"><input type="radio" name="q50" value="A"><span class="letter">A</span><span>看農曆日期，近滿月通常不佳</span></label><label class="option"><input type="radio" name="q50" value="B"><span class="letter">B</span><span>與上表中的ZHR值有關</span></label><label class="option"><input type="radio" name="q50" value="C"><span class="letter">C</span><span>與季節有關，春、夏佳，秋、冬不佳</span></label><label class="option"><input type="radio" name="q50" value="D"><span class="letter">D</span><span>跟彗星當年釋出的碎屑數量有關</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 上 九年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('地科 九上第三次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='地科 九上第三次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
