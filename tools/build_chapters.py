@@ -371,7 +371,7 @@ class Mock:
 
 
 class Practice:
-    """題庫練習卷（數學 math/practice）。編號：g7a-2-2#q3。選擇題可以批改；非選擇題和題組只附答案與解析。"""
+    """題庫練習卷（math/practice、physics-chemistry/practice 等）。編號：g7a-2-2#q3。選擇題可以批改；非選擇題和題組只附答案與解析。"""
     def __init__(self, folder):
         self.f, self.pages = folder, {}
         self.t = {s['slug']: s['title'] for s in load(ROOT, folder, 'sets.json')}
@@ -483,6 +483,8 @@ def build(sub, do_verify=False):
                 quiz += sec('wrong', '錯題', f'{len(W)} 題', ''.join(wrong.card(x, G, seen) for x in W))
         elif K:
             quiz += sec('mock', '模擬考補充題', f'{len(K)} 題', ''.join(mock.card(x, G, seen) for x in K))
+        if R and not six:
+            quiz += sec('practice', '練習卷題目', f'{len(R)} 題，每題標出練習卷名稱與題號', ''.join(prac.card(x, G, seen) for x in R))
         tot = len(P) + len(W) + len(K) + sum(1 for x in R if prac.q(x).get('data-ans') and len(prac.q(x).select('.opts')) == 1)
         none = [t for t, l in (('會考歷屆試題（單題）', P), ('錯題', W)) if not l] if (past or wrong) and not c.get('review') else []
         if none:
@@ -491,7 +493,8 @@ def build(sub, do_verify=False):
         ppts = ''.join(f'<li><a href="{e(x["u"])}" target=_blank rel=noopener>{e(x["t"])}</a>{"　" + e(x["d"]) if x.get("d") else ""}</li>' for x in c.get('ppt', []))
         related = ''.join(f'<a href="./{r}.html">{e(C[r]["no"])} {e(C[r]["title"])}</a>' for r in c.get('chapters', []))
         toc = (f'<a href="#videos">▶ 影片 {nv}</a>' if nv else '') + ''.join(f'<a href="#s{i+1}">{e(re.sub("[*=]{2}", "", h))}</a>' for i, h in enumerate(heads)) + \
-              (f'<a href="#past">會考題 {len(P)}</a>' if P else '') + (f'<a href="#wrong">錯題 {len(W)}</a>' if W else '') + (f'<a href="#mock">模擬考 {len(K)}</a>' if K else '')
+              (f'<a href="#past">會考題 {len(P)}</a>' if P else '') + (f'<a href="#wrong">錯題 {len(W)}</a>' if W else '') + (f'<a href="#mock">模擬考 {len(K)}</a>' if K else '') + \
+              (f'<a href="#practice">練習卷 {len(R)}</a>' if R else '')
         if six:
             toc = ((f'<a href="#videos">① 影片 {nv}</a>' if nv else '') + ('<a href="#notes">② 概念講解</a>' if nhtml else '') + ('<a href="#ppt">③ PPT</a>' if c.get('ppt') else '') +
                    (f'<a href="#past">④ 會考題 {len(P)}</a>' if P else '') + (f'<a href="#mock">⑤ 模擬考 {len(K)}</a>' if K else '') + (f'<a href="#practice">⑥ 練習卷 {len(R)}</a>' if R else '') + (f'<a href="#wrong">錯題 {len(W)}</a>' if W else ''))
@@ -501,7 +504,7 @@ def build(sub, do_verify=False):
         page = HEAD.format(title=f'{e(full)}｜{M["name"]}章節影片與重點', desc=e(c.get('kw', c['title'])), ver=VER, c1=M['color'], c2=M['color2']) + f'''
 <div class="topbar"><a href="./index.html">← {M["name"]}所有章節</a><a href="../index.html">各科章節</a><a href="../../index.html">全科總覽</a></div>
 <header class="hero"><p class="eyebrow">{M["name"]}・{e(gname)}</p><h1>{e(full)}</h1>{f'<p class="lead">{inline(c["lead"])}</p>' if c.get("lead") else ''}<nav class="toc">{toc}</nav></header>
-<main>{PQCSS if six else ''}
+<main>{PQCSS if six or R else ''}
 {f'<section class="videos" id="videos"><h2 class="part">{"① 影片講解<small>觀看次數最多的 " + str(M["video_top"]) + " 部，點縮圖直接播放</small>" if six else "影片講解<small>依觀看次數由高到低，點縮圖直接播放</small>"}</h2><div class="vids">{vhtml}</div><p class="readat">觀看次數為 YouTube 顯示的約略值，讀取日期：{read}</p></section>' if nv else f'<p class="none" id="videos">指定的頻道（{e(chlist)}）目前找不到專講這一節的影片。</p>'}
 {'' if six else (f'<section class="note links"><h2>講義與連結</h2><ul>{links}</ul></section>' if links else '')}
 {f'<h2 class="part" id="notes">{"② 概念講解：公式與圖表" if six else "重點整理"}</h2>{nhtml}' if nhtml else ''}{(chr(10) + f'<section class="note links" id="ppt"><h2>③ PPT 互動複習</h2><p>點下面的連結開啟老師的總複習互動網頁，再從網頁上的「目錄」選這一節的單元。</p><ul>{ppts}</ul></section>' if ppts else '') + (f'<section class="note links"><h2>講義與連結</h2><ul>{links}</ul></section>' if links else '') if six else ''}
