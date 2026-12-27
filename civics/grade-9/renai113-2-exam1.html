@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 九下第一次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 九下第一次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 下 九年級第一次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="科技發展與倫理" id="q1" data-answer="B">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 1 題</span><h2>九下 1-1　科技發展與倫理</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>根據右列內容判邁入21世紀，海洋資源已開始面臨斷，最有可能探討耗竭的危機。探究其根源，與科技發下列哪個主題？展有密切關係，從罐頭、冷凍技術的</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q2" data-answer="A">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 2 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>近年來由於網路通訊軟體發達，大量訊息在手機的聯繫群組間快速流傳。右圖是小芳家庭群組裡的對話，根據圖中內容判斷，在網路科技發達的時代，下列何者更應受到重視？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>媒體識讀的素養</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>醫療技術的提升</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>資訊科技的設備</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>個人隱私的保障【109會考修改】</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="科技發展與倫理" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 3 題</span><h2>九下 1-1　科技發展與倫理</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>在警政署的統計數據中，網購詐騙比例高。詐騙集團在網站張貼不實資訊、盜用商品頁面供買家下單，或者隨機寄送劣質、未購買的商品給買家，導致買家受騙。下列敘述，何者最能呼應上文？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>民眾可能轉發錯誤的網路資訊，讓不實訊息流傳</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>網購詐騙問題可能導致消費者隱私權遭受到侵害</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>五花八門的廣告，使得網路購物的比率大幅下降</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>網路詐騙使消費者對網購的信賴度產生負面影響</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q4" data-answer="D">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 4 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>有關智慧財產權的保障，請判斷下列哪位同學的說法正確？(Ａ)丞丞：著作財產權的保障期限為登記開始，至著作人死後50年為止(Ｂ)洋洋：若超過合理使用的規範，又未徵求著作權人的同意即使用其作品，只要負民事責任即可(Ｃ)平平：我將做報告用的書籍整本影印給同學，因為是基於教育目的使用，所以不會受罰(Ｄ)安安：我寫的小說雖然尚未出版，但仍受《著作權法》所保障。</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>丞丞：著作財產權的保障期限為登記開始，至著作人死後50年為止</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>洋洋：若超過合理使用的規範，又未徵求著作權人的同意即使用其作品，只要負民事責任即可</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>平平：我將做報告用的書籍整本影印給同學，因為是基於教育目的使用，所以不會受罰</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>安安：我寫的小說雖然尚未出版，但仍受《著作權法》所保障。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q5" data-answer="C">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 5 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>浩誠在圖書館看到某本書的部分內容如下。從內容推知，該書最適合做為以下哪個主題的討論素材？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q6" data-answer="C">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 6 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>根據聯合國難民署的全球趨勢報告，截至2021年底，總共有8,930萬人因遭受戰爭、暴力、迫害及人權侵犯而被迫流離失所。此數字較2020年增加8%，比10年前上升超過2倍。下列對於「難民」的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>國際難民保護的規範主要是依照移入國的法律規定</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>難民申請者的主要來源是「想要定居在外國」的非法移民</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>相較於移民，難民大多無法安全回到家鄉，並受到政府的保護</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>現今的難民定義，包括氣候、經濟或教育因素造成的移動人口。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="臺灣的國際參與" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 7 題</span><h2>九下 3-2　臺灣的國際參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>2020年美國眾議院通過簡稱《臺北法案》的《臺灣友邦國際保護暨強化倡議法案》，該法案呼籲美國靠其影響力或其他方式，支持臺灣不以主權國家成為國際組織會員，並在其他適當組織中取得觀察員身分。同時，也鼓勵增進美臺雙邊經貿關係。請問：依據上文，此法案希望美國支持臺灣加入國際組織。我國已是哪個政府間國際組織成員？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>國際特赦組織</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>世界貿易組織</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>世界衛生組織</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>東南亞國家協會。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q8" data-answer="A">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 8 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>課堂上，同學們針對全球化的議題進行討論，下列哪位同學的發言有誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>志翔：因為科技及交通運輸等因素的改善，才興起的新概念</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>榆鈞：以多種面向快速流動，每種面向相互重疊、交互影響</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>元廷：可透過有些跨國企業擴張，在開發中國家開設血汗工廠</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>詒真：各國參加國際組織共同制定經濟政策。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="臺灣的國際參與" id="q9" data-answer="C">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 9 題</span><h2>九下 3-2　臺灣的國際參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>就讀大學的欽耀想要利用暑假報名以下這個計畫，這個計畫可以幫助欽耀實踐哪項世界公民責任？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="臺灣的國際參與" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 10 題</span><h2>九下 3-2　臺灣的國際參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>「開店是事業，到尼泊爾蓋學校是志業」，臺灣單車環遊世界第一人的胡榮華近年集資前往尼泊爾蓋學校，提供當地學童教育機會，也對於臺灣的國際聲望產生影響。下列何者最適合說明上文主旨？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>透過教育的力量能讓貧窮的孩子有翻身機會</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>幫助他國也是一個讓臺灣被世界看到的方式</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>積極參與國際事務讓我國外交事務運作順利</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>臺灣的國際聲望有賴民間團體的主導與協助</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="臺灣的國際參與" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 11 題</span><h2>九下 3-2　臺灣的國際參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>臺南三位高中學生因蹲在路口撿菸蒂，被拍照上傳網路分享，網友均紛紛稱讚。不久後這三位學生決定發起「探得無菸」活動，號召更多人加入撿拾菸蒂行列，活動事前透過粉專及社群媒體發布訊息宣傳，活動當日共計有14所學校，將近150名學生報名響應。下列何者最適合說明上述的事件？(Ａ)網路科技發達傳統學校教育將被取代(Ｂ)利用網路平臺讓民眾暢所欲言(Ｃ)個人資料外洩會對民眾隱私造成威脅(Ｄ)運用科技力量發揮關懷社會的影響力。</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>網路科技發達傳統學校教育將被取代</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>利用網路平臺讓民眾暢所欲言</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>個人資料外洩會對民眾隱私造成威脅</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>運用科技力量發揮關懷社會的影響力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 12 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>網路流傳柿子和優酪乳一起食用會引發中毒反應，有專家出面指出，這兩種食物一起吃並不會中毒，提醒民眾若有類似食物一起食用會影響健康的說法，常常都是謠言，建議小心求證，勿引起恐慌。上述事件凸顯出科技發展帶來的哪一項問題？(Ａ)個人資料外洩(Ｂ)訊息真假難辨(Ｃ)犯罪問題增加(Ｄ)破壞生態環境。</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>個人資料外洩</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>訊息真假難辨</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>犯罪問題增加</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>破壞生態環境。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q13" data-answer="D">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 13 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>根據我國法律規定，引用他人著作必須在合理的範圍內，請判斷下列何人的引用不在合理範圍內？(Ａ)顗誠：為了完成教授指派的報告，我引述知名科學期刊部分內容(Ｂ)語安：同學借我的一本懸疑小說超級好看，我將其中一個章節影印下來收藏(Ｃ)名禎：我去拍攝臺北各觀光景點並加以介紹，製作成影片上傳(Ｄ)桐銜：我下載今年知名韓國偶像團體歌曲後，放在自營餐館播放。</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>顗誠：為了完成教授指派的報告，我引述知名科學期刊部分內容</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>語安：同學借我的一本懸疑小說超級好看，我將其中一個章節影印下來收藏</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>名禎：我去拍攝臺北各觀光景點並加以介紹，製作成影片上傳</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>桐銜：我下載今年知名韓國偶像團體歌曲後，放在自營餐館播放。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 14 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>朝日國小合唱團想選一首膾炙人口的經典歌曲做為比賽的曲目，若想避免侵權問題，如果你是合唱團老師，最有可能會採用下列何種做法讓學生可以在不侵權的情況下唱到歌曲？(Ａ)搜尋YouTube上經典歌曲直接下載(Ｂ)在選擇歌曲著作人死亡超過50年的歌曲(Ｃ)找尋在公開場合從未被唱過的歌曲(Ｄ)比賽時公開感謝該首歌曲的創作者。</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>搜尋YouTube上經典歌曲直接下載</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>在選擇歌曲著作人死亡超過50年的歌曲</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>找尋在公開場合從未被唱過的歌曲</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>比賽時公開感謝該首歌曲的創作者。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 15 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>公民老師將各國際組織的名稱做成牌卡，請學生依據是否具有官方性質作配對。請問：下列哪一組牌卡的配對正確？(Ａ)聯合國—國際非政府組織(Ｂ)國際特赦組織—政府間國際組織(Ｃ)世界貿易組織—國際非政府組織(Ｄ)無國界醫生—國際非政府組織。</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>聯合國—國際非政府組織</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>國際特赦組織—政府間國際組織</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>世界貿易組織—國際非政府組織</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>無國界醫生—國際非政府組織。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化下的文化" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 16 題</span><h2>九下 2-2　全球化下的文化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>臺灣的大眾文化受日韓及歐美文化影響甚鉅，但在地文化特色也逐漸興起，透過重新包裝結合現代科技，使傳統藝術，例如:歌仔戲、布袋戲與皮影戲等都得以再度蔚為風潮。下列何者最足以解釋上述現象? </p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>各國文化發展從多元化到單一化</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>喜愛日韓與歐美文化即崇洋媚外</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>臺灣傳統在地文化成為主流文化</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>全球文化與本土文化的多元並存。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 17 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>同學會中許久不見的朋友互相分享近況，如右圖。如果要為對話內容下一個標題，下列何者最適合？(Ａ)全球化造成貧富不均的問題(Ｂ)各國人才在全球快速流動(Ｃ)每個人受全球化的影響有所差異(Ｄ)全球化造成國家失業率上升。</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>全球化造成貧富不均的問題</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>各國人才在全球快速流動</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>每個人受全球化的影響有所差異</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>全球化造成國家失業率上升。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 18 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>雨揚在撰寫以「全球化」為主題的報告，於是蒐集了相關的報導與資料。下列何項最不適合出現在他的報告內容中？(Ａ)亞洲現的新型疾病迅速傳播至美洲(Ｂ)2023年臺灣春季降水普遍減少，中南部縣市水情吃緊，面臨史上最嚴重乾旱(Ｃ)全球暖化日益嚴重，乾旱、熱浪等極端氣候更加頻繁出現，將衝擊糧食供應(Ｄ)車用晶片缺貨使汽車業者被迫減產，各國政府紛紛請求臺灣半導體大廠增產。</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>亞洲現的新型疾病迅速傳播至美洲</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>2023年臺灣春季降水普遍減少，中南部縣市水情吃緊，面臨史上最嚴重乾旱</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>全球暖化日益嚴重，乾旱、熱浪等極端氣候更加頻繁出現，將衝擊糧食供應</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>車用晶片缺貨使汽車業者被迫減產，各國政府紛紛請求臺灣半導體大廠增產。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q19" data-answer="A">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 19 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>許多跨國企業在中國的代工廠都有壓榨員工權益的案例傳出，甚至有企業被媒體報導為「血汗工廠」，為了壓低成本不擇手段地壓縮勞工應有的權益。上述這些跨國企業壓榨當地勞工的作法可能會使得哪一問題更加嚴重？(Ａ)擴大國際間的貧富差距(Ｂ)該國勞工失業率上升(Ｃ)消費者的權益沒有保障(Ｄ)高技術人才的薪資過高。</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>擴大國際間的貧富差距</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>該國勞工失業率上升</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>消費者的權益沒有保障</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>高技術人才的薪資過高。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q20" data-answer="B">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 20 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>一份由美國半導體行業協會發布的研究報告，預估若臺灣因故有一年的時間無法生產晶片，將為全球帶來5,000億美元的損失，且全球電子供應鏈將會因此直接停擺，顯示臺灣在全球電子產業占有極關鍵的地位。根據上文內容，下列敘述何者正確？(Ａ)臺灣生產晶片的機會成本較高(Ｂ)經濟活動跨越國界(Ｃ)全球消費模式漸趨一致(Ｄ)全球化可影響國家施政。</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>臺灣生產晶片的機會成本較高</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>經濟活動跨越國界</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>全球消費模式漸趨一致</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>全球化可影響國家施政。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="臺灣的國際參與" id="q21" data-answer="C">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 21 題</span><h2>九下 3-2　臺灣的國際參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>下列哪些敘述是「國際交流」的事例？(甲)慈濟基金會美國總會對洛杉磯野火設立關懷中心，提供居民安置(乙)德國向已入境且申請庇護的敘利亞難民提供社會福利和津貼(丙)東京奧運，來自各國選手競爭不同的比賽(丁)百老匯音樂劇《芝加哥》來我國進行表演</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>甲乙</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>乙丙</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>丙丁</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>甲丙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q22" data-answer="A">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 22 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>下列為介紹某一組織的資料：(一)「會員國由原來6國，歷經數次擴增，現在已有27個會員國。」(二)「開放會員國間的人員、貨物、勞務、資金相互流通，減少組織內的貿易障礙，發行共通貨幣，為區域統合樹立了典範。」請問：此組織依成員的性質區分，與下列哪一個組織性質相同？(Ａ)國際刑警組織(Ｂ)國際特赦組織(Ｃ)國際反地雷組織(Ｄ)無國界醫生。</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>國際刑警組織</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>國際特赦組織</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>國際反地雷組織</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>無國界醫生。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="科技發展與倫理" id="q23" data-answer="C">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 23 題</span><h2>九下 1-1　科技發展與倫理</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>我國羽球國手雙打於奧運爭奪金牌之戰，電腦系統判定最後一球屬於界內，因此獲勝贏得金牌，這個關鍵性的圖示畫面隨即傳遍網路，成為國內熱門焦點。許多商家立即把這張原圖開發成商品，在上面放上臺灣字樣或圖案，例如：口罩、T恤、馬克杯。有民眾發出質疑，擔心商家使用這張電腦系統產生的圖片是否造成侵犯【甲】權。除此之外，智慧財產局表示，已收到多起案件申請，希望經審查通過後，取得此圖案的專屬權利，因而引發公眾討論相關【乙】權問題。請問：【甲】、【乙】兩個權利分別為下列何者？(Ａ)商標權、專利權(Ｂ)著作權、專利權(Ｃ)著作權、商標權(Ｄ)商標權、著作權。</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>商標權、專利權</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>著作權、專利權</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>著作權、商標權</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>商標權、著作權。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="臺灣的國際參與" id="q24" data-answer="D">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 24 題</span><h2>九下 3-2　臺灣的國際參與</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>在中國當局堅持「一個中國」原則下，我國在國際社會中的政治地位不斷受到打壓，除邦交國大幅減少之外，也幾乎無法參與各種政府間國際組織的活動。但為維護國家及人民利益與福祉，政府與民間以務實的方式，努力積極參與國際事務，拓展我國國際生存空間。請問：以下敘述何者正確？(Ａ)臺灣世界展望會透過寫信馬拉松的活動表達捍衛人權的決心(Ｂ)我國在1991年以「臺澎金馬個別關稅領域」的身分加入亞太經濟合作會議(Ｃ)2009年我國代表出席世界貿易組織，分享疾病的防疫過程(Ｄ)我國與他國建立邦交國是主權的展現。</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>臺灣世界展望會透過寫信馬拉松的活動表達捍衛人權的決心</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>我國在1991年以「臺澎金馬個別關稅領域」的身分加入亞太經濟合作會議</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>2009年我國代表出席世界貿易組織，分享疾病的防疫過程</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>我國與他國建立邦交國是主權的展現。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 25 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>泰山高中的楊姓學生，因應全球疫情嚴重，許多人飲食習慣改由外送。透過自己在飲料店打工經驗，發現載送飲料容易傾倒，在同學們腦力激盪下利用學校實習工場的機具設備，合力設計出輕巧且方便攜帶、不占空間的收納式杯架，申請【甲】權獲准。根據上述內容，請問：【甲】權的保障可以達成下列哪個目的？(Ａ)維護市場的交易秩序(Ｂ)維護消費者的利益(Ｃ)促進產業發展(Ｄ)促進國家文化發展。</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>維護市場的交易秩序</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>維護消費者的利益</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>促進產業發展</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>促進國家文化發展。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q26" data-answer="B">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 26 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>Greenpeace綠色和平臺灣官網寫道:「......綠色和平存在，因為脆弱的地球需要改變、需要行動。唯有結合您的力量，才能夠讓地球變得更綠色、更和平。......」從上文內容推論，下列何者最可能是該組織在官網呈現上述內容的目的? </p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>說明以非暴力的方式解決國際衝突才能促進和平</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>號召民間各界人士實現保護生態環境目標</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>指出透過政府間的團結才能解決全球面臨的困境</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>解釋其主要工作在於解決特定區域內面臨的危機。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 27 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>新聞報導：「歐洲債務危機的爆發，導致全球金融市場劇烈動盪，更引發投資者對全球經濟的擔憂。國際貨幣基金組織(IMF)警告，歐債危機進一步惡化，可能引發銀行體系與實體部門之間的惡性循環。」下列何者較能說明此一經濟情勢？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>資金的跨國流通提高各國金融市場的風險</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>文化交流頻繁可促進多元文化並存的現象</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>跨國生產讓消費者有更多元的產品選擇</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>強勢文化帶來衝擊導致弱勢文化的衰退與沒落。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q28" data-answer="D">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 28 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>2024年7月底一起發生在英國的襲擊女童案件引發全國撻伐，許多傳播媒體與網路謠傳嫌犯為「穆斯林非法移民」，短時間內消息獲得上百萬次瀏覽，進而引爆英國近年來最嚴重的反移民示威抗議，數百名示威者鎖定清真寺、移民律師、收容移民單位，丟擲瓶罐、石頭，並肆意縱火，與警方爆發嚴重衝突。不過經調查後發現，嫌犯為一名出生在英國的青少年，卻遭到有心人士在網路上煽動為族群問題。請問：上述文章內容其所探討的主題最可能為下列何者?？(Ａ)移民如何應對外來文化的衝擊(Ｂ)資訊科技發展如何便利人民的生活(Ｃ)個人隱私權與自由權的保障(Ｄ)英國人民與移民間的衝突隱憂。</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>移民如何應對外來文化的衝擊</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>資訊科技發展如何便利人民的生活</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>個人隱私權與自由權的保障</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>英國人民與移民間的衝突隱憂。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="科技發展與倫理" id="q29" data-answer="C">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 29 題</span><h2>九下 1-1　科技發展與倫理</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>29國際電信聯盟(ITU）於2024年的報告指出，2024年全球約有55億上網用戶，占68%人口，且網路使用量持續成長，但仍有32%人口無法上網，占全球人口的1/3；在高收入國家，約93%人口可上網，相對低收入國家則僅有27%人口可上網；在網路流量上，高收入國家的行動網路流量(16.2 GB)為低收入國家(2 GB)的8倍。請問：依據上述內容，下列何項推論符合上文所傳達的意旨？(Ａ)資訊科技侵犯個人隱私權(Ｂ)透過國際組織推廣網際網路的使用(Ｃ)資訊科技的發展和經濟發展呈現高度相關(Ｄ)政府制定法律規範網路使用上的安全。</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>資訊科技侵犯個人隱私權</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>透過國際組織推廣網際網路的使用</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>資訊科技的發展和經濟發展呈現高度相關</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>政府制定法律規範網路使用上的安全。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q30" data-answer="B">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 30 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>宥婷在經濟相關的雜誌上看到右列一個國際公平貿易標籤組織產品認證的標籤，此組織呼籲消費者購買貼有此標籤的商品，代表開發中國家的勞工在這件產品的貿易上得到較公平的待遇。根據上述內容，請問：下列哪一項敘述正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>此標籤確保每個國家都能販賣此項商品，促進平等貿易管道的暢通</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>此組織重視勞動人權，幫助原料提供者的發展，並使其得到較合理的報酬</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>此標籤表示該產品原料符合優良食品標準，也是眾多產品中價格較低廉者</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>此組織成立宗旨是致力協助跨國企業獲取高利潤。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 31 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>圖為阿倫在一篇新聞報導中看到的資料。根據圖中內容判斷，本篇新聞的主題可能與下列何項概念最直接相關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>高齡社會形成原因</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>全球貧富差距拉大</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>勞動人權侵害問題</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>跨國企業市場競爭力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q32" data-answer="A">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 32 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>附表是某學者統計近一百年國際政府組織和國際非政府組織的數量成長概況，根據表中內容顯示，下列哪一項敘述符合此種成長趨勢? </p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>民間力量日益關注國際事務</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>政府組織為解決國際事務的主流</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>國際事務日益單純</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>政府力量逐漸取代民間力量。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q33" data-answer="B">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 33 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>33聯合國人權委員會調查統計結果指出，詐騙集團基地營多設在東南亞，其工作人員，依2023年的統計，柬埔寨有12萬人，緬甸10萬人，單就兩地「就業人口」已達32萬，而且多是被綁擄脅迫，不時還透過各地組織接洽家屬贖回，這些集團還涉及人口販運、器官買賣等跨國性不法交易。新世代金融基金會董事長陳冲接受訪談中提到，「在目前艱難的地緣政治環境，對抗組織犯罪形式的詐欺，勢須尋求區域執法單位的合作。」根據上文內容推論下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>參與國際社會救助受害國家</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>透過國際合作打擊違法行為</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>加強國際分工以降低生產成本</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>成立國際組織以減少區域衝突。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 34 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>上文中畫雙線處的內容，呈現出的全球化面向與下列何者相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>Netflix推出的韓劇</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>貨輪卡在蘇伊士運河引發全球供應鏈危機</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>世衛組織全球疫苗分享計畫「疫苗全球取得機制」(COVAX)希望有效分配疫苗</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>疫情期間，面臨缺乏國際移工困境。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="全球化與國際分工" id="q35" data-answer="A">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 35 題</span><h2>九下 2-1　全球化與國際分工</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>35根據上文，全球化所造成的影響，下列論述何者正確？(Ａ)我國在國際上自由進行經濟活動(Ｂ)與其他國家經濟依存的程度降低(Ｃ)商品和資金的流動受到地域限制(Ｄ)國內的飲食文化逐漸呈現單一化。</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>我國在國際上自由進行經濟活動</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>與其他國家經濟依存的程度降低</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>商品和資金的流動受到地域限制</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>國內的飲食文化逐漸呈現單一化。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q36" data-answer="D">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 36 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>根據文章中提到的國際組織，依分布區域及成員性質，與下列哪一個組織相同？(Ａ)東南亞國協(Ｂ)國際特赦組織(Ｃ)亞太經濟合作會議(Ｄ)聯合國。</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>東南亞國協</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>國際特赦組織</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>亞太經濟合作會議</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>聯合國。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 37 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="context"><strong>題組（第 37～39 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-37-39.png" alt="第 37～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>根據上文，文中可以得知，法院認定此超商未侵犯任天堂何種權利？(Ａ)著作權(Ｂ)商標權(Ｃ)專利權(Ｄ)人格權。</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>著作權</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>商標權</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>專利權</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>人格權。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q38" data-answer="D">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 38 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="context"><strong>題組（第 37～39 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-37-39.png" alt="第 37～39 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 37 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-2-exam1/q37.png" alt="第 37 題題目"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>承上題，若此案件發生在我國，所依據的法規內容，保障的範圍包括下列何者？(Ａ)已申請相關保障的基因檢測技術(Ｂ)知名音樂家所創作的音樂劇(Ｃ)個人的日常生活攝影作品(Ｄ)經申請審查通過的企業品牌。</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>已申請相關保障的基因檢測技術</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>知名音樂家所創作的音樂劇</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>個人的日常生活攝影作品</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>經申請審查通過的企業品牌。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q39" data-answer="C">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 39 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="context"><strong>題組（第 37～39 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-37-39.png" alt="第 37～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>此新聞報導中也提到任天堂2024年提告《幻獸帕魯》開發商侵權，據律師透露，任天堂主張的侵權賠償費用約6萬6千美元左右，《幻獸帕魯》開發商若不想背上侵權惡名，一旦進入曠日費時的法律戰，整場訴訟下來可能花費數百萬美元。請問：上述文中任天堂要《幻獸帕魯》開發商承擔的法律責任，其性質與下列何者最為相同？(Ａ)確診居家隔離違規遭罰10萬元的民眾(Ｂ)為拚連任涉嫌買票遭檢察官起訴的議員(Ｃ)電器用品店拒絕民眾退換瑕疵商品(Ｄ)年滿18歲的小志犯傷害罪。</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>確診居家隔離違規遭罰10萬元的民眾</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>為拚連任涉嫌買票遭檢察官起訴的議員</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>電器用品店拒絕民眾退換瑕疵商品</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>年滿18歲的小志犯傷害罪。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q40" data-answer="B">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 40 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>關於文中到捷克的烏克蘭人，下列哪一項敘述正確？(Ａ)是自願選擇離開自己國家(Ｂ)依國際公約規定尋求多方面的保護(Ｃ)在捷克的烏克蘭人皆可申請特殊的長期居留(Ｄ)為了工作等社會經濟因素遷移到捷克。</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>是自願選擇離開自己國家</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>依國際公約規定尋求多方面的保護</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>在捷克的烏克蘭人皆可申請特殊的長期居留</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>為了工作等社會經濟因素遷移到捷克。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q41" data-answer="D">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 41 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>根據我國《國籍法》取得國籍的方式分析，俄羅斯公民要申請捷克國籍是屬於下列哪一個方式？(Ａ)屬人原則(Ｂ)屬地原則(Ｃ)血統規則(Ｄ)後天歸化。</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>屬人原則</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>屬地原則</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>血統規則</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>後天歸化。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際組織" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 42 題</span><h2>九下 3-1　國際組織</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>根據文章內容，下列哪一項敘述有誤？(Ａ)捷克對烏克蘭人民提供醫療健保、教育與就業機會，依我國《憲法》是屬於受益權的保障(Ｂ)捷克與烏克蘭的互動方式屬於國際交流(Ｃ)國籍的取得是屬於國家的構成要素之一(Ｄ)「People in Need」是志願結社的團體。</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>捷克對烏克蘭人民提供醫療健保、教育與就業機會，依我國《憲法》是屬於受益權的保障</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>捷克與烏克蘭的互動方式屬於國際交流</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>國籍的取得是屬於國家的構成要素之一</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>「People in Need」是志願結社的團體。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q43" data-answer="A">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 43 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>文章中涉及的法律應為下列何者？(Ａ)《著作權法》(Ｂ)《商標法》(Ｃ)《專利法》(Ｄ)《個人資料保護法》。</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>《著作權法》</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>《商標法》</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>《專利法》</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>《個人資料保護法》。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q44" data-answer="C">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 44 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 43 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-2-exam1/q43.png" alt="第 43 題題目"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>承上題，上文中畫雙線處的爭議，依據我國法律提供的四項基準來思考，Chatgpt是否超過「合理使用的」的範圍？(Ａ)是，所利用的質量占原著作的比例過低(Ｂ)否，因被利用的著作不具原創性(Ｃ)是，所利用的目的及性質具有商業目的(Ｄ)否，未超過著作財產權的保障期限。</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>是，所利用的質量占原著作的比例過低</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>否，因被利用的著作不具原創性</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>是，所利用的目的及性質具有商業目的</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>否，未超過著作財產權的保障期限。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="智慧財產權" id="q45" data-answer="C">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 45 題</span><h2>九下 1-2　智慧財產權</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>根據上文所述，下列推論何者正確？(Ａ)可以將Chatgpt生成的小說，直接出版販售(Ｂ)人工智能的研發技術屬於商標權的保障範圍(Ｃ)Chatgpt問世有助於促進知識的傳播與利用(Ｄ)法律保障Chatgpt的生成內容有一定的期限。試題結束，記得詳細檢查</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>可以將Chatgpt生成的小說，直接出版販售</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>人工智能的研發技術屬於商標權的保障範圍</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>Chatgpt問世有助於促進知識的傳播與利用</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>法律保障Chatgpt的生成內容有一定的期限。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 下 九年級第一次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 九下第一次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 九下第一次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
