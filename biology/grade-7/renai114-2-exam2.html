@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生物 七下第二次段考（仁愛國中 114 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>生物 七下第二次段考（仁愛國中 114 學年）</h1><p>仁愛國中 114 下 七年級第二次段考試題，收錄 50 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 50</span></div>
+<main>
+<article class="card" data-chapter="性別決定與性聯遺傳" id="q1" data-answer="B">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 1 題</span><h2>2-3②　性別決定與性聯遺傳</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>下圖為一孕婦做羊膜穿刺檢查後，得到胎兒的染色體圖。由此圖推論，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>孕婦所懷的胎兒未罹患遺傳性疾病</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>胎兒的染色體中有1對為性染色體</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>胎兒的性別是由第21對染色體決定</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>此胎兒的生理性別應該為女性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別決定與性聯遺傳" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 2 題</span><h2>2-3②　性別決定與性聯遺傳</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>有關人類遺傳的敘述，下列何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>精細胞可能不具有X染色體</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>肌肉細胞中有22對體染色體</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>男孩的X染色體可能來自父親，也可能來自母親</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>男孩的性染色體中，其Y染色體較X染色體短小。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血型與多基因遺傳" id="q3" data-answer="B">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 3 題</span><h2>2-3①　血型與多基因遺傳</h2></div></div>
+  <div class="context"><strong>題組（第 3～4 題）</strong><div class="figure"><img src="img/renai114-2-exam2/ctx-3-4.png" alt="第 3～4 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam2/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>如果小丸子的爸爸、媽媽再生一個孩子，他的血型與小丸子相同的機率是多少？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>100</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>50</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>25</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>0</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血型與多基因遺傳" id="q4" data-answer="B">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 4 題</span><h2>2-3①　血型與多基因遺傳</h2></div></div>
+  <div class="context"><strong>題組（第 3～4 題）</strong><div class="figure"><img src="img/renai114-2-exam2/ctx-3-4.png" alt="第 3～4 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam2/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>如果小丸子的姑姑想要能有生出各種血型（包含A、B、O以及AB型）小孩的機率，那麼小丸子的姑丈應該是什麼血型的基因型才有可能辦得到？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>I A I B</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>I A i</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>ii</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>無論姑丈是什麼血型都無法辦得到。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血型與多基因遺傳" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 5 題</span><h2>2-3①　血型與多基因遺傳</h2></div></div>
+  <div class="context"><strong>題組（第 5～7 題）</strong><div class="figure"><img src="img/renai114-2-exam2/ctx-5-7.png" alt="第 5～7 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam2/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>統計全班乒乓球組合，出現O型後代的數目大約會接近幾次？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>80次</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>162次</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>238次</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>0次。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血型與多基因遺傳" id="q6" data-answer="C">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 6 題</span><h2>2-3①　血型與多基因遺傳</h2></div></div>
+  <div class="context"><strong>題組（第 5～7 題）</strong><div class="figure"><img src="img/renai114-2-exam2/ctx-5-7.png" alt="第 5～7 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam2/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>有關此「血型遺傳機率的模擬」活動，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>乒乓球代表等位基因，球上的標示I A i或ii則代表染色體</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>本模擬活動的親代：爸爸血型是AB型，媽媽是O型</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>抽出的兩個乒乓球（1白1橘）組合在一起，代表產生了一個子代</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>本模擬活動的結果將不會出現A型特徵的後代。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血型與多基因遺傳" id="q7" data-answer="D">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 7 題</span><h2>2-3①　血型與多基因遺傳</h2></div></div>
+  <div class="context"><strong>題組（第 5～7 題）</strong><div class="figure"><img src="img/renai114-2-exam2/ctx-5-7.png" alt="第 5～7 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam2/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>有關此模擬活動的結果，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>將出現2種基因型</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>將出現2種表現型</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>會出現的基因型，其出現的機率均相等</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>子代將出現和親代完全不同的基因型。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="突變與遺傳疾病" id="q8" data-answer="D">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 8 題</span><h2>2-4①　突變與遺傳疾病</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>下列狀況，有哪些是屬於誘發性突變的物理因素？(甲)長期食用含戴奧辛的雞蛋(乙)受到核子爆炸後的輻射線汙染(丙)長期待在有紫外燈照射的房間(丁)長期食用含亞硝酸鹽類的醃肉(戊)長期待在有強烈電磁波的環境</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>乙丙丁</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>乙丁戊</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>乙丙戊。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="突變與遺傳疾病" id="q9" data-answer="C">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 9 題</span><h2>2-4①　突變與遺傳疾病</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>有關突變的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>突變的基因都會傳給後代</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>會引起生物立即性的死亡</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>有時可以用來改良生物品種</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>近親結婚易導致突變的發生。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="突變與遺傳疾病" id="q10" data-answer="A">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 10 題</span><h2>2-4①　突變與遺傳疾病</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>有關遺傳疾病的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>白化症是須具有兩個隱性致病等位基因才會罹患此疾病</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>一對沒有遺傳疾病的夫婦，不可能生下患有遺傳疾病的孩子</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>唐氏症患者是第21對染色體上的等位基因發生隱性突變所導致</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>愛滋病可由母親在懷孕時將病原體直接傳給胎兒，所以愛滋病是遺傳性疾病。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="突變與遺傳疾病" id="q11" data-answer="C">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 11 題</span><h2>2-4①　突變與遺傳疾病</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>白化症是一種隱性的遺傳疾病。若a代表白化症的等位基因，A代表正常膚色的等位基因。阿斯的爸媽、外婆膚色皆正常，外公是白化症患者。下列敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>阿斯的外公可能將白化症傳給阿斯的爸爸</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>男性得到白化症的機率比女性高</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>阿斯的媽媽基因型應該為Aa</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>阿斯不可能患有白化症。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="突變與遺傳疾病" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 12 題</span><h2>2-4①　突變與遺傳疾病</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>下列何者不是遺傳諮詢中心可為民眾解答或協助的事項？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>弄清唐氏症的起因</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>流行性感冒的預防</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>白化症患者生活的注意事項</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>有家族遺傳病史的民眾欲生孩子。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q13" data-answer="D">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 13 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>下列哪一項產物不是基因轉殖的運用？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>目前人類胰島素的製造</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>基因改造過的玉米</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>螢光觀賞魚的研發</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>複製動物的研發。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 14 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>有關生物技術造成的影響，下列敘述何者不是事實？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>經過基因改造的生物，若散布到自然界，有可能因為競爭力與適應力都比野生種強，嚴重排擠野生種的生存</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>生物技術可以解決人類生存的所有問題，應極力發展</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>基因改造生物和野生種雜交會改變野生種的基因，造成野生種逐步消失</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>生物複製技術尚未完美，可能發生缺陷和早夭的問題。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q15" data-answer="A">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 15 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>育種是以人為的方法栽培、飼養或改良動植物品種的過程。下列哪些方法能讓人們有機會篩選出新品種？(甲)個體的自然突變；(乙)人為處理的誘發突變；(丙)基因轉殖技術。</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>乙丙</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>甲乙</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>甲丙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q16" data-answer="C">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 16 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>研究團隊利用複製技術複製出一隻牛，取名為吉祥，過程如圖。有關吉祥的相關敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>吉祥的基因和乙牛幾乎完全相同</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>產生複製牛的過程是一種有性生殖</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>吉祥體細胞的染色體數目和丙牛相同</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>可取甲牛的精子細胞核代替耳朵細胞的細胞核。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 17 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="context"><strong>題組（第 17～19 題）</strong><div class="figure"><img src="img/renai114-2-exam2/ctx-17-19.png" alt="第 17～19 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam2/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>根據圖示，桃莉的誕生過程，含有下列何種過程？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>精卵結合</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>交配行為</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>細胞分裂</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>體內受精。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q18" data-answer="C">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 18 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="context"><strong>題組（第 17～19 題）</strong><div class="figure"><img src="img/renai114-2-exam2/ctx-17-19.png" alt="第 17～19 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam2/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>若圖中A羊毛色基因型為aa；B羊毛色基因型為Aa；C羊毛色基因型為AA；則桃莉的毛色基因型為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>AA</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>Aa</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>aa</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>以上皆有可能。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 19 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="context"><strong>題組（第 17～19 題）</strong><div class="figure"><img src="img/renai114-2-exam2/ctx-17-19.png" alt="第 17～19 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam2/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>桃莉的性別應與哪一隻羊相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>A羊</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>B羊</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>C羊</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>A羊、B羊、C羊。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q20" data-answer="C">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 20 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>附圖是波波在超商購買的商品標示說明，請依圖中說明判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>此商品不是一種基因改造食品</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>此商品的內容物黃豆，其源頭有經過複製生物過程</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>此內容物黃豆的染色體具有普通黃豆所沒有的基因</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>此內容物黃豆若散布到野外不可能危害野生物種。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物技術" id="q21" data-answer="B">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 21 題</span><h2>2-4②　生物技術</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>科學家利用基因轉殖技術，將一段深海綠水母的螢光基因植入斑馬魚細胞內，透過此種技術產生發螢光的斑馬魚。請問可從何處取得發綠光的螢光基因？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>深海水母的細胞膜</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>深海水母的細胞核</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>普通斑馬魚的細胞膜</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>普通斑馬魚的細胞核。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 22 題</span><h2>3-1①　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>有關化石的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>古代動物的肌肉組織比較容易形成化石</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>鱟因壽命很長，故稱為活化石</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>所有生物死掉後都會形成化石</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>恐龍的足跡也可能形成化石。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 23 題</span><h2>3-1①　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>有關化石的敘述，下列何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>可直接從化石獲得古生物皮膚與毛髮顏色等資訊</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>古生物足跡和琥珀中的生物遺骸也可能形成化石</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>無法由單一化石就能推測生物的演化過程</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>各式的化石是說明生物演化最直接的證據。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q24" data-answer="D">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 24 題</span><h2>3-1①　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>甲)古代生物遺留在地層中的骨骼；(乙)古代細菌遺留在岩石內的細胞壁痕跡；(丙)留在岩石上的古代生物痕跡；(丁)古代生物遺留在地層中的排遺痕跡。上述選項，有哪些可以被視作化石？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>僅甲</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>僅甲乙</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>僅甲乙丙</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>甲乙丙丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q25" data-answer="B">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 25 題</span><h2>3-1①　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>化石能幫助了解古生物當時的生存環境，下列推論哪一個例子不恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>有些恐龍化石留有羽毛的痕跡，推測當時存在有具羽毛的恐龍</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>西伯利亞冰原中挖出的象化石，全身長有長毛，可推論當時的氣候較溫暖</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>臺灣東北角海岸的岩層表面有海膽化石露出，可以佐證臺灣島嶼曾經抬升</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>在墾丁國家公園陸地上具有珊瑚化石，可推測此處曾經是溫暖清澈的淺海。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q26" data-answer="C">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 26 題</span><h2>3-1①　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>生物於下列何種狀況下，會被稱為活化石？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>該生物的壽命相當長</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>被包覆在琥珀中的化石</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>形態、構造與其祖先極為相似</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>抽取DNA而成功復育的物種。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 27 題</span><h2>3-1①　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>下列何者不能算是化石？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>祖母六十年前掉落的乳牙</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>包埋在岩層中的三葉蟲</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>冰層中發現的猛獁象</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>琥珀中的獨角仙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化石與地質年代" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 28 題</span><h2>3-1①　化石與地質年代</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>下列何者不能算是活化石？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>樹齡1000年的柏樹</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>生活於海中的鸚鵡螺</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>正在落葉的銀杏</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>生存在金門的鱟。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q29" data-answer="D">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 29 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>有關臺灣特有種觀霧山椒魚(Hynobius fucus)的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>Hynobius是英文名稱</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>Hynobius是種小名</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>「觀霧山椒魚」是中文學名</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>fucus是形容詞。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q30" data-answer="A">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 30 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>甲)同一種生物可能有不同的俗名；(乙)不同生物可能有同一俗名；(丙)章魚、魷魚及衣魚，會使人誤以為牠們屬於魚類；(丁)杜鵑可能是鳥，也可能是花。從事學術研究時，有關使用俗名可能造成的影響，正確的敘述有哪些？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>甲乙丙丁</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>甲乙</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>丙丁</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>甲丙丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 31 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>關於臺灣獼猴的學名，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>Macaca Cyclopis</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>Macaca cyclopis</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>macaca Cyclopis</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>macaca cyclopis。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q32" data-answer="C">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 32 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>有兩種生物，其學名分別為Cervus unicolor和Cervus nippon，請問這兩種生物的分類關係為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>同屬、不同科、不同目、不同綱</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>同屬、同科、不同目、不同綱</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>同屬、同科、同目、同綱</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>同種、同屬、同科、同目。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q33" data-answer="D">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 33 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>博美犬和吉娃娃犬交配後，能產生具有生殖能力的後代，有關此兩者的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>牠們的遺傳因子組合完全相同</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>牠們的種小名不同</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>牠們的屬名不同</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>牠們是同種生物。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q34" data-answer="A">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 34 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>波波看見桌上有四種生物，其學名分別為：(甲) Dryas octopetala；(乙) Arnica cordifolia；(丙) Dryas bipetala；(丁) Kandelia octopetala。請問：哪兩種生物的親緣關係最相近？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>甲和丙</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>甲和丁</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>乙和丁</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>乙和丙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="病毒、原核生物與原生生物" id="q35" data-answer="D">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 35 題</span><h2>3-3　病毒、原核生物與原生生物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>下列哪一個界不屬於真核生物？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>動物界</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>植物界</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>真菌界</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>原核生物界。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q36" data-answer="D">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 36 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>有關實驗3-1檢索表的製作，下列敘述何者是正確的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>其原理是利用三分法將生物不斷的分類</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>實驗結束後發現，每組同學做出來的檢索表都相同</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>利用製作出來的檢索表能查詢某種生物的突變狀況</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>製作出的檢索表會因分類的生物數量、採用的分類特徵順序不同而不同。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 37 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>依據所附的檢索表，矽藻會被分類到哪一個位置？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="病毒、原核生物與原生生物" id="q38" data-answer="B">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 38 題</span><h2>3-3　病毒、原核生物與原生生物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>有關細菌和病毒的比較，表格中的選項何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="生物的命名與分類" id="q39" data-answer="A">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 39 題</span><h2>3-2　生物的命名與分類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>阿斯嘗試利用所學的二分法來製作檢索表，請問分類依據甲不可能是下列何種特徵？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>是否具有遺傳物質</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>是否具有粒線體</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>是否具有細胞核</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>是否具有液泡。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="病毒、原核生物與原生生物" id="q40" data-answer="A">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 40 題</span><h2>3-3　病毒、原核生物與原生生物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>有關紫菜的敘述，下列何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>屬於植物界</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>具有細胞核</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>具有葉綠體</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>具有細胞壁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="病毒、原核生物與原生生物" id="q41" data-answer="D">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 41 題</span><h2>3-3　病毒、原核生物與原生生物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>下列針對各種生物的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>變形蟲是一種細菌，沒有細胞核</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>草履蟲是原生動物，可行光合作用</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>海帶是可食用藻類，但不具有葉綠體</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>黏菌是原生菌類，無法進行光合作用。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="病毒、原核生物與原生生物" id="q42" data-answer="C">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 42 題</span><h2>3-3　病毒、原核生物與原生生物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>阿穌利用複式顯微鏡觀察水中小生物時，看到某種單細胞、不具有葉綠體、但有明顯液泡的小生物，牠正往視野的左上方游動離開視野。下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>此小生物應該是某一種藻類</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>此小生物應該不具有細胞核</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>此小生物應該是一種原生動物</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>應將玻片往右下方移動，才能重新看到小生物。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="病毒、原核生物與原生生物" id="q43" data-answer="D">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 43 題</span><h2>3-3　病毒、原核生物與原生生物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>優格中常含有活性乳酸桿菌，有關乳酸桿菌的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>是一種酵母菌</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>能進行光合作用</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>屬於多細胞生物</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>和藍菌屬同一界。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="真菌界" id="q44" data-answer="C">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 44 題</span><h2>3-4　真菌界</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>最早的抗生素是利用什麼生物而提煉出來的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>酵母菌</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>黑黴菌</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>青黴菌</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>乳酸桿菌。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="真菌界" id="q45" data-answer="A">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 45 題</span><h2>3-4　真菌界</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>有關真菌界生物的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>具有細胞壁</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>都具有菌絲</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>都是單細胞生物</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>都可以食用。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="病毒、原核生物與原生生物" id="q46" data-answer="A">
+  <div class="q-head"><span class="num">46</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 46 題</span><h2>3-3　病毒、原核生物與原生生物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q46.png" alt="第 46 題題目"></div><p class="stem" hidden>下列有關金黃色葡萄球菌、藍菌和黑黴菌的比較，何者正確？金黃色選項比較項目藍菌黑黴菌葡萄球菌</p>
+  <div class="options"><label class="option"><input type="radio" name="q46" value="A"><span class="letter">A</span><span>菌絲無無有</span></label><label class="option"><input type="radio" name="q46" value="B"><span class="letter">B</span><span>葉綠體無有無</span></label><label class="option"><input type="radio" name="q46" value="C"><span class="letter">C</span><span>細胞核無有有原核原生原核</span></label><label class="option"><input type="radio" name="q46" value="D"><span class="letter">D</span><span>分類地位生物界生物界生物界</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="病毒、原核生物與原生生物" id="q47" data-answer="D">
+  <div class="q-head"><span class="num">47</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 47 題</span><h2>3-3　病毒、原核生物與原生生物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q47.png" alt="第 47 題題目"></div><p class="stem" hidden>常見的海帶和海苔，在生物分類的共同特徵是什麼？</p>
+  <div class="options"><label class="option"><input type="radio" name="q47" value="A"><span class="letter">A</span><span>都是具有菌絲的真菌界</span></label><label class="option"><input type="radio" name="q47" value="B"><span class="letter">B</span><span>都是多細胞的原核生物界</span></label><label class="option"><input type="radio" name="q47" value="C"><span class="letter">C</span><span>都是單細胞的原生生物界</span></label><label class="option"><input type="radio" name="q47" value="D"><span class="letter">D</span><span>都是原生生物界且具葉綠體。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="真菌界" id="q48" data-answer="A">
+  <div class="q-head"><span class="num">48</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 48 題</span><h2>3-4　真菌界</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q48.png" alt="第 48 題題目"></div><p class="stem" hidden>附圖的三種生物，在生物的五界分類中屬於同一界，就這一界的生物而言，下列敘述何者正確？(甲)它們不具根、莖及葉；(乙)它們不能合成其所需養分；(丙)它們具有花；(丁)它們的遺傳物質沒有核膜包圍。</p>
+  <div class="options"><label class="option"><input type="radio" name="q48" value="A"><span class="letter">A</span><span>甲乙</span></label><label class="option"><input type="radio" name="q48" value="B"><span class="letter">B</span><span>丙丁</span></label><label class="option"><input type="radio" name="q48" value="C"><span class="letter">C</span><span>甲丁</span></label><label class="option"><input type="radio" name="q48" value="D"><span class="letter">D</span><span>乙丙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="真菌界" id="q49" data-answer="A">
+  <div class="q-head"><span class="num">49</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 49 題</span><h2>3-4　真菌界</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q49.png" alt="第 49 題題目"></div><p class="stem" hidden>麵包具淡淡的酒香，內部還有許多孔洞。下列何者不是在製作麵包過程中會發生的事？</p>
+  <div class="options"><label class="option"><input type="radio" name="q49" value="A"><span class="letter">A</span><span>是應用黴菌製作的</span></label><label class="option"><input type="radio" name="q49" value="B"><span class="letter">B</span><span>會進行發酵作用</span></label><label class="option"><input type="radio" name="q49" value="C"><span class="letter">C</span><span>會產生二氧化碳</span></label><label class="option"><input type="radio" name="q49" value="D"><span class="letter">D</span><span>會產生酒精。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="真菌界" id="q50" data-answer="C">
+  <div class="q-head"><span class="num">50</span><div><span class="source">仁愛國中 114 下 七年級第二次段考 第 50 題</span><h2>3-4　真菌界</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam2/q50.png" alt="第 50 題題目"></div><p class="stem" hidden>香菇有飽滿的傘狀外形，具有濃郁的香氣與Ｑ彈口感，是廚房常見的食材。下列何者是它的特徵？</p>
+  <div class="options"><label class="option"><input type="radio" name="q50" value="A"><span class="letter">A</span><span>是屬於植物界的生物</span></label><label class="option"><input type="radio" name="q50" value="B"><span class="letter">B</span><span>有些種類能行光合作用</span></label><label class="option"><input type="radio" name="q50" value="C"><span class="letter">C</span><span>有細胞壁，也有細胞核</span></label><label class="option"><input type="radio" name="q50" value="D"><span class="letter">D</span><span>能進行出芽生殖來繁衍。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 114 下 七年級第二次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('生物 七下第二次段考（仁愛國中 114 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='生物 七下第二次段考（仁愛國中 114 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
