@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 七上第一次段考（仁愛國中 114 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 七上第一次段考（仁愛國中 114 學年）</h1><p>仁愛國中 114 上 七年級第一次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="公民與公民德性" id="q1" data-answer="A">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 1 題</span><h2>七上 1-1　公民與公民德性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>如果公投日當天大排長龍，仍願意去投票的行為，應與下列哪個基本公民德性最相關？(Ａ)參與公共事務(Ｂ)理性思考批判(Ｃ)和平尊重包容(Ｄ)捍衛公平正義。</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>參與公共事務</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>理性思考批判</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>和平尊重包容</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>捍衛公平正義。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公民與公民德性" id="q2" data-answer="B">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 2 題</span><h2>七上 1-1　公民與公民德性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>一位公民能判讀公投題目，應與下列哪個基本公民德性最相關？(Ａ)參與公共事務(Ｂ)理性思考批判(Ｃ)和平尊重包容(Ｄ)捍衛公平正義。</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>參與公共事務</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>理性思考批判</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>和平尊重包容</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>捍衛公平正義。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公民與公民德性" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 3 題</span><h2>七上 1-1　公民與公民德性</h2></div></div>
+  <div class="context"><strong>題組（第 3～3 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-3-3.png" alt="第 3～3 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>依據上文敘述，有關我國選舉權的年齡議題，下列何者正確？(Ａ)依據我國憲法規定，凡是中華民國國民都有選舉權(Ｂ)為與多數民主國家接軌，我國投票年齡應維持在20歲(Ｃ)為擴大參政權基礎，促進青年參政，投票年齡應愈大愈好(Ｄ)我國國民素養提升，為符合社會現狀，投票年齡應下修至18歲。</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>依據我國憲法規定，凡是中華民國國民都有選舉權</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>為與多數民主國家接軌，我國投票年齡應維持在20歲</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>為擴大參政權基礎，促進青年參政，投票年齡應愈大愈好</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>我國國民素養提升，為符合社會現狀，投票年齡應下修至18歲。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別角色與刻板印象" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 4 題</span><h2>七上 2-1　性別角色與刻板印象</h2></div></div>
+  <div class="context"><strong>題組（第 4～5 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-4-5.png" alt="第 4～5 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>上文中提到的「早期美國法律界由男性主導」，容易造成下列何種情況？(Ａ)加深種族歧視(Ｂ)維護人性尊嚴(Ｃ)限制個人發展(Ｄ)減少差別待遇。</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>加深種族歧視</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>維護人性尊嚴</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>限制個人發展</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>減少差別待遇。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別角色與刻板印象" id="q5" data-answer="D">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 5 題</span><h2>七上 2-1　性別角色與刻板印象</h2></div></div>
+  <div class="context"><strong>題組（第 4～5 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-4-5.png" alt="第 4～5 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>從上文敘述中，可以看出金斯伯格大法官的求學與求職之路受到哪方面的不平等對待？(Ａ)性騷擾(Ｂ)年齡歧視(Ｃ)種族歧視(Ｄ)性別歧視。</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>性騷擾</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>年齡歧視</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>種族歧視</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>性別歧視。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q6" data-answer="C">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 6 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="context"><strong>題組（第 6～8 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-6-8.png" alt="第 6～8 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>從上文的敘述來看，文中的□□應填入何種衝突？(Ａ)性別(Ｂ)年齡(Ｃ)種族(Ｄ)宗教。</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>性別</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>年齡</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>種族</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>宗教。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 7 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="context"><strong>題組（第 6～8 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-6-8.png" alt="第 6～8 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>根據上述內容判斷，「白澳政策」的做法是以何種名義來施行？(Ａ)歷史傳承(Ｂ)制定法律(Ｃ)教育傳授(Ｄ)醫學治療。</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>歷史傳承</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>制定法律</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>教育傳授</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>醫學治療。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 8 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="context"><strong>題組（第 6～8 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-6-8.png" alt="第 6～8 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>根據上述內容判斷，澳洲政府公開道歉，想要傳達的想法為下列何者？(Ａ)為多元族群政策帶來的困擾，感到抱歉(Ｂ)為錯誤的教育政策向全體人民表達歉意(Ｃ)為早期加諸在原住民的不公義表示歉意(Ｄ)對白人移居澳洲後，造成原住民就業的困難，表示歉意。</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>為多元族群政策帶來的困擾，感到抱歉</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>為錯誤的教育政策向全體人民表達歉意</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>為早期加諸在原住民的不公義表示歉意</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>對白人移居澳洲後，造成原住民就業的困難，表示歉意。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q9" data-answer="A">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 9 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="context"><strong>題組（第 9～10 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-9-10.png" alt="第 9～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>影片中的辛德勒在目睹屠殺後，轉變為以救人為志業，正說明下列何種理念？(Ａ)不論是哪一種種族，人的生命是平等的(Ｂ)以性別為區分，各性別的人都應受到尊重(Ｃ)人的財富可以兌換成生命，財富愈多，壽命愈長(Ｄ)大屠殺的發生會造成工廠虧損，為了減少虧損必須要救人。</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>不論是哪一種種族，人的生命是平等的</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>以性別為區分，各性別的人都應受到尊重</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>人的財富可以兌換成生命，財富愈多，壽命愈長</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>大屠殺的發生會造成工廠虧損，為了減少虧損必須要救人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q10" data-answer="C">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 10 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="context"><strong>題組（第 9～10 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-9-10.png" alt="第 9～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>看完影片簡介，若要為這部影片下一個註解，下列何者最為貼切？(Ａ)雇主與勞工的相互尊重與權益平衡(Ｂ)遵循適者生存，才能夠因應時代變遷(Ｃ)重視人權普遍性的保障，以避免傷害(Ｄ)政府公權力介入有效，確實保障人權。</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>雇主與勞工的相互尊重與權益平衡</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>遵循適者生存，才能夠因應時代變遷</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>重視人權普遍性的保障，以避免傷害</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>政府公權力介入有效，確實保障人權。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別角色與刻板印象" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 11 題</span><h2>七上 2-1　性別角色與刻板印象</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>小蕙從小就喜歡拆解機器，九年級時報名參加學校的技藝班，選擇汽修科學習，同班中只有她一個女生，其他男同學常笑她是「男人婆」。上述男同學們的行為涉及下列哪一概念？(Ａ)性騷擾(Ｂ)性別偏見(Ｃ)性別歧視(Ｄ)性侵害。</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>性騷擾</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>性別偏見</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>性別歧視</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>性侵害。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性騷擾與性平三法" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 12 題</span><h2>七上 2-2　性騷擾與性平三法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>下圖是昊森在電視上看到有一國中對於某事件處理的連續報導，根據其內容和相關法規判斷，關於該事件的處理程序，下列敘述何者最正確? 3月2日學校職員疑似言語性騷擾同學3月10日該名同學不堪其擾，而向學校通報3月30日校方表示此事件目前已進入處理程序</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>被害人及法定代理人必須向輔導室申訴</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>校方依據《性騷擾防治法》處理此事件</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>將交由學校性別平等教育委員會調查處理</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>校方須將事件調查結果整理彙報警察單位</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別角色與刻板印象" id="q13" data-answer="B">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 13 題</span><h2>七上 2-1　性別角色與刻板印象</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>公民老師舉例在科學史上瑪麗・斯克沃多夫斯卡·居里是一個永遠不朽的名字，這位偉大科學家以自己的情分和天賦，在物理學和化學領域都做出卓越的貢獻，成為唯一一位在兩個不同學科領域、兩次獲得諾貝爾獎的科學家，打破當時社會認為科學家多為男性的看法。請問:老師上述舉例最可能是用來說明下列何項概念? </p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>男女不管在先天上的生理結構及後天上的工作能力，本就有差異存在</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>應破除社會性別中的刻板印象</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>性別平1等意即性別間沒有差異</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>兩性的生理性別逐漸趨於相同</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人權保障的公約與法律" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 14 題</span><h2>七上 1-4　人權保障的公約與法律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>附圖是2023年政府提供租屋補助之其中一項申請資格。根據內容判斷，下列何者最可能符合圖中的申請規定？(Ａ)仔仔出生於美國，現在長期在臺租屋(Ｂ)小育參與2024年總統投票，是首投族(Ｃ)城城今年剛滿16歲與父母同住，父母皆是臺灣人(Ｄ)阿群父母皆是日本人，在南投縣出生。</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>仔仔出生於美國，現在長期在臺租屋</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>小育參與2024年總統投票，是首投族</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>城城今年剛滿16歲與父母同住，父母皆是臺灣人</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>阿群父母皆是日本人，在南投縣出生。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人權保障的公約與法律" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 15 題</span><h2>七上 1-4　人權保障的公約與法律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>《世界人權宣言》的精神是人人平等，不分種族、性別、語言、宗教、政治見解、國籍、財產、出身或其他身分。下列何種作為違反此精神? </p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>禁止外國人參與我國選舉投票</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>限制只有女性才可申請生理假</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>紐約大力推廣「跨性別廁所」</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>認為母親要照顧小孩，親子廁所應設在女廁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q16" data-answer="B">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 16 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>勞動節當日，勞工團體號召萬人上街頭表達「反低薪、禁派遣」的心聲，希望政府與企業聽見他們的怒吼，進而改善勞工的薪資與勞動條件。上述最能彰顯何種人性尊嚴的內涵？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>每個人都能展現自我特色</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>人民的基本生活應獲保障</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>政府有義務提供每個勞工工作</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>每個人都有自由選擇工作的機會。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人權保障的公約與法律" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 17 題</span><h2>七上 1-4　人權保障的公約與法律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>我國教育基本法第八條內容明訂：「學生之學習權、受教育權、身體自主權及人格發展權，國家應予保障，並使學生不受任何體罰，造成身心之侵害。」，此禁止體罰條款的設置，最主要目的為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>實施義務教育</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>維護行動自由</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>消除性別歧視</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>保障人性尊嚴</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性騷擾與性平三法" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 18 題</span><h2>七上 2-2　性騷擾與性平三法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>呂先生在公眾場合看到附圖的標誌，根據他的理解，若學生在公車上遇到陌生人靠近又發生此類事件，應適用以下何項法規？(Ａ)《性侵害防治法》(Ｂ)《性騷擾防治法》(Ｃ)《性別平等工作法》(Ｄ)《性別平等教育法》。</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>《性侵害防治法》</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>《性騷擾防治法》</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>《性別平等工作法》</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>《性別平等教育法》。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別平權措施" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 19 題</span><h2>七上 2-3　性別平權措施</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>國內《優生保健法》出現重大變革，除了改名為《生育保健法》，並做了下表的改變。由此可知修訂此法案主要在達成下列何項目的?修法前:有配偶者,「因懷孕或生產,將影響其心《優生保健法》理健康或家庭生活」施行人工流產者,應得配偶之同意修法後:已婚婦女人工流產,不須經得配偶同意《生育保健法》</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>提高國内的生育率</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>促進家庭和諧共處</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>保障人民的生存權</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>增進婦女的人性尊嚴</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q20" data-answer="C">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 20 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>小崇為了準備主題為「參政權」的公民科報告，上網蒐集資料，下列何者與他的報告主題最為相符？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>市民反映路燈壞掉請市長修理</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>某議員組成政黨歡迎民眾加入</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>民眾針對重啟核四進行公投</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>參加反貪汙大遊行</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q21" data-answer="D">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 21 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>阿原積極遊說某公家機關推動設置無障礙道路讓身心障礙者也能享有便利的洽公環境。阿原推動該措施的主要目的最可能是下列何者? </p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>增設無障礙坡道可提升該機關良好形象與滿意度</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>改善公共設施以解決需求未獲滿足的性別不公平</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>依據憲法精神保障人人受到相同的對待</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>肯定人人享有人性尊嚴使弱勢者受到平等對待</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公民與公民德性" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 22 題</span><h2>七上 1-1　公民與公民德性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>國人常會以贈與或遺產繼承的方式，將財富移轉給下一代，政府會對此類行為課徵適當的稅賦。若小銘在某次報告中提出自己的觀點，並以下表內容加以佐證，則他的觀點最可能是要凸顯下列何項議題的重要性?財產受贈人數比例拋棄遺產繼承人數比例年度男性女性男性女性102 61.8 38.2 43.4 56.6 103 61.9 38.1 43.1 56.9 </p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>政府稅收減少</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>貧富差距擴大</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>尊重生理差異</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>性別平權教育</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公民與公民德性" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 23 題</span><h2>七上 1-1　公民與公民德性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>西班牙藝術家哈維爾·德里巴推動了一個「地板計畫」，他號召當地學生與居民，在社區的人行道或空地廣場進行地板彩繪，透過藝術創作緊密連結居民、社區與藝術，更凝聚了社區居民的向心力。該名藝術家與社區居民的作為，最能實現哪一項公民德性? (Ａ)參與公共事務(B)捍衛公平正義(C)和平尊重包容(D)遵守法律規範</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>參與公共事務</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>捍衛公平正義</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>和平尊重包容</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>遵守法律規範</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國籍、移民與難民" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 24 題</span><h2>七上 1-2　國籍、移民與難民</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>媒體報導：許多外國志願者幫助烏克蘭對抗俄國的武力侵略，烏克蘭十分感謝這些並肩作戰的同伴，政府為此宣布一項法律草案，將讓這些外國人能夠得到烏克蘭的國籍。下列四位皆是中華民國的國民，何人應是採取此種途徑取得國籍？(Ａ)何先生出生地在委內瑞拉，出生時父母皆具有中華民國國籍(Ｂ)羅女士出生地在法國，出生時父親為越南人，母親具有中華民國國籍(Ｃ)高先生出生地在花蓮，出生時父親為奈及利亞人，母親為馬來西亞人(Ｄ)麥女士出生地在臺南，出生時父親具有中華民國國籍，母親為南非人。</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>何先生出生地在委內瑞拉，出生時父母皆具有中華民國國籍</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>羅女士出生地在法國，出生時父親為越南人，母親具有中華民國國籍</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>高先生出生地在花蓮，出生時父親為奈及利亞人，母親為馬來西亞人</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>麥女士出生地在臺南，出生時父親具有中華民國國籍，母親為南非人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別平權措施" id="q25" data-answer="B">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 25 題</span><h2>七上 2-3　性別平權措施</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>公民老師為了探討某項議題，收集了近十年來政府實施的相關政策，從附表這三項政策的推動，可知老師所要探討的議題主要為何？政策A雇主雇用員工不可以性別做為招聘條件政策B雇用100人以上之公司行號，應提供哺(集)乳室之設施政策C捷運月臺劃設安心候車區，加強錄影監控，鼓勵婦女、兒童在此候車(Ａ)幫助經濟弱勢群體，從生活周遭開始做起(Ｂ)依據性別的不同需求，規劃不同措施來落實性別平等(Ｃ)尊重個人獨特性，女性也能實現人生理想(Ｄ)公共秩序的維護，人人都有責任</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>幫助經濟弱勢群體，從生活周遭開始做起</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>依據性別的不同需求，規劃不同措施來落實性別平等</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>尊重個人獨特性，女性也能實現人生理想</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>公共秩序的維護，人人都有責任</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q26" data-answer="B">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 26 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>在臺灣，原住民人口約只有57萬人，而原住民學生的學習資源也相對處於劣勢。因此為了保障其入學權益，教育部延續「原住民學生升學優待及原住民公費留學辦法」的立法精神與作法，在入學人數上額外錄取2%的原住民名額，且凡取得「族語認證」的學生可以加分35%，2以鼓勵學生學習原住民傳統文化及語言。請問:上述的做法是何種公民基本德性的展現? </p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>理性思考批判</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>捍衛公平正義</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>和平尊重包容</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>遵守法律規範</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國籍、移民與難民" id="q27" data-answer="D">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 27 題</span><h2>七上 1-2　國籍、移民與難民</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>27()下列是四位網友在網路聊天室聊天的內容，若其中一人為我國國民，僅根據他們的敘述判斷，何者在聊天當時最可能具有中華民國國籍？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>小萍：「我的出生地是美國，不過現在在臺灣工作。」</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>小文：「等了五年，我下週將前往內政部申請歸化。」</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>小君：「我的父母都是日本人，但我在花蓮縣出生。」</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>小瑋：「我出生當天，父親去投票選舉嘉義縣縣議員。」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國籍、移民與難民" id="q28" data-answer="B">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 28 題</span><h2>七上 1-2　國籍、移民與難民</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>下圖是之廷整理我國國民與公民概念的示意圖，請根據圖中内容判斷，下列關於不同身分及權利的敘述，何者最適當? </p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>甲的身分取得，在我國以出生地原則為主</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>乙的權利行使，在我國必須達到法定年齡才可</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>外國人可以透過歸化，以取得乙的身分</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>甲應屬於狹義公民，乙則屬於廣義公民</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別角色與刻板印象" id="q29" data-answer="D">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 29 題</span><h2>七上 2-1　性別角色與刻板印象</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>日本東京醫科大學遭媒體爆出醫學系入學考試不公，根據調查，在第一階段筆試，男性合格率為18.9%，女考生僅14.5%；經過二階段的評比，最後男女考上人數分別是141人和30人，女性學生通過入學者的比率遠低於男性（男：8.8%；女：2.9%）。後來證實，東京醫大藉由「調分行為」，控制女學生的入學比例。上述作法，若發生在我國，可能觸犯哪一種法律規定？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>公民投票法</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>憲法</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>性別平等工作法</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>性別平等教育法</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國籍、移民與難民" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 30 題</span><h2>七上 1-2　國籍、移民與難民</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden> 2024年全臺有超過29萬新住民具投票權，他們期待《國籍法》的修正，讓只能以居留身分留在臺灣的外國人，也享有具我國國籍者的相關權益。上述畫底線處所指的人包括下列何者? </p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>父為德國籍、母為我國籍，在臺讀書的許諾</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>從越南嫁至臺灣多年，申請歸化通過的阮梅</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>父母為泰國籍，在臺灣留學攻讀博士的振華</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>父為我國籍、母為美國籍,在美國出生的楊洋</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 31 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>以前日本對無障礙廁所的稱呼為「殘障廁所」，難免帶有不好的意味，因此近年多改為「多目的(多功能)廁所」，不再限於殘障人士使用。下圖是多功能廁所具備的特徴:根據圖中內容判斷，此類型廁所的設計，主要可以展現下列何者? </p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>透過法律的制定落實基本權利的保障</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>肯定人人都有權利過著有尊嚴的生活</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>透過合理的差別對待以維護性別平等</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>肯定個人透過自我發展才能展現自我</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國籍、移民與難民" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 32 題</span><h2>七上 1-2　國籍、移民與難民</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>老師講述「國民與公民」概念時，舉出下列例子:越南籍的阿吉來臺工作，由於所住宿舍髒亂擁擠、工時過長，他決定加入民間團體為外籍移工爭取應有的權利。後來阿吉認識了擁有我國國籍的小鳳，兩人相戀結婚。近日，阿吉透過歸化取得我國的國籍，他高興地說:「我終於有投票選舉權了。」下列四位學生對於阿吉的描述，何者錯誤? (Ａ)小杉:無論阿吉有無取得我國國籍，其人權皆受保障(B)小櫻:阿吉來臺工作，就享有和我國國民相同的權利(C)苓苓:阿吉取得了我國的國籍，表示他成為我國國民(D)芊芊:阿吉有投票選舉權，顯示他具我國公民的身分</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性騷擾與性平三法" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 33 題</span><h2>七上 2-2　性騷擾與性平三法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>下表為一個社論直播節目的片段，內容是針對某項法規的探討，下列何者與嘉賓的發言主旨最為符合？為了維護受害者的權益，政府修訂此項法規，嘉賓一對於申訴流程訂出明確規範，如果不服公司做出的處置，可直接向政府主管機關提出檢舉。先前有許多被害人被上司騷擾，隱忍不發，工嘉賓二作深受影響，這次修訂的法律對這類情形加重處罰，最高可以關3年，罰款100萬元。(Ａ)政府重新修訂的法律已經齊全完備(Ｂ)性別刻板印象造成同工不同酬現象(Ｃ)上述的法規是指《性別平等工作法》(Ｄ)立法保障性別平權避免職場歧視。</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>政府重新修訂的法律已經齊全完備</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>性別刻板印象造成同工不同酬現象</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>上述的法規是指《性別平等工作法》</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>立法保障性別平權避免職場歧視。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別角色與刻板印象" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 34 題</span><h2>七上 2-1　性別角色與刻板印象</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>勞動部統計處發布一項統計數據，以「受僱員工薪資調查」計算，2023年兩性平均時薪差距為15.8%，女性需較男性多工作58天，才能達到與男性相同的全年薪資。請問，下列哪一項政策的推動，最有助於改善上述現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>發放女性失業補助</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>增加女性就業機會</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>修法改善性別歧視</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>提高勞工基本工資。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人權保障的公約與法律" id="q35" data-answer="D">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 35 題</span><h2>七上 1-4　人權保障的公約與法律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>馨萍在社群平臺上分享以下的文章，希望更多人參與這項活動，關於文中活動理念，下列說明何者較為符合？美國的反體罰組織於1998年發起「不打小孩日」的活動，目的是藉著這一天宣傳反體罰的兒童人權觀念。這個活動迅速得到國際社會的響應，2001年起，其他反體罰及兒童人權團體也倡議終止體罰兒童，並推廣正面的管教方式。我國政府也致力建立更完善的法律制度來保障兒童權益，並以符合聯合國的標準為目標。(Ａ)呼籲基本人權不因階級而有不同(Ｂ)避免刻板印象造成不公平的待遇(Ｃ)每個人具有獨特性，父母對孩童無權管教(Ｄ)制定法律以約束侵犯人權的行為。</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>呼籲基本人權不因階級而有不同</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>避免刻板印象造成不公平的待遇</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>每個人具有獨特性，父母對孩童無權管教</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>制定法律以約束侵犯人權的行為。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國籍、移民與難民" id="q36" data-answer="D">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 36 題</span><h2>七上 1-2　國籍、移民與難民</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>下圖為有關外籍人士申請歸化我國國籍的政策說明，根據圖中內容判斷，下列叙述何者正確?一、法令依據:《國籍法》及相關法規二、完整具備(一)〜(四)條件者，可申請成為中華民國國民: (一)與本國國民辦理結婚登記。(二)年滿18歲,有行為能力、無犯罪紀錄、有相當之財產或專業技能,足以自立。(三)連續三年，每年合法居留在臺灣183日(四)歸化後一年內應提出喪失原有國籍證明，否則可能撤銷其臺灣國籍許可。(Ａ)符合條件(一)的外籍人士，結婚後立即取得我國國籍(B)符合條件(二)年齡且正申請成為我國者，即可行使選舉權(C)符合條件(三)者為我國廣義的公民，才能夠享有基本人權(D)符合條件(四)者，表示該人士已放棄原有國籍的國民權利3</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別平權措施" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 37 題</span><h2>七上 2-3　性別平權措施</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>因婦女參政人數較少，所以《地方制度法》規定，「各選舉區選出之直轄市議員、縣（市）議員、鄉（鎮、市）民代表名額達四人者，應有婦女當選名額一人；超過四人者，每增加四人增一人。」這是保障婦女的參政權，並鼓勵婦女參政，以實踐公平正義。下列敘述何者也是類似的作法？(Ａ)秉持「女士優先」的觀念，讓女生先進入餐廳的禮貌(Ｂ)《性別平等教育法》規定學校招生不得因性別，而有不同的對待(Ｃ)《性別平等工作法》規定企業員工不得因性別，而有不同的對待(Ｄ)憲法規定原住民立委當選保障名額。</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>秉持「女士優先」的觀念，讓女生先進入餐廳的禮貌</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>《性別平等教育法》規定學校招生不得因性別，而有不同的對待</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>《性別平等工作法》規定企業員工不得因性別，而有不同的對待</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>憲法規定原住民立委當選保障名額。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人權保障的公約與法律" id="q38" data-answer="B">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 38 題</span><h2>七上 1-4　人權保障的公約與法律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>國際特赦組織藉由文字力量發起活動，不間斷地為權力受害者寫信，這舉動幫助他們不再受到酷刑、騷擾或不公正監禁所苦。從畫線處可知，這些人權受害者被剝奪了下列《世界人權宣言》中的哪些權利?甲、人人有權享有生命、自由與人身安全乙、任何人不容使爲奴役;奴隸制度及奴隸販賣，不論出於何種方式皆不允許丙、任何人不得遭受酷刑或殘忍、不人道或有辱人格的待遇或處罰丁、任何人不受種族、國籍或宗教的任何限制，有權結婚和成立家庭(Ａ)甲丁(B)甲丙(C)丙丁(D)乙丙</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公民與公民德性" id="q39" data-answer="B">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 39 題</span><h2>七上 1-1　公民與公民德性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>根據我國相關法律規定，關於「選舉」、「罷免」以及「公民投票」這三種權利的敘述，何者正確？(Ａ)行使三項權利的法定年齡都相同(Ｂ)選舉與罷免是人民投票選出人才或使官員下臺的權利(Ｃ)公民投票機制保障人民撤換官員的權利(Ｄ)凡我國國民均完整擁有這三項權利。</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>行使三項權利的法定年齡都相同</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>選舉與罷免是人民投票選出人才或使官員下臺的權利</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>公民投票機制保障人民撤換官員的權利</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>凡我國國民均完整擁有這三項權利。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q40" data-answer="A">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 40 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>全臺自動提款機共有2萬8千多臺，其中只有3%提供語音服務。視障者在使用提款機上十分困難，他們往往需要將金融卡及密碼交給親友協助導致個資曝光、財務隱私外流，因此視障團體呼籲政府應考量視障者的需求，廣設語音提款機，落實友善金融服務。此項呼籲最主要是希望達成下列何項目的? </p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>維護人性尊嚴與保障基本權利</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>破除生活中的性別歧視與偏見</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>培養民眾參與志願結社的能力</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>促進我國經濟發展與社會安全</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公民與公民德性" id="q41" data-answer="A">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 41 題</span><h2>七上 1-1　公民與公民德性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>根據內容判斷，下列何人符合我國法律規定，能夠行使演講中提及的權利？我國是民主國家，人民是國家的主人，可以用選票選出心目中的理想候選人，但當人民質疑民意代表或是民選首長不適任時，也能行使罷免投票將其汰換，我國已有地方縣市首長、立法委員罷免案通過的前例。(Ａ)兆樺：我是今年參與總統大選的首投族(Ｂ)毅榕：去年12月我剛獲得公民投票權(Ｃ)傅絮：我來自中國，在臺灣工作10年(Ｄ)恆霞：雖然我才高二，但期待參與選舉。</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>兆樺：我是今年參與總統大選的首投族</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>毅榕：去年12月我剛獲得公民投票權</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>傅絮：我來自中國，在臺灣工作10年</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>恆霞：雖然我才高二，但期待參與選舉。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別平權措施" id="q42" data-answer="C">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 42 題</span><h2>七上 2-3　性別平權措施</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>公民課時，因應即將進行的總統、副總統大選，老師舉辦一場模擬政見發表會，要求各組推派候選人參加，第3組候選人的發表內容如下，文中哪一段展現出候選人當選以後，現代公民應具備的和平尊重包容？(甲)我會嚴格要求行政團隊遵守法律，防堵弊案發生；(乙)在經濟上，推動產業創新，讓我國持續在國際舞臺上扮演重要角色；(丙)對於質疑者，即使雙方意見不同，我會盡力理解協調，創造雙贏；(丁)社會福利是國家不可或缺的一環，扶助弱勢群體更是當務之急……。(Ａ)甲(Ｂ)乙(Ｃ)丙(Ｄ)丁。</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人權保障的公約與法律" id="q43" data-answer="A">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 43 題</span><h2>七上 1-4　人權保障的公約與法律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>在西非國家許多可可豆農場老闆雇用童工從事奴隸般的工作，這些童工持續在極端惡劣的勞動條件下被剝削，有些人甚至完全沒有收入。為了解決這個問題，荷蘭的東尼巧克力公司以合理的價格直接向農民購買可可豆，並不斷倡議致力於公平貿易與反對奴役童工，要用實際行動來影響整個產業。若從人性尊嚴的角度來看，該公司的作為最有助於童工享有下列何者? </p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>身為人應有的生存權利</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>發展特質進而實現理想</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>自我決定的能力與機會</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>保護童工享有未來的參政權利</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別角色與刻板印象" id="q44" data-answer="C">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 44 題</span><h2>七上 2-1　性別角色與刻板印象</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>根據上述內容，何者敘述正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>性別平等並非人與生俱來應享有的權利，國與國之間有所差異</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>現今阿富汗的女性享有人性尊嚴，符合《世界人權宣言》的理念</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>塔利班政府限制女性接受教育是種「性別歧視」的現象</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>塔利班政府限制婦女自由權並未造成性別不公平的處境。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性別平權措施" id="q45" data-answer="A">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 114 上 七年級第一次段考 第 45 題</span><h2>七上 2-3　性別平權措施</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>我國【甲】法規中明文規定，學校之就學許可不得因性別而有差別待遇，以維護不同性別學生受教權之平等；文中塔利班組織「禁止女孩上學受教育」之措施，顯然已違反【甲】法規之規範。請問上述【甲】法規最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>《性別平等教育法》</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>《性別平等工作法》</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>《性騷擾防治法》</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>《世界人權宣言》。《</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 114 上 七年級第一次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 七上第一次段考（仁愛國中 114 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 七上第一次段考（仁愛國中 114 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
