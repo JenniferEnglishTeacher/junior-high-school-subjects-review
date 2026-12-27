@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 九上第一次段考（仁愛國中 114 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 九上第一次段考（仁愛國中 114 學年）</h1><p>仁愛國中 114 上 九年級第一次段考試題，收錄 44 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 44</span></div>
+<main>
+<article class="card" data-chapter="機會成本" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 1 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>選擇即是一種取捨，「捨」是為了「取」所付出的「代價」，下列俗諺何者最符合機會成本的概念？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>法律之前，人人平等</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>三人行，必有我師焉</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>天下沒有白吃的午餐</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>水能載舟，亦能覆舟</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="誘因" id="q2" data-answer="A">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 2 題</span><h2>九上 1-3　誘因</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>同一件事可能因為不同誘因的加入，導致機會成本發生改變，進而影響我們的選擇。下列何項的行為不適合以誘因解釋？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>文文因吃得太飽而不停打嗝</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>大樂想獲得獎金而參加比賽</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>小淑為贏得獎盃而辛苦練跑</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>瑞秋希望受關注而努力練舞</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q3" data-answer="C">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 3 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>寒流來襲，陳雙帶了500元到服飾店買保暖外套，試穿到一件羽絨外套覺得相當滿意，卻看到標價寫著1,200元，而且店家表示絕不二價，最後她只好到另一家店買了一件500元相對滿意的鋪棉外套。下列何者為陳雙選擇鋪棉外套的最主要原因？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>由於喜好，所以做出選擇</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>促銷打折，所以做出選擇</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>金錢有限，必須做出選擇</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>基於效用，必須做出選擇</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 4 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>阿盛到超商想要兌換商品，附圖為阿盛針對可兌換商品做的分析，根據圖中資訊，請以機會成本的概念思考，下列何者最能解釋他選擇兌換饅頭的原因？!</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>以美味程度衡量，選擇機會成本較低者</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>以美味程度衡量，選擇機會成本較高者</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>以飽足程度衡量，選擇機會成本較低者</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>以飽足程度衡量，選擇機會成本較高者</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q5" data-answer="A">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 5 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>國際綠色和平組織(Greenpeace)的創辦人之一雷克斯．韋勒(RexWeyler)表示：「曾經，我們以為人類無限的創造力與科技發展定能勝天；曾經，經濟成長看似能持續到永遠。然而，人類終究是動物，與其他生物一樣受限於棲地，而地球終究有極限……。」根據上文判斷，下列何者最可能是其想宣達的理念？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>地球資源有限，應節制使用</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>饑荒頻傳，應改良生產技術</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>面臨地震災害，應事先因應</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>海平面上升，應築高聳堤防</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q6" data-answer="A">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 6 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>「資源要如何分配」是一門學問，也是決策者面臨的難題。對此，有人主張只要願意付出時間成本，就可以取得資源。這對比較有空的人較為有利，與何種資源分配的方式最類似？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>先占先贏</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>相互協調</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>抽籤決定</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>預約登記</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利潤與生產要素" id="q7" data-answer="C">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 7 題</span><h2>九上 2-1　利潤與生產要素</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>開燒烤店的張老闆為因應中秋假期烤肉人潮而購置自動燒烤機，如此做法將直接增加何項生產資源的使用支出？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>租用土地</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>聘雇員工</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>購買設備</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>研發產品</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利潤與生產要素" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 8 題</span><h2>九上 2-1　利潤與生產要素</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>附圖為某班在園遊會擺設炸雞排攤位的營收結果，其中甲代表銷貨收入，乙代表利潤。若後來發現生產成本中少列入「兩桶食用油」的費用,在此筆費用!列入計算後，圖中甲、乙!最可能出現的情況為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>甲上升，乙不變</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>甲不變，乙上升</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>甲不變，乙下降</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>甲下降，乙不變</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q9" data-answer="C">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 9 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>因為物價上漲，雞排店老闆的生產成本增加，因此將雞排的售價從45元調整為65元。從價格因素來看，若消費者的所得及其他條件不變，消費者願意購買雞排的數量最有可能產生何種變化？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>不一定，消費者可能多買，也可能會少買</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>不管價格有無變動，想買的數量不會改變</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>本來3天吃一次，可能會改成每週吃一次</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>生產成本提高使價格變貴，應該多買一些</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 10 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>小功和阿平一起在速食店打工，根據附圖兩人的對話內容，關於阿平為了去拿演唱會門票所付出的機會成本，下列敘述何者正確？!!!</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>阿平所付出的機會成本總共為500元</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>阿平坐火車的花費須算入機會成本中</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>阿平少賺的500元無須算入機會成本</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>無關機會成本，因門票價值高於工資</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="企業經營與社會責任" id="q11" data-answer="C">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 11 題</span><h2>九上 2-3　企業經營與社會責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>「社會企業」是近年頗受關注的概念，其中公司型的社會企業透過商業活動營利，以改善社會或環境問題為目標，並非以讓出資者獲利為唯一考量，而企業獲得的利潤，也將繼續投入改善社會或環境問題的商業活動，希望讓社會企業得以永續經營。下列何種作法與上述提及的企業經營模式最相符？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>運用低價策略創造企業優勢</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>制定法律推行友善勞工政策</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>提倡公平貿易幫助小農發展</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>募集善心捐款扶助弱勢群體</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q12" data-answer="D">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 12 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>臺灣出現一家提供寵物陪伴來賓共進餐飲的餐廳，讓愛貓、愛狗人士可以在這裡邊享受美食邊逗弄貓狗，吃得快樂，也玩得快樂。業者刻意打造此種餐廳，所考量的主要是下列哪項課題？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>生產什麼</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>如何生產</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>在哪生產</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>為誰生產</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 13 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>颱風侵襲，重創臺灣，尤以中部地區損失最為慘重。救災人員與物資隨即湧入災區，臺灣同胞發揮人飢己飢、人溺己溺的精神奮力救災。因為救災資源有限，政府應該如何使用，才能使災民的欲望得到最大的滿足？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>最能節省的使用</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>最少量的使用</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>最有效率的使用</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>最大量的使用</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利潤與生產要素" id="q14" data-answer="A">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 14 題</span><h2>九上 2-1　利潤與生產要素</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>某堂企業管理課，教授提到：「生產者在製造過程中會有生產成本。」並請同學說明生產成本內涵，下列何者的回答完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>從事生產時所承擔的機會成本</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>消費者所需要負擔的機會成本</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>消費者使用消費資源時所付出的代價</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>選擇較高的機會成本可獲得更高利潤</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 15 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>雅加達自十七世紀以來一直是印尼的政治、經濟中心，不過由於人口過於集中加上大量開發，對環境已產生過多負荷。近年來，雅加達民眾飽受交通壅塞、空氣汙染、地層下陷及水患之苦，因此印尼政府計畫將首都遷至婆羅洲。但有生態專家提出警告，該處是紅毛猩猩棲息地，遷都計畫所需的開發過程必須謹慎評估，否則反而可能破壞環境，造成生態浩劫。上述討論內容與下列何項議題最相符？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>歷史古都的文化保存</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>遷移首都的機會成本</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>都市人口結構的變化</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>群島國家國土的擴張</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 16 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>新冠肺炎在臺流行期間，快篩試劑成為民眾生活中不可或缺的物品，造成許多民眾搶購與囤積。為解決民眾買不到快篩試劑的問題，政府推出「快篩試劑實名制」，民眾依身分證字號末碼分流限制，每7天可至藥局憑健保卡實名制購買5份裝的快篩試劑，但販售期間，仍常見藥局前大排長龍購買的民眾。根據上文敘述內容判斷，下列何者分析正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>實名制大排長龍顯示民眾耗費更多時間購買</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>實名制使有限資源的分配無法達到公平正義</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>快篩試劑買賣是依輪流使用原則來分配資源</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>快篩試劑自由買賣使囤積試劑無法有效利用</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 17 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>第 17 題（看圖作答）</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q18" data-answer="C">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 18 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>歐盟基於公眾健康及動物福利等理由，於2012年起，禁止境內農民以傳統格子籠方式飼養蛋雞，並立法規定市售雞蛋必須明確標示其飼養方式，讓消費者可以在平飼(即室內放養蛋雞)、放牧(除室內空間外，還提供蛋雞戶外活動空間)等友善生產的蛋品之間做出選擇。上述友善飼養方式逐漸在臺灣推行，但所產出的蛋品在臺灣市占率仍不高，其原因最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>食安問題頻傳</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>蛋品品質不佳</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>蛋品售價較高</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>飲食習慣改變</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 19 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>市面上的成衣款式多樣化，價格又便宜，但是奶奶卻喜歡到裁縫店訂做衣服。奶奶認為量身訂做的衣服才合身，雖然需要多花些錢和時間，她仍然堅持這麼做。奶奶訂做衣服的行為，最主要是受到下列何種因素所影響？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>商品價格</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>預期心理</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>所得水準</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>消費者偏好</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q20" data-answer="B">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 20 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>換季時百貨公司會推出促銷商品活動，如刷卡滿多少金額就送精美來店禮或折價券等。上述百貨公司的促銷活動，是希望達到下列哪種效果？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>提高購買能力</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>增加購買意願</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>減少消費需求</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>維護顧客權益</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利潤與生產要素" id="q21" data-answer="D">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 21 題</span><h2>九上 2-1　利潤與生產要素</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>祐晟經營一家自助餐店，下列是他在計算利潤時，考慮到的生產成本。其中何項成本的考量最符合隱藏成本的概念？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>花錢在網路社群打廣告吸引來客</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>到批發市場採買較為便宜的蔬菜</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>不主動提供客人免費的免洗餐具</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>將老闆自己的薪資納入成本計算</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 23 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>下圖為小江在面臨新工作機會時的選擇情況，若僅依薪資高低選擇薪資最高的工作，根據圖中內容判斷，甲、乙、丙工作的薪資高低關係為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>甲＞乙＞丙</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>甲＞丙＞乙</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>丙＞甲＞乙</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>丙＞乙＞甲</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q24" data-answer="D">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 24 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>啟睿有甲、乙、丙三份工作機會，將其機會成本繪製如附表。若啟睿在繪製表格時僅以薪資為考量，根據表中內容判斷，甲、乙、丙三份工作的薪資，由高到低依序為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>丙、乙、甲</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>甲、丙、乙</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>丙、甲、乙</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>甲、乙、丙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 25 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>右圖為大華與小年住家附近的地圖，甲、乙二商店均販賣大華與小年想購買的某項商品，且該商品在甲商店的售價比乙商店高。若大華僅想就近買到商品，而小年卻只想以便宜的價格購買，則對此二人而言，到哪一間商店購物的機會成本較低？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>皆為甲商店</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>皆為乙商店</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>大華：甲商店，小年：乙商店</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>大華：乙商店，小年：甲商店</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 26 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>第 26 題（看圖作答）</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利潤與生產要素" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 27 題</span><h2>九上 2-1　利潤與生產要素</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>承上題，若僅以生產者的銷貨收入判斷，甲、乙、丙三景點的銷貨收入大小排序，應為以下何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>丙＞甲＞乙</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>乙＞甲＞丙</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>丙＞甲＝乙</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>甲＝乙＞丙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q28" data-answer="C">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 28 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>子淳獲得甲、乙、丙、丁四個薪資不同的工作機會，若他僅以薪資作為選擇工作依據，在甲、乙兩工作中，他會選擇甲工作，且機會成本為55,000元；他另將乙、丙工作與乙、丁工作分別比較，結果整理如下表。根據表中資訊判斷，乙、丙、丁三項工作的薪資高低關係應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>乙＞丙＞丁</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>丙＞丁＞乙</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>丁＞乙＞丙</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>丙＞乙＞丁!!&quot;&quot;#</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 29 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>第 29 題（看圖作答）</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q30" data-answer="B">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 30 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>吉吉在面試過後得到三個薪資不同的工作機會，他將薪資情況整理成附表。根據表中資料判斷，若吉吉僅依薪資多寡做選擇，最後決定去唐朝栗子打工，則表中甲、乙、丙三處最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>甲：200、乙：196、丙：200</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>甲：200、乙：196、丙：196</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>甲：196、乙：196、丙：196</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>甲：196、乙：196、丙：200</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="誘因" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 31 題</span><h2>九上 1-3　誘因</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>第 31 題（看圖作答）</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利潤與生產要素" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 32 題</span><h2>九上 2-1　利潤與生產要素</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>廠商為提高利潤，會有不同的資源分配策略，下列何者的主要目的在於降低生產成本？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>頂呱呱在離峰時間於門口發送傳單</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>麥當勞縮減人力採用自助機器點餐</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>摩斯漢堡鼓勵年長者參與再度就業</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>漢堡王結合外送業者提供餐點外送</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q33" data-answer="A">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 33 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>海茵參加學校舉辦的會考模擬志願選填，依照自己所在意的面向，製作對兩間學校滿意程度的比較表格，如下表。依據機會成本的概念，若海茵最終選擇了乙校，則下列對其考量面向的分析何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>應該是基於學校課程面向為考量的決定</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>應該是基於升學表現面向為考量的決定</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>依據升學表現面向考量的機會成本最低</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>依據通勤時間面向考量的機會成本最高</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="誘因" id="q34" data-answer="A">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 34 題</span><h2>九上 1-3　誘因</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>有學者提出利用碳權制度，降低全球碳排放量，以減緩溫室效應，其理論如下圖。根據圖中內容判斷，該學者主張可運用何種概念達到減碳效果？將全球碳排放總量進行限制，需要較多碳排額度的高碳排國家會在市場上收購碳權，而使生產成本增加，因此該國會想辦法減少碳排量，就能達到減碳的效果。而對執行減碳較佳的低碳排國家，也可因出售碳權獲得更多資金。</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>取得更多碳排額度的機會成本增加</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>減少碳排量的國家生產成本會增加</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>對於低碳排國家具負向非金錢誘因</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>對於高碳排國家具有正向金錢誘因</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q35" data-answer="D">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 35 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>佳臻從事網路直播，擁有不少粉絲，最近他計畫將興趣發展為事業，開一家服飾店，並向網友徵詢創業意見。網友提出四點建議，下列哪一項建議最符合「為誰生產」的課題？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>可開一間結合網路直播與實體銷售的服飾店</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>販售的商品可以結合3D列印採用機器製作</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>最好是自己投資成為老闆具有最大的決定權</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>商品定價鎖定二十歲年輕族群能負擔的價格</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q36" data-answer="D">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 36 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>新聞報導：一名三峽的學生在等公車時，認為車上仍有兩個空位，應讓他上車乘坐。但司機主張該座位是要留給靠後站牌的民眾，以避免後段站牌永遠沒有座位，雙方因此爆發口角衝突。根據上述內容，最能說明資源分配時所面臨的何種挑戰？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>使用者付費機制可能忽略公平正義</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>生產者不應該為了追求利潤而違法</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>政府的誘因不足以影響民眾的行為</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>資源分配在稀少性與公平性的兩難</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="機會成本" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 37 題</span><h2>九上 1-2　機會成本</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam1/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>元皓是五月天的忠實粉絲，朋友恩宇贈送了一張價值3,600元的門票給他。而元皓為了參加演唱會，請恩宇幫忙代班日薪2,000元的工作，並花費700元搭乘高鐵到臺中站參加五月天。根據上文所述，元皓參加這場演唱會的機會成本為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>700元</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>2,700元</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>4,300元</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>6,300元題組：38~45題</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q38" data-answer="A">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 38 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="context"><strong>題組（第 38～40 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-38-40.png" alt="第 38～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>關於粉絲購買應援手燈的行為，最能體現下列何種影響消費行為的因素？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>消費者偏好</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>預期心理</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>價格因素</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>所得水準</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q39" data-answer="B">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 39 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="context"><strong>題組（第 38～40 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-38-40.png" alt="第 38～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>文中代購黃牛所產生的問題，與演唱會門票及周邊採用的銷售方式有關，以下何者的分析最適當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>屬抽籤方式，真正需要的人可能無法取得資源</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>先占先贏方式，有利時間成本較低的代購黃牛</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>透過相互協調，可以幫助想要的人都取得資源</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>透過使用者付費，就不會產生文中的搶購爭議</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利潤與生產要素" id="q40" data-answer="A">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 40 題</span><h2>九上 2-1　利潤與生產要素</h2></div></div>
+  <div class="context"><strong>題組（第 38～40 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-38-40.png" alt="第 38～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>根據文中內容判斷，廠商引進AI自動化生產線的作法，最主要的目的為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>增加銷貨收入</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>降低生產成本</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>減少店面租金</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>提升產品品質</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q41" data-answer="B">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 41 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>文中學者指出，共享機車目前具備的特性，最主要是基於下列何種原因？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>生產的成本高昂，廠商無法大量製造</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>數量有限，無法滿足所有人的使用需求</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>維護不易，長期下來將會耗費龐大的資源</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>相對人們的欲望，已能提供足夠的使用數量</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="誘因" id="q42" data-answer="A">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 42 題</span><h2>九上 1-3　誘因</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>業者為解決共享機車配置不均問題的作法，最符合下列哪一項經濟學概念？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>以金錢誘因與價格因素影響消費者的行為</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>以增加銷貨收入來影響生產者的資源分配</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>以非金錢誘因來引導使用者做出特定行為</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>以具有強制力的社會規範約束使用者行為</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="誘因" id="q43" data-answer="B">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 43 題</span><h2>九上 1-3　誘因</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>根據文中內容判斷，下列何者最可能是共享機車業者所提出的價格方案？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>提供低收入戶免費的停車額度，確保公平正義</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>在需求量較高的區域，設定較便宜的停車價格</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>以抽籤與線上預約方式，確保使用資源公平性</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>在需求量較低的區域，設定較便宜的停車價格</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="誘因" id="q44" data-answer="B">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 44 題</span><h2>九上 1-3　誘因</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>根據文中政府的兩項作為，其採用的誘因概念，下列何者說明最適當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>皆屬於正向誘因</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>皆屬於金錢誘因</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>前者屬於金錢誘因，後者屬非金錢誘因</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>前者屬於負向誘因，後者屬於正向誘因</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="誘因" id="q45" data-answer="B">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 114 上 九年級第一次段考 第 45 題</span><h2>九上 1-3　誘因</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai114-1-exam1/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam1/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>根據經濟學概念判斷，文中環保局欲改變亂丟垃圾者行為的方式，其誘因與下列何者完全相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>違反交通規則，遭要求參加交通講習課程</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>涉及妨害名譽，遭法院判處必須繳納罰金</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>參加奧運獲獎，獲得兩千萬元的體育獎金</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>熱心公益助人，獲得地方政府的獎狀表揚本次定考試題結束，請仔細檢查作答</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 114 上 九年級第一次段考（學校公布的試題與答案卷）。原卷第 22 題沒有收錄（非選擇題、送分題或沒有答案）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 九上第一次段考（仁愛國中 114 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 九上第一次段考（仁愛國中 114 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
