@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 九上第二次段考（仁愛國中 114 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 九上第二次段考（仁愛國中 114 學年）</h1><p>仁愛國中 114 上 九年級第二次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="分工與比較利益" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 1 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>若某國同時具備從事多項產業的能力，基於資源有限且為了使資源做最有效的發揮，應將生產資源應用在「相對較具效率」的產品上。上述內容中有關「相對較具效率」的說明，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>該國應從事銷貨收入高的產業</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>該國應選擇生產單價高的產業</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>該國應選擇生產產量高的產業</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>該國應從事機會成本低的產業</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q2" data-answer="D">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 2 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>小茹在網路上購買一件小洋裝，收到貨時卻發現和賣家網站照片上的顏色不一樣，她打給賣家想要退貨，但賣家聲稱貨物既出，概不退還，頂多只能夠接受更換其他產品。下列有關小茹處理此次消費糾紛的方式，何者最為恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>自認倒楣，默默接受不適合的產品</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>依公平交易法，控告賣家廣告不實</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>委曲求全，同意賣家更換其他產品</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>向消費者服務中心尋求專業的協助</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q3" data-answer="A">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 3 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>公民課時，老師請同學說明自由貿易的好處。下列何者的說法應該修正？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>廠商為獲利將產品出口，故會縮小生產的規模</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>消費者可以用比較便宜的價格買到進口的產品</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>消費者可以買到各國進口的產品，故選擇多元</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>廠商增加生產出口產品，可提高廠商獲利機會</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 4 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>真好喝飲料店生意興隆，店門口時常大排長龍，老闆因此決定將每項飲品調漲10元。價格調漲後，許多客人轉而買其他家的飲料，銷售量大幅衰退，老闆只好推出折扣優惠，變相恢復原價。下列何項敘述最能反映此一現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>市場的價格並無法引導資源分配</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>單一廠商漲價帶動其他廠商跟進</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>顯示市場自由競爭有利於消費者</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>消費者絕對無法接受廠商的漲價</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 5 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>甲國和乙國均以出口成衣著稱，但由於甲國近年來的基本工資不斷提高，使得甲國的成衣產業競爭力受到很大的衝擊，最後決定從乙國進口成衣……。根據上文判斷，甲國成衣進口商決定從乙國進口成衣，最可能是受何種因素的影響？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>成衣品質優良</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>產品售價較低</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>航運成本降低</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>國內產量不足</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q6" data-answer="D">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 6 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>媒體報導：「最近國內零售市場裡雞蛋的價格飆到每臺斤50～52元，超市裡的洗選蛋一盒售價更漲到60元左右，讓許多消費者叫苦連天。」【甲】指出，目前已經派人了解蛋雞的飼養和產蛋狀況，並訪查蛋商，了解蛋價上漲的真正原因是否涉及聯合漲價，一旦查出有人為操縱、違反【乙】的狀況，將嚴加處罰。」根據上述內容判斷，【甲】、【乙】應分別填入什麼？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>消費者文教基金會、消費者保護法</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>消費者權益促進會、消費者保護法</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>消費者保護委員會、公平交易法</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>公平交易委員會、公平交易法</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 7 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>小禾對於生活中廠商間的競爭方式感到很有興趣，因此她將觀察到的現象整理如下表。請根據表中內容判九年級公民科試題斷，何組的兩個觀察皆屬於非價格競爭的方式？觀察一觀察二火鍋店推出消費滿10量販店推出冰品折扣A鍋送1鍋的活動。活動。飲料店為響應環保，推比薩店要挑戰消費者B出消費滿300元送環保的味蕾，推出榴槤口吸管的活動。味披薩。超市祭出限時搶購，晚早餐店推出漢堡配飲C上8點全館商品9折。料折5元活動。速食店與知名動畫合超商推出咖啡買一送D作，推出限量紀念杯。一優惠。</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 8 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>分工是指各自負責自己擅長的工作，如果馬可從事拖地和擦窗戶工作的效率和品質都比朵拉好，則下列四位同學對兩人如何分工才最有利的說法，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>能者多勞，這兩件工作都應該由馬可負責</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>適性適才，應該讓馬可選擇他喜歡的事做</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>兩人各自從事兩件事中機會成本較小的事</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>應該訓練朵拉提升從事這兩件工作的能力</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q9" data-answer="D">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 9 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>身在臺灣的我們，可以嚐到法國巧克力、美國牛肉、紐西蘭奇異果和南韓泡菜，主要原因為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>生產力有所提高</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>人民的收入過高</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>保護本國的產業</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>開放進出口貿易</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 10 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>小賴到彰化王功漁港旅遊，發現因當地養蚵業興盛，街上販賣蚵仔煎的店家眾多，且價格差異不大，猶豫要吃哪一家才好。下列對當地蚵仔煎店家的分析何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>店家多，代表店家之間低度競爭</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>店家多，代表消費者有的選擇多</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>店家多，只能削價競爭才能存活</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>店家多，應該調高售價才有利潤</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q11" data-answer="C">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 11 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>年貨大街許多攤商為了吸引客人，推出免費試吃活動，希望能刺激買氣，全力拚業績。上述攤商舉辦該活動的主要目的應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>降低利潤</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>減少供給量</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>提升銷貨收入</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>降低生產成本</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="經濟活動循環" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 12 題</span><h2>九上 3-1　經濟活動循環</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>傳統社會民眾的生活方式通常是自給自足，現代社會的人們則是透過交易來滿足生活所需為主。關於上述兩者的差異與演變，下列敘述何者較為正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>現代社會的物質需求較簡單，故只需交易即可滿足</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>傳統社會的民眾並不會透過交易滿足日常生活所需</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>民眾之間進行交易的主要原因是可以藉此降低成本</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>民眾自行生產所有生活物品的相對支付成本比較低</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q13" data-answer="B">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 13 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>下表是文月和玉華各自花費1小時摺紙青蛙和紙飛機所完成的數量，兩人決定要依「機會成本」來分工合作。請問玉華每摺一隻紙青蛙的機會成本是多少？項目文月玉華紙青蛙60隻120隻紙飛機90架150架</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>4/5架紙飛機</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>5/4架紙飛機</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>2/3架紙飛機</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>3/2架紙飛機</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q14" data-answer="C">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 14 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>火鍋品牌與手搖飲業者合作，將臺灣人最愛的「火鍋」及「手搖飲」大膽結合，推出期間限定產品，包含：啵霸辣奶鍋、奶茶炸雲朵與奶茶霜淇淋，提供消費者多樣的味蕾體驗。上述廠商的競爭方式為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>提升客製化產品</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>增加廣告行銷</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>研發創新產品</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>降低產品售價</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 15 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>我國開放毛巾進出口後，因中國低價毛巾大量銷往我國，國內毛巾產業受到嚴重衝擊，業者也開始轉型以維持競爭力，例如：轉型為「觀光工廠」，讓遊客透過體驗活動購買毛巾，達到行銷功能。根據題文判斷，下列對於兩岸毛巾產業的敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>中國銷往臺灣的毛巾價格應比較低</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>中國製作毛巾的機會成本較臺灣高</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>轉型是臺灣廠商創造利潤的方式之一</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>臺灣毛巾產業可能受到衝擊而倒閉</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q16" data-answer="B">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 16 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>臺北市衛生局公布西元2022年違規廣告的查緝成果，針對食品、藥品／醫療器材及化妝品違規廣告，共開罰528件、裁罰3,868萬元，其中以食品類的金額最高，藥品／醫療器材居次，化妝品位居第三。下列相關敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>文中的裁罰應為罰金</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>臺北市衛生局隸屬於地方行政機關</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>違規廣告已經涉及犯罪行為</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>查緝目的在於保護廠商的權益</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="經濟活動循環" id="q17" data-answer="A">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 17 題</span><h2>九上 3-1　經濟活動循環</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>我們在生活中經常需要透過交易來取得資源，下列哪些交易行為是在有形市場中進行？(甲)小方到超市購買水餃(乙)大章趁雙11在購物網買運動鞋(丙)雅雅在學校合作社購買牛奶(丁)阿利出國前使用保險公司App系統投保旅遊平安險</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>甲丙</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>甲丙丁</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>甲乙丙丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q18" data-answer="C">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 18 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>手搖飲市場的競爭相當激烈，經常一條街上就有好幾家店；而汽機車油品在國內卻只有兩家廠商在競爭。關於上述情況的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>手搖飲的價格低，所以廠商競爭激烈</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>汽機車用油的價格高，廠商難以獲利</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>手搖飲技術門檻不高，廠商容易進入市場</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>煉油設備耗能高，政府限制廠商家數</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 19 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>若某國同時具備從事多項產業的能力，基於資源有限且為了使資源做最有效的發揮，應將生產資源應用在「相對較具效率」的產品上。上述內容中有關「相對較具效率」的說明，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>該國應從事銷貨收入高的產業</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>該國應選擇生產單價高的產業</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>該國應選擇生產產量高的產業</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>該國應從事機會成本低的產業</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q20" data-answer="A">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 20 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>小玉帶小孩去遊樂園玩，發現園內餐廳的產品價格都比市售價格高，但為求方便省時，多數消費者仍會在園內消費。前述影響消費者消費的原因，最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>在園內用餐的機會成本較低</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>園內餐廳的產品品質較好</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>餐廳產品有額外贈品</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>園內餐廳的人力成本較高</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q21" data-answer="B">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 21 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>幸福國和快樂國都是大豆和稻米自給自足的國家，兩國每個月的大豆和稻米產量如附表。假設兩國欲合作分工生產大豆和稻米，分工2個月之後的大豆產量應為多少？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>200斤</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>320斤</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>160斤</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>240斤。作物幸福國快樂國大豆100斤160斤稻米100斤80斤</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q22" data-answer="B">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 22 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>隨著國人對生活品質的要求提升，近年來養生保健食品相當流行，然而也充滿了陷阱，許多商品會刻意誇大效果。例如：某知名藝人代言的「XXX口含錠」，廣告暗指吃了可以改善視力，涉及廣告不實。下列哪一部法律是專為處理廠商的不當經營手法而制定？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>《消費者保護法》</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>《公平交易法》</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>《刑法》</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>《民法》</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 23 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>西元2002年我國加入世界貿易組織，打開國際市場的大門，也因此許多產業發生改變、升級甚至轉型，如我國農民將在地特色水果製成果醬、果醋等產品，以提升產品價值感，增加銷售量。農民此種做法的主要因素為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>抵抗進口競爭壓力</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>提高生產技術</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>降低產品附加價值</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>降低生產成本</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q24" data-answer="B">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 24 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>以下是阿梅與阿蘭在一個星期內可生產的衣服或褲子數量，請問阿蘭生產一件衣服的機會成本為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>1/2件褲子</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>4/5件褲子</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>5/4件褲子</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>2件褲子項目阿梅阿蘭衣服(件)45褲子(件)24</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 25 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>日本某美妝品牌向來廣受歡迎，有兩名男子在網路上銷售仿冒該品牌的化妝品，透過壓低價格來吸引買家購入，經查獲後已經遭到逮捕。關於上述兩名男子的行為，下列相關敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>以非價格競爭方式吸引買氣</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>提供消費者物美價廉的產品</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>違法並會損害消費者的權益</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>是採取良性的公平競爭方式</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q26" data-answer="C">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 26 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>以下民生新聞相關報導：菸品健康捐調漲前，【甲】到大賣場稽查發現，有幾家菸商以反映成本為由，悄悄多漲了5元。消費者服務專線響不停，消費者大罵這些香菸業者趁機漲價搶錢，【乙】表示，如果菸商聯合漲價，就要重罰。請問上文中的【甲】【乙】最可能為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>檢察官，消費者保護處</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>消費者文教基金會，公平交易委員會</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>消費者保護官，公平交易委員會</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>公平交易委員會，消費者保護處</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="經濟活動循環" id="q27" data-answer="C">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 27 題</span><h2>九上 3-1　經濟活動循環</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>現代社會中，我們所需要的物品大多是透過市場交易取得，請問，出現交易行為的原因為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>消費者的日常生活需求愈來愈單純化</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>生產者為了提高售價，因而出現交易行為</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>消費者資源有限，自給自足的機會成本較高</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>生產者透過交易行為，有助提高機會成本</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q28" data-answer="D">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 28 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>甲、乙兩國若使用相同資源，甲國能生產500噸稻米與200噸肉品，乙國能生產400噸稻米與300噸肉品。若依據機會成本的概念，甲、乙兩國應該如何生產？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>甲國應專職生產肉品</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>乙國應致力於出口稻米</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>甲國應進口稻米、出口肉品</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>乙國應進口稻米、出口肉品</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 29 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>臺灣向美國購買軍事武器、向日本購買水蜜桃，美國則向臺灣購買筆記型電腦與自行車，日本則向臺灣購買鳳梨、香蕉，這些貿易互動呈現下列哪一個概念？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>國際分工</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>國際貿易</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>國際匯率</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>國際交流</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q30" data-answer="A">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 30 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>甲國具生產電腦的優勢，乙國具生產汽車的優勢，兩國若進行交易，在其他條件不變下，將會如何互動？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>甲國會向乙國出口電腦</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>甲國會向乙國出口汽車</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>乙國會向甲國進口汽車</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>兩國貿易的機會不大</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="企業經營與社會責任" id="q31" data-answer="C">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 31 題</span><h2>九上 2-3　企業經營與社會責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>蘋果公司創辦人之一的賈伯斯認為，一項產品要大賣，除了產品要好，還要懂得包裝才能讓消費者願意購買，他兼具設計與行銷的理念，對於產品的細節十分堅持與要求，不斷創新、改良產品，希望打造時髦、講求直覺、讓使用者易於使用的機器，因此能從眾多優秀的產品中脫穎而出，即使產品的價格較高，消費者仍然願意購買。請問，文中產品熱賣的主因，與下列敘述中的何種競爭方式或誘因有關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>價格競爭正向的金錢誘因</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>價格競爭負向的金錢誘因</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>非價格競爭正向的非金錢誘因</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>非價格競爭負向的非金錢誘因</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 32 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>一國開放外國產品進口，對於該國的生產者和消費者產生的影響不盡相同，請問下列關於進口的影響，何項敘述不正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>對進口國的生產者而言，其所生產的產品價格高於進口品，故不利其銷售量</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>進口國的消費者樂於買到更多元價格更高的商品</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>進口國的生產者可能放棄生產而倒閉</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>進口國的廠商透過研發轉型也能開創新局</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q33" data-answer="A">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 33 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>右表是歡歡和樂樂2紙船紙鶴分鐘內所能摺出的紙船和4隻3隻甲紙鶴的數量，如果以機會乙3隻2隻成本進行分工，歡歡應該摺紙船，樂樂應該摺紙鶴。根據以上內容判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>樂樂在摺紙船和紙鶴上產量都具有優勢</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>甲為歡歡，乙為樂樂</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>在摺紙鶴的機會成本上，歡歡低於樂樂</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>就摺紙船的機會成本而言，歡歡高於樂樂</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利潤與生產要素" id="q34" data-answer="D">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 34 題</span><h2>九上 2-1　利潤與生產要素</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>「加盟」是指品牌業主透過契約方式，將商標或經營技術等授權加盟店使用，而加盟店需要支付加盟金、教育訓練費、原物料購買、行銷推廣、資本設備及裝潢工程等費用。以下為一則招募加盟店的廣告，請判斷下列相關敘述何者正確？挺你當老闆，全台加盟店招募中店內營業額領先業界，開店補助最高100萬元裝潢價格透明租金補貼10萬元原物料贊助金營收0抽成</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>品牌業主提供非金錢誘因招募加盟店</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>「全台加盟店」的經營模式屬於低競爭程度</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>店內營業額等於廠商可賺取的利潤</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>代表此種市場容易進入，商品異質性低</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q35" data-answer="D">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 35 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>新聞報導：愛美股份有限公司在網站上販售「纖美人甩脂環」，廣告中強調使用該產品可達到震脂、燃脂、排脂的效果，並搭配使用前後對比照片，營造明顯變瘦的形象，讓消費者以為該商品有實際的瘦身療效。經【甲單位】調查，業者未能提出任何醫學理論、臨床試驗或其他客觀科學證據，來證明該商品具有廣告所宣稱的功能，廣告內容與實際效果不符，屬於誇大不實，容易導致消費者產生誤認，進而影響購買決策，此種廣告虛偽不實，違反【乙法】，決議處新台幣10萬元罰鍰。根據上則新聞報導內容，關於甲、乙的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>甲為消費者服務中心，乙為消費者保護法</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>甲為地檢署，乙為公平交易法</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>甲為消費者保護處，乙為刑法</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>甲為公平交易委員會，乙為公平交易法</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q36" data-answer="B">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 36 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>下列關於廠商競爭方式的比較，何項敘述正確？價格競爭非價格競爭長期會造成服務品質下長期將導致廠商無利可</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>降圖透過品牌認同提升產品</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>短期可吸引消費者購買銷售量</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>加入會員抽高級汽車發表新款智慧手錶當月壽星來店用餐贈送</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>寵物可與飼主入內用餐蛋糕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="國際貿易" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 37 題</span><h2>九上 5-2　國際貿易</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>我國原本允許進口泰國的新鮮山竹，但2003年時，因新鮮山竹有引進害蟲的疑慮，所以政府禁止進口，於是市面上只能買到進口的冷凍山竹。2019年政府公告將開放經殺蟲處理的新鮮山竹進口，新鮮山竹雖然價格高於冷凍山竹，仍在短時間銷售一空。根據上述內容判斷，政府的開放政策帶來下列何項影響？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>我國果農生產成本增加收入銳減</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>農業出口總額因而上升</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>消費者受金錢誘因驅使而提高購買意願</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>產品銷售一空應與消費者個人偏好有關</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q38" data-answer="A">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 38 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>為了製作班級紀念服，小漢向網路店家訂製30件印有班級合照的短袖排汗衫，未料收到商品後發現衣服上的照片裡同學臉孔變形影像模糊，請問依法小漢可以如何處理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>要求賣家負擔債務不履行的責任</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>收到商品的7天內無需理由可將整批衣服退貨</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>向賣家索求10倍的賠償金</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>到警察局報案告發網路店家販賣瑕疵商品</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="分工與比較利益" id="q39" data-answer="A">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 39 題</span><h2>九上 5-1　分工與比較利益</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>麗麗與美美是同一家烘麗麗美美焙店的員工，右表為他們的工作能力比較表。若老蛋塔20甲闆依機會成本的高低為他鳳梨酥30乙們分工後，決定由麗麗負責做鳳梨酥，美美負責做蛋塔，則表中的「甲」與「乙」最可能分別為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>甲：20，乙：20</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>甲：15，乙：30</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>甲：15，乙：25</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>甲：20，乙：35</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="需求法則" id="q40" data-answer="A">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 40 題</span><h2>九上 1-4　需求法則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>下方是購物網站頁面上的兩則行銷策略，請判斷甲區是運用何種影響消費者消費行為的因素，而乙區又是與何種誘因有關？甲區乙區甲區乙區</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>個人偏好非金錢誘因</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>價格因素金錢誘因</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>所得水準非金錢誘因</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>預期心理金錢誘因</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="資源稀少與選擇" id="q41" data-answer="B">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 41 題</span><h2>九上 1-1　資源稀少與選擇</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>關於下方購物網站頁面的訊息中，請判斷廠商此種影響消費者消費行為的策略結合經濟學概念後，所做出的以下何種推論較不合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>商品具有稀少性，難以充分滿足所有消費者的需求</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>在此時限內購買商品將付出更高的外顯成本</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>消費者因為擔心錯過而非迫切需要，導致資源未做最有效率的使用</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>機會稍縱即逝，消費者預期時限後商品價格將回漲</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q42" data-answer="C">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 42 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam2/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>星巴克能成為全球最大的咖啡連鎖店，其背後的銷售手法也是吸引顧客不斷回店消費的關鍵，例如：推出季節限定商品和地區限定的馬克杯；不定期推出「買一送一」好友分享活動，你買一杯另一杯星巴克請客；以及會員消費累積點數換免費飲料；販售要價不菲的礦泉水，和高單價的礦泉水相比之下，消費者就會覺得咖啡售價其實沒有那麼貴而願意購買咖啡了。請問下列星巴克的銷售手法中，何者運用的方式與其他三者不同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>高價礦泉水對比咖啡售價</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>會員消費積點換飲料</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>買一送一好友分享活動</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>季節限定商品與馬克杯</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q43" data-answer="D">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 43 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-1-exam2/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam2/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>請判斷下列選項中何者與文章意旨相符？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>今年10月是我國首次發生芬普尼殺蟲劑汙染雞蛋事件</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>107年開始實施在每顆雞蛋上噴印溯源標示的政策</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>由衛福部偵辦此次畜牧場飼主的違法行為</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>政府依據狹義的法律對毒雞蛋廠商開罰</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q44" data-answer="C">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 44 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-1-exam2/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam2/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>請依據所學的公民課堂概念，判斷下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>地方衛生局抽驗雞蛋農藥殘留，屬於地方政府推動的社會福利工作</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>廠商對於政府的罰鍰若不服，可直接向法院提起訴訟</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>政府為保障生產者與消費者的權益要求雞蛋噴印，不失為一種行政管制手段</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>消費者向賣場退貨雞蛋適用7天猶豫期的保障</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="市場競爭與經濟制度" id="q45" data-answer="D">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 114 上 九年級第二次段考 第 45 題</span><h2>九上 3-3　市場競爭與經濟制度</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-1-exam2/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam2/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>應用過去所學的公民概念，請判斷下列對文中所述的推論何者有誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>制定文中所提及兩種法律規範的機關，亦有對總統提出彈劾的權限</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>此次毒雞蛋流向的地方有四個是直轄市</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>畜牧場提供安全的雞蛋是落實對環境與消費者的社會責任</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>雞蛋上噴印的OFBEC標示屬於生產者為誰生產的課題題目結束，請再回頭檢查</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 114 上 九年級第二次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 九上第二次段考（仁愛國中 114 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 九上第二次段考（仁愛國中 114 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
