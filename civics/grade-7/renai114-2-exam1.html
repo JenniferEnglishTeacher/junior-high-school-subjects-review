@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 七下第一次段考（仁愛國中 114 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 七下第一次段考（仁愛國中 114 學年）</h1><p>仁愛國中 114 下 七年級第一次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="多元文化與尊重" id="q1" data-answer="A">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 1 題</span><h2>七下 1-5　多元文化與尊重</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>暑假時，學校將和國外姊妹校舉辦兩校師生的交流活動。以下是班上四位同學提出面對不同文化時的態度，何者最恰當？(Ａ)美芳：「先認同本國文化，才不會迷失在外來文化中。」(Ｂ)文豪：「為了促進文化交流，學習外語比母語更重要。」(Ｃ)俊傑：「族群有優劣之分，故應多推展優質族群文化。」(Ｄ)娟娟：「落後國家文化無可取之處，只要向先進國家學習。」。【96一基測修改】</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>美芳：「先認同本國文化，才不會迷失在外來文化中。」</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>文豪：「為了促進文化交流，學習外語比母語更重要。」</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>俊傑：「族群有優劣之分，故應多推展優質族群文化。」</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>娟娟：「落後國家文化無可取之處，只要向先進國家學習。」。【96一基測修改】</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q2" data-answer="B">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 2 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>下列是醫界奉行的四個原則，根據內容判斷，其為哪種社會規範？一、不加害原則：絕對不能故意讓病人比原來的情況更糟糕。二、施益原則：每一個醫療的處置，都要對病人有益處。三、自主原則：每位病人都有權利決定要接受或不接受某個醫療處置。四、公義原則：對於有限的資源，必須謹守公義原則做合理的分配。(Ａ)風俗習慣(Ｂ)倫理道德(Ｃ)宗教信仰(Ｄ)法律規定。</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>風俗習慣</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>倫理道德</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>宗教信仰</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>法律規定。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 3 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>日常生活中，個人行為經常受到內在良心與外在環境影響，其中有些規範具有強制力，下列何者符合這樣的特性？(Ａ)在選舉投票時返鄉投票(Ｂ)基督教徒到教堂做禮拜(Ｃ)在速食店內將手機關靜音(Ｄ)登革熱疫情熱區住戶配合噴藥作業。</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>在選舉投票時返鄉投票</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>基督教徒到教堂做禮拜</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>在速食店內將手機關靜音</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>登革熱疫情熱區住戶配合噴藥作業。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的內涵與層次" id="q4" data-answer="D">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 4 題</span><h2>七下 1-1　文化的內涵與層次</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>下列四位同學對於「文化」的描述，何者正確？(Ａ)小芬：文化是透過先天遺傳的影響，代代相傳(Ｂ)小傑：所有的哺乳類動物都有屬於該生物的文化(Ｃ)小文：文化是人類生活的一部分，專門指藝術、文學的部分(Ｄ)小蕙：文化是人類的生活方式，所以會受到環境的影響而有所不同。</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>小芬：文化是透過先天遺傳的影響，代代相傳</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>小傑：所有的哺乳類動物都有屬於該生物的文化</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>小文：文化是人類生活的一部分，專門指藝術、文學的部分</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>小蕙：文化是人類的生活方式，所以會受到環境的影響而有所不同。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化差異與次文化" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 5 題</span><h2>七下 1-3　文化差異與次文化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>下列關於主流文化與次文化的比較，何者正確？(Ｂ)成員(Ａ)組成原因(Ｃ)等級(Ｄ)實例規模主社會當中特定流團體的價值較大較高嘻哈音樂文和信念化次社會當中多數文人的價值和較小較低流行音樂化信念</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="多元文化與尊重" id="q6" data-answer="D">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 6 題</span><h2>七下 1-5　多元文化與尊重</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>新聞報導：國內某一所大學在校園中舉辦多元文化節，校內來自世界各國的學生，熱情的介紹自己文化的特色美食與民情風俗，展現出多元文化的面貌。根據上述報導內容判斷，下列何者最可能是該校舉辦此類活動的目的？(Ａ)強調外國文化優於本國文化(Ｂ)學習尊重、欣賞本國的傳統文化(Ｃ)增強強勢文化對校內的衝擊(Ｄ)增進校園內的文化多樣性。【106會考修改】</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>強調外國文化優於本國文化</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>學習尊重、欣賞本國的傳統文化</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>增強強勢文化對校內的衝擊</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>增進校園內的文化多樣性。【106會考修改】</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的內涵與層次" id="q7" data-answer="A">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 7 題</span><h2>七下 1-1　文化的內涵與層次</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>華人向來認為「4」是不吉利的數字，車牌及手機號碼都會避開「4」。上述觀念是受到下列哪種社會規範的影響？(Ａ)風俗習慣(Ｂ)法律規定(Ｃ)宗教信仰(Ｄ)倫理道德。</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>風俗習慣</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>法律規定</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>宗教信仰</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>倫理道德。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q8" data-answer="A">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 8 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>勞動部對於颱風天勞工是否要出勤表示：「雇主應以安全為首要考量，如果有違反勞動基準法規定的狀況，勞工可撥打『1955』專線申訴。」上述內容說明下列哪種事實？(Ａ)以法律規範外在行為(Ｂ)以宗教的力量感化人心(Ｃ)以道德的力量約束雇主(Ｄ)以各種社會規範共同降低颱風的損害。</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>以法律規範外在行為</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>以宗教的力量感化人心</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>以道德的力量約束雇主</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>以各種社會規範共同降低颱風的損害。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化位階" id="q9" data-answer="D">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 9 題</span><h2>七下 1-4　文化位階</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>英美文化在國際間產生主導的作用，不只在臺灣，其他各國也可以感受到這樣的力量。同時，沒有人能夠忽視或否定挾帶強勢文化的語言力量，美國承襲昔日大英帝國的地位，成為全球的超級強權，它的語言當然也就取得強勢的地位；由此可見，當英語團體的政治、經濟勢力強大時，語言也會脫穎而出。世界各國的語言之間，存在文化位階的現象，尤以英語最明顯。請問英語為何在全球取得強勢的地位？(Ａ)英語是最好聽的語言(Ｂ)英語是最簡單的語言(Ｃ)以英語為母語的人口最多(Ｄ)英語國家的政經勢力強大。</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>英語是最好聽的語言</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>英語是最簡單的語言</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>以英語為母語的人口最多</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>英語國家的政經勢力強大。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的特性" id="q10" data-answer="D">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 10 題</span><h2>七下 1-2　文化的特性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>每年吸引近千萬名香客的臺北行天宮，在民國103年8月26日（農曆8月2日）有重大變革。為響應環保，自當日起不再設置大香爐和供桌，鼓勵信眾以「道德敬神」，節約資源、減少浪費提倡不燒香。對於行天宮率先提倡「禁香令」，法鼓山鼓勵信眾儘量不燒香及金紙，在家中也可用供水果或飯菜替代；佛光山也表示，為響應環保，已取消供品與燒香儀式近10年，改用鮮花或電子燈來供佛，用虔誠的心來祭拜最重要。根據上文所述，廟方要求信眾改變祭祀的方式，請問此種做法以下列何者解釋最為適宜？(Ａ)違反者會受到公權力制裁(Ｂ)宗教具有安定人心的作用(Ｃ)每個地區的風俗習慣不一(Ｄ)宗教儀式可隨時代而變遷。</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>違反者會受到公權力制裁</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>宗教具有安定人心的作用</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>每個地區的風俗習慣不一</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>宗教儀式可隨時代而變遷。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化差異與次文化" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 11 題</span><h2>七下 1-3　文化差異與次文化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>學校社團邀請兩位外籍交換生接受專題訪問，依照兩位來賓回答的內容來看，其討論的主題應與下列何者最相關？來賓一：義大利人吃的比薩並不像臺灣開發的這些種類，例如：以烤鴨、榴槤、豬血糕做為餡料，所以我很少訂購。來賓二：臺灣人也吃鴨蛋，可是對於越南小吃的「鴨仔蛋」幾乎難以接受，其實這種料理非常美味，蛋中的小鴨已經成形但尚未孵化，通常用水煮熟後食用。(Ａ)許多國家在飲食口味上多呈現普遍性(Ｂ)由於烹飪技術的進步，食材呈現更添風味(Ｃ)飲食文化相互交流，且民眾的接受度高(Ｄ)飲食習慣存在差異性，可表示文化的多樣性</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>許多國家在飲食口味上多呈現普遍性</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>由於烹飪技術的進步，食材呈現更添風味</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>飲食文化相互交流，且民眾的接受度高</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>飲食習慣存在差異性，可表示文化的多樣性</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的特性" id="q12" data-answer="A">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 12 題</span><h2>七下 1-2　文化的特性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>關於文化的敘述，下列何者完全正確？(Ａ)每個社會中的文化略有不同，但卻能擁有相似的生活習慣，此為普遍性(Ｂ)每個社會中皆有「主流文化」與「次等文化」，可增加文化多樣性(Ｃ)來到臺灣定居的新住民帶來新的文化，易使臺灣的文化成為弱勢文化(Ｄ)在各種不同文化中，強勢文化多為值得我們學習的文化。</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>每個社會中的文化略有不同，但卻能擁有相似的生活習慣，此為普遍性</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>每個社會中皆有「主流文化」與「次等文化」，可增加文化多樣性</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>來到臺灣定居的新住民帶來新的文化，易使臺灣的文化成為弱勢文化</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>在各種不同文化中，強勢文化多為值得我們學習的文化。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化差異與次文化" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 13 題</span><h2>七下 1-3　文化差異與次文化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>下列有關「次文化」的敘述，何者正確？(Ａ)次文化為社會上大多數人所認同的價值(Ｂ)次文化的「次」是次等的意思(Ｃ)為一種獨特文化且成員間同質性高(Ｄ)次文化與主流文化彼此無法並存。</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>次文化為社會上大多數人所認同的價值</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>次文化的「次」是次等的意思</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>為一種獨特文化且成員間同質性高</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>次文化與主流文化彼此無法並存。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的特性" id="q14" data-answer="C">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 14 題</span><h2>七下 1-2　文化的特性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>從附圖由左往右的三張圖可知，北極的因紐特人運輸方式的演變，是屬於文化何種特性的表現？(Ａ)普遍性(Ｂ)差異性(Ｃ)累積性(Ｄ)制約性。</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>普遍性</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>差異性</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>累積性</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>制約性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化位階" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 15 題</span><h2>七下 1-4　文化位階</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>附表是心慈在學習文化相關議題時整理的比較表，甲、乙為主要的概念，根據內容判斷，此議題最可能為下列何者？概念甲乙特點一資源豐沛資源較少強調其優越感，容易造產生對自我傳統文化的特點二成文化不平等現象認同危機舉例美國電影臺灣電影(Ａ)主流文化與次文化的比較(Ｂ)強勢文化與弱勢文化的關係(Ｃ)文化制約對社會秩序的影響(Ｄ)多元文化帶來的文化差異。</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>主流文化與次文化的比較</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>強勢文化與弱勢文化的關係</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>文化制約對社會秩序的影響</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>多元文化帶來的文化差異。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的特性" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 16 題</span><h2>七下 1-2　文化的特性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>下表中有關文化的內容與其特性的配對，何者正確？項目文化的內容特性臺灣燈會中的花燈設計與種類不斷推甲普遍性陳出新乙每個人類社會都有姓名的制度差異性各個文化對於吃飯的規矩與用具都有丙累積性所不同丁各式宗教對於信徒都有戒律的規定制約性(Ａ)甲(Ｂ)乙(Ｃ)丙(Ｄ)丁。</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的內涵與層次" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 17 題</span><h2>七下 1-1　文化的內涵與層次</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>文化的內涵通常包括器物、制度以及理念，根據上述文化的概念，以下針對在社群網站中一場繪圖比賽所引發的爭議事件，何人的發言內容應屬於「理念」的探討？AI作品討論孝泉：用AI生成的人物圖片，看起來栩栩如生。允昊：若比賽明文規定不能使用AI製圖，違反規定者必須擔負法律責任。維和：對某些繪圖者而言，AI是輔助創作的好工具。同楊：參賽者應有正確的科技倫理，以誠實的態度參加比賽。(Ａ)孝泉(Ｂ)允昊(Ｃ)維和(Ｄ)同楊。</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>孝泉</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>允昊</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>維和</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>同楊。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的特性" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 18 題</span><h2>七下 1-2　文化的特性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>牙齒為人類重要的進食器官，自古以來便受到人們的重視。很早以前人們便發明了一系列養護牙齒的方法，而對於健康牙齒的維護，從原始的各種自然材料到科技輔助的功能性牙膏，一直不斷推陳出新。上述與牙齒有關的描述可看出具有文化的何種特性？(Ａ)文化因生活環境不同而有差異性(Ｂ)文化會隨著時代改變創新，具有累積性(Ｃ)文化會約束人們的行為，是制約性的展現(Ｄ)在不同的文化中也可能有共通點，是普遍性的表現。</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>文化因生活環境不同而有差異性</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>文化會隨著時代改變創新，具有累積性</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>文化會約束人們的行為，是制約性的展現</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>在不同的文化中也可能有共通點，是普遍性的表現。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的內涵與層次" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 19 題</span><h2>七下 1-1　文化的內涵與層次</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>兩名同學正在討論選修科系的問題，根據附圖的對話內容判斷，學校選擇科系開設的理由呈現何種狀況？(Ａ)文化創新(Ｂ)文化衝突(Ｃ)文化差異(Ｄ)文化位階。</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>文化創新</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>文化衝突</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>文化差異</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>文化位階。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化位階" id="q20" data-answer="C">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 20 題</span><h2>七下 1-4　文化位階</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>自1624年歐洲殖民者來到紐西蘭後，開始使用歐式教育體制教育毛利人，殖民者教育體制僅提供勞力技術的課程，造成毛利人處於社會中的低階層。當時政府規定教師僅能採用英語教學，認為毛利語為劣等語言，致毛利語的使用人口下降，毛利人因此面臨跟其他原住民一樣遭受文化流失與語言滅亡的危機。依據上述內容，下列何者描述正確？(Ａ)毛利人具有地理與資源上優勢的文化(Ｂ)強勢文化透過傳播媒體影響整個紐西蘭的文化(Ｃ)強勢文化透過殖民手段使本土文化產生認同危機(Ｄ)透過教育政策使文化之間互相交流。</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>毛利人具有地理與資源上優勢的文化</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>強勢文化透過傳播媒體影響整個紐西蘭的文化</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>強勢文化透過殖民手段使本土文化產生認同危機</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>透過教育政策使文化之間互相交流。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q21" data-answer="D">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 21 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden> 2024年4月3日早上，花蓮發生7.2級地震，數棟房屋倒塌，聯外交通中斷，全臺各縣市亦感受劇烈搖動，許多基礎設施受損，當時正值上班上學時間，人潮眾多，但令外國媒體驚訝的是，臺灣人井然有序地自交通工具和建築物撤離避難，未因慌亂推擠造成更多傷亡，政府和軍隊也立即投入救災行動。上述國人的表現正可說明社會規範存在的何種意義？(Ａ)減少文化間的差異，防止產生文化位階(Ｂ)破除刻板印象，避免歧視行為的發生(Ｃ)保障個人權益，有利於促進族群平權(Ｄ)建立共同遵循的準則，減少糾紛產生。</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>減少文化間的差異，防止產生文化位階</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>破除刻板印象，避免歧視行為的發生</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>保障個人權益，有利於促進族群平權</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>建立共同遵循的準則，減少糾紛產生。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q22" data-answer="C">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 22 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>在沙烏地阿拉伯設有宗教警察，專門取締違反伊斯蘭教經典《古蘭經》的人。上述是哪兩種社會規範結合後的產物？(Ａ)法律、風俗習慣(Ｂ)倫理道德、宗教信仰(Ｃ)法律、宗教信仰(Ｄ)倫理道德、風俗習慣。</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>法律、風俗習慣</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>倫理道德、宗教信仰</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>法律、宗教信仰</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>倫理道德、風俗習慣。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q23" data-answer="C">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 23 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>下列哪一項行為違反時可能會受到社會輿論的批評，但不會受到法律處罰？(Ａ) (Ｂ) (Ｃ) (Ｄ)</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="規範的比較與變遷" id="q24" data-answer="B">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 24 題</span><h2>七下 2-3　規範的比較與變遷</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>公民老師要同學發表對社會規範的看法，下列敘述何者最正確？(Ａ)風俗習慣的制裁是最有強制力的(Ｂ)法律藉由國家公權力來落實(Ｃ)宗教信仰僅能約束內在行為(Ｄ)倫理道德通常用來約束人的外在行為。</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>風俗習慣的制裁是最有強制力的</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>法律藉由國家公權力來落實</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>宗教信仰僅能約束內在行為</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>倫理道德通常用來約束人的外在行為。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的內涵與層次" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 25 題</span><h2>七下 1-1　文化的內涵與層次</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>在臺南市，若有子女滿16歲，依循古禮的傳統家庭會為其舉行「做十六歲」的成年禮。下列關於「做十六歲」的成年禮，何者敘述正確？(Ａ)透過人類對人生或宇宙奧祕所產生的敬畏心理，約束個人的日常行為(Ｂ)由立法機關經由一定程序制定的規範(Ｃ)社會長期累積的生活經驗相沿成習、約定成俗的慣例(Ｄ)會透過公權力來維持該社會規範。</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>透過人類對人生或宇宙奧祕所產生的敬畏心理，約束個人的日常行為</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>由立法機關經由一定程序制定的規範</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>社會長期累積的生活經驗相沿成習、約定成俗的慣例</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>會透過公權力來維持該社會規範。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="規範的比較與變遷" id="q26" data-answer="B">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 26 題</span><h2>七下 2-3　規範的比較與變遷</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>隨著數位科技的發展，許多企業開始使用人工智慧進行面試，過濾應徵者。但近日有報導發現，有些面試系統存在偏見，導致某些族群的應徵者被系統自動篩選掉，因此引發社會對此廣泛討論。民眾認為，企業可以善用工具，但也應該更加謹慎地使用科技，減少偏見以確保公平。上述事件中，民眾的看法涉及了哪一種社會規範？(Ａ)風俗習慣(Ｂ)倫理道德(Ｃ)宗教信仰(Ｄ)法律。</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>風俗習慣</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>倫理道德</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>宗教信仰</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>法律。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q27" data-answer="B">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 27 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>三位同學聚在一起閒聊自己的端午節假期生活，根據以下的對話內容判斷，依序屬於何種社會規範？新廷：「我爸說端午節要和家人相聚，所以全家回老家跟奶奶一起看龍舟比賽、吃粽子。」進強：「全家人傍晚一起向麥加的方向禮拜後，才開始吃粽子，不過我們是吃素粽子喔。」朝偉：「媽媽開車帶我們出去玩，不過我坐在後座忘記繫安全帶，被警察開了一張罰單，有點掃興。」(Ａ)宗教信仰、風俗習慣、倫理道德(Ｂ)風俗習慣、宗教信仰、法律(Ｃ)風俗習慣、倫理道德、宗教信仰(Ｄ)倫理道德、法律、宗教信仰</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>宗教信仰、風俗習慣、倫理道德</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>風俗習慣、宗教信仰、法律</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>風俗習慣、倫理道德、宗教信仰</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>倫理道德、法律、宗教信仰</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 28 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>附圖中父親的叮嚀，主要是為了公共場合人際互動的和諧。父親重視的行為準則是注重哪一種社會規範？(Ａ)第六倫(Ｂ)傳統五倫(Ｃ)科技倫理(Ｄ)環境倫理。</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>第六倫</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>傳統五倫</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>科技倫理</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>環境倫理。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q29" data-answer="C">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 29 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>兩名學生搭捷運時，坐在優先席聊天，對一旁身懷六甲的孕婦視若無睹。看不慣的乘客拍下照片，並張貼在社群網站上，引發網友同聲撻伐。不過，也有網友持不同意見，認為讓座給孕婦是「個人修養好，不讓座也是個人選擇」。捷運公司回應：「優先席」若未讓座目前沒有罰則，只能道德勸說乘客讓座。請問捷運公司的回應，說明「法律」在社會規範系統中的定位為何？(Ａ)最高標準的道德準則(Ｂ)萬物運行的自然法則(Ｃ)有公權力且無法約束內在良心(Ｄ)地位高於所有社會規範</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>最高標準的道德準則</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>萬物運行的自然法則</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>有公權力且無法約束內在良心</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>地位高於所有社會規範</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="規範的比較與變遷" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 30 題</span><h2>七下 2-3　規範的比較與變遷</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>蔚庭調查了現代社會中人們所遵循的社會規範，但在他的整理中，只有哪一項社會規範的敘述正確？(Ａ)風俗習慣：農曆春節放鞭炮必須遵守《爆竹煙火管理條例》及各地自治條例(Ｂ)倫理道德：亂丟菸蒂被舉發，而收到環保局罰單(Ｃ)宗教信仰：廟方張貼「亂丟垃圾，神明在看」海報(Ｄ)法律：重視自然生態保育，而參與淨灘活動。</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>風俗習慣：農曆春節放鞭炮必須遵守《爆竹煙火管理條例》及各地自治條例</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>倫理道德：亂丟菸蒂被舉發，而收到環保局罰單</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>宗教信仰：廟方張貼「亂丟垃圾，神明在看」海報</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>法律：重視自然生態保育，而參與淨灘活動。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="多元文化與尊重" id="q31" data-answer="D">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 31 題</span><h2>七下 1-5　多元文化與尊重</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>以下是一名國際移工受訪時吐露的心聲，由內容判斷，此名移工面臨何種問題？(Ａ)彼此差異來自於倫理道德的不同(Ｂ)較次等的文化可能遭到糾正(Ｃ)宗教差異造就文化高低優劣(Ｄ)此為強勢文化對弱勢文化的壓迫</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>彼此差異來自於倫理道德的不同</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>較次等的文化可能遭到糾正</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>宗教差異造就文化高低優劣</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>此為強勢文化對弱勢文化的壓迫</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 32 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>家希將各國資料整理如附表，以下表格中的內容，何種社會規範內涵與其他三者不同？各國大不同(Ａ)台灣新年吃團圓飯、說吉祥話(Ｂ)印度避免吃牛肉製品，視牛為神聖(Ｃ)日本祝賀結婚贈送白色「祝儀袋」用純淨清水相互潑灑，祈求洗去(Ｄ)泰國壞運，重新出發。</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>台灣新年吃團圓飯、說吉祥話</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>印度避免吃牛肉製品，視牛為神聖</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>日本祝賀結婚贈送白色「祝儀袋」用純淨清水相互潑灑，祈求洗去</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>泰國壞運，重新出發。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的內涵與層次" id="q33" data-answer="A">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 33 題</span><h2>七下 1-1　文化的內涵與層次</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>「4」這個數字在國人心中是個不好的數字，所以在飯店有些房間號碼順序是「202」、「203」、「205」，就獨缺了「204」。但泰國人正好相反，他們覺得「4」這個數字非常好，會為他們帶來好運。同樣的數字「4」，卻有不同的文化詮釋，請問下列與其相關的描述何者正確？(Ａ)風俗習慣對當地文化具有制約性(Ｂ)兩國的宗教信仰具有普遍性(Ｃ)是主流文化與次文化的差異(Ｄ)可說明習俗容易產生文化位階</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>風俗習慣對當地文化具有制約性</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>兩國的宗教信仰具有普遍性</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>是主流文化與次文化的差異</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>可說明習俗容易產生文化位階</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="多元文化與尊重" id="q34" data-answer="D">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 34 題</span><h2>七下 1-5　多元文化與尊重</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>以下是一位記者的採訪報導，根據內容所述，請問下列政府的作法中，何項最符合「尊重包容不同文化」的意涵？逃離內戰的鄰國難民大量湧入，他們無所適從，為搶奪落腳處和糧食分配彼此攻擊，目前國內急需一套規則約束個人行為、維護秩序，以防止混亂擴大，危害治安。(Ａ)指定難民學習當地語言，未學習者不可分得糧食(Ｂ)宣揚在地宗教信仰，使難民皆為信徒可獲得安慰(Ｃ)向當地民眾宣導，先進國家要多輔助落後國家(Ｄ)盡快要求修正相關人權法規，將難民納入法規中</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>指定難民學習當地語言，未學習者不可分得糧食</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>宣揚在地宗教信仰，使難民皆為信徒可獲得安慰</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>向當地民眾宣導，先進國家要多輔助落後國家</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>盡快要求修正相關人權法規，將難民納入法規中</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化差異與次文化" id="q35" data-answer="A">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 35 題</span><h2>七下 1-3　文化差異與次文化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>傑克是剛到台灣的外國人，有天晚上聽見貝多芬的《給愛麗絲》鋼琴曲，他驚訝的立刻詢問鄰居，鄰居小美說：「在臺灣，我們聽到這首歌就是要準備倒垃圾！」請問，臺灣人在生活中聽到《給愛麗絲》就會聯想到倒垃圾，此種行為與下列哪一項社會規範類型相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>清明時節人們會前往掃墓並表示敬祖心意</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>在博物館內會盡量保持安靜不影響他人看展</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>行天宮取消燒香拜拜，但人們還是誠心敬拜</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>搭乘計程車駕駛與乘客皆要繫上安全帶。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化的特性" id="q36" data-answer="C">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 36 題</span><h2>七下 1-2　文化的特性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>在TikTok、IG等短影音文化浪潮下，不僅人們閱讀習慣逐漸改變，不少流行語、迷因文化也從中誕生，其中在2025年爆紅的「67」（six-seven）便是代表案例，它也成為新世代歐美年輕族群互相呼應的暗號，「67」就是一種「無意義、純好笑」的溝通暗號，通常一方喊six、理解的一方也會以seven進行回應，並搭配垂直晃動的手勢藉此烘托氣氛，打造出某種趣味的互動關係，並強化新世代之間的連結，更進一步營造出世代共鳴感。請問，關於上述的內容，下列何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>歐美帶來的強勢文化正在弱化本地傳統文化</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>主流文化的盛行為全球帶來新的創新變化</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>獨特的信念與族群影響次文化的形成產生</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>67的爆紅是因為其背後有反諷意味的意義</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 37 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>大年初二在傳統上是女性回娘家的日子，已婚女兒會與丈夫、子女返回娘家團聚。依照習俗，要準備成雙成對的回門禮，代表圓滿美好，娘家也會準備豐盛的餐點闔家歡聚。舊時迷信若女性在非初二的時間回娘家會為娘家招來厄運，但隨著性別平權受大眾重視，越來越多女性選擇不在夫家過年，或是在初一時就回娘家。請問關於上述的新年習俗，何者描述正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>初二回娘家是基於倫理道德，能代表家庭圓滿</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>理念也會影響制度的改變，隨著時代有所變遷</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>現代的女性可選擇初一回娘家，因文化具有制約性</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>此種社會規範僅能影響外在行為，不影響內在良心</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 38 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="context"><strong>題組（第 38～39 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-38-39.png" alt="第 38～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>下面何種描述較符合文中阿富汗的情況？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>國家透過規範將能更走向團結一致</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>政府介入維持多元文化的差異</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>不平等的待遇形成文化位階</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>透過法律保障傳統文化與權利。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會規範的種類" id="q39" data-answer="D">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 39 題</span><h2>七下 2-2　社會規範的種類</h2></div></div>
+  <div class="context"><strong>題組（第 38～39 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-38-39.png" alt="第 38～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>根據上文，關於文中該國出現的社會規範類型，與其相關的描述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>政府透過倫理道德宣導，影響國內人民行為準則</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>西方文化為該國的主流文化，能與次文化共存</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>推廣風俗習慣，減少性別之間的糾紛</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>法律和宗教信仰並行且皆有強制力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文化差異與次文化" id="q40" data-answer="D">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 40 題</span><h2>七下 1-3　文化差異與次文化</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>在球場上，球迷們會跟著音樂節奏與出場球員的不同，喊出不一樣的口號，如此能夠帶動現場氣氛，贏過對方氣勢，請問關於此種應援文化的描述，何者正確?(Ａ)此為所有觀眾都能接受的強勢文化(Ｂ)這是小眾團體認同的次等文化(Ｃ)應援文化比安靜看球的文化更高等一點(Ｄ)該文化的成員之間同質性較高</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>此為所有觀眾都能接受的強勢文化</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>這是小眾團體認同的次等文化</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>應援文化比安靜看球的文化更高等一點</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>該文化的成員之間同質性較高</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="多元文化與尊重" id="q41" data-answer="A">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 41 題</span><h2>七下 1-5　多元文化與尊重</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>文章中提及，雖然參賽球隊的國情皆不同，但他國的球隊也常有應援的方法，來幫自己的國家加油，請問這種現象可說明的文化的何種特性?</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>普遍性</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>差異性</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>累積性</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>制約性</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="規範的比較與變遷" id="q42" data-answer="C">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 42 題</span><h2>七下 2-3　規範的比較與變遷</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>請問關於文章中最後一段台灣觀眾的行為描述，下列何者正確? (Ａ)傳播媒體對社會規範的重要性(Ｂ)通常透過公權力較能維持社會秩序(Ｃ)自發性的行動來自於內在良心的約束(Ｄ)此種社會規範是具有強制力的</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>傳播媒體對社會規範的重要性</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>通常透過公權力較能維持社會秩序</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>自發性的行動來自於內在良心的約束</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>此種社會規範是具有強制力的</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="規範的比較與變遷" id="q43" data-answer="D">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 43 題</span><h2>七下 2-3　規範的比較與變遷</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>請問在上述文章中所提及有關勞動的社會規範，以下何者描述正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>此社會規範通常不會有太大變動</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>此為最早發展出的社會規範類型</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>若違反該規範也無須受到懲罰</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>該規範是以公權力來解決社會糾紛。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="規範的比較與變遷" id="q44" data-answer="D">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 44 題</span><h2>七下 2-3　規範的比較與變遷</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>小明是一間公司的老闆，他在非上班時間傳訊息到公司的群組，請問根據文章所述，何者屬於文章中描述，需要付加班費的情況? </p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>「新年到了，老闆祝福大家新年快樂平安順利</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>「這篇文章有助於我們的商品開發，大家可以有空看看」</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>「我正在參加祈福活動，想分享福氣的可以按讚</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>「客戶要的民調數據，晚上九點前有人可以整理好嗎</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="規範的比較與變遷" id="q45" data-answer="B">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 114 下 七年級第一次段考 第 45 題</span><h2>七下 2-3　規範的比較與變遷</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>有關於文章中民國111年後的修法內容，以下敘述何者正確?</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>為公司值夜若是自願輪流的，屬於倫理道德的範圍無須法律規定</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>制度會隨著理念和器物有所變遷，以符合時代需求</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>雇主可給予值夜班的員工津貼即可，不須以加班費計算</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>離線權是具有強制力的，若雇主沒做到會受到懲罰。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 114 下 七年級第一次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 七下第一次段考（仁愛國中 114 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 七下第一次段考（仁愛國中 114 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+

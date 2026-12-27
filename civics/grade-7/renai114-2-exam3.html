@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 七下第三次段考（仁愛國中 114 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 七下第三次段考（仁愛國中 114 學年）</h1><p>仁愛國中 114 下 七年級第三次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 1 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>由於經濟不景氣及物價飆漲對弱勢民眾影響甚鉅，為妥善照顧經濟弱勢、遭受急難或災害者，提供短期日常生活所需食物及物資援助，以建置完善的社會安全網，避免食物浪費，因此市政府推動《食物銀行法》的相關條例。根據上述內容，市政府的該項政策主要是落實何項理念？(Ａ)營造健康環境(Ｂ)促進經濟發展(Ｃ)提升地方產業(Ｄ)維護公平正義。</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>營造健康環境</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>促進經濟發展</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>提升地方產業</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>維護公平正義。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 2 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="context"><strong>題組（第 2～2 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-2-2.png" alt="第 2～2 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>根據上文所描述內容判斷，下列哪項敘述正確？(Ａ)印度社會對於個人後天努力的成就較為重視(Ｂ)在辛度的努力下印度男尊女卑的情況已改善(Ｃ)種姓制度雖然已經廢除但是仍影響印度民眾(Ｄ)辛度兩度獲得奧運獎牌與她的出身背景有關。</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>印度社會對於個人後天努力的成就較為重視</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>在辛度的努力下印度男尊女卑的情況已改善</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>種姓制度雖然已經廢除但是仍影響印度民眾</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>辛度兩度獲得奧運獎牌與她的出身背景有關。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q3" data-answer="A">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 3 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="context"><strong>題組（第 3～4 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-3-4.png" alt="第 3～4 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>根據上文所述，說明社會福利資源的分配受到哪項影響很深？(Ａ)政治因素影響(Ｂ)國家財政因素(Ｃ)城鄉差距影響(Ｄ)人民實際需要。</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>政治因素影響</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>國家財政因素</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>城鄉差距影響</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>人民實際需要。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q4" data-answer="B">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 4 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="context"><strong>題組（第 3～4 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-3-4.png" alt="第 3～4 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>「政府全面實施農民保險」，該社會福利政策的起源，源自於何者？(Ａ)政府主動照顧農民(Ｂ)農民向政府爭取權益(Ｃ)立委為農民爭取權益(Ｄ)政府與農民和平協商的結果。</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>政府主動照顧農民</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>農民向政府爭取權益</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>立委為農民爭取權益</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>政府與農民和平協商的結果。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q5" data-answer="C">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 5 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="context"><strong>題組（第 5～7 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-5-7.png" alt="第 5～7 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>根據上文畫線部分所述，此計畫活動是基於何種理念而設計？(Ａ)學習簡樸生活(Ｂ)利他的宗教精神(Ｃ)透過理解增加尊重(Ｄ)完成志工服務時數。</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>學習簡樸生活</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>利他的宗教精神</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>透過理解增加尊重</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>完成志工服務時數。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q6" data-answer="D">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 6 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="context"><strong>題組（第 5～7 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-5-7.png" alt="第 5～7 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>芒草心慈善協會推動「街遊──城市導覽員」計畫，主要目的為下列何者？(Ａ)提供社會救助(Ｂ)從事營利目的(Ｃ)配合政府政策(Ｄ)協助街友自立。</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>提供社會救助</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>從事營利目的</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>配合政府政策</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>協助街友自立。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q7" data-answer="A">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 7 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="context"><strong>題組（第 5～7 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-5-7.png" alt="第 5～7 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>根據上述活動敘述，下列何者較符合芒草心慈善協會所要推展的理念？(Ａ)實現人性尊嚴(Ｂ)化解勞資對立(Ｃ)強調機構留養(Ｄ)提供免費救濟。</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>實現人性尊嚴</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>化解勞資對立</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>強調機構留養</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>提供免費救濟。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q8" data-answer="D">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 8 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="context"><strong>題組（第 8～10 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-8-10.png" alt="第 8～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>從(一)中的描述，說明在100人村中存在哪方面的不公平？(Ａ)族群的不平等(Ｂ)公共建設的需求(Ｃ)教育資源的提供(Ｄ)糧食資源的分配。</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>族群的不平等</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>公共建設的需求</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>教育資源的提供</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>糧食資源的分配。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 9 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="context"><strong>題組（第 8～10 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-8-10.png" alt="第 8～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>從(二)中的描述，說明在100人村中存在哪方面的不公平？(Ａ)城鄉差距(Ｂ)貧富差距(Ｃ)性別歧視(Ｄ)文化差異。</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>城鄉差距</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>貧富差距</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>性別歧視</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>文化差異。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 10 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="context"><strong>題組（第 8～10 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-8-10.png" alt="第 8～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>從(三)中的描述，說明世界上哪方面的不平等？(Ａ)糧食分配(Ｂ)教育資源分配(Ｃ)經濟資源分配(Ｄ)社會安全保障。</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>糧食分配</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>教育資源分配</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>經濟資源分配</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>社會安全保障。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 11 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>高雄市議會近期召開預算審查會議，下表為此次審查的兒童與少年相關業務預算。依據表列資料，請問下列哪一位議員所提出的問題最為恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q12" data-answer="D">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 12 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>李先生是一名扶養兩名小孩的單親爸爸，靠著政府發放的低收入戶生活補助、育兒津貼，以及政府提供的以工代賑領取微薄時薪，勉強能維持家計。另外，一些民間團體如單親兒童文教金會等，也都會提供李先生心理輔導、親子講座的服務，協助他度過難關。根據上文判斷，下列敘述何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>民間團體的服務是在滿足李先生基本生活的需求</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>政府提供的工作是為了提前預防其家庭發生困難</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>育兒津貼的提供是在協助民眾獲得妥善醫療照護</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>文中顯示政府與民間的資源整合能共構福利社會。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會變遷" id="q13" data-answer="A">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 13 題</span><h2>七下 4-2　社會變遷</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>我國已於民國115年老年人口超過20%，成為超高齡社會。面對超高齡社會的來臨，中高齡就業問題會愈來愈重要，這也促使政府制定了《中高齡者及高齡者就業促進法》。下列何者並非政府協助中高齡人口就業的主要原因? </p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>增加年輕人的市場競爭能力</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>協助排除中高齡人口的求職困境</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>政府整合資源落實就業安全</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>減輕年輕人因為少子化帶來的扶養負擔。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q14" data-answer="C">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 14 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>《身心障礙者權益保障法》規定，「視覺功能障礙者由合格導盲犬陪同或導盲犬專業人員於執行訓練時帶同導盲幼犬，得自由出入公共場所、營業場所及其他公共設施」。違反規定者，依同法「應令限期改善;屆期未改善者，處新臺幣一萬元以上五萬元以下罰鍰並命其接受四小時之講習」。而衛生福利部也製作「歡迎導盲犬及等盲幼犬進入」的標章以營造身心障礙者的友善行動環境。針對上文，下列何項說明最正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>讓導盲犬得自由出入公共場所的規定屬社會規範中的倫理道德</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>文中的規定與政府措施是針對弱勢群體所提供的社會救助措施</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>文中所提到的社會規範具有強制力，違反時會受到公權力制裁</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>對身心障礙者權益保障的規定是屬於文化三層次中的理念層次。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q15" data-answer="C">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 15 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>在社會中，每個人都有可能陷入經濟或社會不公平的困境，我們應減少不公平的現象，以實現公平正義。請問，若要達成公平正義，下列認知何者有誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>提供工作機會給有就業意願的無家者</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>我國實施國民教育，落實教育機會均等</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>對不同遭遇的弱勢群體提供一樣的生活照顧</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>協助偏鄉學校改善教育資源不足，以提昇教育品質。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 16 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>由慈善協會所推動的「食物銀行」計畫，是將方便食用及可長期保存的食物組合成「膳糧食物包」，用以幫助成長階段的經濟弱勢家庭孩童。希望透過關懷與食物援助，讓弱勢家庭的孩子能免於飢餓，並提供孩童成長所需要的營養。根據我國《社會福利政策網領》判斷，下列針對上述食物銀行計畫的相關敘述，何者正確?</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>讓食物長期保存以因應未來的生活風險，屬於社會保險的政策內涵</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>提供幼童營養食品可維繫其健康，屬於健康與醫療照護的政策內涵</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>提供基本的食物可進一步提升生活品質，是在落實福利服務的政策</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>提供食物維繫弱勢家庭基本的經濟生活，是在落實社會救助的政策。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 17 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>為了因應某企業大量裁員，政府提供臨時失業救濟金與再就業輔導，協助民眾渡過經濟困難。此政策最能展現政府的哪一項社會安全目標？(Ａ)提升產業競爭能力，擴大出口市場(Ｂ)強化勞動政策改革，提升工作效率(Ｃ)鼓勵海外企業投資設廠，增加就業機會(Ｄ)維護基本生存權益，促進社會公平正義。</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>提升產業競爭能力，擴大出口市場</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>強化勞動政策改革，提升工作效率</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>鼓勵海外企業投資設廠，增加就業機會</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>維護基本生存權益，促進社會公平正義。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 18 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>下表是班吉放學時在捷運上看到的廣告內容，他發現部分內容正好與公民課提及的我國社會福利制度相契合。請根據圖文判斷，班吉所指的應為下列何者?＊打造優質的居住空間＊優先申請租屋的資格:低收入户、特殊境遇家庭等。＊近捷運與公園,享大片綠地空間設有無障礙電梯與智慧建築設施。＊打造全齡化社區:結合公立幼兒園、長照機構與身障日間照護中心。</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>社會救助、社會保險</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>社會津貼、醫療保健</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>國民就業、社會救助</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>福利服務、社會住宅。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q19" data-answer="B">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 19 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>下圖呈現我國1998至2018年間，收入最高20%家庭與收入最低20%家庭的可支配所得成長率變化，其中灰階區塊是曾發生經濟成長率大幅衰退的兩段時間。根據圖中內容判斷，上述兩個灰階區塊的數據，呈現出下列哪一現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>收入較高者的財富減損情況較嚴重</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>收入較低者的生活面臨較嚴重衝擊</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>經濟大幅衰退造成區域間發展不均</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>經濟大幅衰退反而縮小了貧富差距。【112教育會考】</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q20" data-answer="A">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 20 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>以下是汝楠參加研習時聽到主講人發言的內容，請判斷主講人所舉的例子的社會福利制度與下列何者相同？我們沒有辦法預料天災何時會來，或是預測災難可能造成的損害，因此必須做好防災準備。社會安全制度的概念即是全民共同承擔，在個人生存發生危機時伸出援手，例如：規模7.2的強震和颱風暴雨造成地方上嚴重災情，導致民眾經濟陷入困境，這時政府建立的社會安全制度便可立即發揮效用，提供急難救助，協助災民維持基本生活。(Ａ)對低收入戶實施以工代賑(Ｂ)推動國民年金制度保障國民生活(Ｃ)針對新住民開辦識字班(Ｄ)實施育嬰假發放育兒津貼。</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>對低收入戶實施以工代賑</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>推動國民年金制度保障國民生活</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>針對新住民開辦識字班</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>實施育嬰假發放育兒津貼。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q21" data-answer="D">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 21 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>以下為幾名友人分享某一公共議題的資訊，下列何項推論與其內容最為符合？聊天芙敏：民國107年時推動這項政策是希望民眾遇到生活困境時，能夠擁有維持生存的基本條件。詠靖：政府預計花費407億建構完善的社會安全網，讓每個有需要的人都能使用公共資源度過難關。巧雄：一般企業或團體的能力有限，沒辦法負擔。(Ａ)需依賴民間力量支持才能達成公平正義(Ｂ)社會的快速變遷導致社會流動受阻礙(Ｃ)取得資源的權利將由個人家世背景決定(Ｄ)共享公共資源以分擔弱勢者面臨的風險。</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>需依賴民間力量支持才能達成公平正義</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>社會的快速變遷導致社會流動受阻礙</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>取得資源的權利將由個人家世背景決定</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>共享公共資源以分擔弱勢者面臨的風險。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 22 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>同學上課時討論社會安全制度的演變過程，下列何人的說法最為正確？(Ａ)秀賢：社會安全制度的主要目標是累積人民的財富(Ｂ)潤恩：現代社會安全政策從東方民主國家開始發展(Ｃ)彌琴：我國的社會安全制度政策制定由各政府部門負責，並未在《憲法》中提及(Ｄ)修文：近年來，我國面臨少子化及高齡化危機，福利服務項目以育兒及長照居家關懷為目前發展的重點。</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>秀賢：社會安全制度的主要目標是累積人民的財富</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>潤恩：現代社會安全政策從東方民主國家開始發展</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>彌琴：我國的社會安全制度政策制定由各政府部門負責，並未在《憲法》中提及</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>修文：近年來，我國面臨少子化及高齡化危機，福利服務項目以育兒及長照居家關懷為目前發展的重點。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q23" data-answer="D">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 23 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>「農民長期曝晒在陽光底下工作，得到皮膚癌的機率較高，為了健全農民職業災害保險提供的保障，政府修訂法規，將紫外線暴露引發之皮膚癌增列為職業病。另外，提高因執行勤務導致的傷病給付比率，擴大保障農民的職業安全。」上述是一位官員的公開發言，關於此類型的社會福利制度，下列說明何者正確？(Ａ)符合弱勢群體資格才能使用(Ｂ)對遭受急難者發放救援物資(Ｃ)提供特定國民定期現金給付(Ｄ)被保險人有繳納保費的義務。</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>符合弱勢群體資格才能使用</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>對遭受急難者發放救援物資</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>提供特定國民定期現金給付</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>被保險人有繳納保費的義務。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 24 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>顏顏在暑假期間做了以下安排：第一個是(甲)擔任減塑環保志工，響應漁光島淨灘活動；接著是(乙)響應「待用餐活動」，準備餐點或飲品，讓弱勢民眾可以自行取用；第三個是(丙)擔任家扶基金會志工，輔導低收入家庭學童功課；第四個是(丁)參加人權協會辦的參訪，了解基隆港二二八事件的始末。上述有哪些實踐公平正義的精神？(Ａ)甲乙(Ｂ)丙丁(Ｃ)乙丙(Ｄ)甲丁。</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>甲乙</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>丙丁</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>乙丙</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>甲丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 25 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>電影產業長年存在性別失衡、種族問題，已成立超過100年的美國電影製作公司華納兄弟，於2018年宣布將為婦女、有色種族、身心障礙者等群體，提供更多幕前幕後的保障名額，確保有多元化的演員、工作人員參與，促進娛樂產業的多元共融。上述華納兄弟公司的作為顯示當時社會普遍存在何種狀況？(Ａ)資源分配只考量個人的能力與貢獻(Ｂ)教育程度與個人成就存在高度相關(Ｃ)社會地位影響個人取得資源的機會(Ｄ)經濟弱勢者難從事娛樂媒體產業</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>資源分配只考量個人的能力與貢獻</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>教育程度與個人成就存在高度相關</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>社會地位影響個人取得資源的機會</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>經濟弱勢者難從事娛樂媒體產業</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 26 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>臺灣北部區域各縣市積極響應成立幸福保衛站，以超商作為關懷據點，透過超商發現社區內需協助之弱勢家庭兒少，即時提供餐點，使孩子健康成長，讓關懷的力量更厚實有力。依據上述判斷，下列敘述何者正確？(Ａ)都市化發展使臺灣北部區域城鄉差距擴大，居住在偏鄉的居民，生活需求的滿足不及都會區居民(Ｂ)幸福保衛站的措施讓每個兒少學生都能公平取得餐食資源(Ｃ)餐食應只依個人的能力與貢獻來提供(Ｄ)弱勢者可能無法負擔飲食之日常開銷，需要社會提供資助。</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>都市化發展使臺灣北部區域城鄉差距擴大，居住在偏鄉的居民，生活需求的滿足不及都會區居民</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>幸福保衛站的措施讓每個兒少學生都能公平取得餐食資源</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>餐食應只依個人的能力與貢獻來提供</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>弱勢者可能無法負擔飲食之日常開銷，需要社會提供資助。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 27 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>毅莙參加一場講座時聽到主講人正在介紹一項政策，根據以下內容判斷，當初政府推動該項政策的用意為何？基於營運成本的考量，客運業者取消偏鄉地區的行車路線。為解決民眾就學、就醫、工作通勤等無車可搭的外出困境，交通部與民間合作，推動「幸福巴士」、「幸福小黃」的公共運輸服務，以定班定量、共享、彈性預約的方式提供載客服務，施行至今，公共運輸涵蓋率已達到92％的偏鄉區域。(Ａ)協助個人公平取得資源(Ｂ)鼓勵公眾分享經濟成果(Ｃ)促進偏鄉在地文化發展(Ｄ)由政府全面提供公共運輸。</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>協助個人公平取得資源</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>鼓勵公眾分享經濟成果</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>促進偏鄉在地文化發展</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>由政府全面提供公共運輸。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q28" data-answer="D">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 28 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>在以往，美國許多大學在招生時遵循《平權法案》政策，依各種族的比例錄取新生，但美國高等法院於2023年裁定實施已久的《平權法案》違反《憲法》精神，高等法院做出此裁定的原因在於，大學錄取新生應依據個人資歷、學習歷程、能力表現等條件做出決定，而非他的種族或出生地。但持反對意見者則認為，只有社經地位高者才有資源達到大學所設的嚴苛錄取標準，而《平權法案》卻能減少貧富差距和種族歧視，保障經濟弱勢的學生進入優質大學。根據上述判斷，下列敘述何者最為正確？(Ａ)《平權法案》扶助社經地位高的學生獲得就讀機會(Ｂ)高等法院做出裁定以解決性別歧視造成的差別待遇(Ｃ)刻板印象使得特定族群的學生就學時無法獲得尊重(Ｄ)反對裁定者認為《平權法案》可以改善不平等現象。</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>《平權法案》扶助社經地位高的學生獲得就讀機會</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>高等法院做出裁定以解決性別歧視造成的差別待遇</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>刻板印象使得特定族群的學生就學時無法獲得尊重</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>反對裁定者認為《平權法案》可以改善不平等現象。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會變遷" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 29 題</span><h2>七下 4-2　社會變遷</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>下表是2022年8月時，我國前四大外籍移工來源國的部分資料：產業移工社福移工總人數類別（營建業、製（看護、家庭比例造業、漁業）幫傭）越南45.4％12.7％35.4％菲律賓25.3％12.2％21.3％國籍印尼16.1％74.9％34.1％泰國13.2％0.2％9.2％男71.4％0.8％49.8％性別女28.6％99.2％50.2％根據表中資料，我們可觀察到關於外籍移工的何種現象？(Ａ)外籍移工的勞動權益因國籍而受到差別待遇(Ｂ)外籍移工從事的工作類別存在明顯性別差異(Ｃ)我國第二級產業主要外籍移工來源國為印尼(Ｄ)我國第三級產業主要外籍移工來源國為越南。</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>外籍移工的勞動權益因國籍而受到差別待遇</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>外籍移工從事的工作類別存在明顯性別差異</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>我國第二級產業主要外籍移工來源國為印尼</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>我國第三級產業主要外籍移工來源國為越南。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q30" data-answer="D">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 30 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>新聞報導摘要:2024年4月3日花蓮縣近海發生芮氏規模7.2的地震，造成多人死傷、多棟民宅倒塌，許多基礎公共設施損毀。花蓮縣政府與中央政府合作，推動「短期安置旅宿措施」，媒合當地旅宿業者提供空閒房間，短期安置無家可歸的受災户，另外，對於因天然災害致損害重大而影響生活者，政府與民間團體積極提供賑災措施，例如：政府發放救助金，台積電慈善基金會協助非紅黃單受災住户房屋的修繕作業，以幫助民眾度過難關。下列針對上述報導內容的推論，何者最為正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>依災害程度給予不同的救助可能引起文化位階衝突</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>政府發放救助金可以藉此維持人民的最高生活水準</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>基金會協助房屋修繕作業是行使公權力的具體作為</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>推動受災户短期安置是為滿足災民的基本生活需求。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 31 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>下表是民國111年至113年中央社會福利支出項目比例統計，根據表中內容判斷，下列哪項說法最正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 32 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>下表為我國某地方政府對高齡者居住政策的整理，下列四位同學針對表中内容各自表示看法，何者敘述最適當?時間政策内容制定缘由2008根據內政部統計結果，停止老人住宅申請率不高，年試辦興建老人住宅改為提倡在地居住2017興建或獎勵民間興辦之社會《住宅法》將年滿65年住宅提供年滿65歲者申請歲者納入可申請社會住宅的對象2023協助長者租屋或換住電梯社社會資源活化運用滿足年會住宅、鼓勵有租屋需求青多元的身心需求年與長者共居生活</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>小珍:由表中可見政府與民間的合作產生資源衝突</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>小康:主要為照顧遭受急難或災害民眾的基本生活</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>小婷:內容在實現社會福利制度中的福利服務</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>小俊:政策雖不同但主要目的為保障人民生存權利。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q33" data-answer="D">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 33 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>以下為某一文章的部分節錄，根據内容判斷，這篇文章主要是從哪一面向檢視社會中的不公平現象?當老師請學生舉出自己認識的或是教科書中提到的科學家，不免會發現:「凡是叫得出名字的科學家，好像都是男生」、「偉大的科學家好像都是外國人、白人，像是瓦特、愛迪生、愛因斯坦」、「除了居禮夫人，好像很少聽到成功的女性科學家」。然而事實上，女性以及非白人科學家的研究成果，一直都在推動著科學的進步。</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>個人所負擔的責任是否適當合理</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>個人的需求是否得到適當的照顧</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>個人獲得的利益是否得到合理分配</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>個人的貢獻是否受到相對應的肯定。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 34 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>溫馨市有名3個孩子的爸爸，在網路上分享在餐廳廁所內，把兒子放在自己的大腿上，用深蹲方式替兒子換完尿布的行為，此舉吸引許多奶爸分享平時使用各種招式才能換好尿布的照片。該地政府官員看到此內容後，決定於市內廣設親子廁所、在男廁增設尿布臺，讓爸爸不用再以深蹲、放地板、放洗手臺的方式幫寶寶換尿布。針對上述溫馨市的變化，下列哪一項敘述正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>3個孩子的爸爸呈現出責任承擔的問題</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>爸爸們透過照片表達對貢獻肯定的不滿</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>政府官員發現需求滿足上的不公平狀況</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>社會對換尿布舉動存在著性別刻板印象</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q35" data-answer="B">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 35 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>政府為因應我國少子化現象，推行「生生不息」育人政策，下列是該政策的部分内容。根據內容推判，該政策主要是透過下列何者來達到提升生育率的目標? </p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q36" data-answer="C">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 36 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>明軒在某場專題座談會上，聽到學者針對不同社會議題提出意見，他摘錄如下表。學者意見摘錄甲臺灣因人口結構影響，日間照顧中心供不應求，但照護人員的薪資與其付出的勞動卻不成正比。乙社會長期以來對於照護人員的認知，仍舊停留在「依靠勞力、缺乏專業能力」的看護工作。丙病患的照護需要依靠醫師、護理師、照護人員等不同職業者合作，每個職業雖然薪資不同，都應該獲得尊重。根據表中內容判斷，下列推論何者最適當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>學者甲提及的現象，顯示家庭保護與照顧的功能已完全被專業機構取代</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>學者乙認為，照護人員的工作性質受到性別刻板印象的影響</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>學者丙指出各職業不因薪資區分貴賤，皆應肯定其貢獻付出</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>表中三位學者皆認為，照護人員的處境相較於以往更為公平。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 37 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>台東縣南迴地區洗腎患者數少，長年未設置洗腎中心，病患被迫長途往返市區治療，腎臟科醫師陳弘基有感於此，歷經半年籌備，2025年4月27日於太麻里鄉成立首座洗腎診所，並購置接駁車接送腎友。陳弘基回憶，有位住在金崙的阿嬤告訴他，「為了洗腎，她上午10點就得出門，搭上接駁車一路顛簸1個小時，到了市區還得等空床，12點開始治療，4個小時後再搭車回家，到家時天色已晚」。請問上文所述，呈現醫療資源分配，有何不公平疑慮？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>利益分配</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>責任承擔</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>貢獻肯定</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>需求滿足。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q38" data-answer="B">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 38 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>一般來說，公平正義首先是確保每個人得到均等的機會，其次是在這個前提下，讓弱勢者得到更多照顧。下列何者最符合上述的內涵？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>辦理國中教育會考，全國考生使用同樣的試卷，規定同樣的作答時間</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>原住民學生就讀大學的名額採取外加方式，不占各大學的原招生名額</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>為保障身障者就業，應規定錄取所有身障應徵者後，再錄取一般民眾</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>多數的民眾都有社會住宅的需求，應規定所有民眾不分資格一律抽籤</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q39" data-answer="C">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 39 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>根據統計，在英國的女性平均每個月花在生理用品上的費用達到8英謗(約新臺幣320元)，約10%的女性無力負擔、15%負擔擔困難，19%迫於經濟壓力只能使用低廉的不合適產品。因此蘇格蘭議會無異議通過「生理用品免費案」，成為全球第一個免費提供衛生棉等生理用品的地區。下列何者是促使上述蘇格蘭議會通過此法案的主因? </p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>改善身心障礙者不公平的處境</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>消弭性別偏見所帶來的社會不平等</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>解決貧富差距所造成的不公平現象</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>處理城鄉差異所造成的資源分配不均。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q40" data-answer="A">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 40 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>我國政府藉由各種政策與措施，期望確保國民在社會中能享有人性尊厳與人格的自由發展。下文對話是某新聞媒體的受訪者回應，請問此次採訪的主题最可能是在探討政府的何項作為?路人甲：我們夫妻雖然都有一份薪水不錯的工作，但是撫養兩個孩子的生活開銷仍然很高，不過公立的幼兒園費用合理，減輕不少經濟負擔。路人乙：我移民到台灣後，印象最深刻的事情，是政府有提供以我的母語翻譯的交通規則，幫助我順利的通過駕照考試。</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>透過福利服務滿足不同群體的需求</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>藉由社會津貼健全經濟安全的保障</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>提供社會救助滿足基本生活需求</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>推動社會保險轉移民眾的生活風險。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q41" data-answer="A">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 41 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>政府多次調整健保費率及政策，除了希望透過國家立法的方式，增進與維護弱勢的權益，上述政府調漲健保費及擴張保障範圍等行為，是為了達成下列哪種目的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>人性尊嚴</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>居住正義</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>社區營造</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>職業倫理。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 42 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>文中作法，最主要是為了達成何項目的? </p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>增加弱勢群體的經濟支出</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>實現社會公平正義的精神</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>享受免費的社會福利制度</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>分攤弱勢家庭的社會風險</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會福利與社會安全制度" id="q43" data-answer="C">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 43 題</span><h2>七下 4-3　社會福利與社會安全制度</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>下列有關於我國全民健保實施情形的敘述，何者最為正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>全民健保服務範圍應限制在最低限度，避免醫療資源浪費</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>全民健保應該限制投保者的資格，才符合公平正義的原則</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>為了轉移人民個別的承擔風險，由社會共同分攤社會保險</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>全民健保醫療是種福利服務，使用愈多付出的保費就愈多。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公平正義" id="q44" data-answer="D">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 44 題</span><h2>七下 4-1　公平正義</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>上文中青年人在大都市買房與租房的困境，主要呈現出哪一面向的不公平? </p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>個人獲得的薪資未得到合理分配</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>個人所負擔的責任不夠適當合理</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>個人付出的貢獻未受到相對尊重</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>個人的需求無法得到適當的照顧。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會變遷" id="q45" data-answer="B">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 114 下 七年級第三次段考 第 45 題</span><h2>七下 4-2　社會變遷</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai114-2-exam3/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam3/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>根據上文日本「青銀共居」政策的推行是採用以下哪一方式進行? </p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>僅靠個人與民間團體的力量</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>由民間團體與政府通力合作</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>全賴政府的策畫與推廣實施</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>是由日本的銀髮族全權負責。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 114 下 七年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 七下第三次段考（仁愛國中 114 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 七下第三次段考（仁愛國中 114 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
