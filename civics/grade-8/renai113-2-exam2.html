@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 八下第二次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 八下第二次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 下 八年級第二次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="罪刑法定主義" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 1 題</span><h2>八下 3-1　罪刑法定主義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>刑罰會侵害人民的生命、自由和財產，因此唯有在其他法律都不足以遏止犯罪時，國家才會動用刑罰的制裁。下列4位同學對刑罰的敘述，何者須修正？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>阿布：藉由嚴峻的處罰，如死刑，達到威嚇目的，使人不敢以身試法</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>東銘：藉由明確的法律規定，約束人民的行為，以維護社會秩序</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>佳惠：刑罰應讓犯罪者得到應有的處罰，以撫平被害人及其家屬所受的傷害</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>品沂：觸犯刑法規定應透過立法審判程序，接受制裁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="犯罪的成立與責任能力" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 2 題</span><h2>八下 3-2　犯罪的成立與責任能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>青少年的身心尚未成熟，基於保護的目的，其犯罪可以減輕刑責。依據我國刑法的規定，符合減輕刑責的年齡範圍為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>12歲以上，未滿20歲</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>12歲以上，未滿18歲</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>14歲以上，未滿18歲</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>14歲以上，未滿20歲。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="犯罪的成立與責任能力" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 3 題</span><h2>八下 3-2　犯罪的成立與責任能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>新聞報導一名70歲的老先生酒駕，被警方攔下後，不僅以言語辱罵對方，還出手攻擊臨檢的員警，事後老先生解釋當時因為喝醉酒而神智不清，所以完全沒有辨識能力，才導致行為不當，但警方仍將他移送法辦。關於老先生所應負擔刑事責任的說明，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>因已經高齡70歲，為限制責任能力人，依法得減輕其刑</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>因為當時有精神障礙，已沒有辨識能力，不需負擔刑責</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>其當時已有心智缺陷，只需負擔部分責任並可減輕刑責</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>雖酒醉但無精神障礙或心智缺陷，須承擔完全刑事責任。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="法律的功能與三種責任" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 4 題</span><h2>八下 1-1　法律的功能與三種責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>以下是我國政府依相關法令對散布假訊息者的處罰，請根據甲～丁法律內的資訊，試辨別出需承擔刑事責任的項目有哪些？：(Ａ)甲乙(Ｂ)乙丙(Ｃ)甲丙(Ｄ)乙丁項法律法條內容處罰內容目甲《傳染病防治散播有關傳染病流行300萬元以下法》疫情之謠言或不實訊罰金息，損害公眾或他人乙《社會秩序維散佈謠言影響公共安3日以下拘留護法》寧或3萬元以下罰鍰丙《食品安全衛散播食安謠言或不實3年以下有期生管理法》訊息損害公眾或他人徒刑、拘役或100萬元以下罰金丁《傳染病防治利用傳播媒體發表傳10萬~100萬法》染病疫情之相關訊元罰鍰息，若有錯誤、不實，致嚴重影響整體防疫，經主管機關通知仍拒不更正</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑罰的種類" id="q5" data-answer="C">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 5 題</span><h2>八下 3-3　刑罰的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>下圖為奕瑄所看到的一份關於是否廢除死刑的網路調查。二、題庫應用題：26%(每題2分)圖中反對廢除死刑的理由，未提及哪項刑罰制定的目的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>罪刑相當，實現正義</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>以牙還牙、以眼還眼</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>人人可教，皆可成材</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>有罪必罰，為惡日止。班級：</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q6" data-answer="A">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 6 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>公園中兩名鄰居在聊天，請根據下列的對話內容判斷，下列敘述何者正確？庭華：剛才一個年輕人騎車撞壞了我的車。勇新：那你怎麼處理？庭華：他當場賠償了我的損失，所以我就不追究了。勇新：幸好你沒受傷，否則他可能就要負擔多種法律責任。了。</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>庭華採取訴訟外和解的方式解決紛爭</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>庭華利用行政機關調解方式解決紛爭</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>勇新所說的法律責任是指民事責任和政治責任</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>勇新所說的法律責任是指刑事責任和政治責任。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q7" data-answer="C">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 7 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>曉明和鄰居間發生糾紛，至調解委員會進行調解，最後雙方達成協議。調解成立後，還須經過下列何種程序，才與法院判決具有相同的效力？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>雙方當事人簽名同意後作成調解契約</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>全體調解委員開會同意後作成調解書</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>作成調解書後送法院核定完成</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>法官作成調解書經法院核定完成。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q8" data-answer="D">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 8 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>右圖為百勝法律事務所的行事曆，其</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 9 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>某天晚上，小華在開車回家的路上，因為大雨視線不良，不小心把一位闖紅燈的老太太撞成重傷，經過調查後，檢察官依過失重傷罪將小華起訴，因此小華便委託律師進行辯護。請依上文判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>對小華提起訴訟的人是法官</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>小華的律師在法庭上擔任的角色是代表被告</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>最後決定小華是否應負刑事責任的人是檢察官</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>老太太在本案的身分是原告。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q10" data-answer="C">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 10 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>公民與社會課時，大家在討論「國家追訴、處罰犯罪程序」的相關規定，下列何者最為正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>法官確定犯罪事實後，須依法加以審理</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>法官判決確定後，由警察機關負責執行</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>任何人知悉犯罪嫌疑時，均可以向警察機關或檢察官告知犯罪事實</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>只要發現犯罪事實，檢察官或警察機關必須馬上進行偵查。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 11 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>近期一則與名譽相關的新聞報導如下：「一位黃姓資深媒體人在政論節目中指稱，陳姓立委介入法官配偶之中油人事案，試圖影響法官對陳姓立委的判決結果，陳姓立委認為黃所言不實而提告。判決結果，黃遭拘役30日確定；並賠償陳姓立委60萬元，全案確定，不得再上訴。」。若由報導內容推論，下列相關敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>黃姓媒體人僅需承擔民事責任，不須承擔刑事責任</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>判賠的60萬元需交予陳姓立委</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>黃姓媒體人對陳姓立委有債務不履行責任</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>拘役是剝奪犯罪者的參政資格。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="法律的功能與三種責任" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 12 題</span><h2>八下 1-1　法律的功能與三種責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>附圖是宣導反賄選的海報，根據圖中內容判斷，關於賄選行為的處罰，與下列何者所應負起的法律責任類型相同？【100基測題改編】(Ａ)拒絕償還積欠友人債務(Ｂ)打球不慎打破鄰居窗戶(Ｃ)破壞鐵軌導致公共危險(Ｄ)無照駕駛違反交通法規。</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>拒絕償還積欠友人債務</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>打球不慎打破鄰居窗戶</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>破壞鐵軌導致公共危險</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>無照駕駛違反交通法規。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q13" data-answer="A">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 13 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>阿寬因買賣糾紛遭阿強毆打成傷，阿寬憤而委任律師向地方法院提起訴訟，請求依法判處阿強重刑。請問：阿寬的行為，在刑事訴訟上稱之為何？(Ａ)自訴(Ｂ)告訴(C)公訴(D)告發。</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="犯罪的成立與責任能力" id="q14" data-answer="A">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 14 題</span><h2>八下 3-2　犯罪的成立與責任能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>依據我國《刑法》規定，下列四位心智正常之人的行為可以減輕其刑？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>86歲的羅比用枕頭悶死久病臥床的妻子</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>18歲的裕珠在學校向同學勒索錢財</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>20歲的智媛一言不合就毆打同事</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>28歲的海星駕駛汽車時闖紅燈。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 15 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>一名男子涉嫌仿造醫療口罩並販售仿冒品，想大賺疫情財，檢察官依《刑法》詐欺等罪將其起訴，並聲請法院「沒收」其不法所得。請問：關於「沒收」的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>由行政院在《刑法》中設立專章</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>不可以單獨宣告</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>屬於刑罰的從刑</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>可避免犯罪人移轉不法所得。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="法律的功能與三種責任" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 16 題</span><h2>八下 1-1　法律的功能與三種責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>語農蒐集了許多社會紛爭事件的資料，將其分類後，結果如下表所示。根據表中資訊判斷，下列說明何者錯誤? </p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="罪刑法定主義" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 17 題</span><h2>八下 3-1　罪刑法定主義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>《刑法》第274條原本規定:「母於生產時或甫生產後，殺其子女者，處六月以上五年以下有期徒刑。」是考量到母親在子女剛出生時的精神狀態而減輕刑度，然而，為了避免對出生嬰兒的生命保護流於輕率，西元2019年又修法增「因不得已之事由」要件，如遭性侵而受孕，並交由司法審酌判斷，以避免該條寬恕規定被隨意引用。請問：從以上修法說明，可看出《刑法》的何種內涵? </p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>可以有效維護社會秩序</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>避免人們透過私刑冤冤相報</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>界定國家執行刑罰權的範圍</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>違法行為不一定是犯罪行為。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="犯罪的成立與責任能力" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 18 題</span><h2>八下 3-2　犯罪的成立與責任能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>一則網路新聞報導如下：「從植物人狀態甦醒的嫌犯小劉，經專業醫生鑑定，認為他犯罪時未達精神障礙程度，法院因此認定不可減刑，依法判處有期徒刑，全案定讞。」請問：報導中的小劉，最可能與下列何者的責任能力相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>就讀幼兒園向日葵班的小新</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>就讀國中三年級、智慧過人的柯南</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>先天有聽覺和視覺障礙的海倫</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>身經百戰的執業律師小五郎。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="民事訴訟" id="q19" data-answer="B">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 19 題</span><h2>八下 2-2　民事訴訟</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>老師出示以下案例，請同學找出錯誤的地方，並加以說明：阿壹與鄂爾兩人因(甲)債務糾紛決定提出民事訴訟，阿壹(乙)委託檢察官向地方法院提出，(丙)法官受理後開始調查、審理，最後兩人在法官面前，達成(丁)訴訟上和解。根據內容判斷，下列何人的說明才是正確的？(Ａ)大松：「甲債務糾紛應提出刑事訴訟。」(Ｂ)小樹：「乙可以委託律師向法院提出訴訟。」(Ｃ)花花：「丙應由檢察官調查，法官審理。」(Ｄ)阿草：「丁一旦提起訴訟就不能進行和解。」</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>大松：「甲債務糾紛應提出刑事訴訟。」</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>小樹：「乙可以委託律師向法院提出訴訟。」</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>花花：「丙應由檢察官調查，法官審理。」</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>阿草：「丁一旦提起訴訟就不能進行和解。」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 20 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>根據以下附表四位司法人員的談話內容，，下列敘述何者正確？，(Ａ)星瑩和偉成之角色同屬司法院管轄，(Ｂ)在公訴的案件中，，庭燕擔任原告的角色，(Ｃ)子涵的工作是代表國家向法院提起訴訟，(Ｄ)偉成需負責執行刑事案件的判決結果。談話內容偉成子涵和我在辦案時，，我可向法院申請搜索票，，搜索嫌疑犯住所。星瑩我收到子涵的證據，，正在趕著寫起訴狀，，替當事人打官司，在法庭上爭取應有的權利。庭燕我目前在地方法院工作，，最近在忙於一宗法律案件的審判子涵我負責這個傷害案的初步蒐證與處理，，並將證據移送給偉成。</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q21" data-answer="A">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 21 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>「名偵探柯南」是知名的動畫，主角柯南等人經常被捲入重大案件中，並協助劇中的警官辦案。隨著劇情發展，柯南會向涉案民眾透露案件細節，但在現實情況中，這是不被允許的。請問：上述劇情發生於刑事訴訟的哪一個階段？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>偵查</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>起訴</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>審判</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>執行。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q22" data-answer="B">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 22 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>一己為因應即將到來的段考，製作讀書筆記如附表。項目法官檢察官相同點甲相異點乙丙關於表中內容，下列何者敘述正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>甲可填入「隸屬相同單位」</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>乙可填入「受理自訴案件」</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>丙可填入「受理公訴案件」</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>丙可填入「依法獨立審判」。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="犯罪的成立與責任能力" id="q23" data-answer="B">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 23 題</span><h2>八下 3-2　犯罪的成立與責任能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>廷毅與仲華因金錢糾紛，相約進行談判，過程中廷毅不滿對方故意拖延欠款不還，打電話找數名好友到場助陣。朋友到場後拿安全帽毆打仲華，導致他身體多處挫傷。關於這起案件的處理方式，下列哪一項正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>路人看到這起紛爭後，可主動向檢察官進行告訴</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>仲華向檢警提出告訴後，檢察官可向法院提起公訴</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>此為私人間糾紛，仲華只能自行委任律師提起自訴</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>因仲華傷勢嚴重，僅能由其家屬向警局提起自訴。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q24" data-answer="A">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 24 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>阿祥住在台北市大安區，最近與樓上鄰居發生糾紛，想要聲請調解，他應該到何處聲請？(Ａ)大安區公所的調解委員會(Ｂ)台北市政府的調解委員會(Ｃ)台北市議會的調解委員會(Ｄ)台北市警察局大安分局。</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>大安區公所的調解委員會</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>台北市政府的調解委員會</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>台北市議會的調解委員會</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>台北市警察局大安分局。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="民事訴訟" id="q25" data-answer="B">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 25 題</span><h2>八下 2-2　民事訴訟</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>有關民事訴訟、刑事訴訟的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>民事訴訟中法官會主動介入案件的調查</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>刑事訴訟中當事人可以向檢察機關按鈴提出告訴</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>民事訴訟的當事人可以尋求「公訴」或「自訴」</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>刑事訴訟的目的是希望行政機關撤銷不當的處分。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q26" data-answer="A">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 26 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>右圖是曉彤到法院旁聽案件的法庭配置圖。根據圖中內容判斷，下列何者最有可能是曉彤旁聽的案件？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>涉嫌殺害配偶</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>家族間爭奪遺產的繼承</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>離婚爭取孩子的監護權</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>積欠卡費未如期償還。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="法律的功能與三種責任" id="q27" data-answer="B">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 27 題</span><h2>八下 1-1　法律的功能與三種責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>胖虎因為酒後開車而撞到騎腳踏車的靜香，，造成靜香受傷，，胖虎因擔心警察來後被要求酒測，，故撞傷靜香後，，不但未停車查看，，反而加速離開現場，，警方調閱監視器後，，在胖虎朋友小夫家查獲肇事車輛，，依線索逮捕胖虎，，將其依公共危險罪及肇事逃逸罪移送地檢署，。依我國相關法規，下列何者為本案追訴犯罪流程的正當程序？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>靜香為本案的被告，可向檢警單位提出告訴</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>檢警需持法官核發的搜索票，才能至小夫家搜索</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>為防止胖虎滅證，偵查時檢察官可對其逕行羈押</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>檢察官偵查後，，證明胖虎有犯罪嫌疑可以提起自訴，。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q28" data-answer="C">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 28 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>仁和開車因違規擦撞佩芸的機車，，因為無任何傷亡，，所以透過，「訴訟外和解」的方式來解決糾紛，。請問，：關於「訴訟外和解」的敘述，何者正確？(Ａ)兩人自行協議和解內容屬於契約的一種，有強制力(Ｂ)若仁和違反協議內容，佩芸可向法院提起刑事訴訟(Ｃ)若仁和違反協議內容，，佩芸無法直接聲請法院強制執行(Ｄ)此契約和法院判決具有相同效力，並不得就該事件再提起訴訟。</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>兩人自行協議和解內容屬於契約的一種，有強制力</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>若仁和違反協議內容，佩芸可向法院提起刑事訴訟</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>若仁和違反協議內容，，佩芸無法直接聲請法院強制執行</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>此契約和法院判決具有相同效力，並不得就該事件再提起訴訟。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="犯罪的成立與責任能力" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 29 題</span><h2>八下 3-2　犯罪的成立與責任能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>甲生說：「明年生日過後我就必須負完全的責任能力。」乙生說：「我想自己買玩具，可是老師說我的年齡必須要由媽媽幫我去買。」丙生說：「若我有違法行為，明年才能以《刑法》處罰。」由以上的對話可知，此三人年齡由小而大的排序為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>乙丙甲</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>甲丙乙</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>丙甲乙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 30 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>小安向朋友借一部影集回家觀賞，影集內容與一件刑事案件有關，但因包裝盒破損，僅剩部分劇情說明可辨識，如下表所示。根據我國現行法律判斷，若將三張光碟片按照案件處理的先後次序排列，則其順序應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="民事訴訟" id="q31" data-answer="A">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 31 題</span><h2>八下 2-2　民事訴訟</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>公民老師要求同學們舉例說明，何種案件可以使用地方法院的民事訴訟流程來解決紛爭，以下哪幾位同學的舉例是正確的？(Ａ)高橋、天馬(Ｂ)天馬、安麗(Ｃ)安麗、喬登(Ｄ)高橋、喬登。舉例高橋百年餅舖的家族成員，互相爭奪商店名稱的使用權天馬名主持人和配偶協議離婚，爭取贍養費安麗酒測值逾0.25毫克的汽車駕駛人喬登就讀某大學的學生在捷運站附近商店偷東西被人發現</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="告訴乃論與非告訴乃論" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 32 題</span><h2>八下 3-4　告訴乃論與非告訴乃論</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>謝先生為了追求公司同事小娟，多次以電話、通訊軟體等方式騷擾對方，甚至時常偷拍小娟。小娟多次拒絕追求無效，只好報警處理，最後謝先生因違反《跟蹤騷擾防制法》遭法院判處拘役。依我國相關法律概念判斷，下列分析何者最適當？(Ａ)本案是由檢察官提起公訴並作出有罪判決(Ｂ)小娟可以家庭暴力受害者身分聲請保護令(Ｃ)謝先生若不服判決結果，可向法院聲請調解(Ｄ)謝先生必須為自己的違法行為負起刑事責任。</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>本案是由檢察官提起公訴並作出有罪判決</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>小娟可以家庭暴力受害者身分聲請保護令</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>謝先生若不服判決結果，可向法院聲請調解</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>謝先生必須為自己的違法行為負起刑事責任。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑罰的種類" id="q33" data-answer="A">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 33 題</span><h2>八下 3-3　刑罰的種類</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>某報紙針對酒駕議題進行街頭調查，其中被訪問的一位民眾意見如下：「有些人就算被關了，出獄後照樣再犯，根本是屢罰屢犯！政府可能要思考這些酒駕者是否有酒精成癮的狀況，如果是，就要加強再犯者的酒駕防制教育訓練。」就以上意見判斷，該名民眾是依據何種刑罰的目的思考？(Ａ)如何使受刑人不再犯，並能重返社會(Ｂ)基於犯罪行為，犯罪者就應該受到對應程度的處罰(Ｃ)透過刑罰讓社會大眾不敢犯罪，達到警示的效果(Ｄ)以一種以牙還牙的刑罰觀，處罰犯罰者。</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>如何使受刑人不再犯，並能重返社會</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>基於犯罪行為，犯罪者就應該受到對應程度的處罰</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>透過刑罰讓社會大眾不敢犯罪，達到警示的效果</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>以一種以牙還牙的刑罰觀，處罰犯罰者。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 34 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>宗憲在法律網站上提出以下問題，請問：下列何人的回答最為正確？我和鄰居發生肢體衝突，但已透過調解委員會達成調解。請問對方還可以用同樣的原因告我嗎？(Ａ)星瑩：調解書效力僅與民事契約相同，因此可以隨時提起告訴(Ｂ)阿朵：調解書一作成，就不可以再提起訴訟(Ｃ)亮亮：調解書送交法院核定後，即和法院判決具有相同效力，因此不能再提起訴訟(Ｄ)芝媛：調解是在法官面前進行，因此不能再提起訴訟。</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>星瑩：調解書效力僅與民事契約相同，因此可以隨時提起告訴</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>阿朵：調解書一作成，就不可以再提起訴訟</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>亮亮：調解書送交法院核定後，即和法院判決具有相同效力，因此不能再提起訴訟</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>芝媛：調解是在法官面前進行，因此不能再提起訴訟。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q35" data-answer="B">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 35 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>「紓解訟源」是近年司法改革的重點之一，其目的是希望讓民眾在提起訴訟前，能透過公正且具有與法院確定判決相同效力的途徑來解決糾紛，這種方式既可避免耗時的訴訟程序，也能減少司法資源的浪費。下列哪種處理方式最符合「紓解訟源」的作法？(Ａ)房客租金逾期繳交，雙方簽訂和解契約(Ｂ)遭友積欠債務，至調解委員會聲請調解(Ｃ)車禍無人受傷，雙方私下和解賠償損失(Ｄ)為解決遺產糾紛，直接在法官面前和解。【111會考改寫】</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>房客租金逾期繳交，雙方簽訂和解契約</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>遭友積欠債務，至調解委員會聲請調解</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>車禍無人受傷，雙方私下和解賠償損失</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>為解決遺產糾紛，直接在法官面前和解。【111會考改寫】</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q36" data-answer="D">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 36 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>康康在網路上看到一則有關詐騙的報導：「一名17歲少年被詐騙集團吸收擔任車手，騙取70歲龔姓老婦人140萬元，警方事後將人逮捕，龔姓老婦人隨即向法院提告，認為兒犯罪，母親應負連帶賠償責任，但少年母親卻以老婦人被騙前沒有適時查證、顯有疏失，拒絕賠錢，最後法官審酌後判決少年和母親須賠被害人137萬元，全案還可上訴。」請問：依據上述報導與我國法律規定判斷，下列敘述何者有誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>少年屬於限制行為能力人，故少年母親需和少年負連帶賠償責任</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>龔姓老婦人在《刑法》的規定中屬完全責任能力人</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>新聞報導中該名少年承擔的法律責任與貸款逾期未還的行為相同</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>法官判決的137萬元屬於罰金。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 37 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>司法改革國是會議開會討論，「起訴書應於起訴公告或公布後即時上網公開」，但許多檢察官指出，若公開起訴書可能會引發公審，損及被告及告訴人權益，因此還需要再討論。請問：此爭議在於可能會違反何種人權精神？(Ａ)非告訴乃論之罪，司法人員不得主動追究(Ｂ)人民不分貧富貴賤，犯罪就要依法處罰(Ｃ)法律未明定處罰的行為，不得任意處罰(Ｄ)未經法官判決有罪確定前，應視為無罪。</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>非告訴乃論之罪，司法人員不得主動追究</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>人民不分貧富貴賤，犯罪就要依法處罰</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>法律未明定處罰的行為，不得任意處罰</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>未經法官判決有罪確定前，應視為無罪。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 38 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>硯晨將公民課本法律人物的職稱配對，對照老師所講解課本法袍顏色後，做出統整表如下：硯晨所做的表格中，乙應為：（）；己應為：（）？(Ａ)法官，黑底藍邊(Ｂ)法官，黑底紫邊(Ｃ)檢察官，黑底紫邊(Ｄ)檢察官，黑底藍邊。職稱職權法袍顏色甲在訴訟中公平審判。戊乙代表國家追訴犯罪。己丙為當事人進行辯護。庚丁在法庭上擔任記錄工作。辛</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="身分關係與繼承" id="q39" data-answer="A">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 39 題</span><h2>八下 1-5　身分關係與繼承</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>艾連與女友決定要結婚後，陸續贈送對方價值兩千萬的房屋與現金，作為結婚的聘禮，後來女方因故要求解除婚約，艾連打算尋求法律途徑解決，且不排除向法院提起訴訟，要求女方返還其贈與的聘禮。根據上述內容，下列敘述何者有誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>女方藉由結婚取得男方財物，屬於刑事案件</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>艾連若提起訴訟，仍可以在法官面前聲請和解</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>雙方若私下和解，當事人一方反悔，另一方可再提訴訟</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>聘禮是雖是男方自願贈送，但仍有權要求女方歸還。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q40" data-answer="C">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 40 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>新聞報導：某縣市爆發「員警包庇電玩弊案」，檢察官起訴指控多名員警包庇業者及收賄的行為，當地地方法院審理後判決一名員警有期徒刑17年，(甲)褫奪公權6年，追繳沒收所得賄款80萬元，但是全案仍可上訴。請問：根據以上新聞內容分析，則下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>檢察官提起「告訴」，開始進入審理階段</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>(甲)為從刑，剝奪其投票的資格</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>畫線部分為刑罰之外的法律效果，具有獨立性，而非刑罰</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>若員警對判決不服不可再上訴。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="法律的功能與三種責任" id="q41" data-answer="B">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 41 題</span><h2>八下 1-1　法律的功能與三種責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam2/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>2024年有香料公司涉嫌將含有蘇丹紅色素的辣椒粉、薑黃粉、咖哩粉流入市面之中，並賣給不知情的食品製造商，製成多種商品出售，也造成許多縣市學校營養午餐禁用咖哩粉、塊和辣椒粉等調味料。地檢署經近1年偵辦，依涉嫌違反《食品藥物管理法》、詐欺等罪起訴相關負責人，由於危害甚大，建請法院從重量刑。請問：根據上文內容，下列敘述何者有誤？(Ａ)該案件是由檢察官實施偵查、起訴的犯罪行為(Ｂ)依「罪刑法定原則」，相關負責人已確定有罪(Ｃ)若負責人必須繳納罰款是由司法機關依法科處(Ｄ)在刑事訟訴流程中，此案目前在「起訴」的階段。</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>該案件是由檢察官實施偵查、起訴的犯罪行為</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>依「罪刑法定原則」，相關負責人已確定有罪</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>若負責人必須繳納罰款是由司法機關依法科處</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>在刑事訟訴流程中，此案目前在「起訴」的階段。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="罪刑法定主義" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 42 題</span><h2>八下 3-1　罪刑法定主義</h2></div></div>
+  <div class="context"><strong>題組（第 42～43 題）</strong><div class="figure"><img src="img/renai113-2-exam2/ctx-42-43.png" alt="第 42～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam2/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>政府在修法前無權以新法加重處置文章中的5種行為，是依據下列哪一項原則？(Ａ)偵查不公開原則(Ｂ)罪刑法定原則(Ｃ)無罪推定原則(Ｄ)誠實信用原則。</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>偵查不公開原則</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>罪刑法定原則</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>無罪推定原則</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>誠實信用原則。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑罰的種類" id="q43" data-answer="D">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 43 題</span><h2>八下 3-3　刑罰的種類</h2></div></div>
+  <div class="context"><strong>題組（第 42～43 題）</strong><div class="figure"><img src="img/renai113-2-exam2/ctx-42-43.png" alt="第 42～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam2/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>根據上文內容，若以我國相關法律分析，下列推論何者最為正確？(Ａ)此次修法之後觸犯該法者可能承擔拘留的法律責任(Ｂ)政府修法的目的應是欲透過法律保障人民的參政權(Ｃ)此次修法罰則的加重，是希望達到矯正犯罪的目的(Ｄ)畫雙底線處所需承擔的法律責任與故意毀損路旁停放轎車的行為相同。</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>此次修法之後觸犯該法者可能承擔拘留的法律責任</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>政府修法的目的應是欲透過法律保障人民的參政權</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>此次修法罰則的加重，是希望達到矯正犯罪的目的</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>畫雙底線處所需承擔的法律責任與故意毀損路旁停放轎車的行為相同。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑罰的種類" id="q44" data-answer="C">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 44 題</span><h2>八下 3-3　刑罰的種類</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai113-2-exam2/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam2/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>根據文章中的內容，下列敘述何者有誤？(Ａ)拘役是可以單獨科處的刑罰。(Ｂ)警察應告訴阿杰其有保持緘默的權利(Ｃ)又勳可以要求撤告，與阿杰私下和解(Ｄ)法官審理案件時，必須依據證據，進行獨立審判。</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>拘役是可以單獨科處的刑罰。</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>警察應告訴阿杰其有保持緘默的權利</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>又勳可以要求撤告，與阿杰私下和解</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>法官審理案件時，必須依據證據，進行獨立審判。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刑事訴訟程序" id="q45" data-answer="D">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 113 下 八年級第二次段考 第 45 題</span><h2>八下 3-5　刑事訴訟程序</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai113-2-exam2/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam2/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>關於此案件使用的權利救濟方式，以下敘述何者正確？(Ａ)又勳若不服法官的判決可再提訴願(Ｂ)此方式必須由當事人主動提出，法院才會審理(Ｃ)此方式進行的程序是依據《刑法》的規定處理(Ｄ)法官的判決結果與訴訟上和解的法律效力相同。試題結束，記得詳細檢查</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>又勳若不服法官的判決可再提訴願</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>此方式必須由當事人主動提出，法院才會審理</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>此方式進行的程序是依據《刑法》的規定處理</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>法官的判決結果與訴訟上和解的法律效力相同。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 下 八年級第二次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 八下第二次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 八下第二次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
