@@ -9,7 +9,7 @@
 資料格式（以 | 分欄，# 開頭為註解）：
   W 週次|原書頁碼
   D 天次|頁碼
-  形|注音|語詞或句子，答案字用〔〕括起來|釋義|出處|額外干擾字（可空）
+  形|注音（可加 @組名，同組名放同一組）|語詞或句子，答案字用〔〕括起來|釋義|出處|額外干擾字（可空）
   音|語詞或句子，考的字用〔〕括起來|各字正確注音（空白分隔）|釋義|出處|各字干擾注音（逗號分隔，各字之間用 ; ）
   義|字|出處
   項|代號|注音|釋義
@@ -71,7 +71,8 @@ def parse(path):
         tag = p[0]
         if tag == '形':
             p += [''] * (6 - len(p))
-            day['shape'].append(dict(zy=p[1], text=p[2], ans=re.findall('〔([^〕]*)〕', p[2])[0], df=p[3], src=p[4], x=list(p[5])))
+            zy, _, grp = p[1].partition('@')
+            day['shape'].append(dict(zy=zy, grp=grp or zy, text=p[2], ans=re.findall('〔([^〕]*)〕', p[2])[0], df=p[3], src=p[4], x=list(p[5])))
         elif tag == '音':
             p += [''] * (6 - len(p))
             targets = re.findall('〔([^〕]*)〕', p[1])
@@ -108,10 +109,10 @@ def build_questions(wk):
         order = []
         byzy = {}
         for it in d['shape']:
-            if it['zy'] not in byzy:
-                byzy[it['zy']] = []
-                order.append(it['zy'])
-            byzy[it['zy']].append(it)
+            if it['grp'] not in byzy:
+                byzy[it['grp']] = []
+                order.append(it['grp'])
+            byzy[it['grp']].append(it)
         for gi, zy in enumerate(order):
             items = byzy[zy]
             chars = []
@@ -124,10 +125,10 @@ def build_questions(wk):
             for it in items:
                 word = re.sub('〔[^〕]*〕', '□', it['text'])
                 full = plain(it['text'])
-                exp = f'「{it["ans"]}」讀 {zy}；{it["df"]}' + (f'<br>出處：{it["src"]}' if it['src'] else '')
+                exp = f'「{it["ans"]}」讀 {it["zy"]}；{it["df"]}' + (f'<br>出處：{it["src"]}' if it['src'] else '')
                 qs.append(dict(word=word, full=full, answer=it['ans'], explanation=exp))
             stat['shape'] += len(qs)
-            groups.append(dict(id=f'd{dn}-s{gi}', type='match', section=f'第{cnum(dn)}天・字形', title=f'{zy}', chars=chars, questions=qs))
+            groups.append(dict(id=f'd{dn}-s{gi}', type='match', section=f'第{cnum(dn)}天・字形', title=(zy if items[0]['zy'] == zy else f'形近字（{zy}）'), chars=chars, questions=qs))
         # 字音
         qs = []
         for ii, it in enumerate(d['sound']):
