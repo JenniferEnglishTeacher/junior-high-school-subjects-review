@@ -25,6 +25,7 @@
 - 國中生物練習卷｜七年級各節、各章與全冊練習卷（13 份、208 題）：`biology/practice/index.html`；數學的在 `math/practice/index.html`。題目用 `chapter-data/<科>/chapters.json` 的 `practice` 接到章節頁。
 - 歷史｜歷史錯題，依時代分章（51 題，6 章：先秦、秦漢、魏晉南北朝・隋唐、宋元、明清前期、清末；每章附重點整理與事件比較表）：`history/wrong-questions.html`
 - 理化｜九上第二次段考（仁愛國中 113 上，35 題，依章節分 5 區，附引導解題與含圖錯題 DOCX）：`physics-chemistry/grade-9/second-midterm-renai113.html`
+- 地科｜九上第二次段考（仁愛國中 113 上，50 題，依主題分 6 區，答案自行解出、非官方答案）：`earth-science/grade-9/second-midterm-renai113.html`
 - 地理｜九上第二次段考（仁愛國中 113 上，40 題，依主題分 5 區，附引導解題與含圖錯題 DOCX）：`geography/grade-9/second-midterm-renai113.html`
 - 歷史｜九上第二次段考（仁愛國中 113 上，40 題，依主題分 6 章，附重點整理表、原卷圖與含圖錯題 DOCX）：`history/grade-9/second-midterm-renai113.html`
 - 公民｜公民錯題，依章節概念分類（84 題）：`civics/wrong-questions.html`

@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地科 九上第二次段考｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:560px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>地科 九上第二次段考</h1><p>仁愛國中 113 學年度第 1 學期 九年級第二次段考地球科學試題，共 50 題，依主題分 6 區。每區開頭有重點整理表；選完答案立即顯示答案與詳解；全部作答完可下載錯題詳解 DOCX（含圖，只收答錯的題目）。</p><p class="adapted" style="font-weight:700">⚠ 原卷沒有附答案，本頁的答案與詳解是自行解出的，不是學校公布的官方答案。</p><nav class="jump"><a href="#ch1">地層變形：褶皺與斷層</a><a href="#ch2">地球內部與板塊學說</a><a href="#ch3">板塊邊界</a><a href="#ch4">地震</a><a href="#ch5">礦物與岩石</a><a href="#ch6">臺灣的地質</a></nav></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 50</span></div>
+<main>
+<section class="sec-head" id="ch1"><h3>1. 地層變形：褶皺與斷層</h3><p>共 5 題</p><p class="kw">重點：受力方式決定構造：擠壓 → 褶皺、逆斷層；拉張 → 正斷層；水平錯動 → 平移斷層</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>構造</th><th>受力</th><th>怎麼看</th></tr><tr><td>褶皺</td><td>擠壓</td><td>岩層彎曲，沒有斷開</td></tr><tr><td>正斷層</td><td>拉張（張力）</td><td>上盤順著重力往下滑</td></tr><tr><td>逆斷層</td><td>擠壓（壓力）</td><td>上盤逆著重力往上推</td></tr><tr><td>平移斷層</td><td>水平剪力</td><td>兩側沿水平方向錯動</td></tr></table></div></div></section>
+<article class="card" data-chapter="地層變形：褶皺與斷層" id="q1" data-answer="A">
+          <div class="q-head"><span class="num">01</span><div><span class="source">九上第二次段考 第 1 題</span><h2>褶皺與斷層的比較</h2></div></div>
+          <p class="stem">關於褶皺和斷層，下列敘述何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>褶皺是岩層彎曲的現象</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>褶皺多發生在地表表層</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>斷層是岩層受力作用的結果，褶皺不是</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>斷層發生前，必先發生褶皺</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(A) 對：岩層受力彎曲但沒有斷開，就是褶皺。<br>(B) 錯：褶皺多在地下較深處形成，那裡溫度、壓力較高，岩石比較容易彎曲。<br>(C) 錯：褶皺和斷層都是岩層受力的結果。<br>(D) 錯：岩層可以直接斷裂錯動，不一定先彎曲。</p><p class="key"><strong>解題關鍵：</strong>彎曲是褶皺，斷裂並錯動是斷層，兩者都因受力產生。</p></div>
+        </article>
+<article class="card" data-chapter="地層變形：褶皺與斷層" id="q6" data-answer="C">
+          <div class="q-head"><span class="num">06</span><div><span class="source">九上第二次段考 第 6 題</span><h2>受力情形不同的構造</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q06.png" alt="第 6 題附圖" loading="lazy" style="max-width:860px;margin:auto"></div><p class="stem">下列為地層兩側受力後所形成的地質構造示意圖，請選出何者地層受力情形與其他三者不同？</p>
+          <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>圖(A)：岩層向上拱起</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>圖(B)：斷層面右側的岩層較高</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>圖(C)：斷層面右側的岩層較低</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>圖(D)：岩層向下凹陷</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">(A)、(D) 是褶皺，由擠壓形成。<br>(B) 斷層面向右下方傾斜，右側岩層在斷層面上方，是上盤；上盤往上移 → 逆斷層，由擠壓形成。<br>(C) 右側同樣是上盤，但上盤往下滑 → 正斷層，由拉張形成。<br>只有 (C) 受拉張力，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>先找上盤（在斷層面上方的那一側），再看它往上還是往下。</p></div>
+        </article>
+<article class="card" data-chapter="地層變形：褶皺與斷層" id="q7" data-answer="D">
+          <div class="q-head"><span class="num">07</span><div><span class="source">九上第二次段考 第 7 題</span><h2>水平岩層受擠壓</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q07a.png" alt="第 7 題附圖" loading="lazy" style="max-width:217px;margin:auto"></div><div class="figure"><img src="./img/renai113-m2/q07b.png" alt="第 7 題附圖" loading="lazy" style="max-width:684px;margin:auto"></div><p class="stem">圖是一塊尚未有外力作用的水平沉積岩層，若該岩層遭遇外力的擠壓，下面哪種情況可能發生？</p>
+          <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>圖(A)：岩層傾斜</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>圖(B)：岩層彎曲</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>圖(C)：岩層斷裂，右側上移</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>以上皆有可能</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">擠壓可能使岩層傾斜 (A)、彎曲成褶皺 (B)，也可能斷裂，上盤往上移，形成逆斷層 (C)。<br>三種都可能發生，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>擠壓可以造成傾斜、褶皺和逆斷層。</p></div>
+        </article>
+<article class="card" data-chapter="地層變形：褶皺與斷層" id="q14" data-answer="C">
+          <div class="q-head"><span class="num">14</span><div><span class="source">九上第二次段考 第 14 題</span><h2>斷層受力與震央位置</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q14.png" alt="第 14 題附圖" loading="lazy" style="max-width:306px;margin:auto"></div><div class="figure"><img src="./img/renai113-m2/q14b.png" alt="第 14 題附圖" loading="lazy" style="max-width:860px;margin:auto"></div><p class="stem">圖是某地的地質剖面示意圖，該地有一斷層經過，依據此斷層在地表的破裂位置，將其劃分為甲、乙兩區。若斷層再次活動而產生地震，斷層兩側岩層移動方向如箭號所示，則造成斷層再次活動的受力方式及地震的震央位置之敘述，何者最合理？</p>
+          <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>受力方式：向兩側拉張；震央可能在甲區</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>受力方式：向兩側拉張；震央可能在乙區</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>受力方式：由兩側擠壓；震央可能在甲區</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>受力方式：由兩側擠壓；震央可能在乙區</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">斷層面向甲區的下方傾斜，所以甲區是上盤。<br>箭號顯示甲區往上、乙區往下 → 上盤上移，是逆斷層 → 受擠壓。<br>震源在地下的斷層面上，斷層面伸到甲區下方，所以震源正上方的震央落在甲區。<br>選 (C)。</p><p class="key"><strong>解題關鍵：</strong>震源在斷層面上，震央在震源正上方，會落在斷層面傾斜的那一側。</p></div>
+        </article>
+<article class="card" data-chapter="地層變形：褶皺與斷層" id="q39" data-answer="A">
+          <div class="q-head"><span class="num">39</span><div><span class="source">九上第二次段考 第 39 題</span><h2>斷層形成的瀑布</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q39.png" alt="第 39 題附圖" loading="lazy" style="max-width:574px;margin:auto"></div><p class="stem">藍湛在登山途中看到一瀑布，如圖所示。則下列何選項為最合理的敘述？</p>
+          <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>瀑布處的岩層受拉力作用，導致上盤相較於下盤，順著重力方向往下滑落</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>瀑布處岩層受到擠壓作用，導致上盤相對於下盤，逆著重力方向往上推移</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>瀑布處岩層受力斷裂後，沿水平方向彼此移動</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>瀑布處的地質構造較可能發生在互相分離的板塊交界附近，其斷層類型與臺灣常見的逆斷層相同</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">斷層線向右下方傾斜，右側岩層在斷層面上方，是上盤。<br>右側岩層往下掉，形成落差和瀑布 → 上盤下移，是正斷層，由拉力造成。<br>(B) 說的是逆斷層；(C) 說的是平移斷層；(D) 正斷層確實常見於分離的板塊交界，但和逆斷層不同類型。<br>選 (A)。</p><p class="key"><strong>解題關鍵：</strong>上盤下滑是正斷層，受拉張力。</p></div>
+        </article>
+<section class="sec-head" id="ch2"><h3>2. 地球內部與板塊學說</h3><p>共 7 題</p><p class="kw">重點：由外到內是地殼、地函、地核，密度愈往內愈大；板塊＝岩石圈＝地殼＋上部地函的堅硬部分，浮在軟流圈上</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>項目</th><th>大陸地殼</th><th>海洋地殼</th></tr><tr><td>厚度</td><td>較厚</td><td>較薄</td></tr><tr><td>主要岩石</td><td>花岡岩</td><td>玄武岩</td></tr><tr><td>密度</td><td>較小</td><td>較大</td></tr></table></div></div></section>
+<article class="card" data-chapter="地球內部與板塊學說" id="q2" data-answer="C">
+          <div class="q-head"><span class="num">02</span><div><span class="source">九上第二次段考 第 2 題</span><h2>大陸地殼與海洋地殼</h2></div></div>
+          <p class="stem">科學家依地殼成分的不同，將其分為大陸地殼與海洋地殼，下列關於大陸地殼與海洋地殼厚度與主要岩石的比較，何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>厚度：大陸地殼＞海洋地殼；主要岩石：大陸地殼為玄武岩、海洋地殼為花岡岩</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>厚度：大陸地殼＜海洋地殼；主要岩石：大陸地殼為花岡岩、海洋地殼為玄武岩</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>厚度：大陸地殼＞海洋地殼；主要岩石：大陸地殼為花岡岩、海洋地殼為玄武岩</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>厚度：大陸地殼＜海洋地殼；主要岩石：大陸地殼為玄武岩、海洋地殼為花岡岩</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">大陸地殼較厚（平均約 35 公里），以花岡岩質岩石為主。<br>海洋地殼較薄（約 5～10 公里），以玄武岩為主。<br>選 (C)。</p><p class="key"><strong>解題關鍵：</strong>大陸厚、花岡岩；海洋薄、玄武岩。</p></div>
+        </article>
+<article class="card" data-chapter="地球內部與板塊學說" id="q3" data-answer="D">
+          <div class="q-head"><span class="num">03</span><div><span class="source">九上第二次段考 第 3 題</span><h2>如何測得板塊厚度</h2></div></div>
+          <p class="stem">一般相信板塊厚約 100 公里左右，請問這是如何測得的呢？</p>
+          <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>鑽井探測</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>在礦坑中發現</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>撈取海底標本</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>以地震波分析</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">目前最深的鑽井只有約 12 公里，礦坑更淺，都到不了 100 公里。<br>地震波在不同性質的物質中速度不同，分析波速的變化就能推知地球內部的分層，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>地球內部的構造主要靠地震波推知。</p></div>
+        </article>
+<article class="card" data-chapter="地球內部與板塊學說" id="q24" data-answer="D">
+          <div class="q-head"><span class="num">24</span><div><span class="source">九上第二次段考 第 24 題</span><h2>固體地球的分層</h2></div></div>
+          <p class="stem">有關固體地球的分層，由外向內依序為何？</p>
+          <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>地核、地函、地殼</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>地殼、地核、地函</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>地函、地核、地殼</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>地殼、地函、地核</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">固體地球由外向內是地殼 → 地函 → 地核，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>像蘋果：皮是地殼，果肉是地函，果核是地核。</p></div>
+        </article>
+<article class="card" data-chapter="地球內部與板塊學說" id="q25" data-answer="A">
+          <div class="q-head"><span class="num">25</span><div><span class="source">九上第二次段考 第 25 題</span><h2>地球各層的密度</h2></div></div>
+          <p class="stem">根據浮力原理，有關地核、地函、地殼三層的密度之比較，下列何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>地核＞地函＞地殼</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>地殼＞地核＞地函</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>地函＞地核＞地殼</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>地殼＞地函＞地核</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">密度大的物質下沉，密度小的物質上浮。<br>地核在最內層，密度最大；地殼在最外層，密度最小。<br>所以地核＞地函＞地殼，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>愈往地球內部，密度愈大。</p></div>
+        </article>
+<article class="card" data-chapter="地球內部與板塊學說" id="q35" data-answer="C">
+          <div class="q-head"><span class="num">35</span><div><span class="source">九上第二次段考 第 35 題</span><h2>板塊涵蓋的範圍</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q35.png" alt="第 35 題附圖" loading="lazy" style="max-width:422px;margin:auto"></div><p class="stem">圖是地球表面附近垂直分層結構圖，請問板塊的範圍涵蓋了圖中哪部分？</p>
+          <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>甲乙</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>丙丁</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>乙丙丁</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">板塊就是岩石圈，包含地殼（甲、乙）和上部地函最上面的堅硬部分（丙）。<br>丁是軟流圈，在板塊下方。<br>選 (C)。</p><p class="key"><strong>解題關鍵：</strong>板塊＝岩石圈＝地殼＋軟流圈以上的地函。</p></div>
+        </article>
+<article class="card" data-chapter="地球內部與板塊學說" id="q8" data-answer="C">
+          <div class="q-head"><span class="num">08</span><div><span class="source">九上第二次段考 第 8 題</span><h2>板塊的敘述</h2></div></div>
+          <p class="stem">有關板塊的敘述，下列何者錯誤？</p>
+          <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>位於軟流圈之上</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>岩石圈可分成數個大小不一的板塊</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>在板塊的交界帶都會產生新的地殼</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>主要由堅硬岩石所組成</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">只有張裂性（分離）的板塊邊界，例如中洋脊，才會產生新的地殼。<br>聚合性邊界會有地殼隱沒消失或擠壓成山，錯動性邊界則不增不減。<br>題目問錯誤的，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>看到「都會」要小心：只有分離的邊界產生新地殼。</p></div>
+        </article>
+<article class="card" data-chapter="地球內部與板塊學說" id="q26" data-answer="B">
+          <div class="q-head"><span class="num">26</span><div><span class="source">九上第二次段考 第 26 題</span><h2>板塊與海陸</h2></div></div>
+          <div class="context"><strong>題組（第 26～30 題）</strong><p>圖為全球板塊分布示意圖，虛線為分離的板塊邊界，鋸齒線為聚合的板塊邊界。</p></div><div class="figure"><img src="./img/renai113-m2/g26.png" alt="第 26 題附圖" loading="lazy" style="max-width:695px;margin:auto"></div><p class="stem">關於板塊的敘述，何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>陸地和海洋分別位於獨立的不同板塊上</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>同一板塊上可能同時有陸地和海洋</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>板塊的交界就是海陸的交界</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>板塊的形狀和大小是不會改變</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">(A) 錯、(B) 對：例如南美洲板塊同時包含南美洲大陸和大西洋西側的海洋。<br>(C) 錯：大西洋兩岸是海陸交界，但不是板塊交界。<br>(D) 錯：板塊會增生、隱沒，形狀和大小會改變。</p><p class="key"><strong>解題關鍵：</strong>板塊交界不等於海岸線。</p></div>
+        </article>
+<section class="sec-head" id="ch3"><h3>3. 板塊邊界</h3><p>共 9 題</p><p class="kw">重點：分離：中洋脊、張裂谷，產生新地殼；聚合：海溝、高山、火山弧</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>邊界</th><th>板塊運動</th><th>地形與現象</th><th>例子</th></tr><tr><td>分離（張裂）</td><td>互相遠離</td><td>中洋脊、正斷層、火山、地震</td><td>冰島、大西洋中洋脊</td></tr><tr><td>聚合：有隱沒</td><td>互相靠近</td><td>海溝、逆斷層、火山、地震</td><td>安地斯山脈、馬里亞納海溝</td></tr><tr><td>聚合：大陸相撞</td><td>互相靠近</td><td>高大山脈、逆斷層、地震</td><td>喜馬拉雅山脈</td></tr><tr><td>錯動</td><td>水平錯開</td><td>平移斷層、地震</td><td>美國聖安德列斯斷層</td></tr></table></div></div></section>
+<article class="card" data-chapter="板塊邊界" id="q21" data-answer="C">
+          <div class="q-head"><span class="num">21</span><div><span class="source">九上第二次段考 第 21 題</span><h2>不是板塊擠壓造成的</h2></div></div>
+          <p class="stem">下列何者不是板塊擠壓處所造成的？</p>
+          <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>安地斯山脈</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>喜馬拉雅山</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>冰島</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>馬里亞那海溝</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">安地斯山脈：海洋板塊隱沒到南美洲板塊下，屬聚合。<br>喜馬拉雅山：兩塊大陸板塊相撞，屬聚合。<br>馬里亞那海溝：板塊隱沒處，屬聚合。<br>冰島位於大西洋中洋脊上，板塊互相分離，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>冰島＝露出海面的中洋脊，是分離的邊界。</p></div>
+        </article>
+<article class="card" data-chapter="板塊邊界" id="q22" data-answer="C">
+          <div class="q-head"><span class="num">22</span><div><span class="source">九上第二次段考 第 22 題</span><h2>與板塊交界吻合的分布</h2></div></div>
+          <p class="stem">下列選項與板塊交界帶的位置幾乎吻合的有哪些？(甲)火山帶；(乙)地震帶；(丙)中洋脊；(丁)海溝；(戊)海岸線；(己)國與國的邊界。</p>
+          <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>甲乙丙丁戊己</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>甲乙丙丁戊</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>甲乙丙丁</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>戊己</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">火山帶、地震帶多分布在板塊交界；中洋脊是分離邊界，海溝是聚合邊界，甲乙丙丁都吻合。<br>海岸線是海陸的分界，國界是人為劃定，都和板塊交界無關。<br>選 (C)。</p><p class="key"><strong>解題關鍵：</strong>火山、地震、中洋脊、海溝都跟著板塊邊界走。</p></div>
+        </article>
+<article class="card" data-chapter="板塊邊界" id="q27" data-answer="D">
+          <div class="q-head"><span class="num">27</span><div><span class="source">九上第二次段考 第 27 題</span><h2>產生新海洋地殼的位置</h2></div></div>
+          <div class="context"><strong>題組（第 26～30 題）</strong><p>圖為全球板塊分布示意圖，虛線為分離的板塊邊界，鋸齒線為聚合的板塊邊界。</p></div><div class="figure"><img src="./img/renai113-m2/g26.png" alt="第 27 題附圖" loading="lazy" style="max-width:695px;margin:auto"></div><p class="stem">甲、乙、丙、丁四處，何者會有新的海洋地殼產生？</p>
+          <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>丁</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">圖中虛線是分離的邊界，鋸齒線是聚合的邊界。<br>丁在虛線上，位於大西洋中洋脊，岩漿湧出冷卻形成新的海洋地殼。<br>甲、乙、丙都在聚合邊界。選 (D)。</p><p class="key"><strong>解題關鍵：</strong>新的海洋地殼在中洋脊（分離邊界）產生。</p></div>
+        </article>
+<article class="card" data-chapter="板塊邊界" id="q28" data-answer="B">
+          <div class="q-head"><span class="num">28</span><div><span class="source">九上第二次段考 第 28 題</span><h2>乙處不會出現的現象</h2></div></div>
+          <div class="context"><strong>題組（第 26～30 題）</strong><p>圖為全球板塊分布示意圖，虛線為分離的板塊邊界，鋸齒線為聚合的板塊邊界。</p></div><div class="figure"><img src="./img/renai113-m2/g26.png" alt="第 28 題附圖" loading="lazy" style="max-width:695px;margin:auto"></div><p class="stem">下列何者現象，不會在圖中乙處出現？</p>
+          <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>海溝</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>中洋脊</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>地震</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>火山</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">乙處是聚合的板塊邊界，海洋板塊隱沒，會有海溝、地震和火山。<br>中洋脊出現在分離的邊界，不會在乙處出現，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>聚合有海溝，分離有中洋脊。</p></div>
+        </article>
+<article class="card" data-chapter="板塊邊界" id="q29" data-answer="A">
+          <div class="q-head"><span class="num">29</span><div><span class="source">九上第二次段考 第 29 題</span><h2>地形配對錯誤</h2></div></div>
+          <div class="context"><strong>題組（第 26～30 題）</strong><p>圖為全球板塊分布示意圖，虛線為分離的板塊邊界，鋸齒線為聚合的板塊邊界。</p></div><div class="figure"><img src="./img/renai113-m2/g26.png" alt="第 29 題附圖" loading="lazy" style="max-width:695px;margin:auto"></div><p class="stem">根據板塊分布圖，找出何處的地形或地質構造配對有誤？</p>
+          <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>甲處可見一凹陷區</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>乙處形成海溝</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>丙處有高聳的山脈</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>丁處可見露出地表的中洋脊</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">甲處是印度與歐亞兩塊大陸板塊相撞的地方，形成高聳的喜馬拉雅山脈，不是凹陷區。<br>乙處板塊隱沒，有海溝；丙處是安地斯山脈；丁處是冰島，為露出海面的中洋脊。<br>題目問有誤的，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>甲是大陸與大陸相撞，會隆起成高山。</p></div>
+        </article>
+<article class="card" data-chapter="板塊邊界" id="q30" data-answer="C">
+          <div class="q-head"><span class="num">30</span><div><span class="source">九上第二次段考 第 30 題</span><h2>斷層與岩石的配對</h2></div></div>
+          <div class="context"><strong>題組（第 26～30 題）</strong><p>圖為全球板塊分布示意圖，虛線為分離的板塊邊界，鋸齒線為聚合的板塊邊界。</p></div><div class="figure"><img src="./img/renai113-m2/g26.png" alt="第 30 題附圖" loading="lazy" style="max-width:695px;margin:auto"></div><p class="stem">針對甲、乙、丙、丁四處的斷層跟主要岩石配對，何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>甲：正斷層、玄武岩</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>乙：正斷層、安山岩</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>丙：逆斷層、安山岩</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>丁：逆斷層、玄武岩</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">甲、乙、丙在聚合邊界，受擠壓，以逆斷層為主 → (A)、(B) 錯。<br>丁在分離邊界，受拉張，以正斷層為主 → (D) 錯。<br>丙是安地斯山脈，海洋板塊隱沒產生的岩漿噴出，形成安山岩（安山岩就是以安地斯山命名），選 (C)。</p><p class="key"><strong>解題關鍵：</strong>聚合配逆斷層、安山岩；中洋脊配正斷層、玄武岩。</p></div>
+        </article>
+<article class="card" data-chapter="板塊邊界" id="q32" data-answer="A">
+          <div class="q-head"><span class="num">32</span><div><span class="source">九上第二次段考 第 32 題</span><h2>喜馬拉雅山脈的形成</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q32.png" alt="第 32 題附圖" loading="lazy" style="max-width:860px;margin:auto"></div><p class="stem">下列何者為喜馬拉雅山脈形成方式的示意圖？</p>
+          <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>圖(A)：大陸地殼與大陸地殼互相擠壓</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>圖(B)：海洋地殼隱沒到大陸地殼下方</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>圖(C)：熱對流上升，板塊向兩側分開</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>圖(D)：大陸地殼上的火山噴發</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">喜馬拉雅山脈由印度的大陸地殼和歐亞的大陸地殼互相碰撞、擠壓抬升形成，選 (A)。<br>(B) 像安地斯山脈；(C) 是中洋脊；(D) 是火山噴發堆積。</p><p class="key"><strong>解題關鍵：</strong>喜馬拉雅山＝大陸撞大陸。</p></div>
+        </article>
+<article class="card" data-chapter="板塊邊界" id="q49" data-answer="B">
+          <div class="q-head"><span class="num">49</span><div><span class="source">九上第二次段考 第 49 題</span><h2>判斷板塊運動方向</h2></div></div>
+          <div class="context"><strong>題組（第 49～50 題）</strong><p>圖為某地區的地表構造特徵示意圖，圖中 W 位於中洋脊上，X 位於海溝上，Y 位於一陸地的山脈上，且此山脈有火山活動。若將 W、X、Y 三地連線的地下構造，繪製成此地區的板塊構造剖面圖，並以箭頭表示板塊運動方向。</p></div><div class="figure"><img src="./img/renai113-m2/g49.png" alt="第 49 題附圖" loading="lazy" style="max-width:478px;margin:auto"></div><div class="figure"><img src="./img/renai113-m2/q49.png" alt="第 49 題附圖" loading="lazy" style="max-width:860px;margin:auto"></div><p class="stem">請問下列何圖的板塊運動方向是正確的？</p>
+          <div class="options"><label class="option"><input type="radio" name="q49" value="A"><span class="letter">A</span><span>圖(A)：由左至右的箭頭為 →、←、→</span></label><label class="option"><input type="radio" name="q49" value="B"><span class="letter">B</span><span>圖(B)：由左至右的箭頭為 ←、→、←</span></label><label class="option"><input type="radio" name="q49" value="C"><span class="letter">C</span><span>圖(C)：由左至右的箭頭為 ←、←、←</span></label><label class="option"><input type="radio" name="q49" value="D"><span class="letter">D</span><span>圖(D)：由左至右的箭頭為 →、→、→</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">W 是中洋脊，兩側板塊要互相遠離：左邊向左（←），右邊向右（→）。<br>X 是海溝，兩側板塊要互相靠近：左邊向右（→），右邊向左（←）。<br>合起來是 ←、→、←，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>中洋脊兩側分開，海溝兩側靠近。</p></div>
+        </article>
+<article class="card" data-chapter="板塊邊界" id="q50" data-answer="D">
+          <div class="q-head"><span class="num">50</span><div><span class="source">九上第二次段考 第 50 題</span><h2>火山與地震的分布</h2></div></div>
+          <div class="context"><strong>題組（第 49～50 題）</strong><p>圖為某地區的地表構造特徵示意圖，圖中 W 位於中洋脊上，X 位於海溝上，Y 位於一陸地的山脈上，且此山脈有火山活動。若將 W、X、Y 三地連線的地下構造，繪製成此地區的板塊構造剖面圖，並以箭頭表示板塊運動方向。</p></div><div class="figure"><img src="./img/renai113-m2/g49.png" alt="第 50 題附圖" loading="lazy" style="max-width:478px;margin:auto"></div><p class="stem">火山與地震的發生都和板塊運動有關，請問 W、X、Y 三地分別有無火山和地震？</p>
+          <div class="options"><label class="option"><input type="radio" name="q50" value="A"><span class="letter">A</span><span>W、X、Y 都有火山，也都有地震</span></label><label class="option"><input type="radio" name="q50" value="B"><span class="letter">B</span><span>W 有火山，但沒有地震</span></label><label class="option"><input type="radio" name="q50" value="C"><span class="letter">C</span><span>X 有火山，也有地震</span></label><label class="option"><input type="radio" name="q50" value="D"><span class="letter">D</span><span>Y 有火山，也有地震</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">W（中洋脊）：有火山，也有地震 → (B) 錯。<br>X（海溝）：有地震，但火山不在海溝上，而是在隱沒帶上方的陸地 → (A)、(C) 錯。<br>Y（火山山脈）：題目說有火山活動，又在聚合帶附近，也有地震，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>海溝有地震、沒有火山；火山在隱沒帶上方。</p></div>
+        </article>
+<section class="sec-head" id="ch4"><h3>4. 地震</h3><p>共 5 題</p><p class="kw">重點：規模：釋放能量的大小，一次地震只有一個；震度：各地搖晃的程度，通常離震央愈遠愈小</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>名詞</th><th>意思</th></tr><tr><td>震源</td><td>地下斷層開始錯動的位置</td></tr><tr><td>震央</td><td>震源正上方的地表位置</td></tr><tr><td>震源深度</td><td>震源到震央的距離</td></tr><tr><td>規模</td><td>釋放的能量，有小數，沒有「級」</td></tr><tr><td>震度</td><td>搖晃程度，臺灣分 0～7 級，其中 5、6 級再分強弱</td></tr></table></div></div></section>
+<article class="card" data-chapter="地震" id="q4" data-answer="B">
+          <div class="q-head"><span class="num">04</span><div><span class="source">九上第二次段考 第 4 題</span><h2>規模與強度</h2></div></div>
+          <p class="stem">關於地震規模與地震強度的說明，何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>地震強度代表地震釋放能量的大小，地震規模代表地震的震動程度</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>地震規模代表地震釋放能量的大小，地震強度代表地震的震動程度</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>兩者都是代表地震的震動程度</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>兩者都是代表地震釋放能量的大小</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">規模代表地震釋放能量的大小；強度（震度）代表某地震動的程度，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>規模看能量，震度看搖晃。</p></div>
+        </article>
+<article class="card" data-chapter="地震" id="q5" data-answer="B">
+          <div class="q-head"><span class="num">05</span><div><span class="source">九上第二次段考 第 5 題</span><h2>震源深度</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q05.png" alt="第 5 題附圖" loading="lazy" style="max-width:344px;margin:auto"></div><p class="stem">圖為某次地震的斷層示意圖，星號則為斷層發生錯動的位置，此地震震源深度為 50 公里，請問 50 公里為圖中哪二點之距離？</p>
+          <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>甲丁</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>丙戊</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>乙丙</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>乙戊</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">戊（星號）是斷層發生錯動的位置，也就是震源。<br>震源正上方的地表位置是丙，也就是震央。<br>震源深度＝震源到震央的垂直距離＝丙戊，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>乙是斷層露出地表的位置，不是震央。</p></div>
+        </article>
+<article class="card" data-chapter="地震" id="q31" data-answer="A">
+          <div class="q-head"><span class="num">31</span><div><span class="source">九上第二次段考 第 31 題</span><h2>地震的敘述</h2></div></div>
+          <p class="stem">地震常造成重大災害。下列有關地震的敘述，何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>地震的規模愈大，出現的次數愈少</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>地震強度的分級，全世界通用</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>震央位於地下深處</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>地震強度不會受震源深度影響</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(A) 對：小地震很常見，大地震很少。<br>(B) 錯：各國的震度分級不完全相同。<br>(C) 錯：在地下深處的是震源，震央在地表。<br>(D) 錯：規模相同時，震源愈淺，地表震度通常愈大。</p><p class="key"><strong>解題關鍵：</strong>規模愈大次數愈少；震央在地表，震源在地下。</p></div>
+        </article>
+<article class="card" data-chapter="地震" id="q38" data-answer="A">
+          <div class="q-head"><span class="num">38</span><div><span class="source">九上第二次段考 第 38 題</span><h2>地震警報的規模與震度</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q38.png" alt="第 38 題附圖" loading="lazy" style="max-width:340px;margin:auto"></div><p class="stem">某次高屏地區發生地震，新竹與嘉義各自收到地震警報，其內容與收到訊息的位置如圖示，圖中★為震央。下列何者最有可能是圖中 X、Y 的數值？</p>
+          <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>X 為 6.2，Y 為 1</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>X 為 6.2，Y 為 5</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>X 為 4，Y 為 3.2</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>X 為 4.2，Y 為 4</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">同一次地震只有一個規模：嘉義收到規模 6.2，新竹也是 6.2 → X＝6.2。<br>新竹離震央比嘉義遠，震度應比嘉義的 4 級小 → Y＝1 較合理。<br>選 (A)。</p><p class="key"><strong>解題關鍵：</strong>規模到處一樣；震度通常愈遠愈小，而且沒有 3.2 級這種小數。</p></div>
+        </article>
+<article class="card" data-chapter="地震" id="q40" data-answer="D">
+          <div class="q-head"><span class="num">40</span><div><span class="source">九上第二次段考 第 40 題</span><h2>地震紀錄摘要表</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q40.png" alt="第 40 題附圖" loading="lazy" style="max-width:696px;margin:auto"></div><p class="stem">表為 2024/11/14 10:38:17 地震紀錄摘要表，依據此表有四人提出以下看法：<br>芬芬：花蓮市的震度比新北市大。<br>洋洋：對臺北市而言，這次地震的規模為 1。<br>贊贊：原則上離開震央愈遠，震度也隨之減少。<br>亮亮：此次震源位置深度已深達地核。<br>上述哪些人的看法比較正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>芬芬、洋洋</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>贊贊、亮亮</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>洋洋、亮亮</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>芬芬、贊贊</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">芬芬對：花蓮市 3 級，新北市 1 級。<br>洋洋錯：這次地震的規模是 5.4；臺北市的 1 是震度 1 級。<br>贊贊對：原則上離震央愈遠，震度愈小。<br>亮亮錯：深度 30.5 公里，離約 2900 公里深的地核還很遠。<br>選 (D)。</p><p class="key"><strong>解題關鍵：</strong>規模 5.4 只有一個，1 級、3 級是各地的震度。</p></div>
+        </article>
+<section class="sec-head" id="ch5"><h3>5. 礦物與岩石</h3><p>共 16 題</p><p class="kw">重點：岩石依形成過程分成火成岩、沉積岩、變質岩；方解石、石灰岩、大理岩遇稀鹽酸會冒泡</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>岩類</th><th>形成過程</th><th>特徵</th><th>例子</th></tr><tr><td>火成岩</td><td>岩漿冷卻凝固</td><td>冷卻慢顆粒大，冷卻快顆粒小</td><td>花岡岩、安山岩、玄武岩</td></tr><tr><td>沉積岩</td><td>沉積物經壓密、膠結</td><td>有層理，可能有化石</td><td>礫岩、砂岩、頁岩、石灰岩</td></tr><tr><td>變質岩</td><td>岩石受高溫、高壓而改變</td><td>常有礦物排列的紋理</td><td>板岩、片岩、大理岩</td></tr></table></div></div></section>
+<article class="card" data-chapter="礦物與岩石" id="q9" data-answer="A">
+          <div class="q-head"><span class="num">09</span><div><span class="source">九上第二次段考 第 9 題</span><h2>分辨方解石與石英</h2></div></div>
+          <p class="stem">石英和方解石的顏色都可能為白色或透明無色，因此用顏色不易作為分辨依據，若想知道是否為方解石，可用下列哪一種方法辨認出來？</p>
+          <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>滴稀鹽酸</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>用火加熱</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>沉到水中</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>照射陽光</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">方解石的成分是碳酸鈣，滴稀鹽酸會產生二氧化碳氣泡；石英不會，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>碳酸鈣遇稀鹽酸會冒泡。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q18" data-answer="A">
+          <div class="q-head"><span class="num">18</span><div><span class="source">九上第二次段考 第 18 題</span><h2>寶石的性質</h2></div></div>
+          <p class="stem">礦物要成為珍貴的寶石，通常需具備下列何種性質？</p>
+          <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>硬度高</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>熔點低</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>密度小</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>地殼中的儲藏量多</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">寶石要耐磨、不易刮傷，所以硬度要高，例如鑽石、紅寶石。<br>儲藏量多就不稀有、不珍貴。選 (A)。</p><p class="key"><strong>解題關鍵：</strong>寶石的條件：硬度高、稀有、美觀。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q23" data-answer="A">
+          <div class="q-head"><span class="num">23</span><div><span class="source">九上第二次段考 第 23 題</span><h2>不與稀鹽酸反應</h2></div></div>
+          <p class="stem">下列哪個礦物或岩石無法與稀鹽酸發生反應而產生氣泡？</p>
+          <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>長石</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>方解石</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>大理岩</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>石灰岩</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">方解石的成分是碳酸鈣，石灰岩和大理岩主要由方解石組成，遇稀鹽酸都會冒泡。<br>長石是矽酸鹽礦物，不會冒泡，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>方解石、石灰岩、大理岩都含碳酸鈣。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q10" data-answer="D">
+          <div class="q-head"><span class="num">10</span><div><span class="source">九上第二次段考 第 10 題</span><h2>三大岩類的分類依據</h2></div></div>
+          <p class="stem">岩石分為火成岩、沉積岩和變質岩三大類，主要是依據下列何種性質？</p>
+          <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>岩石的顏色</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>岩石的價值</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>岩石的顏色</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>岩石的形成過程</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">三大岩類是依「怎麼形成的」來分類：岩漿冷卻、沉積物膠結，或受高溫高壓變質，選 (D)。<br>（原卷的 (A)、(C) 選項文字相同，這裡照原卷呈現。）</p><p class="key"><strong>解題關鍵：</strong>三大岩類看形成過程，不看顏色。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q11" data-answer="D">
+          <div class="q-head"><span class="num">11</span><div><span class="source">九上第二次段考 第 11 題</span><h2>鵝卵石的岩石種類</h2></div></div>
+          <p class="stem">河流中、下游圓潤光滑的鵝卵石，主要由下列哪一種岩石所構成？</p>
+          <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>安山岩</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>砂岩</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>大理岩</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>以上岩石均可能</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">鵝卵石是岩石在河流搬運途中互相碰撞、磨蝕而變圓的。<br>上游有什麼岩石，就可能形成什麼岩石的鵝卵石，所以都有可能，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>鵝卵石說的是形狀（磨圓），不是岩石種類。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q12" data-answer="B">
+          <div class="q-head"><span class="num">12</span><div><span class="source">九上第二次段考 第 12 題</span><h2>酸雨與建材</h2></div></div>
+          <p class="stem">位於酸雨相當嚴重的城市，倘若要刻一個紀念碑，則最不適宜使用下列何種岩石當建材？</p>
+          <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>花岡岩</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>大理岩</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>安山岩</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>玄武岩</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">大理岩的主要成分是碳酸鈣，會和酸雨反應而被侵蝕。<br>花岡岩、安山岩、玄武岩主要由矽酸鹽礦物組成，較耐酸。選 (B)。</p><p class="key"><strong>解題關鍵：</strong>大理岩怕酸。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q15" data-answer="D">
+          <div class="q-head"><span class="num">15</span><div><span class="source">九上第二次段考 第 15 題</span><h2>岩石與礦物的敘述</h2></div></div>
+          <p class="stem">有關岩石與礦物的敘述，下列何者錯誤？</p>
+          <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>岩石是由一種或多種礦物所組成</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>礦物是指天然產出且原子排列規則的無機物</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>長石風化後會形成黏土，是製造陶瓷的材料</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>變質岩是由岩漿冷卻凝固形成的岩石</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">由岩漿冷卻凝固形成的是火成岩。<br>變質岩是原有岩石受高溫、高壓改變而成。<br>題目問錯誤的，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>岩漿冷卻是火成岩；高溫高壓是變質岩。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q16" data-answer="B">
+          <div class="q-head"><span class="num">16</span><div><span class="source">九上第二次段考 第 16 題</span><h2>大理岩的來源</h2></div></div>
+          <p class="stem">花蓮盛產的大理岩常被加工製成石雕產品，請問大理岩是由下列何種岩石變質而來？</p>
+          <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>頁岩</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>石灰岩</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>花岡岩</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>安山岩</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">石灰岩受高溫、高壓變質成為大理岩，兩者主要成分都是碳酸鈣，選 (B)。<br>頁岩會變質成板岩。</p><p class="key"><strong>解題關鍵：</strong>石灰岩 → 大理岩；頁岩 → 板岩。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q17" data-answer="B">
+          <div class="q-head"><span class="num">17</span><div><span class="source">九上第二次段考 第 17 題</span><h2>由觀察紀錄判斷岩層</h2></div></div>
+          <p class="stem">某地質觀察紀錄：「營地位於溪流旁，四周的山壁呈現一層一層的岩層，岩層組成的顆粒細小均勻，岩層中有時可看見貝殼的化石。」此紀錄描述的最可能是下列哪一種岩層？</p>
+          <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>火成岩層</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>沉積岩層</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>變質岩層</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>花岡岩層</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">有一層一層的層理、有化石，都是沉積岩的特徵，選 (B)。<br>火成岩（包括花岡岩）由高溫岩漿形成，變質岩受過高溫高壓，都不容易保存化石。</p><p class="key"><strong>解題關鍵：</strong>層理＋化石＝沉積岩。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q19" data-answer="C">
+          <div class="q-head"><span class="num">19</span><div><span class="source">九上第二次段考 第 19 題</span><h2>沉積岩的顆粒大小</h2></div></div>
+          <p class="stem">沉積岩中的砂岩、礫岩和頁岩，若依其組成的沉積物顆粒大小順序排列，下列何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>砂岩＞礫岩＞頁岩</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>砂岩＞頁岩＞礫岩</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>礫岩＞砂岩＞頁岩</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>礫岩＞頁岩＞砂岩</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">礫岩由礫石組成，顆粒最大；砂岩由砂粒組成；頁岩由泥組成，顆粒最小。<br>礫岩＞砂岩＞頁岩，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>礫＞砂＞泥。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q33" data-answer="D">
+          <div class="q-head"><span class="num">33</span><div><span class="source">九上第二次段考 第 33 題</span><h2>沙子變成砂岩</h2></div></div>
+          <p class="stem">沙灘上鬆散的沙子，若要成為堅硬的砂岩，最有可能是經過下列何種過程？</p>
+          <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>沙子經過高溫或高壓的變質作用而成</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>岩漿入侵沙子之間的縫隙後冷卻固結而成</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>沙子與化石外殼或骨骼融合後增加黏性而成</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>由壓密和膠結作用增加顆粒間黏著的強度而成</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">砂岩是沉積岩。沉積物被上方的沉積物壓緊（壓密），再由礦物質把顆粒黏在一起（膠結），形成堅硬的岩石，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>沉積物 → 壓密、膠結 → 沉積岩。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q34" data-answer="D">
+          <div class="q-head"><span class="num">34</span><div><span class="source">九上第二次段考 第 34 題</span><h2>赫頓發現的岩脈</h2></div></div>
+          <p class="stem">十八世紀以前，人們認為岩石都是在原始海洋中堆積而成，但赫頓在蘇格蘭的高地發現由 X 岩石組成的岩脈，卻是垂直侵入水平地層，且岩石內的礦物不像是沉積作用形成，應該是岩漿灌入地層裂縫後慢慢冷卻形成。下列推論何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>X 岩石可能是安山岩</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>X 岩石屬於變質岩</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>赫頓認為所有的岩石都不是沉積岩</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>X 岩石內的礦物結晶顆粒大</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">岩漿在地下慢慢冷卻，礦物有時間長大，結晶顆粒大，選 (D)。<br>(A) 安山岩是岩漿噴出地表快速冷卻形成，顆粒細小。<br>(B) 由岩漿冷卻形成的是火成岩。<br>(C) 赫頓只是指出這種岩石不是沉積而成，並沒有說所有岩石都不是沉積岩。</p><p class="key"><strong>解題關鍵：</strong>冷卻慢 → 結晶顆粒大（如花岡岩）。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q36" data-answer="B">
+          <div class="q-head"><span class="num">36</span><div><span class="source">九上第二次段考 第 36 題</span><h2>維蘇威火山的岩石</h2></div></div>
+          <p class="stem">淑芬老師利用暑假到義大利的維蘇維火山旅遊時，導遊介紹：「西元 79 年，維蘇維火山突然爆發，噴出大量的火山灰與氣體，在短短十五分鐘內就讓兩千多人死於窒息，並摧毀附近的龐貝城。」關於維蘇維火山噴發後主要形成的岩石，下列敘述何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>形成過程與板岩相似</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>形成過程中岩漿冷卻的速度較花岡岩快</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>結晶顆粒通常較花岡岩大</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>在其內常可發現化石</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">火山噴發形成的是火山岩，岩漿在地表快速冷卻；花岡岩在地下深處慢慢冷卻，選 (B)。<br>(A) 板岩是變質岩。<br>(C) 冷卻快，結晶顆粒較小。<br>(D) 化石多在沉積岩中。</p><p class="key"><strong>解題關鍵：</strong>噴出地表冷卻快、顆粒小；地下深處冷卻慢、顆粒大。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q46" data-answer="B">
+          <div class="q-head"><span class="num">46</span><div><span class="source">九上第二次段考 第 46 題</span><h2>岩石循環的岩類</h2></div></div>
+          <div class="context"><strong>題組（第 46～48 題）</strong><p>圖為岩石循環示意圖，火成岩、沉積岩和變質岩三者間彼此有一定的關係，當時間和地質條件發生改變後，任何一類岩石都可以轉變為另一種岩石。</p></div><div class="figure"><img src="./img/renai113-m2/g46.png" alt="第 46 題附圖" loading="lazy" style="max-width:436px;margin:auto"></div><p class="stem">根據圖中判斷，甲、乙、丙分別為何種岩類？</p>
+          <div class="options"><label class="option"><input type="radio" name="q46" value="A"><span class="letter">A</span><span>沉積岩、火成岩、變質岩</span></label><label class="option"><input type="radio" name="q46" value="B"><span class="letter">B</span><span>火成岩、變質岩、沉積岩</span></label><label class="option"><input type="radio" name="q46" value="C"><span class="letter">C</span><span>火成岩、沉積岩、變質岩</span></label><label class="option"><input type="radio" name="q46" value="D"><span class="letter">D</span><span>變質岩、火成岩、沉積岩</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">指向甲的箭頭是「熔融、冷卻」→ 甲是火成岩。<br>指向乙的箭頭是「變質作用」→ 乙是變質岩。<br>沉積物經「壓密、膠結」形成丙 → 丙是沉積岩。<br>選 (B)。</p><p class="key"><strong>解題關鍵：</strong>看「指向它」的箭頭寫什麼作用。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q47" data-answer="A">
+          <div class="q-head"><span class="num">47</span><div><span class="source">九上第二次段考 第 47 題</span><h2>建材屬於哪一類岩石</h2></div></div>
+          <div class="context"><strong>題組（第 46～48 題）</strong><p>圖為岩石循環示意圖，火成岩、沉積岩和變質岩三者間彼此有一定的關係，當時間和地質條件發生改變後，任何一類岩石都可以轉變為另一種岩石。</p></div><div class="figure"><img src="./img/renai113-m2/g46.png" alt="第 47 題附圖" loading="lazy" style="max-width:436px;margin:auto"></div><p class="stem">建築上常使用各種岩石，如花岡岩和大理岩為常見的建築材料，石灰岩為水泥的原料之一，則花岡岩、大理岩、石灰岩分別屬於圖中的何種岩類？</p>
+          <div class="options"><label class="option"><input type="radio" name="q47" value="A"><span class="letter">A</span><span>甲、乙、丙</span></label><label class="option"><input type="radio" name="q47" value="B"><span class="letter">B</span><span>甲、丙、乙</span></label><label class="option"><input type="radio" name="q47" value="C"><span class="letter">C</span><span>乙、丙、甲</span></label><label class="option"><input type="radio" name="q47" value="D"><span class="letter">D</span><span>丙、甲、乙</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">花岡岩是火成岩（甲），大理岩是變質岩（乙），石灰岩是沉積岩（丙），選 (A)。</p><p class="key"><strong>解題關鍵：</strong>花岡岩火成、大理岩變質、石灰岩沉積。</p></div>
+        </article>
+<article class="card" data-chapter="礦物與岩石" id="q48" data-answer="C">
+          <div class="q-head"><span class="num">48</span><div><span class="source">九上第二次段考 第 48 題</span><h2>由顆粒排列判斷岩石</h2></div></div>
+          <div class="context"><strong>題組（第 46～48 題）</strong><p>火成岩、沉積岩和變質岩三者間彼此有一定的關係，當時間和地質條件發生改變後，任何一類岩石都可以轉變為另一種岩石。</p></div><div class="figure"><img src="./img/renai113-m2/q48.png" alt="第 48 題附圖" loading="lazy" style="max-width:738px;margin:auto"></div><p class="stem">圖為三種岩石顆粒／礦物間的排列情形，請問(甲)、(乙)、(丙)各為何種岩石？</p>
+          <div class="options"><label class="option"><input type="radio" name="q48" value="A"><span class="letter">A</span><span>礫岩、安山岩、板岩</span></label><label class="option"><input type="radio" name="q48" value="B"><span class="letter">B</span><span>板岩、玄武岩、礫岩</span></label><label class="option"><input type="radio" name="q48" value="C"><span class="letter">C</span><span>花岡岩、大理岩、礫岩</span></label><label class="option"><input type="radio" name="q48" value="D"><span class="letter">D</span><span>大理岩、花岡岩、石灰岩</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">甲：多種礦物結晶緊密相嵌、顆粒大 → 花岡岩（火成岩）。<br>乙：礦物朝同一方向排列 → 受過壓力的變質岩，選項中只有大理岩符合。<br>丙：圓滑的顆粒之間有膠結物 → 礫岩（沉積岩）。<br>選 (C)。</p><p class="key"><strong>解題關鍵：</strong>結晶相嵌是火成岩，定向排列是變質岩，圓顆粒加膠結物是沉積岩。</p></div>
+        </article>
+<section class="sec-head" id="ch6"><h3>6. 臺灣的地質</h3><p>共 8 題</p><p class="kw">重點：臺灣位於歐亞板塊與菲律賓海板塊的聚合交界，花東縱谷是兩板塊的交界；多褶皺、逆斷層、地震</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>地區</th><th>主要岩石</th></tr><tr><td>西部平原、丘陵</td><td>沉積岩</td></tr><tr><td>中央山脈</td><td>變質岩</td></tr><tr><td>海岸山脈</td><td>火山岩與海底沉積物</td></tr><tr><td>蘭嶼、綠島、大屯火山群</td><td>安山岩為主的火山岩</td></tr><tr><td>澎湖</td><td>玄武岩</td></tr><tr><td>金門</td><td>花岡岩類</td></tr></table></div></div></section>
+<article class="card" data-chapter="臺灣的地質" id="q13" data-answer="B">
+          <div class="q-head"><span class="num">13</span><div><span class="source">九上第二次段考 第 13 題</span><h2>臺灣的板塊運動</h2></div></div>
+          <p class="stem">臺灣地區的板塊運動，可能造成哪些地質現象？</p>
+          <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>多為水平岩層</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>岩層多褶皺、斷層且地震頻繁</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>多為平緩的地形</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>火山活動強烈且不曾間斷</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">臺灣位於板塊聚合的交界，岩層受擠壓，多褶皺、斷層，地震頻繁，選 (B)。<br>受擠壓的岩層多傾斜彎曲，地形高聳陡峭；目前也沒有持續不斷的強烈火山噴發。</p><p class="key"><strong>解題關鍵：</strong>板塊擠壓 → 褶皺、斷層、地震多。</p></div>
+        </article>
+<article class="card" data-chapter="臺灣的地質" id="q20" data-answer="D">
+          <div class="q-head"><span class="num">20</span><div><span class="source">九上第二次段考 第 20 題</span><h2>形成臺灣地形的力量</h2></div></div>
+          <p class="stem">臺灣許多不同地形的景觀，是由下列哪些自然力量所形成？(甲)風化、(乙)侵蝕、(丙)板塊活動、(丁)火山活動。</p>
+          <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>甲乙</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>甲乙丁</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>甲乙丙丁</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">板塊活動使臺灣島抬升；火山活動形成大屯火山群、綠島、蘭嶼、澎湖等；風化和侵蝕再雕塑出峽谷、海蝕地形等景觀。<br>四項都有，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>內營力（板塊、火山）加上外營力（風化、侵蝕）。</p></div>
+        </article>
+<article class="card" data-chapter="臺灣的地質" id="q37" data-answer="C">
+          <div class="q-head"><span class="num">37</span><div><span class="source">九上第二次段考 第 37 題</span><h2>選擇展覽導覽區</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q37.png" alt="第 37 題附圖" loading="lazy" style="max-width:860px;margin:auto"></div><p class="stem">芬芬參觀科學展覽，展場內有四區導覽內容的海報如圖所示。芬芬希望尋找關於臺東的八仙洞原為海蝕洞，如今卻因陸地抬升而離海面很遠、以及位於花東縱谷的臺東池上因池上斷層經過使部分村莊的地層持續緩慢滑動，造成建物受損的相關原因資料。若四區導覽的內容不重複，且芬芬受限於時間因素只能擇一參加，則芬芬應選擇下列何區的導覽最可能滿足需求？</p>
+          <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>甲區</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>乙區</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>丙區</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>丁區</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">陸地抬升和斷層滑動，都是板塊運動在地表留下的跡象。<br>丙區介紹「板塊的運動會在地表留下哪些跡象、和地震的關係」，最符合，選 (C)。<br>甲區是地球分層，乙區是大陸漂移等學說，丁區是風化、侵蝕、搬運。</p><p class="key"><strong>解題關鍵：</strong>陸地抬升、斷層滑動 → 板塊運動的證據。</p></div>
+        </article>
+<article class="card" data-chapter="臺灣的地質" id="q41" data-answer="C">
+          <div class="q-head"><span class="num">41</span><div><span class="source">九上第二次段考 第 41 題</span><h2>國家公園的地質特色</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q41.png" alt="第 41 題附圖" loading="lazy" style="max-width:422px;margin:auto"></div><p class="stem">圖為臺灣國家公園的位置圖，各國家公園各有地質與自然景觀特色，請根據臺灣的岩石分布與特色地形，判斷下列四人所寫的國家公園特色何者錯誤？</p>
+          <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>阿芬：墾丁和東沙環礁國家公園都以珊瑚礁石灰岩為特色</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>阿戰：金門國家公園有很多戰地設施，都是在花岡岩裡面構建的</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>小棣：台江國家公園位處西部海岸，有沙洲、潟湖地形，沉積了大量的礫石</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>小博：太魯閣國家公園著名的一線天峽谷，是河流向下侵蝕堅硬的變質岩所形成的</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">台江位於西南部海岸，有沙洲、潟湖。河流到下游流速慢，沉積的是顆粒細的砂和泥，不是大量礫石，所以 (C) 錯誤。<br>(A) 墾丁、東沙有珊瑚礁石灰岩；(B) 金門以花岡岩類岩石為主；(D) 太魯閣峽谷是河流下切大理岩等變質岩形成的。<br>選 (C)。</p><p class="key"><strong>解題關鍵：</strong>河口、沙洲沉積的是砂和泥，礫石多在上游、山麓。</p></div>
+        </article>
+<article class="card" data-chapter="臺灣的地質" id="q42" data-answer="C">
+          <div class="q-head"><span class="num">42</span><div><span class="source">九上第二次段考 第 42 題</span><h2>臺灣板塊構造圖</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q42.png" alt="第 42 題附圖" loading="lazy" style="max-width:471px;margin:auto"></div><p class="stem">圖是臺灣板塊構造示意圖，關於此圖的敘述，下列何者正確？</p>
+          <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>甲板塊朝東北方推擠丙板塊</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>澎湖位於甲板塊上</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>臺灣的山脈大致呈南北向排列</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>乙板塊和丙板塊分屬不同的板塊</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">由指北箭頭和綠島的位置可知，甲是臺灣東側的菲律賓海板塊，乙、丙都是歐亞板塊 → (D) 錯。<br>(A) 菲律賓海板塊朝西北方推擠歐亞板塊。<br>(B) 澎湖在臺灣西側，位於歐亞板塊上。<br>(C) 對：山脈大致呈南北向（北北東－南南西）排列。</p><p class="key"><strong>解題關鍵：</strong>菲律賓海板塊向西北推，歐亞板塊在西側和北側。</p></div>
+        </article>
+<article class="card" data-chapter="臺灣的地質" id="q43" data-answer="D">
+          <div class="q-head"><span class="num">43</span><div><span class="source">九上第二次段考 第 43 題</span><h2>臺灣附近的地形地貌</h2></div></div>
+          <p class="stem">關於臺灣島附近的地形地貌，下列敘述何者錯誤？</p>
+          <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>西部多為沉積岩和沖積土壤</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>蘭嶼和綠島為火山島嶼</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>中央山脈大多是變質岩</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>海岸山脈主要是火山和海底沉積物，隨歐亞板塊的張裂而成臺灣島的一部分</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">海岸山脈原本是菲律賓海板塊上的火山島和海底沉積物，隨菲律賓海板塊向西北「擠壓、碰撞」而成為臺灣的一部分，不是歐亞板塊張裂造成的。<br>題目問錯誤的，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>海岸山脈：菲律賓海板塊碰撞擠壓而來。</p></div>
+        </article>
+<article class="card" data-chapter="臺灣的地質" id="q44" data-answer="C">
+          <div class="q-head"><span class="num">44</span><div><span class="source">九上第二次段考 第 44 題</span><h2>臺灣的板塊交界</h2></div></div>
+          <p class="stem">臺灣的板塊交界位於下列何處？</p>
+          <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>中央山脈</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>海岸山脈</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>花東縱谷</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>花蓮到臺東的海岸線</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">花東縱谷西側是中央山脈（歐亞板塊），東側是海岸山脈（菲律賓海板塊），縱谷就是兩板塊的交界，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>花東縱谷＝歐亞板塊與菲律賓海板塊的縫合處。</p></div>
+        </article>
+<article class="card" data-chapter="臺灣的地質" id="q45" data-answer="C">
+          <div class="q-head"><span class="num">45</span><div><span class="source">九上第二次段考 第 45 題</span><h2>玉富自行車道的板塊</h2></div></div>
+          <div class="figure"><img src="./img/renai113-m2/q45.png" alt="第 45 題附圖" loading="lazy" style="max-width:390px;margin:auto"></div><p class="stem">小芬到了花蓮玉里，就想去看看跨在兩個板塊的鐵橋，這座鐵橋受到板塊擠壓的關係，常年下來橋墩隆起落差嚴重影響行車安全，因此現在已經改為玉富自行車道，小芬在交界處拍了一張照片如圖，作為旅途的終點照，但照片上的字被墨汁噴到，請問黑漬處的文字為何？</p>
+          <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>太平洋</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>印澳</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>菲律賓海</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>澎湖</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">花蓮玉里位在花東縱谷，是歐亞板塊和菲律賓海板塊的交界。<br>照片一側是歐亞板塊，另一側就是菲律賓海板塊，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>臺灣的兩個板塊：歐亞、菲律賓海。</p></div>
+        </article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：臺北市立仁愛國中 113 學年度第 1 學期第二次段考九年級地球科學科。原卷沒有附答案，本頁的答案與詳解是自行解出的，不是學校公布的官方答案。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('地科九上第二次段考 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph('答案與詳解為自行解出，不是學校公布的官方答案。',{size:20,color:'A33A35',after:100});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='地科九上第二次段考_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
