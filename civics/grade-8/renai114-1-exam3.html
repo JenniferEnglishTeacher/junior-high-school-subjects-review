@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 八上第三次段考（仁愛國中 114 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 八上第三次段考（仁愛國中 114 學年）</h1><p>仁愛國中 114 上 八年級第三次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="地方自治與均權制度" id="q1" data-answer="B">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 1 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>新北市全力打造「全臺借書最強卡」，繼與基隆市、臺北市展開閱讀資源共享的區域合作後，持續向南延伸到桃園市，透過四縣市的跨域合作，來營造北北基桃的閱讀生活圈。未來只要透過一張借書證，就可以互相借閱四市圖書共兩千多萬本書的選擇。有關該措施所反映出的地方政府職權，下列敘述何者最為適當？(Ａ)此政策為教育文化項目，是中央政府的權限(Ｂ)透過跨區域合作的方式，可以擴大圖書資源(Ｃ)資源共享法律上只限於同一生活圈的北北基(Ｄ)此為跨縣市的區域合作，需由中央政府推動</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>此政策為教育文化項目，是中央政府的權限</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>透過跨區域合作的方式，可以擴大圖書資源</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>資源共享法律上只限於同一生活圈的北北基</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>此為跨縣市的區域合作，需由中央政府推動</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 2 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>某市的市議會議長在會議中提到，議會要求市政府團隊積極推動捷運建設工程，確保如期如質完成，並提出鐵路地下化規畫，以改善城市交通及樣貌。針對上文內容的相關敘述，下列何者正確？(Ａ)該市應該是縣轄市，負責執行上級委辦事項(Ｂ)市議會屬於地方行政機關，負有監督之責任(Ｃ)市政府負責推動地方事務，並受到市議會監督(Ｄ)議會要求積極推動的工程，屬於安全衛生事項</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>該市應該是縣轄市，負責執行上級委辦事項</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>市議會屬於地方行政機關，負有監督之責任</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>市政府負責推動地方事務，並受到市議會監督</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>議會要求積極推動的工程，屬於安全衛生事項</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q3" data-answer="B">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 3 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>關於「桃園縣」升格為「桃園市」之後，其地方層級的制度改變，下列敘述何者正確？(Ａ)升格後，所有的區都是地方自治團體(Ｂ)升格後，與臺中市屬於同一地方層級(Ｃ)桃園市轄下的所有區長皆由市長派任(Ｄ)桃園市中仍設有鄉、鎮、市民代表會</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>升格後，所有的區都是地方自治團體</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>升格後，與臺中市屬於同一地方層級</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>桃園市轄下的所有區長皆由市長派任</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>桃園市中仍設有鄉、鎮、市民代表會</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q4" data-answer="A">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 4 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>下列有關直轄市山地原住民區的敘述，何者正確？(Ａ)依法享有地方自治團體的地位(Ｂ)區長可自行決定是否放颱風假(Ｃ)行政機關應為直轄市區民代表會(Ｄ)區長不須執行市政府的委辦事項</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>依法享有地方自治團體的地位</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>區長可自行決定是否放颱風假</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>行政機關應為直轄市區民代表會</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>區長不須執行市政府的委辦事項</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q5" data-answer="D">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 5 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>在2018年底的大選與公投正如火如荼開票時，竟有網友公然在網路上發文，亮出自己公投圈票的照片，其廢票意圖明顯。該名網友必須了解哪項選舉投票的原則，以免再犯？(Ａ)普通原則(Ｂ)平等原則(Ｃ)直接原則(Ｄ)秘密原則</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>普通原則</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>平等原則</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>直接原則</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>秘密原則</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q6" data-answer="B">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 6 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>亮言查詢選舉原則時，看到附圖的一段文字敘述。根據圖中的敘述，這段文字在說明哪項選舉原則？基於國民主權原理，具有國籍的公民均應享有選舉權。在此原則支配下，不得以階級、宗教、財產等因素限制人民選舉權，但是基於人民意志的表達，而限制年齡的選舉權，仍被允許。(Ａ)平等原則(Ｂ)普通原則(Ｃ)直接原則(Ｄ)祕密原則</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>平等原則</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>普通原則</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>直接原則</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>祕密原則</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q7" data-answer="C">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 7 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>選舉主管機關提醒：「在直轄市市長、市議員選舉公告發布後，從該直轄市轄區內的A選舉區遷到B選舉區，不具市議員選舉投票權，以預防不正當方式遷戶口，達到一些目的。」為了杜絕上述的情況發生，我國依法採行下列哪項規定來加以預防？社會領域公民科八年級第三次定考試題(Ａ)一定要達到二十歲的法定年齡(Ｂ)投票時必須攜帶身分證及印章(Ｃ)戶籍設立符合法定期間的要求(Ｄ)具有本國出生證明的合法公民</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>一定要達到二十歲的法定年齡</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>投票時必須攜帶身分證及印章</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>戶籍設立符合法定期間的要求</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>具有本國出生證明的合法公民</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q8" data-answer="D">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 8 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>晉凱在網路上看到投票懶人包圖片，圖中的「投票注意」，是提醒投票人要遵守選舉的哪項原則？(Ａ)平等原則(Ｂ)直接原則(Ｃ)普通原則(Ｄ)無記名原則</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>平等原則</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>直接原則</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>普通原則</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>無記名原則</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q9" data-answer="C">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 9 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>附表是我國辦理立法委員選舉時四位國民的相關資料。根據資料判斷，下列哪個人最可能在本次選舉中具有投票資格？年齡/歲選區設籍時間備註楊小華17七個月實施感化教育中李大春25三個月曾有竊盜罪前科王中旗42五個月長年在海外經商吳美滿18九個月受法院監護宣告(Ａ)楊小華(Ｂ)李大春(Ｃ)王中旗(Ｄ)吳美滿</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>楊小華</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>李大春</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>王中旗</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>吳美滿</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 10 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>柯臺生是科技公司的老闆，他為了實現服務社會的遠大抱負，決定投入直轄市市長的選舉。但是當他到選舉委員會辦理登記時，承辦人員看完他的基本資料後，卻告知他資格不符無法參選。柯臺生是因為哪項資格而無法參選？(Ａ)沒有獲得政黨的推薦(Ｂ)戶籍設籍未符合規定(Ｃ)參選年齡未達法定門檻(Ｄ)學歷未達大學畢業門檻</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>沒有獲得政黨的推薦</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>戶籍設籍未符合規定</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>參選年齡未達法定門檻</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>學歷未達大學畢業門檻</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 11 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>「連下了兩天的雨，讓臺北市的馬路坑洞增多。為了改善道路品質，市府著手規畫將限制管線單位挖路的時段，並採三級品管以避免修路弊案。」上述屬於地方政府的哪一項職權？(Ａ)社會福利(Ｂ)教育文化(Ｃ)公共衛生(Ｄ)經濟發展</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>社會福利</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>教育文化</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>公共衛生</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>經濟發展</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 12 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>我國政府為減少選務經費的支出，並節省選民為了投票而花費的時間，可能會合併某些公職人員選舉於同日舉行。若某年同日舉行二項公職人員選舉，小剛進了投票所後，依法共領取了三張選票，下列何者最可能是此次選舉所產生的公職人員？(Ａ)縣長、縣議員(Ｂ)總統、立法委員(Ｃ)立法委員、立法院院長(Ｄ)直轄市市長、直轄市市議員</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>縣長、縣議員</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>總統、立法委員</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>立法委員、立法院院長</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>直轄市市長、直轄市市議員</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q13" data-answer="D">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 13 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>新聞報導：新竹縣及縣內的竹北市人口成長快速，若照目前的增長速度推估，到了下一次舉辦地方選舉時，依據相關法律的規定，竹北市選民所能選出的地方民意代表席次，都各將增加一席。上述報導中所指稱的地方民意代表，應為下列哪一組合？(Ａ)市議員、立法委員(Ｂ)縣議員、立法委員(Ｃ)市議員、市民代表(Ｄ)縣議員、市民代表</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>市議員、立法委員</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>縣議員、立法委員</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>市議員、市民代表</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>縣議員、市民代表</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q14" data-answer="D">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 14 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>岡山區公所擴大宣傳岡山羊肉文化節與傳統市集「籃籗會」，希望藉此吸引更多的遊客，活絡地方經濟。根據上文，岡山區公所主要是經由下列何種方式，來達到活絡地方經濟的目的？(Ａ)提高農漁牧業比例(Ｂ)興建社區活動中心(Ｃ)增加地方賦稅收入(Ｄ)發展地方特色產業</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>提高農漁牧業比例</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>興建社區活動中心</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>增加地方賦稅收入</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>發展地方特色產業</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="罷免與公民投票" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 15 題</span><h2>八上 5-3　罷免與公民投票</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>瑞士透過民眾投票的機制，決定是否訂立全國適用的基本薪資規範，此方案若通過，瑞士將擁有全球最高的基本月薪保障（約新臺幣136,000元），但勞動市場可能也會因此受到影響，最後投票結果否決了該提案。就我國而言，下列何種情況亦會採行類似的機制做出決定？(Ａ)決議覆議案(Ｂ)表決不信任案(Ｃ)追認緊急命令(Ｄ)複決《憲法》修正案</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>決議覆議案</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>表決不信任案</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>追認緊急命令</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>複決《憲法》修正案</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q16" data-answer="C">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 16 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>附表是我國辦理總統大選時四位國民的相關資料。根據資料判斷，下列何人最可能在本次選舉中具有投票資格？年齡備註阿中17歲曾擔任校內自治市市長小冰18歲受法院監護宣告濃濃46歲受法院宣告褫奪公權安安19歲曾有傷害罪前科(Ａ)阿中(Ｂ)小冰(Ｃ)濃濃(Ｄ)安安</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>阿中</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>小冰</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>濃濃</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>安安</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 17 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>甲、乙、丙三人的居住地資料如附表，近日三人分別向當地選出的民意代表陳情，希望他們能反映民情。根據表中資料判斷，此三人所陳情的對象，最可能分別為下列何者？居民居住地甲高雄市乙新竹市丙花蓮縣花蓮市(Ａ)甲：市民代表，乙：市議員，丙：立法委員(Ｂ)甲：市議員，乙：市民代表，丙：立法委員(Ｃ)甲：立法委員，乙：市民代表，丙：市議員(Ｄ)甲：市議員，乙：立法委員，丙：市民代表</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>甲：市民代表，乙：市議員，丙：立法委員</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>甲：市議員，乙：市民代表，丙：立法委員</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>甲：立法委員，乙：市民代表，丙：市議員</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>甲：市議員，乙：立法委員，丙：市民代表</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q18" data-answer="C">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 18 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>幾位朋友正在討論即將到來的立委選舉，如附圖。由對話中的反對論點可知，應是基於下列何種原因？(Ａ)政黨票比例高於5％才能成為執政黨(Ｂ)政黨票的比例將影響區域立委的席次(Ｃ)19號政黨較難獲得不分區立委席次(Ｄ)19號政黨票已經得到足夠多的支持</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>政黨票比例高於5％才能成為執政黨</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>政黨票的比例將影響區域立委的席次</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>19號政黨較難獲得不分區立委席次</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>19號政黨票已經得到足夠多的支持</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 19 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>居住在嘉義縣朴子市的林鐸，因覺得住家周遭的路燈照明不足，讓經常工作晚歸的他感到危險，於是向當地的地方民意代表陳情，希望能獲得相關單位的重視。根據上述內容判斷，林鐸所陳情的對象最可能是下列何者？(Ａ)縣長(Ｂ)市議員(Ｃ)立法委員(Ｄ)市民代表</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>縣長</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>市議員</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>立法委員</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>市民代表</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 20 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>某大學邀請四位名人蒞校演講，附表為此四場演講的錄音檔案片段。根據表中內容判斷，下列何者最可能曾任我國地方政府公職人員？講者演講內容在院長提請總統任命後，我正式接甲任此工作，準備面對挑戰……。在許多案件中，握有審判權的我們乙也常常陷入兩難的局面……。質詢經濟部部長的那次經驗，是我丙最難忘的回憶……我任職的機關遭到糾正，縣議員也丁多次對此提出質詢……。(Ａ)甲(Ｂ)乙(Ｃ)丙(Ｄ)丁</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q21" data-answer="C">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 21 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>若臺北市政府研擬了一份疏濬河道的計畫，希望以該市的經費，避免遭遇大雨時可能成災的問題。附圖是處理的部分程序，其中「甲」屬於下列哪一機關的職權？(Ａ)立法院(Ｂ)行政院(Ｃ)臺北市政府(Ｄ)臺北市議會</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>立法院</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>行政院</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>臺北市政府</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>臺北市議會</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q22" data-answer="A">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 22 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>八年級的沂叡參加棒球夏令營，發現同學自我介紹時都來自臺灣不同的「市」。下列哪兩位同學來自相同層級的市？(Ａ)田田、耘睿(Ｂ)宇彣、耘睿(Ｃ)耘睿、耘碩(Ｄ)宇彣、田田</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>田田、耘睿</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>宇彣、耘睿</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>耘睿、耘碩</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>宇彣、田田</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 23 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>右圖為星緯的耶誕賀卡信封，但他發現收信人的住址有筆誤，需要更正。根據我國地方政府層級判斷，下列何者最可能是他更正後的地址？(Ａ)應改為基隆市暖暖區(Ｂ)應改為基隆縣暖暖市(Ｃ)應改為臺灣省基隆縣(Ｄ)應改為基隆市暖暖市</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>應改為基隆市暖暖區</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>應改為基隆縣暖暖市</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>應改為臺灣省基隆縣</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>應改為基隆市暖暖市</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q24" data-answer="A">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 24 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>在民主國家中，人民享有政治參與的權利。右圖主角所宣告的內容，是屬於下列何種政治參與的方式？(Ａ)投入政黨活動(Ｂ)參選公職人員(Ｃ)參加示威遊行(Ｄ)參與公民投票</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>投入政黨活動</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>參選公職人員</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>參加示威遊行</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>參與公民投票</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 25 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>右圖是崇龢蒐集區公所戳章的旅遊路線示意圖，他發現自己在其中一段路線中，會經過一個擁有「三個原住民區公所」的直轄市。根據圖中內容判斷，上述路線最可能是甲、乙、丙、丁中的何者？(Ａ)甲(Ｂ)乙(Ｃ)丙(Ｄ)丁</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q26" data-answer="A">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 26 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>右圖為我國中央與地方選舉中，最低參選年齡限制示意圖，其中甲、乙、丙依序最可能為何？(Ａ)烏來區區民代表、花蓮市市長、嘉義市市長(Ｂ)力行里里長、大安區區長、花蓮縣縣長(Ｃ)水上鄉鄉民代表、水上鄉鄉長、立法委員(Ｄ)康樂村村長、基隆市市議員、嘉義縣縣長</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>烏來區區民代表、花蓮市市長、嘉義市市長</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>力行里里長、大安區區長、花蓮縣縣長</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>水上鄉鄉民代表、水上鄉鄉長、立法委員</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>康樂村村長、基隆市市議員、嘉義縣縣長</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="罷免與公民投票" id="q27" data-answer="C">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 27 題</span><h2>八上 5-3　罷免與公民投票</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>若下文中提及的案件審核通過，而有人發問關於該投票人的資格，下列何人的回應最適當？中選會陸續收到公民團體送交的公民投票案，內容關於國會新修訂通過的兩項法律案。所有案件將循既定流程進入審核程序，依法辦理。(Ａ)父母為我國國籍，設籍投票區達4個月(Ｂ)具備我國國籍，須設籍投票區達4個月(Ｃ)年滿18歲，遭褫奪公權也擁有投票權(Ｄ)年滿20歲，具備正當職業6個月以上</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>父母為我國國籍，設籍投票區達4個月</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>具備我國國籍，須設籍投票區達4個月</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>年滿18歲，遭褫奪公權也擁有投票權</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>年滿20歲，具備正當職業6個月以上</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 28 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>甲、乙、丙三人在同一年先後將戶籍由台南市中西區遷到臺北市大安區，但到了當年十一月進行地方選舉投票時，依法三人中卻只有二人具有投票資格。若僅考慮設籍時間對投票資格的影響，這三人遷入大安區的時間最可能為下列何者？(Ａ) (Ｂ) (Ｃ) (Ｄ)</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 29 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>威頡上學途中，路過某候選人的競選總部，看到了「32歲新人，開創地方行政新氣象」的標語；放學回家，又經過另一位候選人的競選總部，懸掛著「克盡職責監督鄉公所行政與審議鄉公所預算，懇請支持連任」的布條。根據上文內容判斷，下列圖中何者最可能是威頡上學、放學的路線？(Ａ) (Ｂ) (Ｃ) (Ｄ)</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q30" data-answer="A">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 30 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>附表是我國某項公職人員選舉開票結果。根據表中內容判斷，該公職人員應具有下列何項職權？(Ａ)提出憲法修正案(Ｂ)編列中央政府的預算(Ｃ)質詢地方政府的行政官員(Ｄ)提出對行政院院長的彈劾案</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>提出憲法修正案</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>編列中央政府的預算</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>質詢地方政府的行政官員</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>提出對行政院院長的彈劾案</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q31" data-answer="C">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 31 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>我國某次直轄市市長選舉登記日，某政黨的黨主席前來登記。當他依規定辦理繳納參選保證金二百萬元的手續時，突然在媒體前表示自己沒有二百萬元，他要抗議這項規定讓選舉變成有錢人的遊戲，政府應該有所改革。根據上述內容判斷，該黨主席所提訴求的主要理由，最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>該項規定違反公平投票的普通原則</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>該項規定違反公平投票的平等原則</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>人民參政權受到法規的不公平限制</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>人民自由權已受到法規的非法侵害</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 32 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>地方自治乃是為了因應各地不同需求，由地方上的人民組成地方政府，以貼近地方特色。根據我國地方自治的概念判斷，下列說明何者最適當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>中央與地方政府的分權屬於水平分權</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>地方政府可依法行使行政權與立法權</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>所有地方政府機關皆為地方自治團體</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>自治精神在於不須執行中央委辦事項</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 33 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>我國地方政府在辦理各項活動時，行政機關的相關預算與花費必須經過立法機關審核才能使用，下列「行政機關—立法機關」的配對何者完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>苗栗市政府—苗栗市議會</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>基隆市議會—基隆市政府</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>南投市公所—南投市民代表會</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>花蓮縣公所—花蓮縣民代表會</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q34" data-answer="A">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 34 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>我國行政院設有公共政策網路參與平台，讓民眾可以透過網路向政府提案與表達意見，此項作法有助於落實下列何種目標？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>提供多元的政治參與管道</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>強化民意代表監督的機制</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>代替總統處理國家的事務</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>增進媒體經濟發展的功能</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q35" data-answer="C">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 35 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>俊熹在回顧他擔任民選公職人員生涯時，將部分要點註記如下圖。根據我國現行法律規範及圖中內容判斷，下列說明何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>第一任公職負責執行地方政府各項政策</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>第二任公職必須至當地市議會接受質詢</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>第三任公職身分最可能為該市的市議員</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>三任公職任職地的地方政府層級皆相同</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q36" data-answer="A">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 36 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>為了維護選舉的公平與公正，並排除他人對選舉的干預與控制，我國在選舉相關法律中訂出某些規定，以確保每位選民的安全與自主意志得以展現。下列何項規定是為了落實上述目的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>選民不得亮票或在選票註記符號</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>每位選民有一張選票且票票等値</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>公民必須直接到投票所親自投票</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>符合法定資格的公民皆可以投票</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q37" data-answer="A">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 37 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>冠澤的戶籍所在地於臺中市烏日區。根據下表的內容判斷，「○」代表可領取該項選舉選票，若冠澤具有我國115年地方公職人員選舉的投票權，下列何者最可能是他依法領取的選票組合之一？選立市里票總統、法市區山地原住山地原住民議(村)組副總統委長長民區區長區區民代表員長合員甲○○○乙○○○○○丙○○○○○丁○○○○</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q38" data-answer="A">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 38 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>民主國家會確保人民有許多政治參與的管道，如下表。根據我國《憲法》保障的基本權利判斷，關於下表的分析，何者最適當？(甲)關心時事(乙)透過媒體表達意見(丙)加入政黨(丁)參與遊行表達訴求(戊)參選公職人員(己)參與選舉投票</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>乙丙丁皆是屬於自由權的行使</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>戊己皆屬應考試服公職的權利</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>乙丙丁戊己皆為參政權的行使</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>表中的各項目皆是屬於受益權</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q39" data-answer="B">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 39 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>在總統選舉投票日當天，品睿到投開票所投票，結果選務工作人員以他未備齊應攜帶的文件，而拒絕讓他投票。品睿最可能是忘了攜帶下列何項文件？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>選票</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>國民身分證</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>印章</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>投票通知單</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="罷免與公民投票" id="q40" data-answer="C">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 40 題</span><h2>八上 5-3　罷免與公民投票</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-1-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>右圖為我國某次全國性公民投票案議題與投票結果，根據內容判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>未來將以臺灣為全名參加國際運動賽事</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>參與此投票須在選區設籍至少滿四個月</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>此項投票將有助於實踐主權在民的精神</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>此項投票結果應由地方選舉委員會公告</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q41" data-answer="B">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 41 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai114-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>文中的《甲法》最可能為以下何項法規？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>《憲法》</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>《地方制度法》</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>《原住民族基本法》</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>《原住民族土地及海域法》</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q42" data-answer="A">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 42 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai114-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>我國於文中103年修正《甲法》部分規定，其最主要是欲達成以下何種目的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>保障原住民族的政治參與</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>強化原住民族的祖靈信仰</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>提供原住民族能夠在該區域行使主權</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>促成原住民族與其他族群的文化位階</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q43" data-answer="D">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 43 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai114-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>根據上文，高雄市那瑪夏區區長與高雄市市長，兩位公職人員在產生方式上最主要的差異為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>是否由人民選舉產生</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>是否經民意機關同意</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>是否具我國國籍身分</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>是否具原住民族身分</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q44" data-answer="B">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 44 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai114-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>我國的「原住民山地鄉」，在隨著縣升格為直轄市後，於民國99年至民國103年之間，可能會面臨到以下何種情況？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>將會直接受到中央政府的管轄與監督</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>喪失自治權，不再屬於地方自治團體</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>該行政機關的權力行使以及範圍不變</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>行政區名稱不變，維持原本地址名稱</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q45" data-answer="D">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 114 上 八年級第三次段考 第 45 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai114-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-1-exam3/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>根據上文，臺北市大安區與高雄市茂林區的兩位區長，在職權、產生方式的比較，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>兩者皆由直轄市市長直接指派任命</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>兩者皆是由該區的區民以投票方式選出</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>前者具有立法權，可以自行訂定該區的法令</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>後者可編列經費預算，交由該區立法機關審查</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 114 上 八年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 八上第三次段考（仁愛國中 114 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 八上第三次段考（仁愛國中 114 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
