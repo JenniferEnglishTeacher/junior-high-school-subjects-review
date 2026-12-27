@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 八下第一次段考（仁愛國中 114 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 八下第一次段考（仁愛國中 114 學年）</h1><p>仁愛國中 114 下 八年級第一次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="法律的功能與三種責任" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 1 題</span><h2>八下 1-1　法律的功能與三種責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>就讀國二的小明開車門時，沒注意到後方來車，導致機車騎士摔車受傷，有關其行為衍生的法律責任問題，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>小明非故意，因此沒有法律責任</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>小明涉及侵權行為，但因未成年不用負責</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>小明涉及債務不履行，騎士可要求解除契約</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>小明的損害賠償責任，由法定代理人連帶負責</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 2 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>「就讀國小三年級的9歲男童，將一萬元壓歲錢拿去超商買遊戲點數，母親知道後氣急敗壞怒罵超商店員，為何不阻止她的孩子買點數？店員表示購買當下他有提醒男童，一旦儲值後便無法退款，但男童仍堅持購買。」請問：該超商與男童之間的買賣契約，其效力為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>該契約完全有效</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>該契約自始無效力</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>該契約經過男童的母親拒絕承認後無效</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>該契約在經過店員詢問確認購買意願後生效</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q3" data-answer="B">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 3 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 2 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai114-2-exam1/q02.png" alt="第 2 題題目"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>依據上文，超商店員面對這起買賣時應如何處理，才不會產生法律上的疑義？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>順應男童，使其完成交易</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>要求男童須有法定代理人同意的證明，才能完成交易</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>交易當時須有證人，才能證明此交易有效</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>與男童交易時，應要求簽訂書面契約</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="身分關係與繼承" id="q4" data-answer="D">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 4 題</span><h2>八下 1-5　身分關係與繼承</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden> 23歲的小馨即將與同年齡的男友結婚，請問甲到戊的敘述中，哪些是民法結婚契約不可欠缺的生效要件？甲.向法院預先申請公證結婚乙.簽訂結婚書面契約，並有兩人以上證人簽名丙.與男友簽下婚約，完成訂婚丁.雙方向戶政機關為結婚登記戊.舉辦結婚儀式並宴客</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>甲乙丁戊</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>乙丙丁</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>甲乙丙丁</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>乙丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q5" data-answer="A">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 5 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>下列關於調解的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>侵權行為引發的糾紛，可以透過調解來解決</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>調解委員必須具備法官的資格</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>調解是由各地區警察局受理</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>調解與訴訟外和解效力，均與法院判決相同</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q6" data-answer="C">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 6 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>下列是某一則新聞報導：「小斌將限量款高級自行車借給17歲的阿德騎去環島，阿德卻不慎將車撞毀，所幸沒有波及他人，事發後雙方自行簽訂高額賠償契約。不過阿德的父母得知後反對這份契約，於是阿德事後反悔不願依約賠償，小斌因此告上法院要求阿德履行契約，但法官以該契約無效為由，判決小斌敗訴」。關於上述報導內容，下列哪一項推論最合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>二人簽訂的契約因為違反公共秩序而無效</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>阿德因為不是故意撞毀，不用負賠償責任</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>小斌敗訴的原因是阿德為限制行為能力人</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>應修復該輛自行車，不得索取金錢為賠償八年級公民科試題</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="財產、契約與所有權" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 7 題</span><h2>八下 1-2　財產、契約與所有權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>如右圖所示，停車場業者以告示牌「公開明示」不同時段的停車費率，此即強調契約訂立的哪項原則？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>消滅時效</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>誠實信用原則</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>公平正義原則</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>權利濫用禁止原則</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 8 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>「紓解訟源」是近年司法改革的重點之一，其目的是希望讓民眾在提起訴訟前，能透過公正且具有與法院確定判決相同效力的途徑來解決糾紛，這種方式既可避免耗時的訴訟程序，也能減少司法資源的浪費。下列哪種處理方式最符合「紓解訟源」的作法？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>房客租金逾期繳交，雙方簽訂和解契約</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>為解決遺產糾紛，直接在法官面前和解</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>遭友積欠債務，至調解委員會聲請調解</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>車禍無人受傷，雙方決定採訴訟外和解</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q9" data-answer="D">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 9 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>黃男被吳女開車撞傷，黃男提出民事損害賠償訴訟，列出許多與車禍無關的醫療、生活用品、營養品支出單據，求償新臺幣近2千萬元。吳女認為，求償金額太高，且黃男未依規定行走於行人穿越道上，應負過失責任，只願賠償2萬4千元。法院審理後指出，「損害賠償」並非當事人主觀上對於權利行使的一種想像，而任意主張許多與本件侵權事實沒有因果關係的請求。因此，法院判決吳女僅須賠1萬6千元，並表示損害賠償不是中樂透，不能將生活成本要求對方負責。上文中，黃男與吳女各自提出自己的主張，此程序符合下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>委託律師提起民事訴訟</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>法官查證事實再審理</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>對判決結果不服提出異議</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>當事人提出有利自己的證據</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 10 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 9 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai114-2-exam1/q09.png" alt="第 9 題題目"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>依據上文，法院審理後的判決，與黃男所請求的賠償金額差異甚大，這是因為「損害賠償」的目的，應在於下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>全數回復原狀</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>彌補當事人損失</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>懲罰侵權行為</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>要求他人履行契約</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="身分關係與繼承" id="q11" data-answer="A">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 11 題</span><h2>八下 1-5　身分關係與繼承</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>請選出以下關於民法的法律關係配對中，何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>小麗得到父親留下的大筆遺產─財產關係</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>阿勳向房客每個月收取2萬元租金─財產關係</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>阿宏向好友小江借了30萬元─財產關係</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>小浩與小芬決定登記成為夫妻─身分關係</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q12" data-answer="A">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 12 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>【動態更新：謝謝各位朋友的關心，我們雙方已經在法院達成和解，對方願意賠償20萬元，所以民事訴訟終止了。】小怡在通訊平臺上發布以上最新訊息，關於她對此件法律糾紛所選擇的處理途徑，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>小怡可以向法院聲請強制執行</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>僅具備《民法》上的契約效力</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>法官不會介入雙方和解的過程</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>此和解過程須有調解委員在場</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q13" data-answer="B">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 13 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>民事糾紛的權利救濟方式主要分為四類，阿祥打算將此四類繪製成圖，且要將「具有強制執行力」的區塊上色。根據上述，下列哪一圖示最正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 14 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>小融在社群網站上針對一項法律行為尋求大家的建議，依照以下內容判斷，下列說明何者最正確？【小融】：我要跟新北市的寵物店劉老闆洽詢購買寵物貓，想詢問是否有需要注意的地方？【網友】：《新北市動物保護自治條例》規定販售寵物的店家必須把政府公布的買賣契約範本張貼在店內明顯的地方，讓消費者在購買寵物時能夠參考，例如：對犬貓健康的保障期可長達15天，增加對消費者的保障，並減少紛爭。</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>當小融支付款項後，表示彼此借貸關係消滅</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>劉老闆收到約定的價金後，有交付寵物貓的義務</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>小融與劉老闆需簽訂書面，契約才有效力</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>此行為屬於《民法》中私人間身分上的權利義務關係</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q15" data-answer="A">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 15 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>小萱閱讀報紙時發現附圖中新聞的部分文字被汙漬遮蔽，根據內容判斷，當事人最後採取何種方式解決糾紛？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>訴訟上和解</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>訴訟</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>調解</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>訴訟外和解</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="財產、契約與所有權" id="q16" data-answer="C">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 16 題</span><h2>八下 1-2　財產、契約與所有權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>《民法》與人民的日常生活息息相關，其內容包羅萬象。請選出下列何種行為受到《民法》的規範？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>有收入的小立向政府繳稅</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>滿18歲的阿昌依規定服兵役</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>阿華到銀行申辦房屋貸款</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>25歲的佳佳參與公民投票</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q17" data-answer="B">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 17 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>附圖為《民法》中年齡與行為能力程度的示意圖，甲、乙、丙分別代表不同程度的行為能力。請問：下列何者最可能與圖中的「丙」屬於相同程度的行為能力？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>受到法院監護宣告的小馮</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>遭到宣告褫奪公權的小昇</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>8歲因故仍未就學的玲玲</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>在孤兒院長大的16歲小育</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q18" data-answer="C">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 18 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>家住新竹縣的安安與鄰居阿章發生糾紛，安安想依據《鄉鎮市調解條例》來聲請調解，請問她最可能向哪一個政府機關尋求協助？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>新竹縣政府</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>新竹市公所</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>關西鎮公所</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>五峰區公所</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 19 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>方家四姐妹正在討論年齡和法律行為效力的關係，請問哪些人的說法正確？大姐：我已經大學畢業了，可以揹貸款買房子。二姐：我剛升上高中，可以申辦信用卡了吧，不然，生活多不方便。三姐：我今年滿14歲，可以拿自己的壓歲錢去辦門號了。小妹：我最可憐了，今年才6歲，連去超商買茶葉蛋都要爸媽幫忙才可以。</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>二姐、三姐</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>大姐、三姐</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>二姐、小妹</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>大姐、小妹</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q20" data-answer="A">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 20 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>颱風災情快報：十級陣風肆虐，一戶民宅的違建屋頂年久失修被吹落，騎車路過的吳姓婦人慘遭砸傷，送醫後因傷勢過重必須截肢。經權責單位調查，36歲的屋主因其違建物砸傷人而必須負責。根據上文判斷，下列敘述何者符合我國法律的規定？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>屋主未盡到法律所要求的注意義務，應負賠償責任</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>吳姓婦人可以債務不履行為由，要求屋主賠償損失</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>雖然屋主有明顯過失，但未構成法律上的侵權行為</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>屋主採取的損害賠償方式應以回復原狀較為適當</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q21" data-answer="B">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 21 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>小柚是剛滿16歲的高中生，他把自己近期的生活規畫傳給好友分享(如下圖)。依據我國《民法》規定，他從事的哪項行為必須得到法定代理人事前允許或事後承認才有法律效力？訊息下個月，我可以(甲)領到一筆獎學金，我將利用這筆錢(乙)購買一臺電動自行車，(丙)小阿姨會送一頂安全帽給我。我覺得購物用現金其實有點麻煩，我準備去(丁)申辦一張信用卡，以後買東西就能刷卡了。</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 22 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>小邱在社群網站發文聲稱某楊姓男子經營黑心小吃店，因為他前往用餐時吃到蟑螂卵，返家後覺得身體不適，所以公布小吃店店名與楊姓男子的真實姓名，希望大家小心無良商家。此舉引發大批顧客對該店家環境衛生的質疑，導致店家生意一落千丈。關注此事件的網友要求小邱提出證據，小邱最後出面坦承他從未到過該小吃店用餐，不過是開個小玩笑，並非故意要破壞小吃店的生意，小邱也向楊姓男子道歉。請問：楊姓男子若要為自己爭取權益，下列何項說法正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>小邱所做屬於過失行為，不須承擔賠償責任</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>為彌補損失，可要求小邱代為負擔一年的店租</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>小邱已表達悔意，楊姓男子不應訴諸法律</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>可對小邱提出營收下滑的損害賠償</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q23" data-answer="C">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 23 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>民眾在某家知名遊樂場遊玩，遭到遊樂器材割傷，遊樂場業者表示願意負擔所有的醫療費用，之後並與受傷民眾簽訂和解契約。關於上述該和解契約的說明，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>契約為雙方同意簽訂，效力與法院判決相同</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>簽訂時，應向當地鄉、鎮、市、區公所聲請</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>受傷民眾若反悔，可再提起訴訟</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>必須先提起訴訟，然後於法官面前達成和解</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="權利行使的原則" id="q24" data-answer="B">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 24 題</span><h2>八下 1-4　權利行使的原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>為避免權利被濫用，《民法》設置一些原則，下列相關敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>權利的行使不得傷害到他人，此為契約自由原則</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>誠實信用原則是民法與其他法律的最高指導原則</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>契約內容不違反公共秩序、善良風俗或法律規定者，可與他人自由簽訂，此為誠實信用原則</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>請求返還債務的權利有時效性，若超過時效，即不能主張或行使該權利，此為權利濫用禁止原則。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 25 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>當遇到法律糾紛時，可透過管道爭取自己的權益。根據附圖情境判斷，小馬的回應是否正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>正確；和解僅具備民法上的契約效力</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>正確；因為法院並無作成判決</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>不正確；訴訟程序在和解成立後終止</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>不正確；未先經過調解程序</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 26 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>沛菁在報告時以附圖做為民事糾紛相關法律責任的解說，下列何者完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>男主角應該賠償，因此法律必須對他做出懲罰</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>男主角最可能採回復原狀的方式賠償劇團損失</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>若男主角並非故意棄演，將不會構成侵權行為</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>團長訴諸法律是基於雙方均有履行契約的義務</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="財產、契約與所有權" id="q27" data-answer="B">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 27 題</span><h2>八下 1-2　財產、契約與所有權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>下列事例，何者屬於私人間財產上的權利義務關係？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>法院認可小芹與小仁兩人為養母與養子的關係</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>小貞聘請阿雪擔任家務清潔員</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>阿嘉在父親過世後繼承遺產</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>羅先生和茹茹到戶政機關登記結婚</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="財產、契約與所有權" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 28 題</span><h2>八下 1-2　財產、契約與所有權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>在現代社會中，許多人習慣使用信用卡消費，但社會新聞常看見持卡人過度消費，卻無力向銀行繳納刷卡費用的報導。根據我國法律規定，上述銀行後續可以要求這些持卡人承擔的法律責任類型和下列哪種情況相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>離婚時母親不滿父親取得兒女監護權</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>向政府申請建築執照卻遭到拒絕</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>不服法院對於土地徵收處分的判決</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>違反交通規則遭警察開立罰單</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q29" data-answer="C">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 29 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>小奕瀏覽以下友人傳來的真實事件，根據我國相關法律的規定，陳先生的決定被視為無效的原因為何？80餘歲的陳先生日前住院時，將身上所有金飾贈與照顧自己的看護。由於其子女成為老先生的法定代理人多年，表示這項贈與行為並不具有法律效力，希望看護能自行將金飾返還。</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>陳先生因病住院，顯示其失去行為能力</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>與看護的互動不屬於純獲法律上利益的行為</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>法院對其作出監護宣告，有法律效果的行為須由法定代理人代為處理</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>由於陳先生超過80歲，無法獨立做出判斷</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="民事訴訟" id="q30" data-answer="D">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 30 題</span><h2>八下 2-2　民事訴訟</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>以下是一名網友在公開社群網站上的匿名貼文，根據內容判斷，下列何人的回應完全正確？法律糾紛我與友人發生債務糾紛，我們在訴訟上達成和解，對方將在每個月的薪水中撥出1∕10當作還款，為期兩年。若他事後反悔，拒不還款，我該如何維護權益？小山：你們訂立的和解契約不具強制執行力，須提起訴訟。大山：當初應選擇調解，法律效力較強，與法院判決相同。小河：既然對方反悔，請律師要求法官重新作出和解判決。大江：可以透過法院的公權力，強制對方履行還債的義務。</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>小山</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>大山</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>小河</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>大江</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q31" data-answer="C">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 31 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>某小吃店在營業時，播放網路影音平臺的音樂，碰巧來店用餐的音樂公司員工聽到，提告店家侵害著作權，因為《著作權法》規定，公開播放他人著作，必須取得授權。最後雙方調解成立，音樂公司便撤回告訴。有關於此事件的法律分析，以下何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>小吃店需為其債務不履行的行為負起賠償責任</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>音樂公司撤告表示其與小吃店已達成法庭上和解</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>透過公正第三方協調成立的內容對當事人具有強制力</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>著作權是一種權力，若受侵害可透過法律尋求救濟</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 32 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>請判斷以下幾種行為所產生的民事法律責任，何者與其他三者不同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>偷偷翻看同學的聯絡簿</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>擅自將同學的照片上傳到社群網站</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>體育課搶籃板時不慎撞傷同學</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>跟同學借立可帶忘了歸還</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="財產、契約與所有權" id="q33" data-answer="D">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 33 題</span><h2>八下 1-2　財產、契約與所有權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>以下關於民法「契約」的敘述，何者觀念有誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>阿世：一般契約只要當事人意思表示一致，口頭承諾即可成立契約</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>小民：離婚與土地所有權移轉的契約，需要做成書面並登記才有效</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>小蓉：製作契約書時，簽名與蓋章具有同等效力</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>皓皓：契約成立後，彼此間具有債權債務的權力義務關係</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="民事訴訟" id="q34" data-answer="B">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 34 題</span><h2>八下 2-2　民事訴訟</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>下列關於民事訴訟的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>是一種由雙方當事人委任律師，經由公正第三人協調以解決糾紛的機制</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>透過此種受益權的保障，讓當事人獲得有效的救濟</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>法官在過程中扮演重要的證據調查角色</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>為了加速訴訟進行，「和解」是訴訟前的必經程序</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="侵權行為與民事責任" id="q35" data-answer="A">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 35 題</span><h2>八下 1-6　侵權行為與民事責任</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden> 18歲的大一學生小泉跑步時不慎撞到同學，導致同學的眼鏡鼻墊斷裂，依據相關法律的規定，小泉應該如何處理才正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>應以維修眼鏡將之回復原狀為原則</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>因屬過失行為可減少賠償金額</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>小泉是無經濟能力的學生，須由父母連帶賠償</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>須將整支眼鏡換新始能彌補同學的損失</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="民事訴訟" id="q36" data-answer="D">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 36 題</span><h2>八下 2-2　民事訴訟</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>下列關於民事訴訟過程中，相關人員的角色與功能敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>通譯需要將事件的內容鉅細靡遺記錄，並和當事人確認，避免出錯</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>書記官受當事人委託為其尋找更多有利證據</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>不受外力干涉獨立審判是律師的重要職責</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>法院受理原告之訴後，遭原告請求的對方稱為被告</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="財產、契約與所有權" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 37 題</span><h2>八下 1-2　財產、契約與所有權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>香香逛夜市時，看到烤魷魚攤位前的看板寫著：「一隻魷魚100元，買一送一」，香香買了兩隻，結帳時卻被老闆收費200元，並送了兩顆糖果給她，老闆辯稱看板指的是買魷魚送糖果，此種看板資訊涉及欺瞞消費者的狀況，其可能違反的民法原則與下列何種情形相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>在自家房舍架設屋簷，讓雨水灌進鄰居的庭院</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>小成向阿勳借錢，同意若無法還錢就裸奔抵債</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>將屬於自己所有的騎樓地封圍起來，擺攤營利</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>店家販售包裝好的水果禮盒，水果底部卻腐爛</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="民事訴訟" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 38 題</span><h2>八下 2-2　民事訴訟</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>曉莉寫了一部劇本，內容與處理一件民事糾紛有關，她將劇本拆成四份，分給負責演出的同學背臺詞，部分內容如附表。依照我國現行法律判斷，這四位同學演出的先後順序應該為何？小剛即將進入訴訟階段了，要提出對自己有利的證據仲翰他昨天竟然反悔，早知道一開始就拒絕私下和解!程成現在由調解委員會為雙方進行調解。大美官司進行到一半，您要不要考慮訴訟上的和解？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>程成、仲翰、小剛、大美</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>小剛、大美、仲翰、程成</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>仲翰、程成、小剛、大美</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>小剛、大美、程成、仲翰</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q39" data-answer="A">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 39 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>公民課堂上，老師請同學透過演戲模擬在糾紛解決中不同的角色。請問：下列何人的臺詞內容最正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>調解委員小景：「阿丹，雖然你是被害人，但民事糾紛不一定要上法院解決，透過調解委員會進行調解，不但省時省錢，還具有與判決同等的效力呢！」</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>車禍被害人阿丹：「我身上這點輕傷，不礙事啦！我已經跟對方私下和解了，就算對方耍賴，我也可以向法院聲請強制執行。」</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>車禍肇事者小熙：「我撞到阿丹也是不小心的，法官一定會同情我的遭遇，根本不用特別去賠償對方。」</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>律師阿德：「阿丹，你不要去調解啦，調解委員會跟你收一大筆錢，一樣都要花錢，不如找我這位專業的大律師替你打官司。」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q40" data-answer="D">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 40 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>讀國中的阿仁瞞著爸爸，將爸爸珍藏的昂貴立體機器人模型帶到學校，禁不住同班好友阿佑的苦苦哀求而將模型出借給阿佑兩節下課時間，未料當阿仁將模型帶回家後，發現機器人的右手已經鬆脫壞掉，阿仁的爸爸知情後震怒不已。關於上述行為引發的紛爭與處理，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>阿仁與阿佑成立了租賃契約</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>阿仁爸爸可依據債務不履行要求阿佑家長賠償損失</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>阿仁與阿佑的法律行為在未得到家長同意之前是無效的</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>阿佑造成的侵權行為須由法定代理人連帶賠償</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q41" data-answer="B">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 41 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>媽媽為了讓國二的小東可以在網路上購買價格實惠的文具，於是幫小東申請網路購物的帳號，並用媽媽的信用卡扣款。某日，同班好友阿旭拜託小東用他的網購帳號幫忙訂購6千多元的日本卡牌，並說好貨到會付現金給小東，沒想到阿旭後來拿不出錢，也否認有這筆交易的存在，而小東的媽媽看到這筆日本卡牌的帳單後更是火冒三丈。關於上文中的法律糾紛與後續救濟，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>媽媽幫小東申請帳號也用她的信用卡支付，表示媽媽已同意小東所有的網購行為</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>卡牌賣家若先確認買家的年齡身分可減少網購糾紛</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>阿旭否認交易，小東媽媽可以要求阿旭父母到警察局調解</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>因為契約已成立，小東媽媽仍有交付價金給賣家的權利</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行為能力" id="q42" data-answer="A">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 42 題</span><h2>八下 1-3　行為能力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai114-2-exam1/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>請選出下列行為中，其法律效力敘述為正確的選項。甲.5歲的妮妮，自行接受同學送的生日禮物，此法律行為無效乙.13歲的小羅未經父母同意，接受同學送的鉛筆袋，此行為效力未定丙.22歲受監護宣告的阿齊自己向攤販買雞蛋糕，此行為效力未定丁.16歲的小廖自行借5000元給同學買手機，此行為有效</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>甲乙</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>甲丙</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>乙丙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q43" data-answer="C">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 43 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>閱讀上文後，請選出下列何者與文章內容意旨不相符。</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>外送糾紛的產生與消費者和外送平台雙方皆有關係</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>消費者保存訂單紀錄有助責任釐清</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>消費者可自主決定是否變更送餐地址</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>消費者延遲取餐須自負損失</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q44" data-answer="B">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 44 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>根據文章與公民課堂所學的概念，判斷下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>文中成立的借貸契約屬於私人間的財產關係</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>消費者食用後拉肚子，業者可能須承擔債務不履行與侵權行為的責任</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>消費者需將訂單資料截圖，契約才會成立</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>依照契約自由原則，賦予消費者任意更改送餐地址的權力</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="和解、調解與仲裁" id="q45" data-answer="C">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 114 下 八年級第一次段考 第 45 題</span><h2>八下 2-1　和解、調解與仲裁</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai114-2-exam1/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai114-2-exam1/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>依據文章所述與課堂所學，下列何項推論較為合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>訂餐的截圖畫面可供作在法官面前達成調解的有力證據</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>私人間的民法契約行為不應有國家公權力的介入</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>消費者須履行付款的債務也有要求業者送餐的債權</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>業者應確保提供安全的食物始符合權利濫用禁止原則</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 114 下 八年級第一次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 八下第一次段考（仁愛國中 114 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 八下第一次段考（仁愛國中 114 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
