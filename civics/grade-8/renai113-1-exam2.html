@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 八上第二次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 八上第二次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 上 八年級第二次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="五院的運作與制衡" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 1 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>近年來，每到颱風季常會帶來超大豪雨，有些低窪地方時常發生水患。我國中央政府提供各項治水經費給予地方政府使用，希望能從根本解決水患問題。若依我國相關法令，針對此筆經費的預算與決算審查機關，下列何人的說明是正確的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>司法院、行政院</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>行政院、立法院</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>立法院、監察院</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>監察院、司法院</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="五院的運作與制衡" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 2 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>下表為幸福國近幾年的中央政府總預算、刪減預算金額及刪減比例之資料。若依表中內容及我國中央政府職權判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>(甲)資料是由司法院提出，並交由監察院審核</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>(乙)是經由監察院審查後，所做出的調整結果</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>根據(丙)判斷，2020年行政院可能提出覆議案</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>未來執行以後，應做成決算交由考試院來審查。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="司法院與憲法法庭" id="q3" data-answer="A">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 3 題</span><h2>八上 3-3　司法院與憲法法庭</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>我國政府為使司法審判更加透明，積極檢討現行刑事訴訟制度，已修法引進國民參與刑事審判。若依我國相關法令判斷，關於上述政策推動的過程，下列說明何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>此政策須交由立法院討論表決通過</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>法案三讀通過後須交由司法院公布</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>考試院舉辦考試決定國民參審名單</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>行政院負責執行國民參與審判制度。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="五院的運作與制衡" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 4 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>下列是兩個朋友間的對話，從對話內容可知，小莉參加的考試最可能是由下列何者所舉辦？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>教育部</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>銓敘部</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>考選部</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>內政部。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="立法院" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 5 題</span><h2>八上 3-2　立法院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>我國《憲法》規定軍備採購、外交事務等由中央政府籌謀，而都市計畫擬定、垃圾處理方式等，則由地方政府規畫。當上述事務權限劃分發生爭議時，依我國相關法令判斷，應由下列何者處理此爭議？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>總統</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>立法院</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>司法院</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>監察委員。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q6" data-answer="C">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 6 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>新北市政府啟用加強身心障礙者照顧及工作技能培訓的小型作業所「三重五華日間照顧服務中心」，市長表示多照顧一個身心障礙者就能多幫助一個家庭，減輕其家庭的經濟負擔。請問：以上敘述屬於何種地方政府的自治事項？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>教育文化</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>安全衛生</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>社會服務</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>經濟發展。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="監察院" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 7 題</span><h2>八上 3-5　監察院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>請參閱附圖所示的新聞資料，判斷文中所說的某機關，應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="總統與行政院" id="q8" data-answer="D">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 8 題</span><h2>八上 3-1　總統與行政院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>請閱讀下列生活札記並回答問題。今天是九合一地方選舉倒數第10天，我還不能投票，但居然也有人發給我一包我這個選區的競選面紙，真新奇！貼在札記上當作紀念吧！事實上，我覺得由地方上的人民自己選出政府來推行地方自治，是一件很重要的事，理由如下……請判斷札記的主人最有可能居住在下列哪一個行政區中？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>馬公市</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>新竹市</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>南投縣</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>高雄市。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="立法院" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 9 題</span><h2>八上 3-2　立法院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>行政院為處理選舉與公投合併所產生的缺失，提出《公民投票法》修正草案。此草案須先交由立法院開會討論三讀通過，總統公布後，行政機關才能依法執行。從上述內容可見民主國家政府間運作的何種概念？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>以民為主</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>權力分立</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>覆議流程</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>政黨政治。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q10" data-answer="C">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 10 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>請參考下列的報紙資料，推論此機關應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>縣議會</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>市議會</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>省諮議會</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>區民代表會。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="監察院" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 11 題</span><h2>八上 3-5　監察院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>監察院對「甲」提出糾正案，因為其執行的觀光劇場計畫沒有發揮預期效益，工程規畫草率。請問：上述所提到的「甲」最可能是下列何者？(Ａ)立法委員(Ｂ)臺北市政府(Ｃ)文化部部長(Ｄ)立法院</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>立法委員</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>臺北市政府</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>文化部部長</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>立法院</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q12" data-answer="D">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 12 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>海瑜正在玩九宮格遊戲，只要同等級的三個行政區連成直線、橫線或斜線就能成功，因此附表空格中填入哪一個縣市才能連成一線？基隆市花蓮縣高雄市臺北市？彰化市南投市屏東市新竹市(Ａ)苗栗市(Ｂ)臺東市(Ｃ)花蓮市(Ｄ)嘉義市。</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>苗栗市</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>臺東市</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>花蓮市</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>嘉義市。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 13 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>下列何者屬於地方自治團體？(Ａ)臺灣省(Ｂ)台北市建崙里(Ｃ)屏東縣東港鎮(Ｄ)花蓮縣豐田村。</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>臺灣省</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>台北市建崙里</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>屏東縣東港鎮</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>花蓮縣豐田村。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方財政" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 14 題</span><h2>八上 4-3　地方財政</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>附圖是某政府的統計資訊查詢系統：(甲區)糾正統計案件、對象處理情形(乙區)糾舉統計案件、對象處理情形(丙區)彈劾統計案件、對象處理情形依據此系統進行查詢，哪一項結果的配對錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>甲區案件：鐵路管理局在駕駛訓練規範欠缺嚴謹，發生職安事故</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>甲區處理情形：分成上級長官已處分與尚待上級長官處分的案件</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>乙區對象：處理申辦遺失護照補發，怠忽職責，有盡速處分必要</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>丙區處理情形：出現懲戒法院已結案數與未結案數的數據。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="五院的運作與制衡" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 15 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>下列關於我國政府組織與職權的配對，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>國防部長：統率海陸空三軍</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>考選部：掌理公務人員退休事宜</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>司法院：對行政機關之不當施政提出糾正案</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>立法院：提出領土變更案。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方財政" id="q16" data-answer="B">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 16 題</span><h2>八上 4-3　地方財政</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>「開源」和「節流」是目前中央與地方政府面臨的重要問題，尤其「臺灣錢淹腳目」的情況已不復見，如何以最少的錢達到最大的效益是重要的課題。下列哪幾個機關負責嚴格監督台北市政府經費的預算與決算呢？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>台北市政府；台北市議會</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>台北市議會；監察院</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>立法院；台北市議會</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>台北市議會；立法院</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="總統與行政院" id="q17" data-answer="B">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 17 題</span><h2>八上 3-1　總統與行政院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>依據《總統副總統選舉罷免法》規定，在中華民國地區居住6個月以上且設籍15年以上，年滿40歲者，得申請登記為總統、副總統的候選人，候選人可透過政黨推薦或連署人連署的方式登記參選。下列哪一項說法，最能符合該項職位的身分？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>感謝立法院行使同意權過關，讓我有機會擔任候選人</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>對於行政權的行使，我將更謹慎的做出國防相關決策</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>我上任後的首要任務，是對相關部會調查並提出糾正</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>我會努力完成所託，在任期內能進行憲法法庭的職務。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q18" data-answer="A">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 18 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>下列「地方立法機關──地方行政機關」的配對，哪些組合是正確的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q19" data-answer="A">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 19 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>若依地方自治的工作項目來看，新北市石門區舉辦風箏節，聚集各地風箏文化齊聚北台灣，希望藉此吸引更多的遊客，此目的與下列何者相同? </p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>興建輕軌、擴大居民生活版圖</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>發放食物券給弱勢家庭的學童</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>落實推動雙語教育與國際接軌</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>補助長者公費肺炎鏈球菌疫苗。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="權力分立與制衡" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 20 題</span><h2>八上 2-5　權力分立與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>附表呈現某次選舉的當選結果：區政黨席次域甲48的乙25席丙5次丁1不政黨得票率席次分甲33.9%13區乙33.3%13的丙11.2%5席丁7.7%3次下列哪一位記者引用此份資料所做的報導內容較為正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>瑩茹：這些當選者若違背民意，公民皆有權罷免</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>鎮輝：上表的當選者任期四年，連選得連任一次</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>霈伶：此機關有權制定並公布法律</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>育成：上表為最高票者當選，下表的得票設有5％門檻才分配得到席次。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="權力分立與制衡" id="q21" data-answer="C">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 21 題</span><h2>八上 2-5　權力分立與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>下列是小華的公民筆記：「【甲】政府提供多項單一窗口的便民服務，包括核發身心障礙證明，都可在各區公所就近辦理。」請問：上述【甲】最可能是下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>宜蘭縣</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>新竹縣</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>基隆市</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>台東市。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="權力分立與制衡" id="q22" data-answer="A">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 22 題</span><h2>八上 2-5　權力分立與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>家族聚餐時，仁希和親戚聊起在西元2022年辦理的九合一地方公職人員選舉，他發現住在臺中市的舅舅、新竹市的阿姨、臺北市的外公等，恰好都領到相同張數的選票，只有表哥不一樣。根據上述，表哥最可能是在下列哪一個城市投票？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>苗栗縣</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>臺南市</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>基隆市</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>嘉義市。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方財政" id="q23" data-answer="B">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 23 題</span><h2>八上 4-3　地方財政</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>臺東縣政府為增加地方收入，積極推動熱氣球嘉年華活動，讓鹿野鄉及其周邊地區成為觀光休閒產業據點。下列有關臺東縣政府組織與職權的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>縣政府為鹿野鄉的上級立法機關</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>縣政府施政之預算由縣議會審查</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>縣政府有向省政府提出施政報告之責</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>推動熱氣球嘉年華活動是落實地方政府社會服務的自治事務。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="總統與行政院" id="q24" data-answer="D">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 24 題</span><h2>八上 3-1　總統與行政院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>法國的雙首長制，總統與總理皆有行政權，且總理與政府閣員須出席國民議會接受質詢，與我國政治制度極為相似。2022年10月20日，法國總理在行政與立法陷入僵局時，宣布動用《憲法》賦予的權力，在國民議會「未決議」的情況下，通過還在審議中的2023年度社會保險資金法案，而除非國民議會在24小時內，對總理的作為表達不滿,通過(甲)要求下台反制否則該項法案即被視為通過。反觀我國，則有《憲法增修條文》規定的(乙)制度來處理僵局，即行政院如果無法接受立法院「已決議」的法律案、預算案、條約案，得經總統核可送回立法院再作決議，若立法院維持原決議,行政院院長必須接受。上文中的甲乙應分別填入下列何者? </p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>糾正案、質詢</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>懲戒案、訴願</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>彈劾案、覆議</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>不信任案、覆議</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q25" data-answer="B">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 25 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>請問:下列何種事項是屬於地方政府的職權？(Ａ)招考公務人員(Ｂ)施打公費疫苗(Ｃ)增設地方法院(Ｄ)彈劾失職官員。</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>招考公務人員</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>施打公費疫苗</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>增設地方法院</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>彈劾失職官員。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 26 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>慶祥、秀萍、麗美三人分別向當地民意代表反映民情。若三人陳情的對象依序為市議員、立法委員、市民代表,他們的戶籍地依序應為下列何者? </p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>基隆市、花蓮縣、臺南市</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>彰化市、臺北市、屏東市</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>新竹市、桃園市、臺中市</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>嘉義市、南投縣、宜蘭市</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="五院的運作與制衡" id="q27" data-answer="C">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 27 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>英國歷史學家艾克頓爵士曾說：「權力使人腐化，絕對的權力，絕對的腐化。」因此我國中央政府採取分權制衡設計，以避免政治權力被濫用。根據附圖中三人依其職權所說的話，可知他們由左至右分別代表哪一機關？(Ａ)司法院、司法院、監察院(Ｂ)監察院、立法院、監察院(Ｃ)監察院、司法院、司法院(Ｄ)立法院、立法院、司法院。</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>司法院、司法院、監察院</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>監察院、立法院、監察院</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>監察院、司法院、司法院</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>立法院、立法院、司法院。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="考試院" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 28 題</span><h2>八上 3-4　考試院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>28任職於中央政府機關的甲、乙兩人談及最近處理的公務，如附圖所示。根據圖中內容判斷，甲、乙兩人所談到的事件主角，最有可能是下列何者?甲:我最近處理一件訴訟案件，與公職人員違法相關。乙:這件案件違法事實應該很明確，可惜基於職權，我無法用彈劾的方式處理他。</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>立法委員</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>縣市首長</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>行政院長</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>教育部長</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="權力分立與制衡" id="q29" data-answer="A">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 29 題</span><h2>八上 2-5　權力分立與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>《動物保護法》從1998年公布實施後，雖經多次修正，人跟犬隻間的衝突、或是動物虐待案件仍時有所聞，為提升民眾及特寵業者飼養動物的正確觀念、保障動物福利、有效控制流浪犬貓族群、落實動物保護與生命教育及促進人與動物的和諧關係，新竹縣從2021年起就著手研擬新竹縣動物保護自治條例。這個自治條例如果順利上路，新竹縣將成為全國第13個友善動物的城市。下列相關敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>該縣依《地方制度法》行使地方自治的權力</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>文中自治條例由新竹縣政府三讀通過</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>該縣政府與該縣議會之間屬於垂直分權</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>縣政府為地方行政機關，可以制定法規執行政策。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="立法院" id="q30" data-answer="B">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 30 題</span><h2>八上 3-2　立法院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>附圖是中央政府甲機關在處理某問題時，所作出的決議。根據圖中內容判斷，下列說明何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="五院的運作與制衡" id="q31" data-answer="C">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 31 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>電視上某行政首長在接受議員質詢的交通議題時，做出回覆：「考慮民眾需求，我任職的機關將在路寬足夠、車流量低、行人多的路段,優先推動『車道瘦身交通工程改善,以維護行人路權。」關於此行政首長相關敘述,下列何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>最有可能任職於行政院</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>具有審核地方政府預算之職權</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>任職機關可推動地方自治工作</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>由總統提名立法院同意後任命</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="五院的運作與制衡" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 32 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>某教授利用擔任(甲)院舉辦警察人員考試的典試委員機會，將審題時記下的試題重點洩漏給自己的學生，使學生在考前知悉試題重點並加強準備，嚴重傷害國家考試的公正性。因情節重大，(乙)提案彈劾，由(丙)懲戒機關降級改敘。有關此事件涉及的機關，下列何者敘述正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>正副總統違法時，與此事件處理的流程相同</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>丙對乙可提出覆議，乙對丙可提出不信任案</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>甲編列預算，乙負責審查預算，丙審核決算</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>甲、乙、丙的院長由總統提名，立法院同意</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方財政" id="q33" data-answer="D">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 33 題</span><h2>八上 4-3　地方財政</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>「北北基桃景點暢遊卡」全新改版上市，從原來的二十二個景點增加到三十個景點，台北市長蔣萬安、新北市長侯友宜、基隆市長謝國樑及桃園市長張善政舉辦記者會，希望透過區域熱門景點，延長遊客區塊旅遊時間，提振區域觀光產業發展，讓近千萬人共享北北基桃觀光超值套票優惠與便利，帶動北台灣區域旅遊觀光產值。下列相關敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>文中四個地方政府屬於相同層級</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>文中四者的合作促進了區域的安全衛生</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>文中該卡的發行是由地方議會協商辦理</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>文中提到的地方政府皆設有區公所處理地方事務。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="總統與行政院" id="q34" data-answer="A">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 34 題</span><h2>八上 3-1　總統與行政院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>行政院制定「天然災害停止上班及上課作業辦法」規定:依據氣象預報，颱風暴風半徑於四小時內可能經過之地區，其平均風力可達七級以上或陣風可達十級，降雨量達附表之各通報權責機關停止上班上課雨量參考基準，且已致災或有致災之虞時得發布停止上班及上課。至於是否停班停課，仍由各地方政府決定。請問依照上述顯示出我國政府的何種分權方式？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>垂直分權</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>水平分權</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>權力分立</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>地方分權。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方政府的層級與組織" id="q35" data-answer="B">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 35 題</span><h2>八上 4-2　地方政府的層級與組織</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>黃小姐目前擔任直轄市山地原住民區民代表，下列相關敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>負責質詢市政府官員的施政</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>由區民選舉產生</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>黃小姐應是住在台北市</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>直轄市山地原住民區並非地方自治團體。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="立法院" id="q36" data-answer="C">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 36 題</span><h2>八上 3-2　立法院</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>下列敘述是我國執行预算與決算的流程。根據相關法律規定判斷,下列敘述何者正確? (甲)編列預算→(乙)審查預算→總統公布預算→(丙)執行預算彙編決算→(丁)審核決算→(戊)審議總決算審核報告</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>(乙)是由行政院提出,交由監察院審查</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>(甲)是由立法院彙編,並提出總決算案</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>(丁)由審計部審核決算並提出審核報告</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>(戊)由行政院負責審議總決算審核報告。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 37 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>阿杰打算報名參加馬拉松極限挑戰賽，這場比賽必須由參賽者自行規劃路線，參賽說明如下。依據下述內容判斷，下列何者最有可能是阿傑的規劃路線?馬拉松極限挑戰賽＜參賽說明＞參賽者必須經過三個層級的地方政府</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>桃園市－台南市－屏東市</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>南投市－台中市－新竹市</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>宜蘭市－花蓮市－台東市</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>信義鄉－高雄市－台東市</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q38" data-answer="B">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 38 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>小柚因為父親的工作關係，經常搬家、轉學，下表是他國小唸過的學校。若依我國現行法律判斷，下列對於表中代號之地方政府組織，何者敘述正確?學校所在地光華國小桃園市(甲)復興區(乙)大溪國小宜蘭縣(丙)頭城鎮(丁)新竹國小新竹市(戊)東區(己) </p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>乙、己皆不屬於地方自治團體</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>甲、戊的立法機關皆為市議會</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>乙為行政機關派出單位，區長由市長指派</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>丁的鎮民代表會負責執行上級政府的委辦事項。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="地方自治與均權制度" id="q39" data-answer="B">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 39 題</span><h2>八上 4-1　地方自治與均權制度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>小惠在旅行的過程，曾借宿附表中四位親戚家，其中一位旁系血親參選當地的市民代表，因此在借宿的那天晚上，他也參與了掃街拜票。根據上述內容判斷，參選者最可能是表中何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="五院的運作與制衡" id="q40" data-answer="C">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 40 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam2/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>自從國民政府遷台至今，一共發布了4次緊急命令，解嚴前後各發布過2次，最近的一次是921地震，依據目前法規規定，發布緊急命令的運作流程，「不包括」下列哪一個機關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>總統</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>立法院</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>監察院</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>行政院</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="司法院與憲法法庭" id="q41" data-answer="C">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 41 題</span><h2>八上 3-3　司法院與憲法法庭</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam2/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam2/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>上文對《民法》規定做出解釋的公職人員，其任命方式為何？(Ａ)通過國家考試，合格者予以聘用(Ｂ)由行政院院長提請總統任命(Ｃ)由總統提名，經立法院同意後由總統任命(Ｄ)由司法院院長提名，由副院長任命。</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>通過國家考試，合格者予以聘用</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>由行政院院長提請總統任命</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>由總統提名，經立法院同意後由總統任命</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>由司法院院長提名，由副院長任命。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="司法院與憲法法庭" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 42 題</span><h2>八上 3-3　司法院與憲法法庭</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam2/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam2/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>文中畫線處所述職權機關具有制定《司法院釋字第七四八號解釋施行法》之法定權力，應是基於下列何項原因所賦予？(Ａ)規畫國家政策(Ｂ)代表民意行使(Ｃ)裁決私人糾紛(Ｄ)彈劾失職人員。(二)立法院成立修憲委員會啟動修憲工程，廢除考試院、監察院成為討論焦點。贊成廢除考、監兩院方認為：(甲)這兩院的人事任命是酬庸考量，忽視了專業能力；(乙)這兩院功能有限，卻每年編列大筆經費，花費過多稅金。不贊成廢除考、監兩院方則主張：這違反五權憲法的架構與精神；另外，(丙)總統與立委同時選舉，若獲勝的政黨掌握所有權力機構，將產生不良的後果。請回答下列問題：</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="五院的運作與制衡" id="q43" data-answer="D">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 43 題</span><h2>八上 3-6　五院的運作與制衡</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam2/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam2/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>有關(甲)提到兩院的正副院長與委員被詬病的部分，應為下列哪一種產生方式？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>總統直接任命</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>公民直接選舉產生</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>由行政院院長提請總統任命</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>總統提名，經立法院同意後任命。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="監察院" id="q44" data-answer="A">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 44 題</span><h2>八上 3-5　監察院</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam2/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam2/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>若要藉由附表補充(乙)所認為的兩院功能：機關考試院監察院職權丁戊下列何者是正確的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>丁：甄選公務人員；戊：糾舉公務人員</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>丁：懲戒公務人員；戊：彈劾公務人員</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>丁：罷免公務人員；戊：考核公務人員</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>丁：任免公務人員；戊：質詢公務人員。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="監察院" id="q45" data-answer="B">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 113 上 八年級第二次段考 第 45 題</span><h2>八上 3-5　監察院</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam2/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam2/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>針對(丙)所擔心的不良後果，有可能會出現在下列哪一個行為上？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>無法糾正相關部會，要求改善不當施政</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>無法藉由追認，來使緊急命令立即失效</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>無法以法庭裁判方式，解散違憲的政黨</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>無法辦理公務人員的銓敘、撫卹等事宜。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 上 八年級第二次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 八上第二次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 八上第二次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
