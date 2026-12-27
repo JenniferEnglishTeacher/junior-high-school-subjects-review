@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 七上第三次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 七上第三次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 上 七年級第三次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="部落" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 1 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>克漢在原住民族委員會的網站中發現有歲時祭儀專區，裡面是原住民族歲時祭儀放假日期的公告。原住民身分者在本人、父母或配偶的歲時祭儀放假日期中，可擇一日放假。該政策主要考量最可能是下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>落實部落自治，提升地方行政效率</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>推動觀光發展，增加青年工作機會</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>尊重多元文化，促進部落文化傳承</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>凝聚居民認同，保護部落傳統領域</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q2" data-answer="A">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 2 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>我國政府於2017年通過原住民族語言發展法，立法保障原住民族語言為「國家語言」，並推動族語復興。下列哪項部落面臨的挑戰最可能因為該法而獲得改善？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>傳統文化的斷層</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>部落經濟的停滯</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>傳統領域的爭議</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>文化與法律的衝突</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 3 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>過去法律禁止任何人擅自狩獵與砍伐，政府與原住民族在傳統習慣、傳統領域等面向產生衝突，其中林務局與原住民族常因山林管理有摩擦。近年來，林務局推動「山林共管」政策，例如：與族人展開和解，並成立林業合作社發展林下經濟，也委由族人組成巡山隊等工作。林務局過去與原住民族時有摩擦的主因，應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>因林務局推動山林共管造成部落經濟的停滯</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>因林務局對傳統領域內的山林造成環境破壞</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>因原住民族希望將傳統領域的土地交給政府</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>因過去的法律沒有考量原住民族的傳統文化</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 4 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>達魯瑪克部落期望最終能取回傳統領域的溪流自主權，顯示該部落面臨何種挑戰？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>傳統文化的斷層</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>部落經濟的停滯</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>傳統領域的爭議</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>文化與法律的衝突</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 5 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>藉由綠能部落計畫的執行，達魯瑪克族人回歸部落，「深入認識自己的部落與文化」。引號中顯示何種部落的公民參與？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>維護私有土地</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>進行文化傳承</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>理性處理衝突</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>促進就業機會</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q6" data-answer="B">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 6 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>品融在開班會時，舉手向主席說「主席，依照會議規範，應該先進行提案討論。」根據上述內容，品融所提出的是何種會議程序？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>權宜問題</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>秩序問題</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>附議</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>臨時動議</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 7 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 6 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-1-exam3/q06.png" alt="第 6 題題目"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>承上題，對於品融舉手提出關於會議進行的問題，正確的處理程序應該為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>由導師裁決</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>由主席直接裁決</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>詢問是否有人附議</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>經現場表決通過</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="自我成長與終身學習" id="q8" data-answer="A">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 8 題</span><h2>七上 4-1　自我成長與終身學習</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>馬拉拉自小熱愛讀書，縱使面對不允許女孩上學等不公義的制度，她仍勇敢爭取女性能與男性一樣平等上學的權利。根據上述內容，馬拉拉主要欲爭取的權利應為以下何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>學習權</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>身體自主權</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>生命權</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>言論自由權社會領域公民科七年級第三次定考試題</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="性騷擾與性平三法" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 9 題</span><h2>七上 2-2　性騷擾與性平三法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>國小的艾德跟鄰居遊戲時，鄰居時常碰觸艾德的私密部位，雖然艾德要求住手，但他並沒有停下來，反而警告他，絕對不可以跟任何人說。但艾德記得父母跟老師的提醒，決定跟他們求助。因為艾德的何項權利已然因鄰居前述的行為而受侵害？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>受教育權</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>身體自主權</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>生命權</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>言論自由權</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人性尊嚴與人權" id="q10" data-answer="C">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 10 題</span><h2>七上 1-3　人性尊嚴與人權</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>傑米、泰瑞和西德尼三人是好朋友，每年夏天，三人都會一同參加營隊。今年，新朋友泰勒和他們分在同一間房間。傑米為了湊齊營隊的報名費，需要去打工，卻遭到泰勒的嘲笑。傑米紅著臉，感到相當難為情，泰勒卻回答：「我是開玩笑的啦！」對此，傑米思考該如何讓泰勒知道帶有惡意的玩笑，會傷害他人的尊嚴。根據前述內容，泰勒可能侵害到傑米的何項權利。</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>受教育權</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>身體自主權</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>人格發展權</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>言論自由權</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 11 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>某日，小晴沒來上課，班上同學們問了老師才知道，因為小晴是太魯閣族的原住民，所以他今天放假和家人一起返回部落參與感恩祭。老師也藉機以附圖中的法律規範，向同學們說明小晴可以放假的依據。根據上述內容判斷，主管機關將原住民族的傳統祭儀納入法律規範的原因，其主要考量最可能是下列何者？(Ａ)落實部落自治，提升地方行政效率(Ｂ)推動觀光發展，增加青年工作機會(Ｃ)凝聚居民認同，改善社區生活環境(Ｄ)尊重多元文化，促進部落文化傳承</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>落實部落自治，提升地方行政效率</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>推動觀光發展，增加青年工作機會</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>凝聚居民認同，改善社區生活環境</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>尊重多元文化，促進部落文化傳承</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="校園權利與學生自治" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 12 題</span><h2>七上 4-2　校園權利與學生自治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>小和參加公民知識王的闖關活動，其中有一關的題目是「請將學生自治的實施繪製成圖」。若他想要通過此關，他應該繪製下列哪張圖片？(Ａ) (Ｂ) (Ｃ) (Ｄ)</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q13" data-answer="A">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 13 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>七年某班開班會時，發生班服的顏色表決結果同票數的情形，根據會議規則判斷，此時應採取下列哪種方式處理？(Ａ)由主席是否加入投票決定(Ｂ)透過抽籤的方式產生結果(Ｃ)導師加入投票使結果產生(Ｄ)要求所有人重新表決一次</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>由主席是否加入投票決定</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>透過抽籤的方式產生結果</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>導師加入投票使結果產生</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>要求所有人重新表決一次</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 14 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>附圖中甲、乙、丙、丁哪兩位同學的發言符合會議規則？(Ａ)甲、丁(Ｂ)乙、丙(Ｃ)甲、丙(Ｄ)乙、丁</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>甲、丁</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>乙、丙</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>甲、丙</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>乙、丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q15" data-answer="A">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 15 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>開班會時，有些同學在玩牌、有些同學在吃東西，阿偉認為吵雜聲使他聽不清楚其他人的發言內容，影響到他參與會議的權利。附圖是當日班會的部分過程，阿偉應是在圖中哪一階段要求主席處理上述問題？(Ａ)甲(Ｂ)乙(Ｃ)丙(Ｄ)丁</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q16" data-answer="B">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 16 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>淑樺到原住民族部落參訪，看到附圖中的活動正在進行，此活動顯示何種意義？(Ａ)振興部落傳統文化，扶助弱勢族人生活(Ｂ)以部落為自治基礎，管理所轄領域事務(Ｃ)凝聚族人信仰情感，祈求神靈給予指示(Ｄ)遵循法律明文規範，定期選舉部落領袖</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>振興部落傳統文化，扶助弱勢族人生活</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>以部落為自治基礎，管理所轄領域事務</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>凝聚族人信仰情感，祈求神靈給予指示</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>遵循法律明文規範，定期選舉部落領袖</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 17 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>附表是老師請同學舉例說明原住民族重視共享互助的觀念，根據表中內容判斷，何人舉例最為符合？同學舉例艾美由長老推選領袖，管理部落共同事務又廷定期舉辦歲時祭儀，感謝神靈的恩惠芳毓將捕獲的獵物與族人同享，平均分配至明農業採取輪流休耕，讓土地休養生息(Ａ)艾美(Ｂ)又廷(Ｃ)芳毓(Ｄ)至明</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>艾美</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>又廷</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>芳毓</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>至明</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 18 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>為推展原住民族教育，由教育部會同中央的某機關訂定推動「原住民族教育發展五年計畫」。為適地適性發揮地方優勢，推展原住民族教育全民化，教育部國教署委託國立臺中教育大學進行「推動地方政府發展原住民族教育方案」，期望在政府部門、原教中心與輔導委員的共同努力下，可得到良好的成果。上述的某機關最可能為何？(Ａ)社會局(Ｂ)地方法院(Ｃ)臺北市政府(Ｄ)原住民族委員會</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>社會局</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>地方法院</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>臺北市政府</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>原住民族委員會</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q19" data-answer="A">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 19 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>瓊茜看到一則網路文章的部分內容如下，她想要深入了解此案件，因此查詢內文提及的法律，根據她查詢的結果，下列說明何者正確？大法官對於臺南的西拉雅族人向主管機關申請成為原住民族一案已經提出說明，此案牽涉到原住民族的身分認同，必須對《原住民族基本法》當時制定的時空背景和代表意義進行探討……。(Ａ)該法可促進原住民族文化的傳承(Ｂ)政府依照該法分配部落生活區域(Ｃ)村落為原住民族各族的基本單位(Ｄ)部落領袖由原住民族委員會指定</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>該法可促進原住民族文化的傳承</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>政府依照該法分配部落生活區域</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>村落為原住民族各族的基本單位</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>部落領袖由原住民族委員會指定</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q20" data-answer="A">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 20 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>在電影《哈勇家》中，談及哈勇一家人因有未婚懷孕的家人，依照「gaga」慣習殺豬與族人分食，但此時正逢競選期間，會讓人有藉著舉辦婚禮籠絡部落族人的聯想；只是賄選是以法律的角度來講，而殺豬本來就是部落的習慣。且在泰雅族的文化中，要選舉的年輕人如果不帶禮物去拜票，老人家會覺得沒有禮貌。所以禮物其實不是賄選，只是基本禮貌，其內容與事實相符。根據上文敘述，可看出我國原住民族面臨的何種挑戰？(Ａ)傳統文化與現代法律的規定衝突(Ｂ)部落的新舊世代之間有文化斷層(Ｃ)必須發起社會運動維護傳統領域(Ｄ)復甦部落經濟遭遇的困難與挑戰</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>傳統文化與現代法律的規定衝突</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>部落的新舊世代之間有文化斷層</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>必須發起社會運動維護傳統領域</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>復甦部落經濟遭遇的困難與挑戰</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q21" data-answer="A">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 21 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>阿虎在開班會時擔任主席，卻搞錯開會流程，鐵雄提出動議提醒會議的正確流程，卻因此在放學後被阿虎痛毆一頓。阿虎的爺爺知道情況後，嘆了口氣說，家裡只有祖孫二人，自己為了工作常不在家，想好好管教孫子，實在是有心無力。根據上述內容判斷，下列敘述何者正確？(Ａ)開班會時的情況，鐵雄應該是提出秩序問題(Ｂ)鐵雄可聲請保護令，以免阿虎再次拳腳相向(Ｃ)鐵雄可以向學校的性別平等教育委員會申訴(Ｄ)阿虎家的家庭型態最可能屬於主幹家庭型態</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>開班會時的情況，鐵雄應該是提出秩序問題</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>鐵雄可聲請保護令，以免阿虎再次拳腳相向</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>鐵雄可以向學校的性別平等教育委員會申訴</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>阿虎家的家庭型態最可能屬於主幹家庭型態</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q22" data-answer="B">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 22 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>仁愛國中某班正在進行班會討論畢旅的地點，有四位同學依序提出意見，如附表。請問：表決的先後順序應為何？地點提議先後順序花道六福村4川楓劍湖山3岡憲九族文化村2良田義大世界1 (Ａ)六福村、劍湖山、九族文化村、義大世界(Ｂ)義大世界、九族文化村、劍湖山、六福村(Ｃ)劍湖山、義大世界、九族文化村、六福村(Ｄ)九族文化村、六福村、劍湖山、義大世界</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>六福村、劍湖山、九族文化村、義大世界</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>義大世界、九族文化村、劍湖山、六福村</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>劍湖山、義大世界、九族文化村、六福村</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>九族文化村、六福村、劍湖山、義大世界</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q23" data-answer="B">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 23 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>胖虎在開班會時，威脅大雄一定要針對自己的提議附署，否則就要揍他一頓，大雄由於無法認同胖虎的提議，便未加以理會。胖虎憤而當場揍了大雄一拳，引起旁邊同學的注意，此時有同學提出動議，請主席處理。針對上述內容的說明，何者正確？(Ａ)可推論胖虎的提案無人附署，無法進入討論(Ｂ)胖虎對大雄的行為主要侵害他的身體自主權(Ｃ)大雄可要求學生申訴評議委員會使胖虎退學(Ｄ)文中同學所提出的動議，應該屬於秩序問題</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>可推論胖虎的提案無人附署，無法進入討論</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>胖虎對大雄的行為主要侵害他的身體自主權</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>大雄可要求學生申訴評議委員會使胖虎退學</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>文中同學所提出的動議，應該屬於秩序問題</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="校園權利與學生自治" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 24 題</span><h2>七上 4-2　校園權利與學生自治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>小義為了參加學校舉辦的「民主法治養成週」競賽，構想了一個活動企畫，讓同學們能藉由參加該活動而達到該主題週的目標。根據上述，附表各項活動企畫中，何者最可能是小義所構想的？選項活動企畫甲結合校慶舉辦班級跑步活動，有豐富獎勵乙生教組於週會宣導網路交友應注意的陷阱丙訓育組舉辦優良生選舉，模擬選舉制度丁學校的彈性課程介紹如何與長者友善互動(Ａ)甲(Ｂ)乙(Ｃ)丙(Ｄ)丁</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="校園權利與學生自治" id="q25" data-answer="A">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 25 題</span><h2>七上 4-2　校園權利與學生自治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>某國小舉辦自治市長選舉，希望透過此活動讓學生對學校事務有更深入的了解，讓學校透過政見聆聽孩子的聲音。也希望學生透過活動能夠了解選舉是理念之競爭，透過正向的活動，提升未來公民素質。學校舉辦上述活動，最主要目的為何？(Ａ)提高學生參與公共事務的意願(Ｂ)培養學生遵循社會規範的態度(Ｃ)學習如何維護他人權益的方法(Ｄ)培養尊重原住民族的法治素養</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>提高學生參與公共事務的意願</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>培養學生遵循社會規範的態度</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>學習如何維護他人權益的方法</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>培養尊重原住民族的法治素養</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q26" data-answer="A">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 26 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>在班會進行中，小華突然提出了權宜問題，下列何者最可能是他提出該要求的原因？(Ａ)走廊的消防警鈴大作影響會議秩序(Ｂ)小華想提出新議案讓班上同學討論(Ｃ)大明在臨時動議提出想法希望有人附署(Ｄ)主席未依正確的議事程序進行班會流程</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>走廊的消防警鈴大作影響會議秩序</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>小華想提出新議案讓班上同學討論</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>大明在臨時動議提出想法希望有人附署</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>主席未依正確的議事程序進行班會流程</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 27 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>嘉義阿里山國民中小學鄒族學童與高雄巴楠花部落小學布農族學童，雙方進行原住民族藝術交流，兩校學童在校園中彩繪鄒族圖騰，重現部落的古老傳說，也勾起了學童、家長的原鄉情感和對傳統文化的遙想。上述活動顯示部落的存在對原住民族有何種意義？(Ａ)傳承文化與身分認同的根源(Ｂ)承擔對弱勢族人的照顧責任(Ｃ)成為族人與祖靈溝通的管道(Ｄ)促進原鄉生活圈的觀光效益</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>傳承文化與身分認同的根源</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>承擔對弱勢族人的照顧責任</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>成為族人與祖靈溝通的管道</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>促進原鄉生活圈的觀光效益</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q28" data-answer="D">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 28 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>阿美族導演林光亮耗費4年時間拍攝《織羅之羽》紀錄片，藉由舉行成年儀式的過程，探討因時代變遷，年輕人外流，阿美族文化面臨傳承的困境。由上述可知，林導演拍攝此片的動機應為下列何者？(Ａ)推動改革傳統文化以順應社會變遷(Ｂ)喚醒漢人對於原住民族文化的認同(Ｃ)鼓勵原住民族尊重社會的主流文化(Ｄ)凸顯社會變遷帶來的傳統文化危機</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>推動改革傳統文化以順應社會變遷</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>喚醒漢人對於原住民族文化的認同</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>鼓勵原住民族尊重社會的主流文化</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>凸顯社會變遷帶來的傳統文化危機</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q29" data-answer="C">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 29 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>許多住在都市的原住民族，基於各種原因，不會講原住民族語。政府為提高原住民族對於傳統語言文化的傳承，每年都會舉辦原住民族語言能力認證，鼓勵原住民族取得母語能力證明。政府的此項作為是在嘗試解決原住民族的何種問題？(Ａ)傳統領域的爭議(Ｂ)部落經濟的停滯(Ｃ)文化傳承的流失(Ｄ)文化與法律衝突</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>傳統領域的爭議</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>部落經濟的停滯</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>文化傳承的流失</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>文化與法律衝突</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="自我成長與終身學習" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 30 題</span><h2>七上 4-1　自我成長與終身學習</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>百川參加一場演講，下列是該場演講中的相關內容。根據內容判斷，該主講者最可能是在強調下列何者的重要性？曾有語言學家估計，約每兩週就有一種語言死亡。還有學者悲觀的認為，五十年後，約有三千種語言或方言消失，他感嘆的說：當語言死亡以後，那個群體的特有知識就此喪失，也關上了一扇可以觀察世界的獨特窗戶。(Ａ)家庭如何發揮各種功能？(Ｂ)法律如何保障少數族群？(Ｃ)族群如何確保文化傳承？(Ｄ)政府如何界定本土語言？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>家庭如何發揮各種功能？</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>法律如何保障少數族群？</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>族群如何確保文化傳承？</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>政府如何界定本土語言？</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 31 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>高雄市茂林區的萬山部落居民，以語言、文化不同於魯凱族，爭取正名為我國的第17族「歐布諾伙族」。下列何種做法最有助其居民依《原住民族基本法》提出集體意見，並獲得政府重視？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>發起集會遊行以鼓勵居民參加</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>召開部落會議以形成族人共識</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>應依法辦理地方性的公民投票</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>規劃語言課程以傳承部落文化</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 32 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>日治時期，日本人曾以軟硬兼施的方式促使原本居住於山區的原住民族遷徙。但搬到較低海拔的原住民遭遇傳染病時，部落的醫師因為無法取得過去部落周邊既有的草藥，對許多疾病無法即時進行醫治，造成死傷。上述內容最能說明下列何項概念？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>原住民族語言與文化傳承息息相關</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>原住民族欲透過祖靈信仰趨吉避凶</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>部落即是原住民族生產分配的中心</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>原住民族文化與土地關係密不可分</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q33" data-answer="D">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 33 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>一位講者在演講中提到：「部落裡的每戶人家會推派一人，以此組成換工團體，成員輪流到彼此家中田地工作，使部落形成經濟共同體，而生產出的小米每十把要留一把納貢給部落領袖，目的是用來照顧獨居缺乏工作能力的族人。」上述內容最能反映部落對於原住民族的何項意義？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>延續歲時祭儀</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>傳統信仰中心</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>基本政治組織</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>生產分配中心</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="校園權利與學生自治" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 34 題</span><h2>七上 4-2　校園權利與學生自治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>學者提及：「過去學校制定校規時，學生沒有表達意見的機會，若學生不滿師長的決議，有時會發起抗爭，而現今校務會議必須有學生代表出席，師生可共同參與討論，反而可以避免後續出現衝突。」根據上述論點，下列何者作法最符合其精神？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>應確保師生人性尊嚴皆受法律的保障</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>應維護學生受教權與參與社團的權利</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>應保障學生以民主形式參與學生自治</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>應明訂獎懲辦法以防範校園霸凌事件</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="校園權利與學生自治" id="q35" data-answer="D">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 35 題</span><h2>七上 4-2　校園權利與學生自治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>某小組成員針對課堂研究主題，提出各自蒐集的資料進行討論，其部分討論內容如下圖。根據討論內容判斷，當時討論的主題最可能為以下何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>為何個人有探索潛能與追求理想生活的責任？</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>如何實踐國民的學習義務促使國家永續發展？</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>為何學校會是個人學習社會規範的正式管道？</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>如何保障學生在校園的身體自主權與學習權？</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q36" data-answer="A">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 36 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>小鐸製作了一份關於會議規範的問答集，想提供同學參考，如下表，但在校對時老師發現僅有一處解答正確，其他都需修改，請問下列何項編號的解答是正確的？編號問題解答Q1如何在班會前提案？書面提出，經1人以上附署Q2誰負責宣布開會？由司儀宣布會議開始Q3事情表決同票怎麼辦？主席以抽籤方式決定Q4有人喧鬧影響秩序怎麼辦？提出秩序問題請主席制止</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>Q1</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>Q2</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>Q3</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>Q4</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="校園權利與學生自治" id="q37" data-answer="C">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 37 題</span><h2>七上 4-2　校園權利與學生自治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>「韓國有一種新興職業叫做『校園暴力解決師』，負責護送受到校園暴力的學生上、下學，並協助蒐集校園霸凌證據。同時也有推出『霸凌保險』，讓家長可以在孩子受霸凌時，以此支付訴訟與醫療費用。」根據上述內容推論，韓國政府可能最應加強對下列何者的保障？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>學生的財產與隱私</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>校園的性別平等</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>學生的人格發展權</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>校園的學生自治</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="校園權利與學生自治" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 38 題</span><h2>七上 4-2　校園權利與學生自治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>某場公聽會中，有老師參與發言：「學生在課堂中搗亂導致其他同學無法專心上課，該如何依法有效處理呢？若在上課時間單獨輔導學生，又會影響到剩下的同學，該怎麼辦呢？」根據該位老師的發言判斷，其主要關心的議題應為以下何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>如何公平分配教育資源？</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>如何避免學生校園霸凌？</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>如何保障不同學生的權益？</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>如何發揮學校社會化功能？</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q39" data-answer="B">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 39 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>我國戶政機關原本拒絕原住民單獨以羅馬拼音登記姓名，但經法院根據《憲法》、《國家語言發展法》判決戶政機關敗訴，原住民族可單獨使用族語姓名登記。此項判決所代表的意涵，何者說明最適當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>打破我國過去以羅馬拼音為主的姓名制度</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>落實原住民族語具有國家語言的法律地位</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>認同原住民族的權利應該優先於其他族群</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>保障原住民族在經濟地位教育資源的弱勢</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="部落" id="q40" data-answer="D">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 40 題</span><h2>七上 4-6　部落</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>學者在演講中提出：「我國的原住民為何從『九族』逐漸演變成16族，甚至還有增加的趨勢？其實是因為過去的九族，是人類學家與統治者自行分類並命名產生的。直到近年原住民族才有機會提出自己希望的族群分類與名稱。」根據上述內容，該學者提出的近年趨勢，有助於達成以下何項目的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q41" data-answer="A">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 41 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>有關這次班會中，每位會議角色所負責的職責，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>大明負責裁決權宜問題與秩序問題</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>志勇負責宣達從開會到散會的流程</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>小美應詳實記錄會議且不參與表決</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>導師不參與表決但應發表討論意見</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 42 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>會議中主席採用的表決順序應為以下何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q43" data-answer="D">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 43 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>在圖中黑板上的投票票數產生後，緊接著下列何種情形的發生，最符合開班會的流程與規定？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>提出權宜問題要求解決會議中喧嘩</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>主席透過自己加入投票使結果產生</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>提出秩序問題要求同票時重新表決</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>主席採用抽籤的方式決定最後結果</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q44" data-answer="D">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 44 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>在會議中，主席對與會同學提到的「甲」應為以下何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>動議</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>提案</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>附議</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>附署</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="班會與會議程序" id="q45" data-answer="D">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 45 題</span><h2>七上 4-3　班會與會議程序</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>會議中的「乙」最可能為以下何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>秩序問題</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>書面提案</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>權宜問題</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>臨時動議</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 上 七年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 七上第三次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 七上第三次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+

@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生物 七上第三次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>生物 七上第三次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 上 七年級第三次段考試題，收錄 46 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 46</span></div>
+<main>
+<article class="card" data-chapter="刺激、受器與動器" id="q1" data-answer="B">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 1 題</span><h2>5-1①　刺激、受器與動器</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>下列何者不是因為「視覺暫留」所造成的現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>煙火在空中呈現出絢麗的圖案</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>滴入水中的墨汁逐漸均勻散布至整杯水中</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>綿綿春雨如細絲般地降落地面</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>卡通影片中的卡通人物表現出可愛的動作。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="內分泌系統" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 2 題</span><h2>5-2　內分泌系統</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>小玉於野外看到一隻青竹絲，嚇得拔腿就跑，此時他體內的激素將發生何種變化？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>胰島素減少</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>副甲狀腺素減少</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>腎上腺素增加</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>甲狀腺素減少。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="動物的行為" id="q3" data-answer="B">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 3 題</span><h2>5-3①　動物的行為</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>許多動物對於環境的刺激，會產生趨向或背離的反應，這是什麼現象的表現？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>向性</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>趨性</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>反射作用</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>觸發運動。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 4 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>下列何者為小軒所表現出的生物恆定性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>每天放學，都會玩手遊一小時</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>每到生物課，都會興趣盎然、特別專心</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>到第四節課時，肚子總是咕嚕、咕嚕地叫</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>放學時，都會走同一條路回家。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q5" data-answer="A">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 5 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>人體在劇烈運動後，呼吸、脈搏次數和血壓的變化，對於維持人體生理作用的恆定性有何意義？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>加速氧氣的提供和二氧化碳的排出</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>加速氧氣的提供，減慢二氧化碳的排出</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>減慢氧氣的提供，加速二氧化碳的排出</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>減慢氧氣的提供和二氧化碳的排出。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q6" data-answer="C">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 6 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>呼吸作用的最重要生理功能為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>使生物體獲得氧氣</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>使生物體能排出二氧化碳</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>提供生物體所需能量</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>提供生物體所需養分。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 7 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>小藍利用已萌芽的綠豆進行實驗，裝置如右圖。30分鐘後由漏斗倒入一杯清水，同時觀察澄清石灰水的變化。下列何者是實驗中倒入清水的目的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>清洗錐形瓶</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>將瓶內的氣體擠入試管中</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>促使綠豆生長並快速產生氧氣</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>促使綠豆生長並快速產生二氧化碳。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="排泄與水分的恆定" id="q8" data-answer="D">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 8 題</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>沛沛比較人體血液中的尿素與二氧化碳班級：在「流出甲器官後」的濃度變化，結果如附表所示。根據上述，推測甲器官最可能是下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>膀胱</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>肝臟</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>肺臟</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>腎臟。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="神經系統的構造與功能" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 9 題</span><h2>5-1②　神經系統的構造與功能</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>「植物人」與「腦死」是以哪個構造是否仍具有功能而分？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>丁。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="植物對環境的感應" id="q10" data-answer="C">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 10 題</span><h2>5-3②　植物對環境的感應</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>下表為植物向性和觸發運動的比較，何項正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q11" data-answer="A">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 11 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>關於呼吸作用所釋出的氣體，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>可使乾燥的氯化亞鈷試紙變為粉紅色</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>與本氏液混合並隔水加熱會變成綠色</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>可使混濁石灰水變澄清</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>可使碘液變成藍黑色。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="排泄與水分的恆定" id="q12" data-answer="D">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 12 題</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>在細胞中胺基酸代謝產生的代謝廢物比脂肪酸和葡萄糖要多了「X」物質，此物質在人體可以繼續代謝產生毒性較小的「Y」物質。關於X、Y物質的敘述下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>X物質為二氧化碳</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>Y物質肝糖</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>Y物質在腎臟產生</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>Y物質可以通過尿液排出體外。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="動物的行為" id="q13" data-answer="B">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 13 題</span><h2>5-3①　動物的行為</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>下列何者為動物的學習行為？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>飛蛾撲火</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>導盲犬引領視障者避開障礙物</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>候鳥集體遷徙</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>人類打噴嚏。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="植物對環境的感應" id="q14" data-answer="D">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 14 題</span><h2>5-3②　植物對環境的感應</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>子路將一盆栽植物幼苗，如附圖所示倒吊起來，並控制光照方向，數天後觀察幼苗生長的方向，應是下列何圖？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 15 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>上課中有同學問：「老師，草履蟲也會行呼吸作用嗎？」老師回答：「當然也會呀！」由以上對話判斷，關於草履蟲的描述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>草履蟲應該有肺臟</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>草履蟲應該有呼吸器官系統</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>草履蟲應該有葉綠體</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>草履蟲需要產生能量才能存活。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="動物的行為" id="q16" data-answer="B">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 16 題</span><h2>5-3①　動物的行為</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>「百蟲蟄伏，靜居閉戶。」指冬天時有些動物會躲藏在土中不食不動。下列哪一種行為與文中體溫調控的模式最相似？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>鳥類飛往溫暖地區過冬</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>青蛙躲入泥土中蟄伏過冬</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>人類穿厚重衣服抵禦寒風</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>北極熊利用脂肪儲存能量過冬。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="動物的行為" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 17 題</span><h2>5-3①　動物的行為</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>盛恩家的小狗很聽話，每次手拿食物叫牠坐下，牠總是貪吃地流著口水乖乖坐下。有關小狗的行為描述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>流口水、坐下都是反射作用</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>流口水是學習行為、坐下是反射作用</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>流口水、坐下都是學習行為</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>流口水是反射作用、坐下是學習行為。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人體的呼吸系統與呼吸運動" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 18 題</span><h2>6-1②　人體的呼吸系統與呼吸運動</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>關於咳嗽時咳出氣體的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>肋骨上升，胸腔變大</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>肋骨上升，橫膈下降</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>肋骨下降，胸腔變大</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>肋骨下降，橫膈上升。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="神經傳導路徑與反射" id="q19" data-answer="C">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 19 題</span><h2>5-1③　神經傳導路徑與反射</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>瑋瑋不小心把熱湯翻倒在手上，迅速將手縮回。此動作的神經傳遞路徑與下列何者最為相似呢？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>曉芳在寫字時聽到老師點名，馬上舉手</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>明明聞到燒焦味，立刻跑去廚房檢查</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>家豪被蜜蜂螫到腳，迅速移開腳步</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>小芳坐在教室裡，肚子餓時決定去買點心。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="人體的呼吸系統與呼吸運動" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 20 題</span><h2>6-1②　人體的呼吸系統與呼吸運動</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>呼吸次數的快慢，是由血液中的成分甲，刺激中樞乙所調節，則甲、乙分別為何？(Ａ)甲為氧氣，乙為大腦(Ｂ)甲為二氧化碳，乙為大腦(Ｃ)甲為氧氣，乙為腦幹(Ｄ)甲為二氧化碳，乙為腦幹。()</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>甲為氧氣，乙為大腦</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>甲為二氧化碳，乙為大腦</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>甲為氧氣，乙為腦幹</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>甲為二氧化碳，乙為腦幹。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刺激、受器與動器" id="q21" data-answer="D">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 21 題</span><h2>5-1①　刺激、受器與動器</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>阿丸在點貢丸湯的時候特別請老闆不要加香菜，因為他覺得香菜味道很噁心，但老闆卻說：「哪會？香菜明明就很香！」。根據上述對香菜味道的不同感受是在哪個部位產生？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>鼻子</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>感覺神經</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>腦幹</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>大腦。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q22" data-answer="C">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 22 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>寒流來襲，小智煮了牛肉火鍋來禦寒。當牛肉進入小智博士體內後，哪一個步驟會釋放最多能量？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>蛋白質在小腸內被消化成胺基酸</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>胺基酸被血液送至全身各處</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>粒線體將胺基酸代謝分解成二氧化碳、水還有氨</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>氨被肝臟轉化變成尿素。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q23" data-answer="C">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 23 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>都市規劃幾乎以水泥地為主，造成路樹生活環境排水不佳。常見連日大雨後路樹的根部潰爛造成路樹倒塌。水泥地對於路樹根部生長造成什麼影響？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>提供更穩定的支撐</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>幫助樹木吸收更多水分</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>阻礙根部氧氣進入，導致根部壞死</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>加快根部吸收養分的速度。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q24" data-answer="A">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 24 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>人體吸入的氧氣，最後是在下列何處被消耗掉？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>細胞</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>肺部</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>血液</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>鼻腔。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血糖的恆定" id="q25" data-answer="A">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 25 題</span><h2>6-2　血糖的恆定</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>附圖為某慢性病人與正常人在空腹8小時後，各自喝下一杯高濃度的葡萄糖液，在2小時內的血糖濃度變化。已知此病人的某一種激素分泌異常，推論其最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>胰島素分泌不足</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>升糖素分泌不足</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>生長素分泌過量</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>腎上腺素分泌過量。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q26" data-answer="B">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 26 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>如圖為鴨跖草下表皮及細胞內兩種特定生理作用。何者為正確的配對？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>甲細胞可以進行反應</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>乙細胞可以進行反應</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>甲細胞只能進行反應二</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>乙細胞只能進行反應一()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="排泄與水分的恆定" id="q27" data-answer="B">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 27 題</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>某位患者的尿液檢查顯示有蛋白質的存在，下列哪一個器官異常最可能導致這種情況？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>丁。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="體溫的恆定" id="q28" data-answer="B">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 28 題</span><h2>6-4　體溫的恆定</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>某種生物在體溫偏低時，會有肌肉顫抖的生理表現，該生物可能還具有何種特徵？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>體表具有鱗片</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>身體具有羽毛</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>用鳃進行氣體交換</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>缺乏肺臟。2 ()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="內分泌系統" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 29 題</span><h2>5-2　內分泌系統</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>碘是製造甲狀腺素的主要原料，攝取不足無法合成足量的甲狀腺素，則會導致如圖的症狀，故民國56年開始，政府全面在食鹽中添加碘。下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>碘攝取不足會導致甲狀腺素大量增加</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>飲食中缺碘會影響細胞的代謝作用</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>有甲狀腺機能亢進的人要多攝食含碘食物</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>碘攝取充足會導致甲狀腺腫脹。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 30 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>動植物呼吸作用的比較，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="動物的行為" id="q31" data-answer="D">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 31 題</span><h2>5-3①　動物的行為</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>海鷗雛鳥一生下來之後就展現啄的行為。雛鳥啄了母鳥鳥喙上的紅點，鳥媽媽就會從胃裡吐些食物出來餵雛鳥吃。下列哪個行為和鳥媽媽餵食的行為最為類似？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>導盲犬指引盲人走路</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>黑猩猩比手語</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>看見綠燈立即通過</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>灰頸冠鶴跳求偶舞。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="排泄與水分的恆定" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 32 題</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>如圖為壁虎的糞便，已知白色結晶為含氮廢物，推測該含氮廢物為？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>氨</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>尿酸</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>尿素</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>胺基酸()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血糖的恆定" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 33 題</span><h2>6-2　血糖的恆定</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-1-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>「若食物中所含的糖分容易被人體快速吸收，則會使血糖急遽上升，而引起某激素分泌增加，進而造成血糖快速下降，甚至形成餐後血糖過低的現象。」根據上述，有關此激素的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>是由肝臟分泌的胰島素</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>是由肝臟分泌的升糖素</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>是由胰島分泌的胰島素</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>是由胰島分泌的升糖素。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 34 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>哪幾組的綠豆大部分已經萌芽？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>甲乙丙，因為綠豆有照光</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>甲丙丁，因為都放在乾燥的環境</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>乙戊己，根據石灰水混濁的程度</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>乙丙戊，根據綠豆都放置於室溫的環境。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q35" data-answer="B">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 35 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>關於澄清石灰水的混濁的解釋，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>光照會造成石灰水混濁的現象</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>石灰水的混濁程度反應了綠豆呼吸作用的效率</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>澄清石灰水混濁程度僅與溫度有關</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>呼吸作用的效率與萌芽無關，石灰水的混濁程度只是偶然現象。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="恆定性與呼吸作用" id="q36" data-answer="B">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 36 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>關於實驗結論，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="神經系統的構造與功能" id="q37" data-answer="C">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 37 題</span><h2>5-1②　神經系統的構造與功能</h2></div></div>
+  <div class="context"><strong>題組（第 37～39 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-37-39.png" alt="第 37～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>陳伯伯的神經系統何處受損？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>丁。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="神經系統的構造與功能" id="q38" data-answer="B">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 38 題</span><h2>5-1②　神經系統的構造與功能</h2></div></div>
+  <div class="context"><strong>題組（第 37～39 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-37-39.png" alt="第 37～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>神經周邊神經的主要功能是什麼？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>指揮大腦的所有運作</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>負責感知外界刺激，並傳達訊息到中樞神經</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>負3責讓人體的肌肉放鬆</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>儲存人體的記憶。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="神經系統的構造與功能" id="q39" data-answer="A">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 39 題</span><h2>5-1②　神經系統的構造與功能</h2></div></div>
+  <div class="context"><strong>題組（第 37～39 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-37-39.png" alt="第 37～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>陳伯伯因糖尿病導致的周邊神經病變，可能出現哪些問題？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="內分泌系統" id="q40" data-answer="D">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 40 題</span><h2>5-2　內分泌系統</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>根據內分泌系統圖中，女性雄性激素的來源為？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>甲和乙</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>丙和丁</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>己和辛</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>丁和辛。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="內分泌系統" id="q41" data-answer="A">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 41 題</span><h2>5-2　內分泌系統</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>根據文章內容，女性進行重量訓練對肌肉生長的主要原因是什麼？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>刺激生長激素分泌，促進肌肉生長</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>提高體內碳水化合物的利用率</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>刺激腎上腺分泌大量雄性激素</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>增加內分泌器官數量()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="內分泌系統" id="q42" data-answer="A">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 42 題</span><h2>5-2　內分泌系統</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>生長激素是由人體哪一個內分泌器官分泌的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刺激、受器與動器" id="q43" data-answer="C">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 43 題</span><h2>5-1①　刺激、受器與動器</h2></div></div>
+  <div class="context"><strong>題組（第 43～44 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-43-44.png" alt="第 43～44 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>品嚐者喝完咖啡再喝白開水時，發現水的味道變得甜甜的，這種現象可能的原因是什麼？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>咖啡中的酸味和苦味對味覺造成刺激，使得飲用水時感覺更甜</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>咖啡中的甜味殘留在口腔中，使水的甜味更突出</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>連續品嚐多杯咖啡後，味覺疲勞使得品嚐水時的敏感度下降，感覺水更甜</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>咖啡中的焦糖化成分與水中的礦物質結合，產生甜味感覺。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="刺激、受器與動器" id="q44" data-answer="B">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 44 題</span><h2>5-1①　刺激、受器與動器</h2></div></div>
+  <div class="context"><strong>題組（第 43～44 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-43-44.png" alt="第 43～44 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>如丙咖啡的評分數為60，則寧寧給甲、乙兩種咖啡的評分數值應為：</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>甲＞乙</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>甲＜乙</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>甲</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>乙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="體溫的恆定" id="q45" data-answer="B">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 45 題</span><h2>6-4　體溫的恆定</h2></div></div>
+  <div class="context"><strong>題組（第 45～46 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-45-46.png" alt="第 45～46 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>下列選項中，哪一組配對正確描述了皮膚的結構與其對恆定性的作用？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>表皮含有毛囊，通過汗液分泌調節體溫</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>真皮含有血管，通過調節血流幫助維持體溫</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>皮下組織形成角質層，防止水分蒸發</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>真皮由脂肪組成，主要負責保溫與水分儲存。()</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="體溫的恆定" id="q46" data-answer="C">
+  <div class="q-head"><span class="num">46</span><div><span class="source">仁愛國中 113 上 七年級第三次段考 第 46 題</span><h2>6-4　體溫的恆定</h2></div></div>
+  <div class="context"><strong>題組（第 45～46 題）</strong><div class="figure"><img src="img/renai113-1-exam3/ctx-45-46.png" alt="第 45～46 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-1-exam3/q46.png" alt="第 46 題題目"></div><p class="stem" hidden>燒傷患者的皮膚屏障功能受損，醫生會立即給燒傷患者補充水分，原因為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q46" value="A"><span class="letter">A</span><span>幫助傷口快速癒合，減少疼痛</span></label><label class="option"><input type="radio" name="q46" value="B"><span class="letter">B</span><span>能減少體溫，防止發燒</span></label><label class="option"><input type="radio" name="q46" value="C"><span class="letter">C</span><span>有助於恢復水分平衡，避免身體器官受損</span></label><label class="option"><input type="radio" name="q46" value="D"><span class="letter">D</span><span>能刺激汗腺增生，促進散熱。4</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 上 七年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('生物 七上第三次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='生物 七上第三次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
