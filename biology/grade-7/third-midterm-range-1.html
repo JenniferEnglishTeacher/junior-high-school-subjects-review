@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生物 七上第三次段考範圍練習卷（1）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:560px}.figure.missing{border:1px dashed #c9a86a;background:#fff8e8;border-radius:12px;padding:10px 14px;color:#73581c;font-size:.94rem}.figure.missing p{margin:0}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>生物 七上第三次段考範圍練習卷（1）</h1><p>七年級上學期第三次段考範圍（神經、內分泌、行為與感應、恆定性：呼吸、血糖、排泄、體溫）生物練習卷（1），共 31 題（單選 20 題＋題組 4 組 11 題，含附圖），依主題分 7 區，每區開頭有重點整理表；6 題推理題附「🧭 引導解題」；選完答案立即顯示正確答案與詳解；全部作答完可下載錯題詳解 DOCX（只收答錯的題目）。題號沿用原卷。</p><nav class="jump"><a href="#s1">神經系統與感覺（5-1）</a><a href="#s2">內分泌系統（5-2）</a><a href="#s3">動物行為與植物感應（5-3）</a><a href="#s4">恆定性與呼吸（6-1）</a><a href="#s5">血糖的恆定（6-2）</a><a href="#s6">排泄與水分的恆定（6-3）</a><a href="#s7">體溫的恆定（6-4）</a><a href="third-midterm-range-2.html">練習卷（2） →</a></nav></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 31</span></div>
+<main>
+<section class="sec-head" id="s1"><h3>1. 神經系統與感覺（5-1）</h3><p>共 5 題（原卷第 10、17、19、28、29 題）</p><p class="kw">重點：受器→感覺神經→中樞→運動神經→動器；感覺在大腦產生；反射由脊髓（或腦幹）控制，不經大腦思考；皮膚只能感覺「相對」溫度（感覺疲勞）</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>受器與動器</td><td>受器接受刺激（眼、耳、皮膚）；動器做出反應（肌肉、腺體）</td></tr><tr><td>中樞神經</td><td>大腦：感覺、思考、記憶、語言、意識動作；小腦：平衡與協調；腦幹：呼吸、心跳、血壓（偵測血中 CO₂）；脊髓：反射中樞、傳導訊息</td></tr><tr><td>周圍神經</td><td>腦神經（連接腦，如眼、耳）、脊神經（連接脊髓，如手、腳）</td></tr><tr><td>意識動作</td><td>受器→感覺神經→（脊髓）→大腦→（脊髓）→運動神經→動器；經練習可縮短反應時間</td></tr><tr><td>反射</td><td>受器→感覺神經→脊髓→運動神經→動器，不經大腦，反應快；痛覺仍在大腦產生</td></tr><tr><td>感覺疲勞</td><td>手先泡熱水再放溫水覺得冷；先泡冷水再放溫水覺得熱 → 皮膚只測出溫度的改變</td></tr></table></div></div></section>
+<article class="card" data-chapter="5-1③ 神經傳導路徑與反射" id="q10" data-answer="D">
+          <div class="q-head"><span class="num">10</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 10 題｜107教育會考</span><h2>5-1③　神經傳導路徑與反射</h2></div></div>
+          <p class="stem">小湘在街上看到久違的好朋友，興奮地立即揮手打招呼。下列與上述過程相關的神經系統運作之敘述，何者正確？</p>
+          <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;看到好友揮手，有經過思考嗎？&quot;, [&quot;有，是意識動作&quot;, &quot;沒有，是反射&quot;], 0, &quot;想打招呼是自己決定的。&quot;, &quot;意識動作，由大腦控制&quot;], [&quot;這個過程的受器是？&quot;, [&quot;眼睛&quot;, &quot;手部肌肉&quot;], 0, &quot;受器負責接受刺激（看到好友）。&quot;, &quot;眼睛；手部肌肉是動器&quot;], [&quot;揮手的命令由哪種神經傳到肌肉？&quot;, [&quot;感覺神經&quot;, &quot;運動神經&quot;], 1, &quot;把命令送到動器的是運動神經。&quot;, &quot;運動神經 → 選 (D)&quot;]]"></div></details>
+          <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>立即揮手是屬於反射作用</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>此過程的受器是在手部肌肉</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>興奮的感覺是由感覺神經產生</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>揮手的命令是由運動神經傳遞</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">(A)遇見好友而揮手為大腦控制的意識行為；(B)受器為眼睛，手部肌肉為動器；(C)興奮的感覺為中樞神經(大腦)所產生；(D)揮手為大腦發出命令，經由運動神經傳遞到動器(手部肌肉)。</p></div>
+        </article>
+<article class="card" data-chapter="5-1③ 神經傳導路徑與反射" id="q17" data-answer="A">
+          <div class="q-head"><span class="num">17</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 17 題｜93基本學測一</span><h2>5-1③　神經傳導路徑與反射</h2></div></div>
+          <p class="stem">添文將右手放入甲杯水中立刻收回，感覺滾燙疼痛;之後再將右手放入乙杯水中，感覺清涼而疼痛減輕。下列敘述何者錯誤？</p>
+          <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;痛的感覺在哪裡產生？&quot;, [&quot;脊髓&quot;, &quot;大腦&quot;], 1, &quot;所有感覺都在大腦產生。&quot;, &quot;大腦，所以 (A) 錯&quot;], [&quot;手放進甲杯立刻收回，屬於？&quot;, [&quot;反射&quot;, &quot;意識動作&quot;], 0, &quot;沒想就收回。&quot;, &quot;反射，(C) 對&quot;], [&quot;熱由高溫傳到低溫，甲燙、乙涼，傳播順序？&quot;, [&quot;甲→手→乙&quot;, &quot;乙→手→甲&quot;], 0, &quot;燙的甲杯最熱。&quot;, &quot;(D) 對；錯誤的是 (A)&quot;]]"></div></details>
+          <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>痛的感覺在脊髓產生</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>甲杯水溫高於乙杯水溫</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>手立刻收回是一種反射動作</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>熱量的傳播途徑為：甲杯水→手→乙杯水</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(A)錯：痛覺和所有感覺都在大腦產生，脊髓只是反射中樞和傳導路徑；(B)甲杯感覺滾燙、乙杯感覺清涼，所以甲杯水溫較高；(C)手碰到燙水立刻收回，不經大腦思考，是反射；(D)熱由高溫傳到低溫：甲杯水→手→乙杯水。（本題解析為本站撰寫）</p></div>
+        </article>
+<article class="card" data-chapter="5-1③ 神經傳導路徑與反射" id="q19" data-answer="A">
+          <div class="q-head"><span class="num">19</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 19 題</span><h2>5-1③　神經傳導路徑與反射</h2></div></div>
+          <p class="stem">大山駕車上班的途中，突然「看到前方有事故，立即踩煞車」。請問下列關於「」中行為的敘述何者正確？</p>
+          <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;看到事故才踩煞車，有經過大腦判斷嗎？&quot;, [&quot;有&quot;, &quot;沒有&quot;], 0, &quot;要先看懂前方有事故。&quot;, &quot;意識動作，中樞是大腦，不能節省腦力&quot;], [&quot;受器是眼睛，眼睛連接哪一種神經？&quot;, [&quot;腦神經&quot;, &quot;脊神經&quot;], 0, &quot;眼睛在頭部，直接連到腦。&quot;, &quot;感覺神經屬腦神經，(D) 錯&quot;], [&quot;多練習開車，反應時間會？&quot;, [&quot;縮短&quot;, &quot;不變&quot;], 0, &quot;熟能生巧。&quot;, &quot;可縮短 → 選 (A)&quot;]]"></div></details>
+          <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>若經過練習，可縮短反應時間</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>是一個可節省腦力的反應</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>控制中樞為小腦</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>神經傳導途徑中的感覺神經元和運動神經元都屬於脊神經</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(B)這是意識行為，無法節省腦力；(C)控制中樞為大腦；(D)受器為眼睛，故感覺神經元屬於腦神經。</p></div>
+        </article>
+<article class="card" data-chapter="5-1① 刺激、受器與動器" id="q28" data-answer="D">
+          <div class="q-head"><span class="num">28</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組三第 1 小題（第 28 題）</span><h2>5-1①　刺激、受器與動器</h2></div></div>
+          <div class="context"><strong>題組三</strong><p>有甲、乙、丙三杯水，甲杯水溫45℃，乙杯水溫與室溫相同，丙杯水溫12℃，左手放入甲杯，右手放入丙杯，三分鐘後，兩手同時移入乙杯。試根據所提供的資料，回答下列問題：</p></div><p class="stem">經過三分鐘後，同時將兩手移入乙杯的感覺為何？</p>
+          <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;左手先泡 45℃ 熱水，再放室溫水，溫度是變高還是變低？&quot;, [&quot;變高&quot;, &quot;變低&quot;], 1, &quot;從熱的換到比較涼的。&quot;, &quot;左手覺得冷&quot;], [&quot;右手先泡 12℃ 冷水，再放室溫水，覺得？&quot;, [&quot;熱&quot;, &quot;冷&quot;], 0, &quot;從冷的換到比較暖的。&quot;, &quot;右手覺得熱&quot;], [&quot;所以答案是？&quot;, [&quot;左手冷、右手熱&quot;, &quot;左手熱、右手冷&quot;], 0, &quot;皮膚只感覺得到溫度的改變。&quot;, &quot;選 (D)&quot;]]"></div></details>
+          <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>兩手皆感到熱</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>兩手皆感到冷</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>左手感到熱，右手感到冷</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>左手感到冷，右手感到熱</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">甲杯較乙杯溫度高，因此左手感覺冷，丙杯較乙杯溫度低，因此右手感覺熱，故選(D)。</p></div>
+        </article>
+<article class="card" data-chapter="5-1① 刺激、受器與動器" id="q29" data-answer="A">
+          <div class="q-head"><span class="num">29</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組三第 2 小題（第 29 題）</span><h2>5-1①　刺激、受器與動器</h2></div></div>
+          <div class="context"><strong>題組三</strong><p>有甲、乙、丙三杯水，甲杯水溫45℃，乙杯水溫與室溫相同，丙杯水溫12℃，左手放入甲杯，右手放入丙杯，三分鐘後，兩手同時移入乙杯。試根據所提供的資料，回答下列問題：</p></div><p class="stem">承上題，關於此實驗結果的敘述，下列何者正確？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>手無法測知真正的溫度，只能察覺溫度的改變</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>手部皮膚中的受器非常不敏感</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>手只能測出高於室溫的溫度而已</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>手只能測出低於室溫的溫度而已</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">此時可知手可以感覺相對溫度，而無法感知真正溫度。</p></div>
+        </article>
+<section class="sec-head" id="s2"><h3>2. 內分泌系統（5-2）</h3><p>共 7 題（原卷第 5、14、21、22、23、24、25 題）</p><p class="kw">重點：激素由內分泌腺製造、靠血液運送，量少就有效，但過多或過少都不好；腦垂腺是內分泌腺的總指揮</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>腺體</th><th>激素與功能</th></tr><tr><td>腦垂腺</td><td>生長激素（促進生長）；分泌促進激素，調控甲狀腺等其他內分泌腺</td></tr><tr><td>甲狀腺</td><td>甲狀腺素：促進代謝與生長發育；過多→焦慮、消瘦；幼年不足→矮小、智能低落</td></tr><tr><td>副甲狀腺</td><td>副甲狀腺素：調節血鈣濃度</td></tr><tr><td>腎上腺</td><td>腎上腺素：心跳加快、血壓上升、血糖升高（緊急時）</td></tr><tr><td>胰島</td><td>胰島素：降低血糖；升糖素：升高血糖；胰島素不足→糖尿病</td></tr><tr><td>性腺</td><td>睪丸、卵巢：性激素，男女不同，影響第二性徵</td></tr></table></div></div></section>
+<article class="card" data-chapter="5-2 內分泌系統" id="q5" data-answer="A">
+          <div class="q-head"><span class="num">05</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 5 題</span><h2>5-2　內分泌系統</h2></div></div>
+          <p class="stem">下列哪些激素的分泌情形，會直接影響個體的生長？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>生長激素、甲狀腺素</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>副甲狀腺素、腎上腺素</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>甲狀腺素、腎上腺素</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>甲狀腺素、胰島素</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">生長激素與甲狀腺素兩者皆能控制個體的生長發育。</p></div>
+        </article>
+<article class="card" data-chapter="5-2 內分泌系統" id="q14" data-answer="C">
+          <div class="q-head"><span class="num">14</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 14 題</span><h2>5-2　內分泌系統</h2></div></div>
+          <p class="stem">老鼠的腦垂腺被切除後，其甲狀腺機能就衰退，主要原因為何？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>腦垂腺和甲狀腺間的神經被切斷</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>缺乏生長激素影響甲狀腺的發育</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>沒有刺激甲狀腺分泌的激素</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>大腦功能發生異常</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">腦垂腺又稱為內分泌腺的總指揮，可分泌促進激素，影響其他的內分泌腺，故選(C)。</p></div>
+        </article>
+<article class="card" data-chapter="5-2 內分泌系統" id="q21" data-answer="A">
+          <div class="q-head"><span class="num">21</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組一第 1 小題（第 21 題）</span><h2>5-2　內分泌系統</h2></div></div>
+          <div class="context"><strong>題組一</strong><p>附圖是人體的內分泌系統位置圖，試回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g1.png" alt="題組1附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">何種腺體具有調控其他內分泌腺的功能，被稱為內分泌系統的總指揮？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>己</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">甲是腦垂腺、乙是副甲狀腺、丙是甲狀腺、丁是腎上腺、戊是胰島、己是性腺（睪丸）。 腦垂腺具有調控其他內分泌腺的功能，被稱為人體內分泌腺系統的總指揮，故選甲。</p></div>
+        </article>
+<article class="card" data-chapter="5-2 內分泌系統" id="q22" data-answer="D">
+          <div class="q-head"><span class="num">22</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組一第 2 小題（第 22 題）</span><h2>5-2　內分泌系統</h2></div></div>
+          <div class="context"><strong>題組一</strong><p>附圖是人體的內分泌系統位置圖，試回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g1.png" alt="題組1附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">與生長發育關係最密切的腺體有哪幾項？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>丙丁戊</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>丁戊己</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>甲丙己</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">甲是腦垂腺、乙是副甲狀腺、丙是甲狀腺、丁是腎上腺、戊是胰島、己是性腺（睪丸）。 與生長發育有關的是甲.腦垂腺（生長激素）、丙.甲狀腺（甲狀腺素）和己.性腺。</p></div>
+        </article>
+<article class="card" data-chapter="5-2 內分泌系統" id="q23" data-answer="C">
+          <div class="q-head"><span class="num">23</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組一第 3 小題（第 23 題）</span><h2>5-2　內分泌系統</h2></div></div>
+          <div class="context"><strong>題組一</strong><p>附圖是人體的內分泌系統位置圖，試回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g1.png" alt="題組1附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">糖尿病是由於哪一種腺體分泌異常所引起的？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>丙</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>丁</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>戊</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>己</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">甲是腦垂腺、乙是副甲狀腺、丙是甲狀腺、丁是腎上腺、戊是胰島、己是性腺（睪丸）。 糖尿病是因為胰島分泌的胰島素分泌異常，故選戊（C）。</p><p class="key"><strong>解題關鍵：</strong>戊是胰島，分泌胰島素；胰島素不足會造成糖尿病。</p></div>
+        </article>
+<article class="card" data-chapter="5-2 內分泌系統" id="q24" data-answer="D">
+          <div class="q-head"><span class="num">24</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組一第 4 小題（第 24 題）</span><h2>5-2　內分泌系統</h2></div></div>
+          <div class="context"><strong>題組一</strong><p>附圖是人體的內分泌系統位置圖，試回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g1.png" alt="題組1附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">何種內分泌腺體會因性別而異？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>丙</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>丁</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>己</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">甲是腦垂腺、乙是副甲狀腺、丙是甲狀腺、丁是腎上腺、戊是胰島、己是性腺（睪丸）。 性腺會因性別而異，故選己。</p></div>
+        </article>
+<article class="card" data-chapter="5-2 內分泌系統" id="q25" data-answer="C">
+          <div class="q-head"><span class="num">25</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組一第 5 小題（第 25 題）</span><h2>5-2　內分泌系統</h2></div></div>
+          <div class="context"><strong>題組一</strong><p>附圖是人體的內分泌系統位置圖，試回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g1.png" alt="題組1附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">某些不肖業者會在減肥藥中添加某種激素，使消費者能快速減重，但卻有焦慮、煩躁的症狀出現，則業者所添加的激素是從何處分泌的？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>丁</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">甲是腦垂腺、乙是副甲狀腺、丙是甲狀腺、丁是腎上腺、戊是胰島、己是性腺（睪丸）。 甲狀腺素可以增進細胞新陳代謝，但會出現神經緊張、煩躁等症狀，故選丙。</p></div>
+        </article>
+<section class="sec-head" id="s3"><h3>3. 動物行為與植物感應（5-3）</h3><p>共 5 題（原卷第 6、8、11、12、18 題）</p><p class="kw">重點：動物對刺激的反應是「趨性」（趨光、背光）；植物是「向性」（向光、背地）；學習能力和大腦（神經系統）發達程度有關；開花受光週期控制</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>動物行為</td><td>本能（與生俱來）、學習（經驗）；神經系統越發達（如哺乳類、黑猩猩）學習能力越強，但仍受大腦發達程度限制</td></tr><tr><td>趨性</td><td>動物朝向或遠離刺激移動：蚯蚓往暗處 → 背光行為</td></tr><tr><td>向性</td><td>植物的生長反應：莖向光、背地（向上長）；根向地、向溼；向光生長有利光合作用</td></tr><tr><td>光週期</td><td>短日照植物（菊花，秋天開）：延長照光 → 延後開花；長日照植物（夏天開）：延長黑暗 → 延後開花</td></tr><tr><td>實驗變因</td><td>操縱變因＝刻意改變的（光線）；應變變因＝觀察結果（分布位置）；控制變因＝保持相同（箱子、數量）</td></tr></table></div></div></section>
+<article class="card" data-chapter="5-3① 動物的行為" id="q6" data-answer="C">
+          <div class="q-head"><span class="num">06</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 6 題</span><h2>5-3①　動物的行為</h2></div></div>
+          <p class="stem">學習能力與神經系統的發達與否有關，請問下列哪一種動物的學習能力最強？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>海馬</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>蟾蜍</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>黑猩猩</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>水母</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">黑猩猩屬於哺乳動物，神經系統較為發達，其餘的動物則神經系統較為簡單，故學習能力有限。</p></div>
+        </article>
+<article class="card" data-chapter="5-3② 植物對環境的感應" id="q8" data-answer="A">
+          <div class="q-head"><span class="num">08</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 8 題</span><h2>5-3②　植物對環境的感應</h2></div></div>
+          <p class="stem">植物朝向有光的方向生長，其主要目的為下列何者？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>藉以提高光合作用的效率</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>照光以增加葉片溫度，使植物體內的酵素活化</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>藉以使水分大量蒸散</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>可使葉片更具有光澤，以吸引昆蟲</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">植物的莖朝光源方向生長（向光性），能讓葉片照到更多光，提高光合作用的效率。（本題解析為本站撰寫）</p></div>
+        </article>
+<article class="card" data-chapter="5-3① 動物的行為" id="q11" data-answer="D">
+          <div class="q-head"><span class="num">11</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 11 題</span><h2>5-3①　動物的行為</h2></div></div>
+          <p class="stem">以養育、教育人的方法來飼養黑猩猩，初期也許可見成效，但幾年後將發現，其學習能力遠不如人類，其主要原因為何？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>教養方式不對</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>語言隔閡</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>生活環境不同</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>受大腦發達程度的限制</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">神經系統中的大腦發達程度會影響學習能力。</p></div>
+        </article>
+<article class="card" data-chapter="5-3② 植物對環境的感應" id="q12" data-answer="B">
+          <div class="q-head"><span class="num">12</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 12 題</span><h2>5-3②　植物對環境的感應</h2></div></div>
+          <p class="stem">若想讓秋天（晝短夜長）開花的菊花延遲到新年後才開，請問應如何控制？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>在夏天時縮短照光時數</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>在秋天時延長光照時數</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>增加水分的供應</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>提高環境溫度</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">菊花需光照時間短、黑暗時間長才得以開花，故秋天時不要讓菊花開花，即在秋天延長光照，就可延後開花。</p></div>
+        </article>
+<article class="card" data-chapter="5-3② 植物對環境的感應" id="q18" data-answer="C">
+          <div class="q-head"><span class="num">18</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 18 題</span><h2>5-3②　植物對環境的感應</h2></div></div>
+          <p class="stem">原本在夏天（日照時間較長）開花的植物，若要使其延後開花，該如何處理？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>停止澆水</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>多施肥料</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>延長黑暗時間</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>增加光照時間</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">在較長時間的光照下會開花，因此將黑暗時間延長，縮短光照時間，就能延後開花。</p></div>
+        </article>
+<section class="sec-head" id="s4"><h3>4. 恆定性與呼吸（6-1）</h3><p>共 2 題（原卷第 1、20 題）</p><p class="kw">重點：所有活細胞白天晚上都行呼吸作用（粒線體）；只有綠色細胞能行光合作用（葉綠體）；CO₂ 使澄清石灰水變混濁</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>呼吸作用</td><td>葡萄糖＋氧 → 二氧化碳＋水＋能量；在粒線體進行，日夜不停</td></tr><tr><td>光合作用</td><td>只在有葉綠體的綠色細胞進行 → 能行光合作用的細胞比能行呼吸作用的少</td></tr><tr><td>植物換氣</td><td>葉的氣孔、莖的皮孔、根的表皮細胞</td></tr><tr><td>動物呼吸構造</td><td>魚、蝌蚪：鰓；鳥、爬蟲類（鱷魚）、哺乳類：肺；蛙成體：肺＋皮膚</td></tr><tr><td>檢驗</td><td>CO₂：澄清石灰水變混濁；水：藍色氯化亞鈷試紙變粉紅色</td></tr></table></div></div></section>
+<article class="card" data-chapter="6-1① 恆定性與呼吸作用" id="q1" data-answer="A">
+          <div class="q-head"><span class="num">01</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 1 題</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+          <p class="stem">關於植物行呼吸作用的敘述，下列何者正確？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>植物白天、晚上都行呼吸作用</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>植物的呼吸作用是消耗二氧化碳，產生氧氣</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>在葉綠體中進行</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>植物呼吸時，可利用葉的表皮細胞來交換氣體</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(A)植物不論黑夜白天都需要能量，所以會一直進行呼吸作用；(B)呼吸作用會消耗氧氣、產生二氧化碳；(C)呼吸作用在粒線體中進行；(D)植物可利用葉的氣孔、莖的皮孔及根的表皮細胞來交換氣體。</p></div>
+        </article>
+<article class="card" data-chapter="6-1① 恆定性與呼吸作用" id="q20" data-answer="C">
+          <div class="q-head"><span class="num">20</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 20 題｜111教育會考</span><h2>6-1①　恆定性與呼吸作用</h2></div></div>
+          <p class="stem">一株植物含有不同類型的細胞，以榕樹為例，關於其可行光合作用的細胞數目(甲)與可行呼吸作用的細胞數目(乙)之比較及其原因，下列何者最合理？</p>
+          <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;哪種細胞能行光合作用？&quot;, [&quot;有葉綠體的綠色細胞&quot;, &quot;所有細胞&quot;], 0, &quot;根細胞是白色的。&quot;, &quot;只有綠色細胞&quot;], [&quot;哪種細胞能行呼吸作用？&quot;, [&quot;只有綠色細胞&quot;, &quot;幾乎所有活細胞&quot;], 1, &quot;每個細胞都需要能量，都有粒線體。&quot;, &quot;幾乎所有細胞&quot;], [&quot;所以甲（光合）和乙（呼吸）的細胞數？&quot;, [&quot;甲小於乙&quot;, &quot;甲大於乙&quot;], 0, &quot;能行光合作用的只是一部分細胞。&quot;, &quot;甲＜乙，因部分細胞沒有葉綠體 → 選 (C)&quot;]]"></div></details>
+          <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>甲大於乙，因植物的部分細胞不具有粒線體</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>甲小於乙，因植物的部分細胞不具有粒線體</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>甲小於乙，因植物的部分細胞不具有葉綠體</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>甲等於乙，因植物細胞皆具有葉綠體與粒線體</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">植物細胞中，僅綠色細胞具有葉綠體可行光合作用，而幾乎所有細胞皆具有粒線體以行呼吸作用，故甲小於乙。</p></div>
+        </article>
+<section class="sec-head" id="s5"><h3>5. 血糖的恆定（6-2）</h3><p>共 5 題（原卷第 2、3、7、30、31 題）</p><p class="kw">重點：吃飯後血糖升高是因為吸收葡萄糖；接著胰島素增加使血糖下降；飢餓時升糖素增加，肝糖分解成葡萄糖</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>情況</th><th>身體的調節</th></tr><tr><td>進食後</td><td>養分消化吸收 → 血糖上升 → 胰島素分泌增加 → 葡萄糖進入細胞利用或變成肝糖儲存 → 血糖下降</td></tr><tr><td>飢餓時</td><td>血糖下降 → 胰島素減少、升糖素增加 → 肝糖分解成葡萄糖 → 肝糖減少（最先被消耗）</td></tr><tr><td>緊張時</td><td>腎上腺素增加 → 血糖上升</td></tr><tr><td>糖尿病</td><td>胰島素不足 → 血糖過高；注射胰島素過量 → 血糖過低（心悸、顫抖），需補充糖</td></tr></table></div></div></section>
+<article class="card" data-chapter="6-2 血糖的恆定" id="q2" data-answer="D">
+          <div class="q-head"><span class="num">02</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 2 題</span><h2>6-2　血糖的恆定</h2></div></div>
+          <div class="figure"><img src="img/third-midterm-range-1/q02.png" alt="第 2 題附圖" loading="lazy" style="max-width:420px"></div><p class="stem">附圖是人體進食後血糖濃度的變化情形，則下列敘述何者正確？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>胰島素在甲階段開始大量作用</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>乙到丙階段，血糖濃度上升是因為血液中的肝糖轉變為葡萄糖</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>丙階段時體內的腎上腺素開始作用</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>丙到丁階段，血糖進入細胞，被細胞利用或儲存</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">(A)(C)在丙階段時胰島素開始大量作用；(B)血糖濃度上升是因葡萄糖被小腸絨毛吸收進入血液中的緣故。</p></div>
+        </article>
+<article class="card" data-chapter="6-2 血糖的恆定" id="q3" data-answer="A">
+          <div class="q-head"><span class="num">03</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 3 題</span><h2>6-2　血糖的恆定</h2></div></div>
+          <p class="stem">下列激素中，何者具有能提高血糖濃度的功能？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>腎上腺素</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>甲狀腺素</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>胰島素</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>生長激素</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">腎上腺分泌的腎上腺素，可促使心跳加快、血壓上升，並增加血糖濃度。</p></div>
+        </article>
+<article class="card" data-chapter="6-2 血糖的恆定" id="q7" data-answer="B">
+          <div class="q-head"><span class="num">07</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 7 題｜114教育會考</span><h2>6-2　血糖的恆定</h2></div></div>
+          <div class="figure"><img src="img/third-midterm-range-1/q07.png" alt="第 7 題附圖" loading="lazy" style="max-width:420px"></div><p class="stem">一群健康成人吃了等量的食物甲或乙後，平均血糖濃度的變化如附圖。已知健康成人空腹平均血糖濃度約為90 mg/dL，根據此圖推論，下列何者最合理？</p>
+          <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;甲、乙哪一條血糖上升得比較快、比較早？&quot;, [&quot;甲&quot;, &quot;乙&quot;], 0, &quot;看 0～50 分鐘哪條線先衝高。&quot;, &quot;甲在約 40 分鐘就到最高點&quot;], [&quot;血糖升高時，身體會增加哪種激素來降血糖？&quot;, [&quot;胰島素&quot;, &quot;升糖素&quot;], 0, &quot;升糖素是讓血糖升高的。&quot;, &quot;胰島素&quot;], [&quot;所以哪一種食物會更早讓胰島素增加？&quot;, [&quot;甲&quot;, &quot;乙&quot;], 0, &quot;血糖先升高的，胰島素就先增加。&quot;, &quot;甲比乙早 → 選 (B)&quot;]]"></div></details>
+          <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>進食後，甲比乙更早導致升糖素分泌量增加</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>進食後，甲比乙更早導致胰島素分泌量增加</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>進食後，乙比甲更早導致升糖素分泌量增加</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>進食後，乙比甲更早導致胰島素分泌量增加</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">由圖可知，吃下食物甲後的血糖濃度上升速度較吃下食物乙快，會更早使胰島素分泌量增加以降低血糖濃度，故選(B)。</p></div>
+        </article>
+<article class="card" data-chapter="6-2 血糖的恆定" id="q30" data-answer="D">
+          <div class="q-head"><span class="num">30</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組四第 1 小題（第 30 題）</span><h2>6-2　血糖的恆定</h2></div></div>
+          <div class="context"><strong>題組四</strong><p>附圖是人體在進食後的四個小時內，血糖濃度的變化情形，試依據此圖回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g4.png" alt="題組4附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">進食後的一個小時內，造成血糖濃度上升的原因是什麼？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>因儲存在肝臟和肌肉中的肝糖轉變成葡萄糖，使血糖濃度升高</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>因升糖素的分泌增加，使血糖濃度升高</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>因胰島素的分泌增加，使血糖濃度升高</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>因食物中的養分經消化和吸收後，造成血糖濃度升高</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">進食後一小時內，因食物被消化和吸收，造成血糖濃度上升。</p></div>
+        </article>
+<article class="card" data-chapter="6-2 血糖的恆定" id="q31" data-answer="B">
+          <div class="q-head"><span class="num">31</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組四第 2 小題（第 31 題）</span><h2>6-2　血糖的恆定</h2></div></div>
+          <div class="context"><strong>題組四</strong><p>附圖是人體在進食後的四個小時內，血糖濃度的變化情形，試依據此圖回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g4.png" alt="題組4附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">進食兩小時後，血糖濃度開始下降，下列何者不是造成血糖濃度降低的原因？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>因胰島素分泌增加所造成</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>因升糖素分泌增加所造成</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>血液中的葡萄糖大量進入細胞內，提供細胞利用</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>因血液中的葡萄糖轉變成肝糖儲存</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">進食後兩小時，因胰島素的分泌增加，使血糖進入細胞內利用，或轉換成肝糖儲存在肌肉、肝臟，所以血糖濃度降低。</p></div>
+        </article>
+<section class="sec-head" id="s6"><h3>6. 排泄與水分的恆定（6-3）</h3><p>共 5 題（原卷第 4、13、15、26、27 題）</p><p class="kw">重點：腎臟過濾血液形成尿液 → 輸尿管 → 膀胱 → 尿道；CO₂ 由肺排出不是腎臟；缺水時腦產生口渴、尿量減少</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>含氮廢物</td><td>蛋白質代謝產生 → 在肝臟轉成尿素 → 由腎臟排出</td></tr><tr><td>泌尿系統</td><td>腎臟（過濾血液、形成尿液，壞了要洗腎）→ 輸尿管（只輸送）→ 膀胱（暫存、收縮排尿）→ 尿道</td></tr><tr><td>水分恆定</td><td>血液濃度高（缺水）→ 腦的中樞產生口渴、排尿減少；天冷流汗少 → 排尿增加</td></tr><tr><td>防止水分散失</td><td>昆蟲外骨骼、爬蟲類鱗片與骨板、人類皮膚角質、植物葉表角質層、仙人掌針狀葉；青蛙皮膚不能防止散失</td></tr><tr><td>植物適應乾旱</td><td>根系又廣又深，有助吸收水分</td></tr></table></div></div></section>
+<article class="card" data-chapter="6-3 排泄與水分的恆定" id="q4" data-answer="A">
+          <div class="q-head"><span class="num">04</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 4 題</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+          <p class="stem">當人體缺乏水分時，為何會產生口渴的感覺？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>高濃度的血液流經腦部</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>高濃度的血液流經腎臟</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>低濃度的血液流經腦部</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>低濃度的血液流經腎臟</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">當血液中的水分太少(血液濃度高)時，腦部中控制水分恆定的中樞會發出指令，產生口渴的感覺，並藉由喝水補充體內的水分。</p></div>
+        </article>
+<article class="card" data-chapter="6-3 排泄與水分的恆定" id="q13" data-answer="A">
+          <div class="q-head"><span class="num">13</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 13 題</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+          <p class="stem">關於生物恆定性的敘述，下列何者錯誤？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>青蛙的皮膚可以有效防止水分的散失</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>人體血液中的水分減少時，排尿量會減少</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>植物葉表的角質層有防止水分散失的功能</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>人飢餓時血糖會降低，胰島素分泌量會減少</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">青蛙皮膚無法有效防止水分的散失。</p></div>
+        </article>
+<article class="card" data-chapter="6-3 排泄與水分的恆定" id="q15" data-answer="D">
+          <div class="q-head"><span class="num">15</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 15 題</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+          <p class="stem">乾燥環境中的植物，根系在地底下的分布又廣又深，請問造成此現象的原因為何？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>乾燥環境多為砂質土壤，根比較容易鑽到地底下</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>光合作用旺盛，但是根沒有辦法保存養分，只得持續生長</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>根細胞特化成可行光合作用，因此必須藉著分布較廣的根系吸取光線</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>土壤中水分含量稀少，根系分布較廣、較深，能有助於吸收水分</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">(A)與土質無關；(B)光合作用不會特別旺盛；(C)根細胞無法進行光合作用。</p></div>
+        </article>
+<article class="card" data-chapter="6-3 排泄與水分的恆定" id="q26" data-answer="A">
+          <div class="q-head"><span class="num">26</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組二第 1 小題（第 26 題）</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+          <div class="context"><strong>題組二</strong><p>附圖為人體的泌尿系統，請根據此圖回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g2.png" alt="題組2附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">圖中哪一器官可以過濾血液，並將其中的尿素和多餘的水分、鹽類形成尿液？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>丁</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">腎臟可過濾血液，形成尿液。</p></div>
+        </article>
+<article class="card" data-chapter="6-3 排泄與水分的恆定" id="q27" data-answer="C">
+          <div class="q-head"><span class="num">27</span><div><span class="source">七上第三次段考範圍練習卷（1） 題組二第 2 小題（第 27 題）</span><h2>6-3　排泄與水分的恆定</h2></div></div>
+          <div class="context"><strong>題組二</strong><p>附圖為人體的泌尿系統，請根據此圖回答下列問題：</p><div class="figure"><img src="img/third-midterm-range-1/g2.png" alt="題組2附圖" loading="lazy" style="max-width:420px"></div></div><p class="stem">關於此器官系統，下列敘述何者正確？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>尿液排除的路徑是：乙→甲→丙→丁</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>乙具有過濾血液和輸送尿液的功能</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>丙可以收縮將尿液排出</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>口渴時，此器官系統的排尿量會增加</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">尿液排除的路徑為甲→乙→丙→丁；乙僅有輸送尿液的功能；口渴時，此器官系統的排尿量會減少。</p></div>
+        </article>
+<section class="sec-head" id="s7"><h3>7. 體溫的恆定（6-4）</h3><p>共 2 題（原卷第 9、16 題）</p><p class="kw">重點：人是內溫動物，正常體溫約 37℃；天冷 → 血管收縮、顫抖、食慾增加；天熱或發燒 → 流汗、血管擴張</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>情況</th><th>身體的反應</th></tr><tr><td>寒冷</td><td>皮膚微血管收縮（臉色蒼白、減少散熱）、肌肉顫抖產熱、食慾增加；體溫仍維持恆定，不會大幅下降</td></tr><tr><td>炎熱／發燒</td><td>流汗帶走熱量、皮膚微血管擴張散熱</td></tr><tr><td>正常體溫</td><td>成年人約 37℃（約 36.5～37.5℃）；高於 37.5℃ 為發燒</td></tr></table></div></div></section>
+<article class="card" data-chapter="6-4 體溫的恆定" id="q9" data-answer="B">
+          <div class="q-head"><span class="num">09</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 9 題</span><h2>6-4　體溫的恆定</h2></div></div>
+          <p class="stem">新冠肺炎疫情嚴重時期，衛生當局呼籲國人天天量體溫，若體溫有異常必須儘速就醫，請問下列何者是正常成年人的體溫？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>36.1℃</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>37.2℃</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>38.1℃</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>39.3℃</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">一般成年人的體溫多在37℃～37.5℃中間，若體溫高於37.5℃則為發燒、低於36.5℃則為過低。</p></div>
+        </article>
+<article class="card" data-chapter="6-4 體溫的恆定" id="q16" data-answer="D">
+          <div class="q-head"><span class="num">16</span><div><span class="source">七上第三次段考範圍練習卷（1） 第 16 題</span><h2>6-4　體溫的恆定</h2></div></div>
+          <p class="stem">磁鼓島是座終年不停下雪的島嶼，當魯夫一行人剛抵達這座島嶼時，此時的身體反應，下列何者錯誤？</p>
+          
+          <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>皮膚表面微血管內血液量減少</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>肌肉不斷的顫抖、牙齒打顫</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>食慾增加</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>體溫立即大幅下降</span></label></div>
+          <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">(D)人是內溫動物，會維持體溫恆定。</p></div>
+        </article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：七上第三次段考範圍生物練習卷（1）（題目卷與簡答詳解）；答案依原卷簡答，解析依原卷詳解整理，原卷沒有詳解的題目由本站補寫；引導解題、解題關鍵與重點整理為本站撰寫。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('生物七上第三次段考範圍練習卷（1） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='生物七上第三次段考範圍練習卷（1）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
