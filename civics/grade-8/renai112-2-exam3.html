@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 八下第三次段考（仁愛國中 112 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 八下第三次段考（仁愛國中 112 學年）</h1><p>仁愛國中 112 下 八年級第三次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="行政法規與行政罰" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 1 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>下列事件中違反的法律何者有誤？(Ａ)將菸隨意擺放，沒有禁止未滿18歲子女抽菸的家長，違反《兒童及少年福利與權益保障法》(Ｂ)經紀公司將17歲的少女帶去坐檯、陪酒，違反《兒童及少年性剝削防制條例》(Ｃ)阿呆與17歲的網友從事性交易，違反《兒童及少年性剝削防制條例》(Ｄ)夾娃娃機業者在機臺內擺放色情用品，且未禁止兒少夾取，違反《兒童及少年性剝削防制條例》。</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>將菸隨意擺放，沒有禁止未滿18歲子女抽菸的家長，違反《兒童及少年福利與權益保障法》</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>經紀公司將17歲的少女帶去坐檯、陪酒，違反《兒童及少年性剝削防制條例》</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>阿呆與17歲的網友從事性交易，違反《兒童及少年性剝削防制條例》</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>夾娃娃機業者在機臺內擺放色情用品，且未禁止兒少夾取，違反《兒童及少年性剝削防制條例》。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q2" data-answer="A">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 2 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>2011年敘利亞爆發內戰，造成數十萬人傷亡。根據聯合國兒童基金會報告，敘利亞孩童因內戰傷亡、徵召為童兵的數量遽增，有近600萬兒童仰賴人道救援過活。下列何者為聯合國基於保障兒童基本人權，而通過的具體規範？(Ａ)《兒童權利公約》(Ｂ)《世界人權宣言》(Ｃ)《少年事件處理法》(Ｄ)《兒童及少年福利與權益保障法》。</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>《兒童權利公約》</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>《世界人權宣言》</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>《少年事件處理法》</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>《兒童及少年福利與權益保障法》。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q3" data-answer="C">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 3 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>某新聞報導：「以往發生街頭暴力，除由當事人提告傷害罪之外，公權力僅能用社會秩序維護法來裁處，且往往罰錢了事。現在《刑法》修法後，可將公共場所鬧事的人逮捕並判刑期。」這可能帶來什麼改變？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>會增加警方執行公權力的負擔</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>民眾更加忽視公共鬧事的問題</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>可用刑事責任替代原先行政罰</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>《社會秩序維護法》喪失存在意義。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q4" data-answer="A">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 4 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>下列關於行政罰的說明，何項敘述較為正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>行政罰是行政處分的一種方式</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>只有政府官員才會受到行政罰</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>拘留和罰金皆屬於行政罰方式</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>是立法機關對違規者做的裁罰。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q5" data-answer="A">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 5 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>臺灣司法人權進步協會對兒童及少年宣導，網際網路的發達，造成資訊快速散布，保護自己的最佳方式就是「不拍攝」、「不傳送」、「不轉傳」自己或他人的私密影像。教育部也製作相關文宣，希望兒少都能做到自我保護，遇到威脅時勇敢尋求支援。請問：臺灣司法人權進步協會提供兒少自我保護的方式，此方式的層面與下列何者相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>兒童福利聯盟推動兒童福利政策的修訂</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>馬拉拉不畏強權，為爭取兒童權利發聲</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>我國學子自主性發動募款幫助弱勢孩童</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>政府制定保障兒少福利及權益相關法規。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q6" data-answer="C">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 6 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>2020年新型冠狀病毒疫情延燒，臺中市衛生局局長在行動市政會議中，指出有4名居家檢疫者不遵守規範，任意外出，已針對其中2人開罰5萬元，其餘2名民眾也將依規定開罰。局長表示，開罰2例均經警察局及民政局通報蒐證，確定其行為已違反《傳染病防治法》規定：「主管機關對入、出國（境）之人員，得施行健康評估或其他檢疫措施，並得徵收費用。」呼籲進行居家隔離與居家檢疫的民眾，務必確實配合，勿擅離指定住所，以免觸法。根據上文，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>臺中市屬於地方政府「縣市」的層級</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>依照《傳染病防治法》開罰的金錢，稱作罰金</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>負責開罰那些不守防疫規範民眾的是臺中市衛生局</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>被要求居家檢疫是政府做出的一種刑事處分。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 7 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>阿甘和父親相依為命，但由於父子間關係不好。因此一旦阿甘需要錢，就用偷竊解決，這使得他反覆進出少年觀護所。他在17歲時喪父，儘管得以合法打工，但生活仍然困難，雖有社工和朋友的幫忙，仍然無法脫離錢不夠用的困境，甚至一直處在借錢的債務人身分。最後他只好回到那習慣的生活方式─偷；「年紀到了」，則到監獄坐牢班級：服刑期。關於阿甘的故事，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>阿甘是生長在隔代教養家庭的環境</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>喪父前的違法行為屬少年保護事件</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>文中「年紀到了」是指年滿20歲</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>出獄後如再犯罪會被少年法院審判。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政救濟與國家賠償" id="q8" data-answer="D">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 8 題</span><h2>八下 4-2　行政救濟與國家賠償</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>有大客車職業駕照的羅男凌晨喝酒後騎機車，遭員警攔停。員警要求羅男進行酒精濃度測試，但羅男竟趁隙落跑，被依違反《道路交通管理處罰條例》等規定，裁處新臺幣9萬元、吊銷汽車駕照且3年內不得考領駕照，還應參加道路交通安全講習。法律規定交通裁決事件免經訴願程序，可直接提起行政訴訟。因此羅男不服，向法院提起行政訴訟指出，他願接受無照駕駛的裁罰，但職業大客車駕照是他養家餬口的工具，不願遭吊銷。法院審理後，認為吊銷拒絕酒測者的駕照，目的在於避免危險駕駛人繼續駕駛而肇事，影響公共安全，因此駁回羅男訴訟上的請求。根據上文所述，下列敘述何者正確？(Ａ)羅先生受到的行政罰有吊銷汽車駕照、罰鍰、進行酒精濃度測試(Ｂ)法院也是行政機關，較容易與原處分機關立場一致(Ｃ)人民遭受國家侵害權利時，都可以跳過訴願，直接提起行政訴訟(Ｄ)行政機關裁罰時，也須考慮裁罰是否超過必要程度。</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>羅先生受到的行政罰有吊銷汽車駕照、罰鍰、進行酒精濃度測試</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>法院也是行政機關，較容易與原處分機關立場一致</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>人民遭受國家侵害權利時，都可以跳過訴願，直接提起行政訴訟</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>行政機關裁罰時，也須考慮裁罰是否超過必要程度。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q9" data-answer="A">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 9 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>琳琳的父母需工作維持生計，將5歲的她留給祖母來照顧。某天，祖母將琳琳獨自留在家中。她因為無聊開始玩家裡的電話，結果誤撥打了「113」，值班人員開始詢問琳琳問題，發現她只有5歲後，基於職責便將實際情形向上級官員報告，上級立即派員前往琳琳家訪視。訪視人員告知琳琳父母，獨留未滿6歲兒童在家，已觸犯到法律規定。該法規定，父母、監護人或其他實際照顧兒童及少年之人，不得使6歲以下兒童或需要特別看護之兒童及少年獨處或由不適當之人代為照顧。一旦違反規定，疏忽照顧琳琳的人需接受親職教育輔導。不接受親職教育輔導或拒不完成其時數者，處新臺幣3千元以上3萬元以下罰款；經再通知仍不接受者，得按次處罰至其參加為止。根據上文判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>文中事件與「宣導網路內容應分級」相同，屬於保護措施的一環</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>琳琳的年齡在《民法》上屬於限制行為能力人，行為須由法定代理人代為處理</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>依畫線部分，琳琳的父母可能觸犯《民法》的規定</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>疏忽照顧琳琳的人不接受親職教育輔導或拒不完成其時數者，需承擔刑事責任。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q10" data-answer="D">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 10 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>台灣導盲犬協會被檢舉未提供犬隻適當醫療照護，還不當繁殖犬隻，遭台北市動物保護處依違反《動物保護法》裁罰3萬元；協會認為導盲犬屬「經濟動物」，且未收到動保處書面勸導，提告抗罰，台北高等行政法院更一審認為，導盲犬適用《動物保護法》中的「特定寵物」，需依法申報繁殖，且動保員已有勸導，判協會敗訴；上訴後，最高行政法院駁回導盲犬協會上訴，全案確定。根據上文所述，有關導盲犬事件的說明，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>動保處將導盲犬視為經濟動物</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>台灣導盲犬協會須承擔刑事責任</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>此案件第一審法院為最高行政法院</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>動保處裁罰協會3萬元，此處罰為罰鍰。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q11" data-answer="C">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 11 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>公民老師請同學以生活中的新聞為題材，搜尋與行政救濟相關的資料於上課時討論。根據附表內容判斷，哪位同學找到的資料正確? (Ａ)愛羅(Ｂ)海納(Ｃ)張萬(Ｄ)慶美。姓名新聞標題愛羅用LINE租屋也算契約，房東告贏房客海納檢察官起訴黑幫詐欺案件，法官進行判決張萬新開的燒肉店被衛生單位勒令歇業提出訴願慶美某網紅受到網路霸凌，委任律師向法院提出自訴</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 12 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>在民主法治國家中，人民有守法的義務。若違反規定，必須負起相關的責任。附圖中的處罰種類，屬於行政罰的有幾項？(Ａ)4項(Ｂ)5項(Ｃ)6項(Ｄ)7項。罰鍰公布姓名停止營業罰金拘留褫奪公權有期徒刑吊銷證照斷水斷電</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政救濟與國家賠償" id="q13" data-answer="A">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 13 題</span><h2>八下 4-2　行政救濟與國家賠償</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>靜宜每年均依照規定繳稅，而臺北市國稅局卻通知他補繳前年的所得稅，靜宜對這樣的行政處分不服氣。在法律上靜宜可依什麼途徑來保障自己的權利？(Ａ)向財政部提起訴願(Ｂ)向立法院請願(Ｃ)到法院提刑事訴訟(Ｄ)向當地調解委員會申請調解。</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>向財政部提起訴願</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>向立法院請願</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>到法院提刑事訴訟</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>向當地調解委員會申請調解。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政救濟與國家賠償" id="q14" data-answer="A">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 14 題</span><h2>八下 4-2　行政救濟與國家賠償</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>附圖為我國某地區在一段期間內發生的各類訴訟案件統計結果。根據圖中資料判斷，下列哪一項推論最合理？(Ａ)可以調解的案件可能為153件(Ｂ)提起公訴的案件可能為50件(Ｃ)要先進行訴願的案件可能為50件(Ｄ)可以和解的案件可能為195件。</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>可以調解的案件可能為153件</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>提起公訴的案件可能為50件</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>要先進行訴願的案件可能為50件</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>可以和解的案件可能為195件。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政救濟與國家賠償" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 15 題</span><h2>八下 4-2　行政救濟與國家賠償</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>阿滿在電視新聞上看到「遞交請願書」、「提起訴願」的相關報導，進而與班上同學討論「請願」與「訴願」的差異，下列哪一位的解釋最正確？(Ａ)安安：「請願是向警察機關提出，訴願是向司法機關提出。」(Ｂ)和和：「請願為維護公眾及個人權益提出，訴願是因個人權益受損提出。」(Ｃ)平平：「請願以一事一次為限定，訴願若不服可以再提起。」(Ｄ)樂樂：「請願屬集會結社的自由權，訴願則屬司法上的受益權。」</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>安安：「請願是向警察機關提出，訴願是向司法機關提出。」</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>和和：「請願為維護公眾及個人權益提出，訴願是因個人權益受損提出。」</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>平平：「請願以一事一次為限定，訴願若不服可以再提起。」</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>樂樂：「請願屬集會結社的自由權，訴願則屬司法上的受益權。」</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q16" data-answer="A">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 16 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>一家香料公司涉嫌將工業用品加入食用香料之中，並賣給不知情的食品製造商，製成多種商品出售，最後負責人被依詐欺罪起訴判刑，並且科處高額罰金，也必須賠償食品製造商的財產損失。請問：根據上文，下列敘述何者正確？(Ａ)該案件是由檢察官主動實施偵查、起訴的犯罪行為(Ｂ)詐欺罪屬於告訴乃論之罪(Ｃ)負責人必須繳納的罰款是由行政機關依法科處(Ｄ)香料公司負責人必須承擔的法律責任有民事責任、刑事責任、行政責任。</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>該案件是由檢察官主動實施偵查、起訴的犯罪行為</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>詐欺罪屬於告訴乃論之罪</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>負責人必須繳納的罰款是由行政機關依法科處</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>香料公司負責人必須承擔的法律責任有民事責任、刑事責任、行政責任。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 17 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>睿楓遛狗時忘記帶垃圾袋，於是將小狗的糞便棄置路邊，遭警察開罰。根據上述及附圖內容判斷，下列敘述何者正確？(Ａ)睿楓須負起刑事責任(Ｂ)警察開罰單為刑罰處罰(Ｃ)睿楓最高可被法院裁罰6,000元罰鍰(Ｄ)睿楓須承擔的法律責任與無照駕駛的行為相同。</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>睿楓須負起刑事責任</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>警察開罰單為刑罰處罰</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>睿楓最高可被法院裁罰6,000元罰鍰</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>睿楓須承擔的法律責任與無照駕駛的行為相同。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 18 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>松子在知名景點附近開甜點店，暑假期間觀光客大增，他想請鄰家剛剛滿15歲的雅子來打工幫忙，依照《勞動基準法》的規定，他僱用雅子有一些需要遵守的規定，下列哪一項敘述正確？(Ａ)工作時間必須安排在例假日(Ｂ)不得於晚上6點至隔日早上8點的時間內工作(Ｃ)每日工作時間不得超過6小時(Ｄ)若松子違反法律可能有刑罰的處罰。</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>工作時間必須安排在例假日</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>不得於晚上6點至隔日早上8點的時間內工作</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>每日工作時間不得超過6小時</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>若松子違反法律可能有刑罰的處罰。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政救濟與國家賠償" id="q19" data-answer="C">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 19 題</span><h2>八下 4-2　行政救濟與國家賠償</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>某次同學會中，大家聊到曾發生在小薰身上的事件，如附表所示。若僅依年齡判斷，這四件事發生的先後依序應為下列何者？事件內容甲和男友辦理結婚登記，但戶政人員卻說依法還要三個月才能結婚。乙同學給她的生日賀卡寫著：「恭喜妳不再受《兒童及少年福利與權益保障法》保護。丙遇到支持的候選人拜票，她回應說：「我會把人生中的第一票投給你。」丁跑去應徵工讀生，老闆卻說她還差幾天才符合童工的資格。(Ａ)甲、丙、乙、丁(Ｂ)甲、丙、丁、乙(Ｃ)丁、甲、乙、丙(Ｄ)丁、乙、甲、丙。</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>甲、丙、乙、丁</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>甲、丙、丁、乙</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>丁、甲、乙、丙</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>丁、乙、甲、丙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q20" data-answer="B">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 20 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>根據以下資料，在處理少年刑事案件與少年保護事件時，甲、乙、丙三者的身分依序為何？甲：偵查、起訴少年刑事案件。乙：審理少年案件，可要求少年寫悔過書。丙：於假日對少年施以品德教育。(Ａ)少年保護官、檢察官、法官(Ｂ)檢察官、法官、少年保護官(Ｃ)法官、檢察官、少年保護官(Ｄ)少年保護官、法官、檢察官。</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>少年保護官、檢察官、法官</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>檢察官、法官、少年保護官</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>法官、檢察官、少年保護官</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>少年保護官、法官、檢察官。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q21" data-answer="B">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 21 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>斐晴正在整理少年刑事案件的處理流程，下列何者為正確的流程？(Ａ)年滿12～18歲且犯罪情節輕微→少年保護官起訴→少年法院（庭）審理→處以刑罰(Ｂ)年滿14～18歲且犯罪情節重大→檢察官起訴→少年法院（庭）審理→處以刑罰(Ｃ)年滿18歲且犯罪情節重大→檢察官起訴→少年法院（庭）審理→處以保護處分(Ｄ)未滿14歲且犯罪情節輕微→檢察官起訴→少年法院（庭）審理→處以保護處分。</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>年滿12～18歲且犯罪情節輕微→少年保護官起訴→少年法院（庭）審理→處以刑罰</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>年滿14～18歲且犯罪情節重大→檢察官起訴→少年法院（庭）審理→處以刑罰</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>年滿18歲且犯罪情節重大→檢察官起訴→少年法院（庭）審理→處以保護處分</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>未滿14歲且犯罪情節輕微→檢察官起訴→少年法院（庭）審理→處以保護處分。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q22" data-answer="C">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 22 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>民國108年立法院三讀通過《少年事件處理法》部分條文修正草案，我國司法院未來將建置「行政先行」機制，在2023年7月1日後，先由「少年輔導委員會」結合福利、教育、心理、醫療等相關資源，對「曝險少年」施以適當輔導，如評估確有必要，才請求少年法院處理；故未來將實現行政輔導先行，再以司法為後盾，協助「曝險少年」不偏離常軌，不受環境危害。請問：下列何者是辨識所謂「曝險少年」的行為徵兆？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>無正當理由跟追他人，經勸阻不聽</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>經常出入夜店、酒店等場所</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>計畫要偷金飾店的項鍊，買好工具準備偷竊</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>無照駕駛汽車、機車。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q23" data-answer="D">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 23 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 22 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai112-2-exam3/q22.png" alt="第 22 題題目"></div></div><div class="figure qimg"><img src="img/renai112-2-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>承上題，關於上文內容判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>「行政先行」機制是由教育部所建置的制度</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>「行政先行」制度是指「曝險少年」有觸法的情況，先由「少年法院」處理</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>《少年事件處理法》修法後未來只處理14歲以上未滿18歲有觸犯刑罰的兒少案件</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>修法通過後，對於未來「曝險少年」事件能採行「行政先行，司法為後盾」的分工合作精神</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 24 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>11月20日為「世界兒童人權日」，政府舉辦研討會讓司法人員與時俱進認知、學習新的人權，研討會討論的議題有「建構友善兒少出庭制度」、「引進少年修復機制」等。請問：此研討會主題應為下列何者？(Ａ)維護兒少的保護措施(Ｂ)維護兒少的隱私權(Ｃ)維護兒少的司法人權(Ｄ)維護兒少的福利措施。</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>維護兒少的保護措施</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>維護兒少的隱私權</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>維護兒少的司法人權</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>維護兒少的福利措施。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政救濟與國家賠償" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 25 題</span><h2>八下 4-2　行政救濟與國家賠償</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>怡安向臺北市建築管理處聲請核發建築執照，該處遲不發給，耽誤怡安的工地時程，於是怡安經由建管處請求臺北市政府予以救濟。請問：法律上怡安是依什麼途徑來保障自己的權利？(Ａ)向行政法院提出行政訴訟(Ｂ)與建管處進行和解(Ｃ)透過調解委員會進行調解(Ｄ)向原處分機關之上級機關進行訴願。</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>向行政法院提出行政訴訟</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>與建管處進行和解</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>透過調解委員會進行調解</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>向原處分機關之上級機關進行訴願。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q26" data-answer="C">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 26 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>我國訂有《少年事件處理法》，透過有別於成年人的刑事規範，達到對少年的保護。下列哪些情形即適用《少年事件處理法》「保護事件」之規定？(甲)10歲小學生趁無人注意偷走同學購買之偶像周邊商品(乙)12歲小學生經常在放學後至住家附近量販店行竊商品(丙)14歲國中生無正當理由多次攜帶水果刀到校並展示之(丁)18歲大學生與社會人士施用毒品但尚未觸犯刑罰法律。</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>甲乙丙丁</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>乙丙</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>丙丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政救濟與國家賠償" id="q27" data-answer="B">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 27 題</span><h2>八下 4-2　行政救濟與國家賠償</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>餐廳因消防檢查不合規定遭停止營業，若餐廳業者覺得不服，所能進行的權利救濟方式，其類型與下列何者相同？(Ａ)鄰居屢次虐待動物遭處以有期徒刑(Ｂ)高中學生因未參加學校集會而被學校做出記過處分(Ｃ)在公共場合侮辱他人而遭處罰金(Ｄ)向銀行貸款逾期未還錢而被催繳。</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>鄰居屢次虐待動物遭處以有期徒刑</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>高中學生因未參加學校集會而被學校做出記過處分</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>在公共場合侮辱他人而遭處罰金</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>向銀行貸款逾期未還錢而被催繳。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q28" data-answer="C">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 28 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>政府針對某一法律提出修正內容，修正內容如下：「店家提供菸酒、檳榔予兒少者，罰款額度上限由5倍提高為10倍」，藉以加重對兒少不當行為的處罰。請問：下列哪一事件也屬於該法所規定的範疇？(Ａ)16歲俊賢加入黑幫，跟黑幫成員一起對債務人暴力討債(Ｂ)15歲阿敏為賺錢，與人從事有對價之性行為(Ｃ)協助17歲阿忠進修、接受職業訓練或就業(Ｄ)阿彥聘用童工須遵守法定工作時間與相關限制。</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>16歲俊賢加入黑幫，跟黑幫成員一起對債務人暴力討債</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>15歲阿敏為賺錢，與人從事有對價之性行為</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>協助17歲阿忠進修、接受職業訓練或就業</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>阿彥聘用童工須遵守法定工作時間與相關限制。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q29" data-answer="D">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 29 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>岩助和女友阿霞(甲)依法律在兩個以上證人的見證下登記結婚，隨後小孩出生就去(乙)報戶口。但不久後，岩助捲入(丙)夜店性侵事件而遭到起訴，阿霞憤而離婚，帶著小孩(丁)獨自行使親權。面對親友的關心，阿霞回應:我可以工作，小孩的生活費、(戊)義務教育的費用都沒有問題。根據上文內容，哪些是依據「行政法」的規範？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>甲乙丁戊</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>乙丁戊</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>乙戊。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q30" data-answer="B">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 30 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>17歲的力行放學後與同學去撞球場，深夜零時以後還逗留於場內，依照法律規定，兒少的父母及場所的負責人可能會受到什麼處罰？(甲)父母需接受親職教育輔導(乙)父母會被法院剝奪親權(丙)負責人會被法院處以拘役(丁)相關單位會公告負責人姓名。</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>甲丁</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>甲乙丁</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>乙丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q31" data-answer="C">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 31 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>下列四位青少年，哪一位最有可能移送檢察官偵查、起訴，並由少年法院(庭)審理、判決？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>11歲的阿虎打球時打破鄰居家的窗戶</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>16歲的晨豪偷父母的錢去買遊戲點數</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>17歲的阿福與幫派好友殺害債務人</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>20歲的小貞持有毒品並販售給友人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 32 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>某知名藝人在臺灣Metoo浪潮中，遭一名網紅公開爆料並提告，指控其未成年時因嚮往演藝圈，進而認識藝人並交往，卻在非自願情況下被迫發生性行為，還被偷拍私密影像，近來還發生影像外流事件，隨後偵查結果因罪證不足對於強制性交及妨害性隱私的罪行不起訴；然而，藝人還是因違法《甲》法的規定，涉嫌拍攝未成年性交影像，且無故持有並分享給網友而被起訴。關於上文內容判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>《甲》法是指《兒童及少年福利與權益保障法》</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>不起訴處分可排除公共危害的發生，屬於行政管制</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>罪行是否起訴是由法官決定</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>藝人涉嫌拍攝未成年性交影像已構成性剝削行為。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 33 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>小東今年滿15歲，想利用暑假打工，下列哪項是適合他且不違反法律規定的工作？(Ａ) (Ｂ) (Ｃ) (Ｄ)</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q34" data-answer="B">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 34 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>行政院衛福部經過多次會議，研擬納管「虛擬兒少性影像」取得共識，次長接受媒體聯訪表示，兒少性影像、以真人繪製的色情圖畫及人工智慧生成的擬真色情圖畫會依(甲)法規處理；動漫部分，若內容涉及性暴力，相關單位接到申訴就可能依《刑法》移送法辦，此外，若平台業者沒有相關防護措施，讓兒童及少年看到以上內容，則依《乙》法規定進行處罰。根據上文所述，(甲)、(乙)法律分別為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>《性騷擾防治法》、《兒童及少年性剝削防制條例》</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>《兒童及少年性剝削防制條例》、《兒童及少年福利與權益保障法》</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>《社會秩序維護法》、《兒童及少年性剝削防制條例》</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>《兒童及少年福利與權益保障法》、《兒童及少年性剝削防制條例》。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="兒少權益與童工保障" id="q35" data-answer="C">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 35 題</span><h2>八下 5-2　兒少權益與童工保障</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>海仁常在上課打瞌睡，老師在課後關切她的學習狀況，她才說出因爸爸常在喝酒後，將熟睡的她叫醒訓話一整夜，有時還會毆打她，讓她生理、精神上飽受煎熬。依我國法律規定，老師可採取下列何種作法來幫助海仁？(Ａ)請少年法院對海仁施以保護處分(Ｂ)輔導海仁向法院聲請受監護宣告(Ｃ)建議海仁向地方法院聲請保護令(Ｄ)替海仁向地方法院提出刑事告訴。</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>請少年法院對海仁施以保護處分</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>輔導海仁向法院聲請受監護宣告</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>建議海仁向地方法院聲請保護令</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>替海仁向地方法院提出刑事告訴。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q36" data-answer="C">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 36 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>2022年4月時，政府修正《道路交通管理處罰條例》，將「電動自行車」更名為「微型電動二輪車」，加入應領用並懸掛車牌進行管理、投保強制汽車責任保險、年滿14歲才能駕駛等規定，違規者將遭主管機關開罰，並於5月4日由總統公布。由於法規修正後，仍有諸多行政工作需要時間準備，因此政府宣布這些修正規定在2022年11月30日才正式施行。此外，若在修正規定施行前就已持有微型電動二輪車的車主，須在施行後的二年內領用並懸掛車牌，逾期亦將受罰。關於上文內容判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>最晚要在2024年5月3日領用車牌，以免遭受刑事處罰</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>文中政府於2022年4月所做的變革，須公民投票複決</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>政府規定電動自行車要加入車牌進行管理是一種行政管制</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>最晚要在2024年11月30日領用車牌，以免遭受行政處罰。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 37 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>詐騙手法層出不窮，日新月異，有家長日前接到警方電話，被告知懷疑涉嫌電腦洗錢案件，要求到案說明，做完筆錄才驚覺，家中電腦變成詐騙集團的犯案工具，而共犯竟是13歲女兒雅芝，原來雅芝曾在網路發文詢問「如何儲值遊戲幣」等相關問題，結果被詐騙集團盯上，利用「以幫忙轉遊戲幣、送寶物」的話術去說服雅芝，間接完成洗錢。依據新聞報導，以下何者最可能是雅芝未來會遇到的情況？(Ａ)檢察官將對雅芝採取適當的保護處分(Ｂ)雅芝以原告身分出席少年法庭，由少年保護官開庭審理(Ｃ)可依據《刑事訴訟法》，要求雅芝負起詐欺罪的刑事責任(Ｄ)可依據《少年事件處理法》，以少年保護事件處理。</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>檢察官將對雅芝採取適當的保護處分</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>雅芝以原告身分出席少年法庭，由少年保護官開庭審理</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>可依據《刑事訴訟法》，要求雅芝負起詐欺罪的刑事責任</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>可依據《少年事件處理法》，以少年保護事件處理。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q38" data-answer="D">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 38 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>19歲的小安騎機車送貨時，因精神不濟闖紅燈且不慎擦撞在路邊停車的小張，導致小張受到輕傷。此事經由法律程序處理之後，小安與朋友聊起此事，根據以下對話內容，下列相關敘述，何者正確？朋友：「這場車禍你負了哪些責任？」小安：「賠償車主損失花了20000元，闖紅燈違規罰款1800元，輕傷罪科處罰金3000元。」(Ａ)小安屬於限制責任能力者(Ｂ)小安需負起民事責任的金額共計23000元(Ｃ)小安被判處的刑罰中，主刑金額是4800元(Ｄ)小安需負起行政責任金額為1800元。</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>小安屬於限制責任能力者</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>小安需負起民事責任的金額共計23000元</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>小安被判處的刑罰中，主刑金額是4800元</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>小安需負起行政責任金額為1800元。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q39" data-answer="C">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 39 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>雨晨是14歲國中生，加入幫派後不再去學校。某日因幫派與其他幫派發生糾紛，雨晨毆打其他幫派成員，造成對方受重傷而被警方逮捕。依據我國司法制度，以下關於本案的評論何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q40" data-answer="D">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 40 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai112-2-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>右圖為我國2022年各地方法院少年保護事件審理終結情形，其中交付保護處分的案件，又分別可做訓誡、保護管束、安置輔導、感化教育及其他之裁定。請根據圖中資訊研判下列分析何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>未滿14歲少年觸法行為占受理案件之多數</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>交付保護處分的事件中以保護管束的案件最多</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>訓誡與保護管束的實施成效，相較於安置輔導或感化教育明顯更好</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>圖中的處分符合落實保護教化優先刑事懲罰的精神。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q41" data-answer="B">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 41 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai112-2-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai112-2-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>關於上述報導內容，下列說明何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>政府核發登記證或勒令歇業皆是行政罰</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>政府要求領有登記證才能營業是種行政管制</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>政府執行斷絕水電的做法屬於保護處分</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>政府裁處10至50萬元罰款是要業者負起刑事責任。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q42" data-answer="D">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 42 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai112-2-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai112-2-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>依據報導內容，非法旅宿的業主可能會承擔的法律責任有哪些？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>民事責任、刑事責任</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>刑事責任、行政責任</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>民事責任、行政責任</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>民事責任、刑事責任、行政責任。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="行政法規與行政罰" id="q43" data-answer="A">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 43 題</span><h2>八下 4-1　行政法規與行政罰</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai112-2-exam3/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai112-2-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>報導中(甲)與(乙)的差異，下列何種解釋最正確？(Ａ)(甲)屬於行政處分之一，(乙)屬於主刑之一(Ｂ)(甲)的金額較高，(乙)的金額較低(Ｃ)(甲)由法院宣告，(乙)由行政機關依法科處(Ｄ)(甲)補償給受害者，(乙)則繳給政府。</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>(甲)屬於行政處分之一，(乙)屬於主刑之一</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>(甲)的金額較高，(乙)的金額較低</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>(甲)由法院宣告，(乙)由行政機關依法科處</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>(甲)補償給受害者，(乙)則繳給政府。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q44" data-answer="D">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 44 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai112-2-exam3/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai112-2-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>依上述內容判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>本案的賠償屬於主刑中的罰金</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>林姓少年需承擔的法律責任僅有刑事和民事責任</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>本案是透過訴訟外的和解處理糾紛</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>父母須負連帶賠償責任是因為林姓少年屬於限制行為能力人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少年事件處理法" id="q45" data-answer="C">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 112 下 八年級第三次段考 第 45 題</span><h2>八下 5-1　少年事件處理法</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai112-2-exam3/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai112-2-exam3/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>依據少年犯罪的法律，下列何者是處理此案件的合理程序？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>林姓少年已滿14歲，可依據《兒童及少年福利與權益保障法》起訴</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>林姓少年行為明顯屬於重大犯罪情節，起訴後會在普通法院進行審判</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>法官可將林姓少年移送「少年矯正學校」進行隔離模式的教育</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>若送交少年法官偵查，則適用的程序與成年人犯罪的偵查程序相同。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 112 下 八年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 八下第三次段考（仁愛國中 112 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 八下第三次段考（仁愛國中 112 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
