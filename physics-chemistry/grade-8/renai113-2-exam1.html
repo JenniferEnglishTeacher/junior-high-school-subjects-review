@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理化 八下第一次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>理化 八下第一次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 下 八年級第一次段考試題，收錄 40 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 40</span></div>
+<main>
+<article class="card" data-chapter="化學變化與粒子觀點" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 1 題</span><h2>1-1①　化學變化與粒子觀點</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>下列敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學變化與粒子觀點" id="q2" data-answer="A">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 2 題</span><h2>1-1①　化學變化與粒子觀點</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>冰融化成水、雙氧水分解產生氧氣、石灰溶於水、呼吸作用、碳酸氫鈉受熱分解、水蒸氣凝結成水滴。上述情況，屬於吸熱的化學變化者有幾項？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="質量守恆定律" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 3 題</span><h2>1-1②　質量守恆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>「木炭在空氣中燃燒後，質量減少了」，關於此現象的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>燃燒反應放出熱量，不適用於質量守恆定律</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>化學反應若產生氣體，則不遵守質量守恆定律</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>物理變化遵守質量守恆定律，而燃燒屬於化學變化，會產生新物質，所以不遵守質量守恆定律</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>以上皆非。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="質量守恆定律" id="q4" data-answer="A">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 4 題</span><h2>1-1②　質量守恆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>如右圖，碳酸鈉溶液重a克，氯化鈣溶液重b克，整套裝置總重量w克，則下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>反應後，因有沉澱生成，故稱總重量大於w克。</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>兩種溶液混合後，將產生白色沉澱。</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>將沉澱過濾後稱重，則其重量小於（a＋b）克。</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>兩種溶液顏色皆為無色。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="原子量與分子量" id="q5" data-answer="C">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 5 題</span><h2>1-2①　原子量與分子量</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>下列各物質的分子量，何者正確？(原子量：C＝12、H＝1、O＝16、S＝32、Na＝23）</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>C 2 H 5 OH＝44</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>H 2 SO 4＝88</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>Na 2 CO 3＝106</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學反應式與平衡" id="q6" data-answer="B">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 6 題</span><h2>1-3　化學反應式與平衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>下列化學反應平衡式的寫法，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="質量守恆定律" id="q7" data-answer="C">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 7 題</span><h2>1-1②　質量守恆定律</h2></div></div>
+  <div class="context"><strong>題組（第 7～8 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-7-27.png" alt="第 7～8 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>甲情況所對應的圖形為哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="質量守恆定律" id="q8" data-answer="B">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 8 題</span><h2>1-1②　質量守恆定律</h2></div></div>
+  <div class="context"><strong>題組（第 7～8 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-7-27.png" alt="第 7～8 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>乙情況所對應的圖形為哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="原子量與分子量" id="q9" data-answer="A">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 9 題</span><h2>1-2①　原子量與分子量</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>相同個數的甲元素與乙元素的原子質量比為1：2，而相同個數的乙元素與碳元素的原子質量比為8：3，則甲元素的原子量＝？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學反應式與平衡" id="q10" data-answer="A">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 10 題</span><h2>1-3　化學反應式與平衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>化學反應式：wFe 2 O 3＋xCO→yFe＋zCO 2，關於均衡係數w、x、y、z (最簡單整數)，其總和w＋x＋y＋z＝？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="莫耳與粒子數" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 11 題</span><h2>1-2②　莫耳與粒子數</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>已知水的化學式是H 2 O（H＝1，O＝16），則：</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>1個水分子為18公克。</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>18個水分子為1公克。</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>18個水分子為6×10 23公克。</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>6×10 23個水分子為18公克。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="莫耳與粒子數" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 12 題</span><h2>1-2②　莫耳與粒子數</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>蔡小辰吸了一口110公克的二氧化碳(CO 2)氣體，（原子量：C＝12，O＝16）試問蔡小辰吸了多少莫耳的二氧化碳？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>1.5八年級理化科試卷P1/3班級：</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>二氧化碳通入澄清石灰水中，產生黃色沉澱。</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>3</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>碳酸氫鈉受熱分解會產生二氧化碳氣體。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識電解質" id="q13" data-answer="A">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 13 題</span><h2>3-1　認識電解質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>下列有關鈉離子（Na＋）和鈉原子（Na）的敘述，哪些是正確的？a.原子序相同b.質量數相同c.電子數相同d.質子數相同e.化學性質相同f.鈉原子獲得一個電子，形成鈉離子。</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>abd</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>cef</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>acf</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>abcdef。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識電解質" id="q14" data-answer="C">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 14 題</span><h2>3-1　認識電解質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>「電解質」是因為下列哪一種粒子在水溶液中移動而導電？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>電子</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>質子</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>離子</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>分子。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識電解質" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 15 題</span><h2>3-1　認識電解質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>下列有關電解質的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>家中常見的食鹽、酒精與蔗糖均為電解質</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>鐵可導電，是電解質</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>電解質水溶液中負離子與正離子的數目必須相等以保持電中性</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>電解質水溶液通電時正離子往負極移動、負離子往正極移動造成導電。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學變化與粒子觀點" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 16 題</span><h2>1-1①　化學變化與粒子觀點</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>根據道耳吞的原子說，下列哪一個才是「氫與氧完全反應產生水」的粒子模型圖？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學計量" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 17 題</span><h2>1-4　化學計量</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>1公克氫氣可以和X公克氧氣充分反應生成Y公克水，試問X與Y的值。</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>16，17</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>32，33</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>4，5</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>8，9。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學反應式與平衡" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 18 題</span><h2>1-3　化學反應式與平衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>有一反應式為Al (s)＋HCl (g)→AlCl 3(s)＋H 2(g) (未平衡係數)；在工業上氯化鋁經常用來加快化學反應的速率，它可以由鋁金屬和氯化氫製備而來。假設在反應器中有54公克的鋁及3莫耳的氯化氫，試問能產生氯化鋁多少公克？(原子量：Al＝27，Cl＝35.5) </p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>66.7公克</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>133.5公克</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>163.5公克</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>267.0公克。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學計量" id="q19" data-answer="A">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 19 題</span><h2>1-4　化學計量</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>已知化學反應式：H 2 O 2→H 2 O＋O 2 (未平衡係數)，則17公克的H 2 O 2可分解生成多少公克的氧氣？（原子量：H＝1，O＝16）</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>8</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>16</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>32</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>64公克。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學計量" id="q20" data-answer="B">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 20 題</span><h2>1-4　化學計量</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>右圖為鎂帶燃燒產生氧化鎂的質量關係圖。若取18公克的鎂帶與10公克的氧燃燒，最多可以產生多少公克的氧化鎂？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>15</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>25</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>28</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>30。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="燃燒與元素對氧的活性" id="q21" data-answer="A">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 21 題</span><h2>2-1　燃燒與元素對氧的活性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>關於鎂、鋅、銅的燃燒實驗，下列何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>銅活性小，不易燃燒，加熱時不會發生化學變化</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>燃燒容易程度為：鎂＞鋅＞銅</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>鎂燃燒時，發出強烈白光</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>鋅粉燒至一半，火焰熄滅，可以用針挑開它，使其繼續燃燒。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="燃燒與元素對氧的活性" id="q22" data-answer="B">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 22 題</span><h2>2-1　燃燒與元素對氧的活性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>鎂、鈉、硫、鈣、碳、銅，以上六種物質，燃燒後的生成物，屬於鹼性氧化物者共有幾種？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>2</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>3</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>4</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>5。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="燃燒與元素對氧的活性" id="q23" data-answer="D">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 23 題</span><h2>2-1　燃燒與元素對氧的活性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>郭大胖以燃燒匙取少量硫粉，用酒精燈點燃後，再放入氧氣瓶中燃燒。關於硫粉的燃燒情形，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>火焰呈黃綠色</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>產生無色、無味氣體</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>將燃燒產物溶於水，生成硫酸</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>產生的氣體為二氧化硫。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氧化、還原與氧化劑、還原劑" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 24 題</span><h2>2-2①　氧化、還原與氧化劑、還原劑</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>在「CuO＋H 2→Cu＋H 2 O」反應中，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>CuO被氧化B () H 2被還原</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>Cu對氧的活性較H小</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>由反應式的進行，可以判斷CuO活性小，很安定。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氧化、還原與氧化劑、還原劑" id="q25" data-answer="B">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 25 題</span><h2>2-2①　氧化、還原與氧化劑、還原劑</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>已知鋅（Zn）的活性大於銅（Cu），若無其他物質參與反應，則下列哪一組的物質，經混合加熱後，會發生氧化還原反應？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>Cu＋Zn</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>Zn＋CuO</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>Cu＋ZnO</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>ZnO＋CuO。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氧化、還原與氧化劑、還原劑" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 26 題</span><h2>2-2①　氧化、還原與氧化劑、還原劑</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>把點燃的鎂帶放進二氧化碳的集氣瓶中，發現鎂帶繼續燃燒，反應後瓶壁上有黑色斑點附著。請問下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>鎂可以把二氧化碳還原。</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>瓶壁上黑色斑點為碳。</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>在這反應中CO 2能讓鎂產生氧化的反應。</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>鎂帶燃燒的氧化物溶於水使石蕊試紙呈紅色。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識電解質" id="q27" data-answer="C">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 27 題</span><h2>3-1　認識電解質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>有關氯化鈣(CaCl 2)在水中解離的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>溶液中正、負離子數目相等。</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>接通電路後，Ca會往正極移動。2＋</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>溶液中正、負電荷總電量相等。</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>要接通電流，氯化鈣才會解離。八年級理化科試卷P2/3</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="燃燒與元素對氧的活性" id="q28" data-answer="C">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 28 題</span><h2>2-1　燃燒與元素對氧的活性</h2></div></div>
+  <div class="context"><strong>題組（第 28～30 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-28-40.png" alt="第 28～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>如欲比較各金屬的活性大小，婉玲校長尚需再做下列哪一項實驗？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="燃燒與元素對氧的活性" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 29 題</span><h2>2-1　燃燒與元素對氧的活性</h2></div></div>
+  <div class="context"><strong>題組（第 28～30 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-28-40.png" alt="第 28～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>承上題，若選取之實驗結果為＋，則X、Y、Z、W四種金屬的活性，何者最大？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>X</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>Y</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>Z</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>W。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="燃燒與元素對氧的活性" id="q30" data-answer="B">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 30 題</span><h2>2-1　燃燒與元素對氧的活性</h2></div></div>
+  <div class="context"><strong>題組（第 28～30 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-28-40.png" alt="第 28～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>承28題，XO、YO、ZO、WO四氧化物中，何者最為安定？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>XO</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>YO</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>ZO</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>WO。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氧化、還原與氧化劑、還原劑" id="q31" data-answer="A">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 31 題</span><h2>2-2①　氧化、還原與氧化劑、還原劑</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>生活中常見的氧化還原，容易使其他物質發生氧化作用，不包括下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>二氧化硫</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>次氯酸鈉</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>過氧化氫</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>氧氣。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="燃燒與元素對氧的活性" id="q32" data-answer="A">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 32 題</span><h2>2-1　燃燒與元素對氧的活性</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>X、Y、Z三種金屬元素在氧氣中燃燒的情形為：Y最不易燃燒，X較不易燃燒，Z最容易燃燒；以XO、YO、ZO代表三種金屬的氧化物，將下列各組混合物加熱，哪一組會發生氧化還原反應？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>Z和YO</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>Y和XO</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>X和ZO</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>Y和ZO。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="金屬冶煉與生活應用" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 33 題</span><h2>2-2②　金屬冶煉與生活應用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>煉鐵工業，以鐵礦、煤焦為原料，產生如下之反應：2Fe 2 O 3＋3C→4Fe＋3CO 2，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>煤焦作為燃料，也具有還原鐵礦的能力</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>高爐中所煉製的鐵稱為生鐵，是混合物</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>煤焦的作用在於將Fe還原為Fe 2 O 3</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>Fe 2 O 3具有氧化的能力，將C氧化為CO 2。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="金屬冶煉與生活應用" id="q34" data-answer="D">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 34 題</span><h2>2-2②　金屬冶煉與生活應用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>有關鐵元素的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>生鐵冷凝時，適合作為一般鐵釘﹑鐵絲的材料</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>將生鐵加熱就可變成熟鐵，適宜當作章魚燒鐵盤</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>含碳量：熟鐵＞鋼＞生鐵</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>硬度比較：生鐵＞鋼＞熟鐵。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識電解質" id="q35" data-answer="B">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 35 題</span><h2>3-1　認識電解質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>下列何者為電解質？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>蔗糖</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>氯化鈉</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>酒精</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>銅。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識電解質" id="q36" data-answer="B">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 36 題</span><h2>3-1　認識電解質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>希爸將五種不同的物質溶於水，測試此五種水溶液是否導電，實驗裝置與結果如下圖及下表所示。下列何者正確？物質實驗結果</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>燈泡不亮表示物質難溶於水中C 6 H 12 O 6燈泡不亮</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>NaOH在水中會解離出正、負離子H 2 SO 4燈泡亮</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>C 6 H 12 O 6是電解質KNO 3燈泡亮NaOH燈泡亮</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>燈泡亮表示物質是化合物，燈泡不亮表示物質不是化合物。C 2 H 5 OH燈泡不亮</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識電解質" id="q37" data-answer="A">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 37 題</span><h2>3-1　認識電解質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>下列各物質在水中解離的反應式，正確者有幾項？(甲) KNO 3→K＋NO＋3－(乙) CaCl 2→Ca＋Cl 2 2＋－(丙) H 2 SO 4→H 2＋SO 4＋2－(丁) Mg(OH) 2→Mg＋OH 2＋2－</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>0</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>1</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>2</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>3。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學反應式與平衡" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 38 題</span><h2>1-3　化學反應式與平衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>右圖為一化學反應的示意圖。其中○代表碳原子，●代表氫原子，◎代表氧原子，（原子量：C＝12，H＝1，O＝16），則24克的甲與氧氣完全反應後，會產生丁多少克？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>27</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>36</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>54</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>72。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學計量" id="q39" data-answer="C">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 39 題</span><h2>1-4　化學計量</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>有一平衡的化學反應式：A＋3B→2C。分子量：A為X，B為2，C為17。若將Y克的A和12克的B反應，當B完全用完後，還剩下8克的A。8年21班的子錡忽然忘記怎麼計算了，請你試著幫子錡算出X＝？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>11</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>15</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>28</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>32。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="化學計量" id="q40" data-answer="D">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 下 八年級第一次段考 第 40 題</span><h2>1-4　化學計量</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 39 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-2-exam1/q39.png" alt="第 39 題題目"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>承上題，坐她隔壁的同學品妤則是忘記如何算出Y，請你也幫幫品妤算出Y＝？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>20</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>48</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>56</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>64。八年級理化科試卷P3/3</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 下 八年級第一次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('理化 八下第一次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='理化 八下第一次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
