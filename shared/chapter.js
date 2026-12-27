@@ -12,7 +12,7 @@ if(find)find.addEventListener('input',()=>{const k=find.value.trim().toLowerCase
   $$('.grp').forEach(g=>g.hidden=!$$('.ch',g).some(a=>!a.hidden))});
 // 引導解題
 $$('.gsteps').forEach(box=>{const steps=JSON.parse(box.dataset.steps);let i=0;const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-  (function show(){if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+  (function show(){if(i>=steps.length){box.insertAdjacentHTML('beforeend',`<div class="gdone">✅ 步驟都想出來了！${box.closest('article.pq')?'自己完整算一次，再打開答案核對。':'現在回到下面的選項作答吧。'}</div>`);return}
     const [ask,ch,ok,hint,res]=steps[i];const ord=ch.map((_,k)=>k).sort(()=>Math.random()-.5);
     const d=document.createElement('div');d.className='gstep';
     d.innerHTML=`<div class="ask"><b>步驟 ${i+1}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ord.map(k=>`<button type="button" data-k="${k}">${esc(ch[k])}</button>`).join('')}</div><div class="ghint" hidden></div>`;

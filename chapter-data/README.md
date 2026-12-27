@@ -58,3 +58,7 @@
 數學章節頁依 Jennifer 指定的順序：① 觀看次數最多的 `video_top` 部影片 → ② 概念講解（`notes/`）→ ③ PPT（節的 `ppt`：`[{"t","u","d"}]`，連到講師的總複習互動網頁，只放連結）→ ④ 會考歷屆試題 → ⑤ 模擬考試題 → ⑥ 題庫練習卷（節的 `practice`：`"g7a-2-2#q3"`，題目來自外層 `practice` 指定的 `math/practice/`，同一題出現在多份卷只放一次）→ 錯題。選擇題可批改，非選擇題和題組附答案與解析。沒有 `layout` 的科目照舊。
 
 其他科也可以接練習卷：外層加 `"practice": "<科>/practice"`，節加 `practice` 題號，題目會放在會考題、錯題和模擬考之後，不必改用 `math6`。
+
+## 練習卷計算題的引導解題
+
+新增的數學、理化計算題都要有一步一步的提示（Jennifer，2026-12-27）。在 `chapter-data/<科>/guides.json` 加 `"g7a-ch1-a#q2": [[提問, [選項…], 正解索引, 提示, 這一步的算式], …]`，執行 `python3 tools/add_practice_guides.py <科>`（放進 `<科>/practice/` 各卷），再執行 `python3 tools/build_chapters.py <科>`（章節頁）。非選擇題和題組也會顯示。

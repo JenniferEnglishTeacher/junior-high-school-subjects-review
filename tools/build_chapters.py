@@ -396,7 +396,7 @@ class Practice:
         if q.get('data-ans') and len(opts) == 1:
             n = len(opts[0].select('.opt'))
             return qcard('practice', src, q['data-ans'], [''] * n, stem.decode_contents(), f'<div class="pexp">{expl}</div>', guide_html(guides.get(ref)))
-        return (f'<article class="pq"><div class="src">{e(src)}</div>{stem.decode_contents()}'
+        return (f'<article class="pq"><div class="src">{e(src)}</div>{stem.decode_contents()}{guide_html(guides.get(ref))}'
                 f'<details class="psol"><summary>看答案與解析</summary>{expl}</details></article>')
 
 
