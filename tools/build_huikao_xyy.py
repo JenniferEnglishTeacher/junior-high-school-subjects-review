@@ -128,7 +128,7 @@ def build_questions(wk):
                 exp = f'「{it["ans"]}」讀 {it["zy"]}；{it["df"]}' + (f'<br>出處：{it["src"]}' if it['src'] else '')
                 qs.append(dict(word=word, full=full, answer=it['ans'], explanation=exp))
             stat['shape'] += len(qs)
-            groups.append(dict(id=f'd{dn}-s{gi}', type='match', section=f'第{cnum(dn)}天・字形', title=(zy if items[0]['zy'] == zy else f'形近字（{zy}）'), chars=chars, questions=qs))
+            groups.append(dict(id=f'd{dn}-s{gi}', type='match', section=f'第{cnum(dn)}天・字形', title=(zy if (items[0]['zy'] == zy or '\u3105' <= zy[0] <= '\u3129') else f'形近字（{zy}）'), chars=chars, questions=qs))
         # 字音
         qs = []
         for ii, it in enumerate(d['sound']):
