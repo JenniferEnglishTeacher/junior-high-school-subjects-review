@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地科 九下第一次段考（仁愛國中 113 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>地科 九下第一次段考（仁愛國中 113 學年）</h1><p>仁愛國中 113 下 九年級第一次段考試題，收錄 50 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 50</span></div>
+<main>
+<article class="card" data-chapter="月相" id="q1" data-answer="A">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 1 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>1（）地球上的人們每日看到月球的明亮範圍不同的原因是什麼呢？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>月球和地球的相對位置改變所造成</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>月球和地球的距離改變所造成</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>月球被太陽照射到的面積不同</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>照射月球的光線被地球遮住</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q2" data-answer="B">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 2 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>2（）當地球恰好位於月球與太陽之間時，為何陽光沒有被地球擋住，而在地球上的人仍可以看到滿月？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>因為地球太小無法擋住月球</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>因為月球的軌道面與地球公轉平面並非重合</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>因為地球大氣層反射陽光到月球上</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>因為月球離地球遠，地球無法遮住陽光</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="潮汐" id="q3" data-answer="C">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 3 題</span><h2>7-3③　潮汐</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>3（）下列有關潮汐的敘述，何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>各地每日約有兩次潮汐的漲退</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>連續兩次滿潮所間隔的時間，稱為潮汐週期</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>漲潮是海水面上升至最高水位</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>潮汐是海水受到月球和太陽的萬有引力作用所致</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="潮汐" id="q4" data-answer="B">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 4 題</span><h2>7-3③　潮汐</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>4（）芬芬和洋洋早上8點到達福隆海水浴場玩水，他們觀察當地的海浪變化有下列現象：1)早上10點時，海浪打到沙灘上的位置，比他們8點剛到的時候低。2)中午12點時，海浪打到沙灘上的位置比早上10點時更低了。3)下午2點時，海浪打到沙灘上的位置比中午12點時更高。已知海浪打到沙灘上的位置變化是受到潮汐的影響，根據芬芬的觀察，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>早上8點～早上10點為漲潮期間</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>早上10點～中午12點為退潮期間</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>乾潮時間可能在早上8點～中午10點間</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>滿潮時間可能在中午12點～下午2點間</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的組成與空氣品質" id="q5" data-answer="D">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 5 題</span><h2>3-1①　大氣的組成與空氣品質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>5（）若地球表面沒有大氣的存在，則地球將會發生什麼改變？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>可看到更多美麗的流星</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>太陽紫外線無法入射至地表</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>沒有四季變化</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>沒有天氣變化</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的組成與空氣品質" id="q6" data-answer="A">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 6 題</span><h2>3-1①　大氣的組成與空氣品質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>6（）地球的大氣組成中，何種氣體的含量會隨時間和地點而有較大變動？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>二氧化碳</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>氮氣</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>氧氣</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>氬氣</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="海陸風與季風" id="q7" data-answer="A">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 7 題</span><h2>3-2④　海陸風與季風</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>7（）臺灣冬天盛行的東北季風，會為下列何處帶來較多的雨水？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>花蓮</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>臺中</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>高雄</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>屏東</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氣壓、等壓線與風" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 8 題</span><h2>3-2②　氣壓、等壓線與風</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>8（）空氣的流動會造成風，其流動的方式為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>由氣溫高之處流向氣溫低之處</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>由水氣多之處流向水氣少之處</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>由氣壓高之處流向氣壓低之處</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>由密度小之處流向密度大之處</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="高氣壓與低氣壓" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 9 題</span><h2>3-2③　高氣壓與低氣壓</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>9（）如右圖為北半球某地區空氣流動方向的示意圖，圖中圓圈為等壓線，箭頭表示空氣流動方向。下列對此地區之氣壓、天氣及中心垂直氣流的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>高氣壓，天氣晴朗，氣流向下</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>低氣壓，天氣陰雨，氣流向上</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>低氣壓，天氣陰雨，氣流向下</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>高氣壓，天氣晴朗，氣流向上</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氣團" id="q10" data-answer="D">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 10 題</span><h2>3-3①　氣團</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>10（）有關影響臺灣天氣的兩大氣團性質描述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>大陸氣團冷而溼</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>海洋氣團暖而乾</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>海洋氣團冷而溼</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>大陸氣團冷而乾</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的組成與空氣品質" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 11 題</span><h2>3-1①　大氣的組成與空氣品質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>11（）下列何者不屬於大氣的功能？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>大氣運動調節全球氣候</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>加快熱能自地表散失的速率</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>減緩隕石直接撞擊地球</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>提供生物生存所需的氣體</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="鋒面" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 12 題</span><h2>3-3②　鋒面</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>12（）當冷、暖氣團相遇時，何者會沿鋒面向上爬升而形成雲雨？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>冷空氣</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>暖空氣</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>視鋒面而定</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>視地理位置而定</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="鋒面" id="q13" data-answer="B">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 13 題</span><h2>3-3②　鋒面</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>13（）仁愛島的東北方有一個冷氣團，西南方有一個暖氣團。若冷氣團勢力比暖氣團強而形成鋒面，使島上降雨且變冷，則下列何者最能表示此時該鋒面在地面天氣圖上的位置與方向？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="天氣圖判讀與天氣預報" id="q14" data-answer="C">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 14 題</span><h2>3-3③　天氣圖判讀與天氣預報</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>14（）右圖為某日東亞的地面天氣簡圖，數字代表該等壓線的氣壓值，單位為百帕。甲、乙兩地的海拔高度約為0m，X、Y為兩未知天氣系統，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>甲地氣壓值高於1008百帕</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>乙地氣壓值為1004百帕</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>X為低氣壓，Y為高氣壓</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>甲地天氣主要受Y影響，是晴朗的天氣</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="鋒面" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 15 題</span><h2>3-3②　鋒面</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>15（）下列有關鋒面的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>兩個性質不同的氣團均勻混合後產生鋒面</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>影響臺灣天氣的鋒面主要為暖鋒和冷鋒</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>暖空氣肉眼可看，冷空氣則否，兩者交界處形成冷鋒</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>冷、暖氣團勢力相當時，交界處會形成滯留鋒</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="水氣、雲和降水" id="q16" data-answer="A">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 16 題</span><h2>3-2①　水氣、雲和降水</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>16（）氣候諺語是古人觀察天氣所得到的概論，請判斷諺語「西北雨（午後雷陣雨），落不過田埂」是屬於哪一種降雨類型呢？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>對流雨</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>地形雨</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>鋒面雨</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>颱風雨</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氣壓、等壓線與風" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 17 題</span><h2>3-2②　氣壓、等壓線與風</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>17（）地面的風在北半球有向右偏轉的現象，這是下列何者所造成？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>氣壓變化</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>地球公轉</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>地球自轉</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>月球公轉</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="水氣、雲和降水" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 18 題</span><h2>3-2①　水氣、雲和降水</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>18（）大氣中導致天氣現象變化最重要的因素是下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>二氧化碳</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>水氣</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>氧氣</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>氮氣</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的組成與空氣品質" id="q19" data-answer="B">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 19 題</span><h2>3-1①　大氣的組成與空氣品質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>19（）地球周圍的氣體，大部分都集中在地表附近，主要是受何者的影響？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>木星引力</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>地球引力</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>太陽引力</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>月球引力【地球科學第1頁】○蛇通廣大（神通廣大）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="天氣圖判讀與天氣預報" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 20 題</span><h2>3-3③　天氣圖判讀與天氣預報</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>20（）右圖為中華民國114年3月15日的地面天氣圖，臺灣天氣受此鋒面影響，可能的天氣狀況為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>高溫晴朗</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>午後雷陣雨</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>高溫有雨</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>低溫有雨甲</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="天氣圖判讀與天氣預報" id="q21" data-answer="C">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 21 題</span><h2>3-3③　天氣圖判讀與天氣預報</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 20 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-2-exam1/q20.png" alt="第 20 題題目"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>21（）承上題，甲天氣系統在地面天氣圖上的符號標示與其代表氣團的空氣性質組合，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>甲應標示H，屬於暖氣團</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>甲應標示L，屬於冷氣團</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>甲應標示H，屬於冷氣團</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>甲應標示L，屬於暖氣團</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="潮汐" id="q22" data-answer="A">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 22 題</span><h2>7-3③　潮汐</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>22（）關於下列現象所經歷之時間長短的比較，(甲)滿月至下一次滿月(乙)日出至下一次日出(丙)滿潮至下一次滿潮；何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>甲＞乙＞丙</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>丙＞乙＞甲</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>乙＞丙＞甲</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>丙＞甲＞乙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="潮汐" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 23 題</span><h2>7-3③　潮汐</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>23（）有關潮汐現象的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>海水有滿、乾潮及漲、退潮等現象，最主要的因素和月球有關</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>到達海邊恰逢滿潮，若要等到乾潮，應等待約12小時左右</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>要知道漲退潮時間，應依據國曆日期來判斷</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>夏天到海水浴場遊玩，不論哪一天，只要在中午到達，都是退潮時刻</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的垂直分層與臭氧層" id="q24" data-answer="D">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 24 題</span><h2>3-1②　大氣的垂直分層與臭氧層</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>24（）以下為衛生福利部疾病管制署刊登旅遊保健資訊的部分內容：高山症泛指人體處於高海拔地區，因其環境而導致的健康風險，正式名稱為「高海拔疾病」。當海拔高度上升，很多環境條件和平地不太相同，以海拔3千公尺的高山為例，山頂的氧氣含量僅有平地的7成左右。旅客突然處於這樣的特殊環境，可能會出現一些健康問題。登山旅客應謹慎規劃爬速度，並遵照醫師指示服用預防藥物，預防高海拔疾病。上述畫底線處說明高山上的環境與平地不同，氧氣含量較平地低，因此可能會引發高海拔疾病，這與下列何者最相關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>山上距離太陽較近且氣溫比平地高</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>山上距離平流層較近會形成臭氧層</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>山上的大氣組成以水氣與一氧化碳為主</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>山上大氣壓力較平地大氣壓力低</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 25 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>25（）右圖是一張芬芬撕下的日曆，請根據資料判斷，下列哪個推論可能會發生？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>月相為滿月</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>可能會有月食的產生</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>可能會有日食的產生</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>過了今日後，月球的明亮面積將會愈來愈小</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="海陸風與季風" id="q26" data-answer="C">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 26 題</span><h2>3-2④　海陸風與季風</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>26（）下列關於季風的概念：(甲)冬季的東北季風為臺灣全島帶來豐沛的雨量；(乙)夏季的西南季風為臺灣帶來溼熱的天氣型態；(丙)蒙古的沙塵暴隨著東北季風到達臺灣，造成空氣汙染。哪些敘述是正確的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>甲、乙、丙</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>甲、乙</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>乙、丙</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>甲、丙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="海陸風與季風" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 27 題</span><h2>3-2④　海陸風與季風</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>27（）造成臺灣的盛行風向有著季節性變化的主要原因為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>海洋與陸地的比熱不同</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>海洋與陸地的大小不同</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>海洋與陸地的降雨機率不同</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>海洋與陸地的緯度不同</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氣壓、等壓線與風" id="q28" data-answer="B">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 28 題</span><h2>3-2②　氣壓、等壓線與風</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>28（）在南半球，下列哪一個風向的表示正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="水氣、雲和降水" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 29 題</span><h2>3-2①　水氣、雲和降水</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>29（）右圖為氣流流過山脈的示意圖，箭頭所指為氣流的流向。根據右圖所示，在何處最容易有雲層的累積，甚至降雨？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的組成與空氣品質" id="q30" data-answer="D">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 30 題</span><h2>3-1①　大氣的組成與空氣品質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>30（）右圖為地球地表附近乾燥空氣組成比例的圓餅圖。在一般情況下，地表附近的空氣組成以甲、乙兩氣體為主。根據此圖，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>甲被稱為固定氣體，乙則是變動氣體</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>甲被稱為變動氣體，乙則是固定氣體</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>甲為氬氣，在地表附近空氣中所占的比例隨地點有很大變化</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>乙為氧氣，在地表附近空氣中所占的比例幾乎不隨地點改變</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="潮汐" id="q31" data-answer="D">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 31 題</span><h2>7-3③　潮汐</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>31（）114/04/10芬芬和洋洋到北海岸石門遊憩區觀察潮間帶生物，發現當地的藤壺分布範圍約為2公尺，且此地的潮差約1公尺。已知藤壺習慣附著在岩石上生長，且絕大部分生活在淺海潮間帶內，下列關於當地海域觀察的紀錄，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="高氣壓與低氣壓" id="q32" data-answer="C">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 32 題</span><h2>3-2③　高氣壓與低氣壓</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>32（）右圖為北半球甲、乙兩地以及其上空丙、丁的大氣環流圖，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氣壓、等壓線與風" id="q33" data-answer="D">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 33 題</span><h2>3-2②　氣壓、等壓線與風</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>33（）右圖是北半球地面天氣圖，圖中曲線為等壓線。試問A、B間空氣水平流動情形應接近下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氣壓、等壓線與風" id="q34" data-answer="B">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 34 題</span><h2>3-2②　氣壓、等壓線與風</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 33 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai113-2-exam1/q33.png" alt="第 33 題題目"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>34（）承上題，已知一大氣壓約為1013百帕，依據右上圖判斷下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>圖中A處氣壓低於1大氣壓</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>圖中B處天氣晴朗</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>圖中C處等壓線的氣壓值為24百帕</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>圖中E處為兩氣團的交界</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="天氣圖判讀與天氣預報" id="q35" data-answer="C">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 35 題</span><h2>3-3③　天氣圖判讀與天氣預報</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>35（）右圖為某天萬安前往圖中甲地旅遊前所查詢的地面天氣簡圖，圖中黑色實線為等壓線，已知圖中H和L的天氣系統未來會向圖中箭頭所指的方向移動，因此他認為接下來甲地應為晴朗的天氣。下列關於天氣系統H的敘述，何者最能用來說明萬安的看法？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>中心近地面氣壓比附近外圍低，水氣含量較少</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>中心近地面氣壓比附近外圍高，水氣含量較高</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>中心近地面的氣流下沉，水氣不易凝結</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>中心近地面的氣流上升，水氣不易凝結</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="鋒面" id="q36" data-answer="C">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 36 題</span><h2>3-3②　鋒面</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>36（）圖一為鋒面系統的示意圖，其中左圖為地面天氣圖上常見的冷鋒與暖鋒；右圖為沿PQRS線的垂直剖面圖，其上的曲線與斜線分別代表冷暖空氣的交界面。有關Q、R兩點的鋒圖一面型態與甲、乙、丙三個區域的地面空氣相對溫度高低，以下選項何者正確？選項Q點為R點為甲、乙、丙三區域的地面空氣相對溫度高低</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="鋒面" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 37 題</span><h2>3-3②　鋒面</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>37（）每年5、6月當某種鋒面出現在臺灣上空時，</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>暖鋒滯留鋒暖、冷、暖常帶來連日降雨，下列關於此鋒面的特性敘</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>暖鋒冷鋒冷、暖、暖述，何者最合理？</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>冷鋒暖鋒冷、暖、冷臺灣東北部</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>冷鋒滯留鋒暖、冷、冷團勢力相當</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="潮汐" id="q38" data-answer="B">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 38 題</span><h2>7-3③　潮汐</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>38（）114/04/10，芬芬和洋洋要到淡水的紅樹林，觀察退潮次數第一次滿潮第一次乾潮第二次滿潮第二次乾潮時招潮蟹、彈塗魚等生物的活動情形。從報上得知時間03：57 09：57 16：03 23：42當日潮汐預報，如右表，他們應選在下列哪一個時間到達比較適合？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>凌晨三時</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>上午九時</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>下午三時</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>下午五時</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q39" data-answer="D">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 39 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="figure qimg"><img src="img/renai113-2-exam1/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>39（）「弦月」是因為月相貌似弓弦而得名。當月亮西沉時，弦邊（直的那一邊）若在上，稱為上弦月；反之則為下弦月。試問圖二的月相為月球運行到圖三的A~D哪一個位置？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>A</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>B</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>C</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>D圖二圖三</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的垂直分層與臭氧層" id="q40" data-answer="C">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 40 題</span><h2>3-1②　大氣的垂直分層與臭氧層</h2></div></div>
+  <div class="context"><strong>題組（第 40～43 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-40-43.png" alt="第 40～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>40（）下列何者為大氣垂直分層的主要依據？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>化學組成隨高度的變化</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>空氣密度隨高度的變化</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>氣溫隨高度的變化</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>氣壓隨高度的變化</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的垂直分層與臭氧層" id="q41" data-answer="A">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 41 題</span><h2>3-1②　大氣的垂直分層與臭氧層</h2></div></div>
+  <div class="context"><strong>題組（第 40～43 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-40-43.png" alt="第 40～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>41（）關於大氣各層氣溫隨高度變化及其原因推論，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>甲：空氣因吸收地表輻射而增溫，氣溫隨高度增加而下降</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>乙：因熱空氣密度小向上對流，氣溫隨高度增加而上升</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>丙：空氣稀薄，能量來自丁層向下傳遞，氣溫隨高度增加而上升</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>丁：空氣更加稀薄，無法吸收能量，氣溫隨高度增加而下降</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的垂直分層與臭氧層" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 42 題</span><h2>3-1②　大氣的垂直分層與臭氧層</h2></div></div>
+  <div class="context"><strong>題組（第 40～43 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-40-43.png" alt="第 40～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>42（）若在圖中某高度時，氣溫為50℃，氣壓為X百帕；在高度50公里時，氣溫為T℃，氣壓為Y百帕。下列有關X與Y以及50℃與T的比較關係何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>X</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>X</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>X</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>X</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的垂直分層與臭氧層" id="q43" data-answer="A">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 43 題</span><h2>3-1②　大氣的垂直分層與臭氧層</h2></div></div>
+  <div class="context"><strong>題組（第 40～43 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-40-43.png" alt="第 40～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>43（）芬芬想利用影片生成AI模型Sofia來製作一段影片，她輸入以下劇情：「飛機從1.2萬英呎（約3657.6m）高空上將四台跑車丟下，主角Kobe玩高空跳傘，還在空中翻轉好幾圈。」試問在生成的影片裡，Kobe於落下過程中，應該看見哪一幕場景才合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="月相" id="q44" data-answer="A">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 44 題</span><h2>7-3①　月相</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>44（）請依上表的資訊判斷下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>當天的月相是新月</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>當天的月相是滿月</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>當天下午六點，芬芬和洋洋不能站在海步道上欣賞日落</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>當天晚上十點，芬芬和洋洋能在分海步道上觀察潮間帶生物</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="潮汐" id="q45" data-answer="D">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 45 題</span><h2>7-3③　潮汐</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>45（）奎壁山地質公園的分海步道，每日都會因海水漲落的「潮、汐現象」而露出或淹沒。下列有關此道路與潮汐的敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>此道路是在潮間帶的範圍內</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>此道路在滿潮時會被海水給淹沒</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>「潮、汐現象」是使同一地點的海水面產生週期性的升降現象</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>此地愈接近乾潮，道路能露出的寬度愈小</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的垂直分層與臭氧層" id="q46" data-answer="A">
+  <div class="q-head"><span class="num">46</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 46 題</span><h2>3-1②　大氣的垂直分層與臭氧層</h2></div></div>
+  <div class="context"><strong>題組（第 46～47 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-46-47.png" alt="第 46～47 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q46.png" alt="第 46 題題目"></div><p class="stem" hidden>46（）下列關於臭氧的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q46" value="A"><span class="letter">A</span><span>對流層中也有臭氧</span></label><label class="option"><input type="radio" name="q46" value="B"><span class="letter">B</span><span>沒有毒性</span></label><label class="option"><input type="radio" name="q46" value="C"><span class="letter">C</span><span>分子式為O 2</span></label><label class="option"><input type="radio" name="q46" value="D"><span class="letter">D</span><span>無色且無味</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣的垂直分層與臭氧層" id="q47" data-answer="C">
+  <div class="q-head"><span class="num">47</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 47 題</span><h2>3-1②　大氣的垂直分層與臭氧層</h2></div></div>
+  <div class="context"><strong>題組（第 46～47 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-46-47.png" alt="第 46～47 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q47.png" alt="第 47 題題目"></div><p class="stem" hidden>47（）避免紫外線傷害之防護措施，下列何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q47" value="A"><span class="letter">A</span><span>高山、海邊、雪地更容易受紫外線傷害，需更注意防護</span></label><label class="option"><input type="radio" name="q47" value="B"><span class="letter">B</span><span>從事戶外活動時，需留意紫外線指數預報資訊</span></label><label class="option"><input type="radio" name="q47" value="C"><span class="letter">C</span><span>只要塗抹一次防曬乳，就可以放心在上午10時至下午2時在烈日下活動</span></label><label class="option"><input type="radio" name="q47" value="D"><span class="letter">D</span><span>採用適當物理性防護措施，如衣服、帽子、遮陽傘及太陽眼鏡等</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="日食與月食" id="q48" data-answer="D">
+  <div class="q-head"><span class="num">48</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 48 題</span><h2>7-3②　日食與月食</h2></div></div>
+  <div class="context"><strong>題組（第 48～50 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-48-50.png" alt="第 48～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q48.png" alt="第 48 題題目"></div><p class="stem" hidden>48（）地球上的觀察者無法每個月均看見日、月食的最主要原因為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q48" value="A"><span class="letter">A</span><span>因為日食或月食發生時觀察者所在的地區可能剛好是黑夜或白天</span></label><label class="option"><input type="radio" name="q48" value="B"><span class="letter">B</span><span>因為地面上的人可能受到天候因素影響而無法每月均看見日、月食</span></label><label class="option"><input type="radio" name="q48" value="C"><span class="letter">C</span><span>因為月球公轉時速3683公里比地球自轉時速1670公里快而無法追上</span></label><label class="option"><input type="radio" name="q48" value="D"><span class="letter">D</span><span>因為地球公轉軌道面與月球公轉軌道面不在同一平面，二者並不重合</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="日食與月食" id="q49" data-answer="C">
+  <div class="q-head"><span class="num">49</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 49 題</span><h2>7-3②　日食與月食</h2></div></div>
+  <div class="context"><strong>題組（第 48～50 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-48-50.png" alt="第 48～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q49.png" alt="第 49 題題目"></div><p class="stem" hidden>49（）根據全球能看見的兩次日食和兩次月食的日期，地球上的觀察者應該在哪一個位置？</p>
+  <div class="options"><label class="option"><input type="radio" name="q49" value="A"><span class="letter">A</span><span>3/14：乙</span></label><label class="option"><input type="radio" name="q49" value="B"><span class="letter">B</span><span>3/29：丙</span></label><label class="option"><input type="radio" name="q49" value="C"><span class="letter">C</span><span>9/8：丙</span></label><label class="option"><input type="radio" name="q49" value="D"><span class="letter">D</span><span>9/22：乙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="日食與月食" id="q50" data-answer="D">
+  <div class="q-head"><span class="num">50</span><div><span class="source">仁愛國中 113 下 九年級第一次段考 第 50 題</span><h2>7-3②　日食與月食</h2></div></div>
+  <div class="context"><strong>題組（第 48～50 題）</strong><div class="figure"><img src="img/renai113-2-exam1/ctx-48-50.png" alt="第 48～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai113-2-exam1/q50.png" alt="第 50 題題目"></div><p class="stem" hidden>50（）根據圖五，關於當天日、月、地三者位置造成的現象，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q50" value="A"><span class="letter">A</span><span>若月、地的距離R增加，在乙位置必見到日全食</span></label><label class="option"><input type="radio" name="q50" value="B"><span class="letter">B</span><span>若月、地的距離R增加，在丙位置必見到日環食</span></label><label class="option"><input type="radio" name="q50" value="C"><span class="letter">C</span><span>當日為滿月，夜晚都能見到月球</span></label><label class="option"><input type="radio" name="q50" value="D"><span class="letter">D</span><span>當日為新月，夜晚無法見到月球【地球科學第4頁】○蛇我其誰（捨我其誰）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 113 下 九年級第一次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('地科 九下第一次段考（仁愛國中 113 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='地科 九下第一次段考（仁愛國中 113 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
