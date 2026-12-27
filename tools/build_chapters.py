@@ -285,9 +285,15 @@ class Wrong:
         s = BeautifulSoup(open(os.path.join(ROOT, path), encoding='utf-8').read(), 'lxml')
         self.q = {a['id']: a for a in s.select('article.card')}
 
+    kind = 'wrong'
+
+    def src(self, a):
+        return '錯題｜' + a.select_one('.source').get_text(strip=True)
+
     def card(self, qid, guides, seen):
         a = BeautifulSoup(str(self.q[qid]), 'html.parser').article
         fix_src(a, os.path.dirname(self.path))
+        src = self.src(a)
         opts = [o.find_all('span')[-1].decode_contents() for o in a.select('.options .option')]
         body = ''
         for c in a.find_all(recursive=False):
@@ -299,8 +305,24 @@ class Wrong:
         fb = a.select_one('.feedback')
         for x in fb.select('.answer-line'):
             x.decompose()
-        return qcard('wrong', '錯題｜' + a.select_one('.source').get_text(strip=True), a['data-answer'], opts, body, fb.decode_contents(),
+        return qcard(self.kind, src, a['data-answer'], opts, body, fb.decode_contents(),
                      str(g) if g else guide_html(guides.get(qid)), a.h2.get_text(strip=True) if a.h2 else '')
+
+
+class ExamPaper(Wrong):
+    """整份段考卷、總複習卷的網頁（題目格式和錯題頁相同）。編號：civics/grade-9/second-midterm-renai113.html#q3"""
+    kind = 'exam'
+
+    def __init__(self, path, title):
+        super().__init__(path)
+        self.title = title
+
+    def src(self, a):
+        return f'{self.title} 第 {int(re.sub(r"[^0-9]", "", a["id"]))} 題'
+
+
+def stem_key(card):
+    return re.sub(r'\W', '', card.select_one('.stem').get_text()) if card.select_one('.stem') else ''
 
 
 class WrongChinese:
@@ -435,7 +457,8 @@ def build(sub, do_verify=False):
     mock = Mock()
     six = M.get('layout') == 'math6'
     prac = Practice(M['practice']) if M.get('practice') else None
-    used_r = set()
+    used_r, used_x = set(), set()
+    exams = {p: ExamPaper(p, t) for p, t in M.get('exams', {}).items()}
     out = os.path.join(ROOT, 'chapters', sub)
     os.makedirs(out, exist_ok=True)
     order = [c for g in M['groups'] for c in g['chapters']]
@@ -471,6 +494,10 @@ def build(sub, do_verify=False):
             if k not in rk:
                 rk.add(k); R.append(x)
         used_r |= set(c.get('practice', []))
+        X = [x.partition('#')[::2] for x in dict.fromkeys(c.get('exam', []))]
+        used_x |= set(X)
+        have = {stem_key(wrong.q[w]) for w in W} if X and type(wrong) is Wrong else set()
+        X = [(p, q) for p, q in X if stem_key(exams[p].q[q]) not in have]  # 同一頁的錯題已經有的不重複放
         if six:
             quiz = ''
             if P:
@@ -485,7 +512,9 @@ def build(sub, do_verify=False):
             quiz += sec('mock', '模擬考補充題', f'{len(K)} 題', ''.join(mock.card(x, G, seen) for x in K))
         if R and not six:
             quiz += sec('practice', '練習卷題目', f'{len(R)} 題，每題標出練習卷名稱與題號', ''.join(prac.card(x, G, seen) for x in R))
-        tot = len(P) + len(W) + len(K) + sum(1 for x in R if prac.q(x).get('data-ans') and len(prac.q(x).select('.opts')) == 1)
+        if X:
+            quiz += sec('exam', '段考與總複習題', f'{len(X)} 題，每題標出考卷名稱與題號', ''.join(exams[p].card(q, G, seen) for p, q in X))
+        tot = len(P) + len(W) + len(K) + len(X) + sum(1 for x in R if prac.q(x).get('data-ans') and len(prac.q(x).select('.opts')) == 1)
         none = [t for t, l in (('會考歷屆試題（單題）', P), ('錯題', W)) if not l] if (past or wrong) and not c.get('review') else []
         if none:
             quiz += f'<p class="none">目前題庫裡沒有對應這一節的{"和".join(none)}。</p>'
@@ -494,7 +523,7 @@ def build(sub, do_verify=False):
         related = ''.join(f'<a href="./{r}.html">{e(C[r]["no"])} {e(C[r]["title"])}</a>' for r in c.get('chapters', []))
         toc = (f'<a href="#videos">▶ 影片 {nv}</a>' if nv else '') + ''.join(f'<a href="#s{i+1}">{e(re.sub("[*=]{2}", "", h))}</a>' for i, h in enumerate(heads)) + \
               (f'<a href="#past">會考題 {len(P)}</a>' if P else '') + (f'<a href="#wrong">錯題 {len(W)}</a>' if W else '') + (f'<a href="#mock">模擬考 {len(K)}</a>' if K else '') + \
-              (f'<a href="#practice">練習卷 {len(R)}</a>' if R else '')
+              (f'<a href="#practice">練習卷 {len(R)}</a>' if R else '') + (f'<a href="#exam">段考題 {len(X)}</a>' if X else '')
         if six:
             toc = ((f'<a href="#videos">① 影片 {nv}</a>' if nv else '') + ('<a href="#notes">② 概念講解</a>' if nhtml else '') + ('<a href="#ppt">③ PPT</a>' if c.get('ppt') else '') +
                    (f'<a href="#past">④ 會考題 {len(P)}</a>' if P else '') + (f'<a href="#mock">⑤ 模擬考 {len(K)}</a>' if K else '') + (f'<a href="#practice">⑥ 練習卷 {len(R)}</a>' if R else '') + (f'<a href="#wrong">錯題 {len(W)}</a>' if W else ''))
@@ -542,6 +571,9 @@ def build(sub, do_verify=False):
         left = [f"{s['slug']}#{q['id']}" for s in load(ROOT, M['practice'], 'sets.json') for q in BeautifulSoup(open(os.path.join(ROOT, M['practice'], s['slug'] + '.html'), encoding='utf-8').read(), 'lxml').select('main div.q') if f"{s['slug']}#{q['id']}" not in used_r]
         if left:
             warn(f'還沒分到章節的練習卷題目 {len(left)} 題：' + ' '.join(left))
+    left = [f'{p}#{q}' for p, x in exams.items() for q in x.q if (p, q) not in used_x]
+    if left:
+        warn(f'還沒分到章節的段考題 {len(left)} 題：' + ' '.join(left))
     if wrong:
         left = [k for k in wrong.q if k not in used_w and k not in M.get('wrong_skip', [])]
         if left:

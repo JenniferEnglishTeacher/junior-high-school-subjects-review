@@ -62,3 +62,7 @@
 ## 練習卷計算題的引導解題
 
 新增的數學、理化計算題都要有一步一步的提示（Jennifer，2026-12-27）。在 `chapter-data/<科>/guides.json` 加 `"g7a-ch1-a#q2": [[提問, [選項…], 正解索引, 提示, 這一步的算式], …]`，執行 `python3 tools/add_practice_guides.py <科>`（放進 `<科>/practice/` 各卷），再執行 `python3 tools/build_chapters.py <科>`（章節頁）。非選擇題和題組也會顯示。
+
+## 段考卷、總複習卷
+
+整份段考卷的網頁（例如 `civics/grade-9/second-midterm-renai113.html`）也要編入章節頁：`chapters.json` 外層加 `"exams": {"<網頁路徑>": "考卷名稱"}`，節加 `"exam": ["<網頁路徑>#q3"]`。沒分到章節的題目，產生頁面時會列出來。所有練習卷和段考卷都要編入對應章節，各科都一樣（Jennifer，2026-12-27）。
