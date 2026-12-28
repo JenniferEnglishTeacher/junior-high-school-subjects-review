@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理化 九上第三次段考範圍練習卷｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:560px}.figure.missing{border:1px dashed #c9a86a;background:#fff8e8;border-radius:12px;padding:10px 14px;color:#73581c;font-size:.94rem}.figure.missing p{margin:0}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>理化 九上第三次段考範圍練習卷</h1><p>九年級上學期第三次段考範圍（功與能、簡單機械、靜電、電流與電壓、歐姆定律）理化練習卷，共 37 題（單選 25 題＋題組 6 組 12 題，含附圖），依主題分 5 區，每區開頭有重點整理表；29 題計算與推理題附「🧭 引導解題」；選完答案立即顯示正確答案與詳解；全部作答完可下載錯題詳解 DOCX（只收答錯的題目）。第 1～25 題沿用原卷題號，題組小題接著編為第 26～37 題。</p><nav class="jump"><a href="#s1">功與能、能源（3-1、3-2、3-5）</a><a href="#s2">槓桿與簡單機械（3-3、3-4）</a><a href="#s3">靜電（4-1）</a><a href="#s4">電壓與電流的測量（4-2、4-3）</a><a href="#s5">歐姆定律與串並聯（4-4）</a></nav></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 37</span></div>
+<main>
+<section class="sec-head" id="s1"><h3>1. 功與能、能源（3-1、3-2、3-5）</h3><p>共 14 題</p><p class="kw">重點：W＝F×S（力和位移要同方向）；動能＝½mv²；重力位能＝mgh；沒有摩擦時，動能＋位能不變</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>功</td><td>W＝F×S，單位焦耳（牛頓×公尺）；只看力和沿力方向的位移，和質量無關</td></tr><tr><td>正功、負功、不作功</td><td>力和位移同方向作正功；相反作負功；垂直或沒有位移不作功</td></tr><tr><td>等速推物體</td><td>合力為零，推力＝摩擦力</td></tr><tr><td>動能</td><td>½mv²；和質量、速率都有關</td></tr><tr><td>重力位能</td><td>mgh；水平移動時高度不變，位能不變</td></tr><tr><td>功能定理</td><td>合力作的功＝動能的變化量</td></tr><tr><td>力學能守恆</td><td>不計摩擦：等高的兩點，位能相同、速率也相同</td></tr><tr><td>有摩擦力</td><td>力學能減少，減少的部分變成熱能</td></tr><tr><td>能源</td><td>非再生：煤、石油、天然氣、鈾礦；再生：太陽能、風力、水力、生質能</td></tr></table></div></div></section>
+<article class="card" data-chapter="3-2① 動能與位能" id="q2" data-answer="A">
+  <div class="q-head"><span class="num">02</span><div><span class="source">九上第三次段考範圍練習卷 第 2 題</span><h2>3-2①　動能與位能</h2></div></div>
+  <p class="stem">兩體積相同的甲、乙金屬球，其質量比為 4：1，若它們在真空中自相同的高度自由落下，下列敘述何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;真空中同高度落下，兩球的速率誰快？&quot;, [&quot;甲快&quot;, &quot;乙快&quot;, &quot;一樣快&quot;], 2, &quot;沒有空氣阻力時，重力加速度都是 g，和質量無關。&quot;, &quot;速率相同，(C) 錯&quot;], [&quot;動能＝½mv²，速率相同時，誰的動能大？&quot;, [&quot;質量大的甲&quot;, &quot;質量小的乙&quot;, &quot;一樣大&quot;], 0, &quot;v 相同，只剩 m 不同。&quot;, &quot;甲：乙＝4：1，甲較大&quot;], [&quot;重力向下、球也向下移動，重力作什麼功？&quot;, [&quot;正功&quot;, &quot;負功&quot;, &quot;不作功&quot;], 0, &quot;力和位移同方向。&quot;, &quot;正功，(B) 錯 → 選 (A)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>甲球的動能比乙球大</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>重力對物體作負功</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>落地前，乙球的速度必定比甲球快</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>落地前，乙球位能比甲球大</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(A) 真空中兩球落下的加速度相同，同一時刻速率相同；動能＝½mv²，甲的質量大，動能就大。(B) 重力向下、位移也向下，作正功。(C) 速率相同。(D) 位能＝mgh，同高度時質量大的甲位能較大。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="3-2① 動能與位能" id="q3" data-answer="B">
+  <div class="q-head"><span class="num">03</span><div><span class="source">九上第三次段考範圍練習卷 第 3 題</span><h2>3-2①　動能與位能</h2></div></div>
+  <p class="stem">一個箱子在光滑平面上等速滑行，<u>阿翰</u>施予箱子一個水平外力，使箱子停止運動。箱子減少的動能與<u>阿翰</u>作功的大小關係，下列何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;平面光滑，水平方向有哪些力對箱子作功？&quot;, [&quot;只有阿翰的施力&quot;, &quot;施力和摩擦力&quot;], 0, &quot;光滑就是沒有摩擦力。&quot;, &quot;只有施力作功&quot;], [&quot;施力方向和箱子前進方向怎樣，才會讓箱子停下來？&quot;, [&quot;相同&quot;, &quot;相反&quot;], 1, &quot;要讓它變慢。&quot;, &quot;施力作負功，箱子動能減少&quot;], [&quot;依功能定理，合力作的功等於什麼？&quot;, [&quot;位能的變化量&quot;, &quot;動能的變化量&quot;], 1, &quot;箱子高度沒變，變的是速率。&quot;, &quot;功的大小＝減少的動能 → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>施力所作的功的大小＞減少的動能</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>施力所作的功的大小＝減少的動能</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>施力所作的功的大小＜減少的動能</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>無法比較</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">施力對箱子作負功，使箱子停止。根據功與動能定理，施力所作的功等於動能的變化量。</p></div>
+</article>
+<article class="card" data-chapter="3-2① 動能與位能" id="q5" data-answer="D">
+  <div class="q-head"><span class="num">05</span><div><span class="source">九上第三次段考範圍練習卷 第 5 題</span><h2>3-2①　動能與位能</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q05.png" alt="第 5 題附圖" loading="lazy" style="max-width:min(100%,420px)"></div><p class="stem">如附圖，甲、乙為均勻材質木板上的兩點，丙為水平地面上的一點。將貨物置於甲點使其沿斜面自由滑下。由於摩擦力作用，該貨物最後停止於丙點。當貨物在水平地面上由乙到丙之間滑動時，下列能量變化情形何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;乙到丙的高度有改變嗎？&quot;, [&quot;有，愈來愈低&quot;, &quot;沒有&quot;], 1, &quot;乙、丙都在水平地面上。&quot;, &quot;高度不變，重力位能不變&quot;], [&quot;貨物最後停在丙點，速率怎麼變？&quot;, [&quot;愈來愈快&quot;, &quot;愈來愈慢&quot;], 1, &quot;有摩擦力。&quot;, &quot;動能減少 → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>貨物動能增加，重力位能減少</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>貨物動能增加，重力位能不變</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>貨物動能減少，重力位能減少</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>貨物動能減少，重力位能不變</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">乙到丙是水平地面，高度不變，所以重力位能不變；摩擦力讓貨物愈來愈慢，最後停在丙點，所以動能減少。減少的動能因摩擦變成熱能。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="3-5 能量轉換與能源" id="q8" data-answer="A">
+  <div class="q-head"><span class="num">08</span><div><span class="source">九上第三次段考範圍練習卷 第 8 題</span><h2>3-5　能量轉換與能源</h2></div></div>
+  <p class="stem">下列哪些資源一旦消耗完，自然界無法迅速再行生產補充？(甲)鈾礦；(乙)石油；(丙)棉布；(丁)煤；(戊)植物。</p>
+  
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>甲乙丁</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>丙戊</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>甲乙丙丁</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>乙丙丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(丙) 棉布：由植物行光合作用而產生，是可再生的。(戊) 植物是可再生的。鈾礦、石油、煤都是非再生能源，所以選甲乙丁。</p></div>
+</article>
+<article class="card" data-chapter="3-2① 動能與位能" id="q9" data-answer="D">
+  <div class="q-head"><span class="num">09</span><div><span class="source">九上第三次段考範圍練習卷 第 9 題</span><h2>3-2①　動能與位能</h2></div></div>
+  <p class="stem">下列有關動能的敘述，何者是錯誤的？</p>
+  
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>對同一物體而言，物體的運動速率愈快，動能愈大</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>對同一物體而言，物體所具有的動能愈小，表示速率愈慢</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>等速率且質量愈重的物體，動能會愈大</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>物體所具有的動能大小，與質量和速率均無關</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">(D) 動能與質量和速率均有關（動能＝½mv²）。</p></div>
+</article>
+<article class="card" data-chapter="3-1 功與功率" id="q10" data-answer="D">
+  <div class="q-head"><span class="num">10</span><div><span class="source">九上第三次段考範圍練習卷 第 10 題</span><h2>3-1　功與功率</h2></div></div>
+  <p class="stem">一重量為 1 kgw 之物體受一 10 牛頓向上作用力上升 10 公尺，則此力作功多少焦耳？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;題目問的是哪一個力作的功？&quot;, [&quot;向上的 10 牛頓&quot;, &quot;物體的重力 9.8 牛頓&quot;], 0, &quot;「此力」指前面說的作用力。&quot;, &quot;F＝10 牛頓&quot;], [&quot;力和位移的方向怎樣？&quot;, [&quot;相同&quot;, &quot;相反&quot;, &quot;垂直&quot;], 0, &quot;力向上，物體也上升。&quot;, &quot;作正功，W＝F×S&quot;], [&quot;功是多少？&quot;, [&quot;10 焦耳&quot;, &quot;98 焦耳&quot;, &quot;100 焦耳&quot;], 2, &quot;10 牛頓×10 公尺。&quot;, &quot;100 焦耳 → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>0 焦耳</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>10 焦耳</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>98 焦耳</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>100 焦耳</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">題目問的是「此力」（10 牛頓的作用力）作的功：W＝F×S＝10×10＝100（焦耳）。98 焦耳是重力作功的大小（9.8×10），不是題目問的。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="3-1 功與功率" id="q12" data-answer="D">
+  <div class="q-head"><span class="num">12</span><div><span class="source">九上第三次段考範圍練習卷 第 12 題</span><h2>3-1　功與功率</h2></div></div>
+  <p class="stem">甲、乙、丙三木塊質量分別為 1 kg、3 kg、4 kg，靜置於無摩擦力的水平面上，分別對三木塊施與相同的外力 F，三者皆移動 1 m，則外力 F 對於甲、乙、丙作的功，何者最大？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;算功要用到哪些量？&quot;, [&quot;力和位移&quot;, &quot;力和質量&quot;, &quot;質量和速率&quot;], 0, &quot;W＝F×S。&quot;, &quot;和質量無關&quot;], [&quot;三個木塊的 F 和 S 比起來？&quot;, [&quot;F 相同、S 相同&quot;, &quot;F 相同、S 不同&quot;, &quot;F 不同、S 相同&quot;], 0, &quot;看題目：相同的外力，皆移動 1 m。&quot;, &quot;W＝F×1，三者相同 → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>相同</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">功 W＝F×S，只看力和沿著力方向的位移。三者的力都是 F、位移都是 1 公尺，所以作的功都是 F×1，一樣大，和質量無關。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="3-2② 力學能守恆" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">九上第三次段考範圍練習卷 第 13 題</span><h2>3-2②　力學能守恆</h2></div></div>
+  <p class="stem">NBA 籃球賽裁判開球時會將籃球垂直上拋，籃球在上拋的過程中，下列敘述何者正確？</p>
+  
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>籃球在上升過程中，重力位能逐漸減少</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>籃球到達最高點的瞬間，所受合力為零</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>籃球在上升過程中，動能逐漸減少</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>籃球在上升過程中，重力加速度逐漸變小</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">(A) 球在上升，高度增加，重力位能則逐漸增加；(B) 球在空中時，其所受的合力為重力；(C) 上升時速度漸慢，故其動能逐漸減少；(D) 重力加速度保持不變。</p></div>
+</article>
+<article class="card" data-chapter="3-2① 動能與位能" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">九上第三次段考範圍練習卷 第 14 題</span><h2>3-2①　動能與位能</h2></div></div>
+  <p class="stem">一公共汽車在水平路上愈開愈快，則下列敘述何者錯誤？</p>
+  
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>汽車的動能在增加</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>汽車所受地球引力在增加</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>地球引力根本不對汽車作功</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>汽車在其運動方向必獲得外力作用</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">(B) 在水平路上愈開愈快，和垂直的地球引力無關。汽車的質量沒變，所受地球引力（重量）也不變。</p></div>
+</article>
+<article class="card" data-chapter="3-2② 力學能守恆" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">九上第三次段考範圍練習卷 第 16 題｜110 會考</span><h2>3-2②　力學能守恆</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q16.png" alt="第 16 題附圖" loading="lazy" style="max-width:min(100%,220px)"></div><p class="stem">有一單擺如圖所示。將擺錘自甲點從靜止自由釋放，經過最低點乙點，到達與甲點等高的丙點。已知擺錘在甲點、乙點及丙點的重力位能分別為 U<sub>甲</sub>、U<sub>乙</sub> 及 U<sub>丙</sub>，擺錘在甲點、乙點及丙點的動能分別為 E<sub>甲</sub>、E<sub>乙</sub> 及 E<sub>丙</sub>，若不計任何摩擦力，則下列何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;不計摩擦力時，什麼不會變？&quot;, [&quot;動能&quot;, &quot;重力位能&quot;, &quot;動能＋重力位能&quot;], 2, &quot;這就是力學能守恆。&quot;, &quot;U甲＋E甲＝U乙＋E乙＝U丙＋E丙&quot;], [&quot;甲從靜止釋放，丙和甲等高，E甲、E丙是多少？&quot;, [&quot;都是 0&quot;, &quot;都是最大&quot;, &quot;甲是 0、丙最大&quot;], 0, &quot;等高時位能相同，動能也相同。&quot;, &quot;E甲＝E丙＝0，(A)、(B) 的右邊是 0，但左邊不是 0，都錯&quot;], [&quot;由 U甲＋E甲＝U乙＋E乙 移項，U甲－U乙 等於？&quot;, [&quot;E甲－E乙&quot;, &quot;E乙－E甲&quot;], 1, &quot;E甲 移到右邊要變號。&quot;, &quot;E乙－E甲，(C) 順序顛倒，錯&quot;], [&quot;由 U甲＋E甲＝U丙＋E丙 移項，U丙－U甲 等於？&quot;, [&quot;E甲－E丙&quot;, &quot;E丙－E甲&quot;], 0, &quot;U甲 移到右邊，E丙 移到左邊。&quot;, &quot;E甲－E丙 → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>U<sub>甲</sub>－U<sub>乙</sub>＝2E<sub>丙</sub></span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>U<sub>乙</sub>－U<sub>丙</sub>＝2E<sub>甲</sub></span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>U<sub>甲</sub>－U<sub>乙</sub>＝E<sub>甲</sub>－E<sub>乙</sub></span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>U<sub>丙</sub>－U<sub>甲</sub>＝E<sub>甲</sub>－E<sub>丙</sub></span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">不計任何摩擦力，根據力學能守恆定律，U<sub>甲</sub>＋E<sub>甲</sub>＝U<sub>乙</sub>＋E<sub>乙</sub>＝U<sub>丙</sub>＋E<sub>丙</sub>，故 U<sub>丙</sub>－U<sub>甲</sub>＝E<sub>甲</sub>－E<sub>丙</sub>。故選 (D)。</p></div>
+</article>
+<article class="card" data-chapter="3-2② 力學能守恆" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">九上第三次段考範圍練習卷 第 18 題</span><h2>3-2②　力學能守恆</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q18.png" alt="第 18 題附圖" loading="lazy" style="max-width:min(100%,420px)"></div><p class="stem">如圖，在光滑軌道上一無動力玩具車，由起點出發。試問滑車在 Y 點與丙點的關係，下列何者正確？（不考慮摩擦阻力）</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;看虛線，Y 點和丙點的高度比起來？&quot;, [&quot;Y 較高&quot;, &quot;丙較高&quot;, &quot;一樣高&quot;], 2, &quot;兩點在同一條水平虛線上。&quot;, &quot;重力位能相同，(C)、(D) 錯&quot;], [&quot;不考慮摩擦，位能相同時，動能比起來？&quot;, [&quot;相同&quot;, &quot;Y 較大&quot;, &quot;丙較大&quot;], 0, &quot;力學能守恆：動能＋位能不變。&quot;, &quot;動能相同，速率也相同 → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>動能 Y 點大於丙點</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>速率 Y 點與丙點相同</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>丙點的重力位能較 Y 點小</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>丙點重力位能較 Y 點大</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">Y 點與丙點在同一條虛線上，高度相同。(A) 動能 Y 點等於丙點；(C)(D) 丙點的重力位能與 Y 點的重力位能相同。</p></div>
+</article>
+<article class="card" data-chapter="3-1 功與功率" id="q19" data-answer="B">
+  <div class="q-head"><span class="num">19</span><div><span class="source">九上第三次段考範圍練習卷 第 19 題</span><h2>3-1　功與功率</h2></div></div>
+  <p class="stem"><u>小明</u>以水平方向的力推動 40 公斤的行李箱，一起以 1 公尺／秒等速度前進 10 公尺。如果地面與行李箱之間的摩擦力是 4 牛頓，<u>小明</u>對行李箱作功多少焦耳？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;行李箱等速前進，合力是多少？&quot;, [&quot;0&quot;, &quot;4 牛頓&quot;, &quot;40 牛頓&quot;], 0, &quot;等速度運動時，合力為零。&quot;, &quot;推力和摩擦力大小相等&quot;], [&quot;小明的推力是多少？&quot;, [&quot;4 牛頓&quot;, &quot;40 牛頓&quot;, &quot;400 牛頓&quot;], 0, &quot;和摩擦力一樣大。40 公斤是多給的資料。&quot;, &quot;F＝4 牛頓&quot;], [&quot;作功是多少？&quot;, [&quot;4 焦耳&quot;, &quot;40 焦耳&quot;, &quot;400 焦耳&quot;], 1, &quot;W＝F×S＝4×10。&quot;, &quot;40 焦耳 → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>4</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>40</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>400</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>4000</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">施力大小＝摩擦力大小＝4 牛頓，W＝F×S＝4×10＝40（焦耳）。</p></div>
+</article>
+<article class="card" data-chapter="3-1 功與功率" id="q34" data-answer="A">
+  <div class="q-head"><span class="num">34</span><div><span class="source">九上第三次段考範圍練習卷 題組五第 1 小題（第 34 題）</span><h2>3-1　功與功率</h2></div></div>
+  <div class="context"><strong>題組五</strong><p>為了維持城市大樓的美觀，洗窗工人常需要搭乘電動吊籃進行高空作業。某日，<u>阿翰</u>觀察到一名洗窗工人與其設備（總質量保持不變）的運作情形如下，試回答下列問題：</p><p>過程一：工人啟動電動馬達，使吊籃由地面「等速上升」到 20 樓的高度。</p><p>過程二：抵達 20 樓後，吊籃「水平移動」一段距離以調整清潔位置。</p><p>過程三：工人站在靜止的吊籃內，用力推窗戶但窗戶緊閉沒有移動。</p><div class="figure"><img src="img/third-midterm-range/g5.png" alt="題組五附圖" loading="lazy" style="max-width:min(100%,560px)"></div></div><p class="stem">關於上述過程中作功的敘述，下列何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;過程一：拉力和位移的方向？&quot;, [&quot;都向上&quot;, &quot;一上一下&quot;, &quot;互相垂直&quot;], 0, &quot;吊籃被往上拉，也往上升。&quot;, &quot;作正功，(A) 對&quot;], [&quot;過程二：重力向下、吊籃水平移動，重力作功嗎？&quot;, [&quot;作正功&quot;, &quot;作負功&quot;, &quot;不作功&quot;], 2, &quot;力和位移垂直。&quot;, &quot;不作功，(B)、(D) 錯&quot;], [&quot;過程三：窗戶沒動，工人對窗戶作功嗎？&quot;, [&quot;有&quot;, &quot;沒有&quot;], 1, &quot;位移是 0。&quot;, &quot;W＝0，(C) 錯 → 選 (A)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>過程一：吊籃上升時，繩索拉力方向與位移方向相同，對吊籃整體作正功</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>過程二：吊籃水平移動時，所受的重力方向與位移方向相同，故重力作正功</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>過程三：工人用力推窗戶但窗戶不動，因為工人有施力，故對窗戶有作功</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>在所有過程中，繩索對吊籃的拉力始終都對吊籃作正功</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(A) 拉力向上、位移也向上，作正功，正確。(B) 重力向下、位移是水平的，兩者垂直，重力不作功。(C) 窗戶沒有位移，不作功。(D) 過程二水平移動時，向上的拉力和位移垂直；過程三吊籃靜止，拉力都不作功。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="3-2① 動能與位能" id="q35" data-answer="A">
+  <div class="q-head"><span class="num">35</span><div><span class="source">九上第三次段考範圍練習卷 題組五第 2 小題（第 35 題）</span><h2>3-2①　動能與位能</h2></div></div>
+  <div class="context"><strong>題組五</strong><p>為了維持城市大樓的美觀，洗窗工人常需要搭乘電動吊籃進行高空作業。某日，<u>阿翰</u>觀察到一名洗窗工人與其設備（總質量保持不變）的運作情形如下，試回答下列問題：</p><p>過程一：工人啟動電動馬達，使吊籃由地面「等速上升」到 20 樓的高度。</p><p>過程二：抵達 20 樓後，吊籃「水平移動」一段距離以調整清潔位置。</p><p>過程三：工人站在靜止的吊籃內，用力推窗戶但窗戶緊閉沒有移動。</p><div class="figure"><img src="img/third-midterm-range/g5.png" alt="題組五附圖" loading="lazy" style="max-width:min(100%,560px)"></div></div><p class="stem">有關工人在作業過程中的能量變化，下列敘述何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;動能由什麼決定？&quot;, [&quot;質量和速率&quot;, &quot;質量和高度&quot;], 0, &quot;動能＝½mv²。&quot;, &quot;等速、質量不變 → 動能不變，(A) 對&quot;], [&quot;重力位能由什麼決定？&quot;, [&quot;質量和速率&quot;, &quot;質量和高度&quot;], 1, &quot;位能＝mgh。&quot;, &quot;升高會增加、質量變大會增加，(B)、(C)、(D) 都錯 → 選 (A)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>過程一：吊籃等速上升時，速率沒變，故吊籃的動能保持不變</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>過程一：吊籃等速上升時，高度增加，故吊籃的重力位能保持不變</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>過程二：吊籃水平移動時，速率增加，故吊籃的重力位能也會增加</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>若吊籃內的器材增加使總質量變大，只要高度不變，吊籃的重力位能就不會改變</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">(A) 總質量和速率都不變，動能不變，正確。(B) 高度增加，重力位能增加。(C) 水平移動時高度不變，重力位能不變，和速率無關。(D) 重力位能＝mgh，質量變大，位能也變大。（本題解析為本站撰寫）</p></div>
+</article>
+<section class="sec-head" id="s2"><h3>2. 槓桿與簡單機械（3-3、3-4）</h3><p>共 7 題</p><p class="kw">重點：施力×施力臂＝抗力×抗力臂；省力就費時，費力就省時，任何機械都不能省功</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>槓桿原理</td><td>施力×施力臂＝抗力×抗力臂；施力臂較長就省力</td></tr><tr><td>費力省時的槓桿</td><td>施力點在支點和抗力點中間：麵包夾、鑷子、掃把、釣竿</td></tr><tr><td>定滑輪</td><td>不省力，可以改變施力方向</td></tr><tr><td>動滑輪</td><td>兩段繩子撐住重物：F＝½W，繩子要拉 2 倍長</td></tr><tr><td>輪軸</td><td>輪和軸轉的圈數相同；施力在輪上：省力費時；施力在軸上：費力省時</td></tr><tr><td>斜面</td><td>沿斜面的力＝物重×斜面高／斜面長；同樣高度，斜面愈長愈省力</td></tr></table></div></div></section>
+<article class="card" data-chapter="3-4 簡單機械" id="q4" data-answer="D">
+  <div class="q-head"><span class="num">04</span><div><span class="source">九上第三次段考範圍練習卷 第 4 題</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q04.png" alt="第 4 題附圖" loading="lazy" style="max-width:min(100%,120px)"></div><p class="stem">如附圖所示，在動滑輪下方掛 W 公斤重的物體，且施一力 F 使動滑輪等速度往上升。假設繩子與動滑輪的質量及各接觸面的摩擦力不計，則在物體上升期間，下列敘述何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;動滑輪由幾段繩子往上拉住重物？&quot;, [&quot;1 段&quot;, &quot;2 段&quot;], 1, &quot;看圖：動滑輪左、右兩側各有一段繩子。&quot;, &quot;2 段繩子一起分擔 W&quot;], [&quot;等速上升時，施力 F 是多少？&quot;, [&quot;½W&quot;, &quot;W&quot;, &quot;2W&quot;], 0, &quot;2F＝W。&quot;, &quot;F＝½W，省力，(A)、(C) 錯&quot;], [&quot;物體上升 h，繩子要拉多長？&quot;, [&quot;½h&quot;, &quot;h&quot;, &quot;2h&quot;], 2, &quot;兩段繩子都要縮短 h。&quot;, &quot;拉 2h，費時，(B) 錯&quot;], [&quot;施力作的功是多少？&quot;, [&quot;½W×2h＝Wh&quot;, &quot;W×2h＝2Wh&quot;], 0, &quot;功＝施力×繩子拉動的距離。&quot;, &quot;Wh＝增加的重力位能 → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>本裝置為省時、費力的機械</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>拉上繩子的長度等於物體上升的距離</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>至少需施力 W 公斤重，才可使物體上升</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>施力所作的功等於物體所增加的重力位能</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">兩段繩子一起拉住重物，施力 F＝½W，所以是省力、費時的機械，(A)、(C) 錯；物體上升 h，繩子要拉 2h，(B) 錯；施力作功＝½W×2h＝Wh，等於物體增加的重力位能，(D) 正確。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="3-4 簡單機械" id="q6" data-answer="B">
+  <div class="q-head"><span class="num">06</span><div><span class="source">九上第三次段考範圍練習卷 第 6 題</span><h2>3-4　簡單機械</h2></div></div>
+  <p class="stem">下列何種裝置不是省力機械？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;怎麼判斷槓桿省不省力？&quot;, [&quot;比較施力臂和抗力臂&quot;, &quot;比較重量&quot;], 0, &quot;施力×施力臂＝抗力×抗力臂。&quot;, &quot;施力臂比較長才省力&quot;], [&quot;用麵包夾時，手（施力點）在哪裡？&quot;, [&quot;支點和麵包的中間&quot;, &quot;離支點最遠的地方&quot;], 0, &quot;支點在尾端，麵包在前端。&quot;, &quot;施力臂＜抗力臂，費力 → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>裁紙鍘刀</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>麵包夾</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>腳踏打氣機</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>老虎鉗</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">(B) 施力點在中間，省時但費力；(A)(C)(D) 施力臂＞抗力臂，必省力。</p></div>
+</article>
+<article class="card" data-chapter="3-3 力矩與槓桿原理" id="q7" data-answer="D">
+  <div class="q-head"><span class="num">07</span><div><span class="source">九上第三次段考範圍練習卷 第 7 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q07.png" alt="第 7 題附圖" loading="lazy" style="max-width:min(100%,220px)"></div><p class="stem">用圖中的起釘桿拔釘子（桿重不計），桿的長臂 40 公分，短臂 5 公分。今於長臂端點處，以 10 公斤重的力垂直長臂施力，可等速拔動釘子，可知該釘子施於起釘桿之力大小為多少公斤重？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;支點在哪裡？&quot;, [&quot;桿子彎曲著地的地方&quot;, &quot;釘子的位置&quot;, &quot;施力的端點&quot;], 0, &quot;桿子轉動時不動的那一點。&quot;, &quot;支點在彎曲處&quot;], [&quot;施力臂和抗力臂各是多少？&quot;, [&quot;40 公分和 5 公分&quot;, &quot;5 公分和 40 公分&quot;, &quot;45 公分和 5 公分&quot;], 0, &quot;施力在長臂端點，釘子在短臂上。&quot;, &quot;施力臂 40、抗力臂 5&quot;], [&quot;槓桿平衡怎麼列式？&quot;, [&quot;10×40＝F×5&quot;, &quot;10×5＝F×40&quot;, &quot;10＋40＝F＋5&quot;], 0, &quot;施力×施力臂＝抗力×抗力臂。&quot;, &quot;400＝5F&quot;], [&quot;F 是多少？&quot;, [&quot;50 公斤重&quot;, &quot;80 公斤重&quot;, &quot;400 公斤重&quot;], 1, &quot;400÷5。&quot;, &quot;80 公斤重 → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>50 公斤重</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>60 公斤重</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>70 公斤重</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>80 公斤重</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">支點在桿子彎曲著地的地方。槓桿平衡時，施力×施力臂＝抗力×抗力臂：10×40＝F×5，F＝80（公斤重）。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="3-4 簡單機械" id="q15" data-answer="D">
+  <div class="q-head"><span class="num">15</span><div><span class="source">九上第三次段考範圍練習卷 第 15 題｜93 基測Ⅱ</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q15.png" alt="第 15 題附圖" loading="lazy" style="max-width:min(100%,140px)"></div><p class="stem">如圖所示，在動滑輪下方掛 W 公斤重的物體，且施一力 F 使動滑輪等速度往上升。假設繩子與動滑輪的質量及各接觸面的摩擦力不計，則在物體上升期間，下列敘述何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;動滑輪由幾段繩子往上拉住重物？&quot;, [&quot;1 段&quot;, &quot;2 段&quot;], 1, &quot;看圖：動滑輪左、右兩側各有一段繩子。&quot;, &quot;2 段繩子一起分擔 W&quot;], [&quot;等速上升時，施力 F 是多少？&quot;, [&quot;½W&quot;, &quot;W&quot;, &quot;2W&quot;], 0, &quot;2F＝W。&quot;, &quot;F＝½W，省力，(A)、(C) 錯&quot;], [&quot;物體上升 h，繩子要拉多長？&quot;, [&quot;½h&quot;, &quot;h&quot;, &quot;2h&quot;], 2, &quot;兩段繩子都要縮短 h。&quot;, &quot;拉 2h，費時，(B) 錯&quot;], [&quot;施力作的功是多少？&quot;, [&quot;½W×2h＝Wh&quot;, &quot;W×2h＝2Wh&quot;], 0, &quot;功＝施力×繩子拉動的距離。&quot;, &quot;Wh＝增加的重力位能 → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>本裝置為省時、費力的機械</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>拉上繩子的長度等於物體上升的距離</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>至少需施力 W 公斤重，才可使物體上升</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>施力所做的功等於物體所增加的重力位能</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">(A) 省力、費時的機械；(B) 拉上繩子的長度等於物體上升距離的兩倍長；(C) 施力 W/2 公斤重，就可使物體上升。</p></div>
+</article>
+<article class="card" data-chapter="3-4 簡單機械" id="q21" data-answer="B">
+  <div class="q-head"><span class="num">21</span><div><span class="source">九上第三次段考範圍練習卷 第 21 題</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q21.png" alt="第 21 題附圖" loading="lazy" style="max-width:min(100%,400px)"></div><p class="stem">如圖，以細線連接相同兩物體並跨繞在光滑斜面上端之定滑輪後，放開雙手則會如何？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;光滑斜面上，物體沿斜面下滑的力怎麼算？&quot;, [&quot;物重×斜面高／斜面長&quot;, &quot;物重×斜面長／斜面高&quot;], 0, &quot;斜面愈長愈平緩，下滑的力愈小。&quot;, &quot;力＝W×h／斜面長&quot;], [&quot;左邊斜面長 2 公尺，下滑的力是多少？&quot;, [&quot;Wh/2&quot;, &quot;Wh&quot;, &quot;2Wh&quot;], 0, &quot;把斜面長 2 代入。&quot;, &quot;左邊 Wh/2&quot;], [&quot;右邊斜面長 1 公尺，下滑的力是多少？&quot;, [&quot;Wh/2&quot;, &quot;Wh&quot;], 1, &quot;把斜面長 1 代入。&quot;, &quot;右邊 Wh，比左邊大&quot;], [&quot;放手後會怎樣？&quot;, [&quot;左端下滑&quot;, &quot;右端下滑&quot;, &quot;靜止不動&quot;], 1, &quot;往力大的那邊滑。&quot;, &quot;右端下滑 → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>左端下滑</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>右端下滑</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>靜止不動</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>以上皆非</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">設最高點的高為 h，物重為 W，則左端拉力＝(h/2)W，右端拉力＝(h/1)W，右端拉力較大會向下滑。</p></div>
+</article>
+<article class="card" data-chapter="3-4 簡單機械" id="q26" data-answer="B">
+  <div class="q-head"><span class="num">26</span><div><span class="source">九上第三次段考範圍練習卷 題組一第 1 小題（第 26 題）</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="context"><strong>題組一</strong><p>有一輪軸裝置如附圖，請看圖回答下列問題：</p><div class="figure"><img src="img/third-midterm-range/g1.png" alt="題組一附圖" loading="lazy" style="max-width:min(100%,190px)"></div></div><p class="stem">施力 F 於輪上，輪轉 1 圈，則軸轉多少圈？</p><p class="adapted">原卷為填充題（答案：1 圈），本站改成選擇題方便批改。</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;輪和軸是分開轉還是固定在一起轉？&quot;, [&quot;固定在一起轉&quot;, &quot;各轉各的&quot;], 0, &quot;輪軸是同一個轉軸。&quot;, &quot;轉的圈數一定相同&quot;], [&quot;輪轉 1 圈，軸轉幾圈？&quot;, [&quot;½ 圈&quot;, &quot;1 圈&quot;, &quot;2 圈&quot;], 1, &quot;圈數相同，不同的是拉動的繩長。&quot;, &quot;1 圈 → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>½ 圈</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>1 圈</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>2 圈</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>5 圈</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">輪和軸固定在同一個轉軸上，會一起轉動，所以輪轉 1 圈，軸也轉 1 圈。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="3-4 簡單機械" id="q27" data-answer="C">
+  <div class="q-head"><span class="num">27</span><div><span class="source">九上第三次段考範圍練習卷 題組一第 2 小題（第 27 題）</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="context"><strong>題組一</strong><p>有一輪軸裝置如附圖，請看圖回答下列問題：</p><div class="figure"><img src="img/third-midterm-range/g1.png" alt="題組一附圖" loading="lazy" style="max-width:min(100%,190px)"></div></div><p class="stem">利用此裝置抬升物體，能達到何種效果？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;施力臂（輪半徑）和抗力臂（軸半徑）各是多少？&quot;, [&quot;10 和 5&quot;, &quot;5 和 10&quot;], 0, &quot;F 拉在大輪上，物體掛在小軸上。&quot;, &quot;施力臂比較長&quot;], [&quot;F×10＝W×5，F 是多少？&quot;, [&quot;½W&quot;, &quot;W&quot;, &quot;2W&quot;], 0, &quot;兩邊同除以 10。&quot;, &quot;F＝½W，省力&quot;], [&quot;省力的機械，施力移動的距離會怎樣？&quot;, [&quot;比較長&quot;, &quot;比較短&quot;], 0, &quot;機械不能省功。&quot;, &quot;費時 → 選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>費力、省時</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>費力、費時</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>省力、費時</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>省力、省時</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">施力在輪上（半徑 10），物體掛在軸上（半徑 5）。F×10＝W×5，F＝½W，所以省力；但輪邊的繩子要拉的長度是物體上升高度的 2 倍，所以費時。（本題解析為本站撰寫）</p></div>
+</article>
+<section class="sec-head" id="s3"><h3>3. 靜電（4-1）</h3><p>共 5 題</p><p class="kw">重點：同性相斥、異性相吸；靜電力和電量乘積成正比，和距離平方成反比</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>摩擦起電</td><td>兩個不同的物體摩擦，電子轉移，帶異性電</td></tr><tr><td>感應起電</td><td>帶電體靠近但不接觸，導體的電荷分離</td></tr><tr><td>接觸起電</td><td>帶電體碰到導體，帶同性電；兩個相同的球接觸後，總電量平分</td></tr><tr><td>庫侖定律</td><td>F＝k×q₁q₂／r²；電量乘積變 a 倍、距離變 b 倍，力變成 a／b² 倍</td></tr><tr><td>作用力與反作用力</td><td>兩個帶電體互相施力，大小一定相等、方向相反，和誰的電量多無關</td></tr><tr><td>防雷擊</td><td>離開空曠地區和游泳池，不在大樹下躲雨，遠離高聳突出物</td></tr></table></div></div></section>
+<article class="card" data-chapter="4-1 靜電" id="q22" data-answer="C">
+  <div class="q-head"><span class="num">22</span><div><span class="source">九上第三次段考範圍練習卷 第 22 題</span><h2>4-1　靜電</h2></div></div>
+  <p class="stem">兩完全相同的金屬小球，分別帶＋2Q 及－4Q 的電量，若不考慮靜電感應，當兩球相距 R 時，彼此間之吸引力為 F，今將兩球接觸後，再分開 2R 的距離，則兩球間的作用力變為多少？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;接觸前，兩球電量的乘積（不看正負）是多少？&quot;, [&quot;6Q²&quot;, &quot;8Q²&quot;, &quot;2Q²&quot;], 1, &quot;2Q×4Q。&quot;, &quot;F 和 8Q²／R² 成正比&quot;], [&quot;接觸後，兩個相同的球各帶多少電？&quot;, [&quot;－Q&quot;, &quot;－2Q&quot;, &quot;＋3Q&quot;], 0, &quot;先相加：＋2Q－4Q＝－2Q，再平分給兩球。&quot;, &quot;各帶 －Q&quot;], [&quot;電量乘積從 8Q² 變成 Q²，作用力變成幾倍？&quot;, [&quot;1/8&quot;, &quot;1/4&quot;, &quot;8&quot;], 0, &quot;靜電力和電量乘積成正比。&quot;, &quot;先變成 F/8&quot;], [&quot;距離變成 2 倍，作用力再變成幾倍？&quot;, [&quot;1/2&quot;, &quot;1/4&quot;, &quot;4&quot;], 1, &quot;和距離的平方成反比。&quot;, &quot;再乘 1/4&quot;], [&quot;最後的作用力是多少？&quot;, [&quot;F/16&quot;, &quot;F/32&quot;, &quot;F/64&quot;], 1, &quot;F×1/8×1/4。&quot;, &quot;F/32 → 選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>F/8</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>F/16</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>F/32</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>F/64</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">F＝k×2Q×4Q／R²＝8kQ²／R²，所以 kQ²／R²＝F/8。接觸後各球帶電＝〔＋2Q＋(－4Q)〕÷2＝－Q，作用力＝k×Q×Q／(2R)²＝¼×(kQ²／R²)＝¼×(F/8)＝F/32。</p></div>
+</article>
+<article class="card" data-chapter="4-1 靜電" id="q30" data-answer="A">
+  <div class="q-head"><span class="num">30</span><div><span class="source">九上第三次段考範圍練習卷 題組三第 1 小題（第 30 題）</span><h2>4-1　靜電</h2></div></div>
+  <div class="context"><strong>題組三</strong><p>雷電現象的發生，是由於旺盛的空氣對流作用所形成。熱空氣上升、冷空氣下降，在上升氣流中的水滴與冰晶，因為摩擦而使正負電荷分離帶電。不同雲塊間分別帶著正電與負電，並且相互吸引，但為中間的空氣所阻隔。帶電的雲層接近地面時，地表因靜電感應，而帶異性電荷，與雲層的電荷相互吸引。當電壓升高，雲層與地表間的靜電力夠大時，就會發生正、負電荷劇烈中和大規模放電的現象，形成閃電，並發出隆隆的雷聲。雷電現象發生時，應盡快離開空曠地區，避免逗留在高聳突出物的附近；在室內不要靠近窗戶，並遠離室外天線的引線等；潮溼的身體導電性較好，如正在游泳，應立即離開游泳池，同時盡量避免於室外使用手機通話，以免遭受雷擊。</p><p>請依文章內容，回答下列問題：</p></div><p class="stem">雷電現象發生的過程，不包含下列哪一項？</p>
+  
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>接觸起電</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>感應起電</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>電荷中和</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>摩擦起電</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">由本文可知：發生順序是摩擦起電→感應起電→正負電中和。沒有接觸起電。</p></div>
+</article>
+<article class="card" data-chapter="4-1 靜電" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">九上第三次段考範圍練習卷 題組三第 2 小題（第 31 題）</span><h2>4-1　靜電</h2></div></div>
+  <div class="context"><strong>題組三</strong><p>雷電現象的發生，是由於旺盛的空氣對流作用所形成。熱空氣上升、冷空氣下降，在上升氣流中的水滴與冰晶，因為摩擦而使正負電荷分離帶電。不同雲塊間分別帶著正電與負電，並且相互吸引，但為中間的空氣所阻隔。帶電的雲層接近地面時，地表因靜電感應，而帶異性電荷，與雲層的電荷相互吸引。當電壓升高，雲層與地表間的靜電力夠大時，就會發生正、負電荷劇烈中和大規模放電的現象，形成閃電，並發出隆隆的雷聲。雷電現象發生時，應盡快離開空曠地區，避免逗留在高聳突出物的附近；在室內不要靠近窗戶，並遠離室外天線的引線等；潮溼的身體導電性較好，如正在游泳，應立即離開游泳池，同時盡量避免於室外使用手機通話，以免遭受雷擊。</p><p>請依文章內容，回答下列問題：</p></div><p class="stem">下列何者不是避免遭受雷擊的方法？</p>
+  
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>空曠地區避免撐傘</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>空曠地區於大樹下躲雨</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>下雨天於室內泳池游泳</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>車內避免使用手機通話</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">應該避免在高聳突出物附近，大樹就是高聳突出物，在樹下躲雨很危險。（提醒：文章也說打雷時正在游泳要立即離開泳池，所以 (C) 也不是好方法；本題依原卷答案，選明顯最危險的 (B)。）</p></div>
+</article>
+<article class="card" data-chapter="4-1 靜電" id="q32" data-answer="C">
+  <div class="q-head"><span class="num">32</span><div><span class="source">九上第三次段考範圍練習卷 題組四第 1 小題（第 32 題）</span><h2>4-1　靜電</h2></div></div>
+  <div class="context"><strong>題組四</strong><p>庫洛使用特殊的數學模式來定量帶電物體彼此之間的電力作用。如附圖所示，甲、乙、丙為三個完全相同的金屬小球，若不需考慮靜電感應，且三顆小球的體積非常小，請回答下列問題：</p><div class="figure"><img src="img/third-midterm-range/g4.png" alt="題組四附圖" loading="lazy" style="max-width:min(100%,400px)"></div></div><p class="stem">若甲帶電量為丙的 9 倍，則甲、乙間的作用力為乙、丙間作用力的幾倍（僅考慮作用力的大小）？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;靜電力和什麼有關？&quot;, [&quot;電量乘積÷距離平方&quot;, &quot;電量乘積÷距離&quot;, &quot;電量相加÷距離平方&quot;], 0, &quot;庫侖定律。&quot;, &quot;F＝k×q₁q₂／r²&quot;], [&quot;設丙帶 M、甲帶 9M、乙帶 m，甲乙距離 2r，F甲乙 是多少？&quot;, [&quot;k×9Mm／4r²&quot;, &quot;k×9Mm／2r²&quot;, &quot;k×Mm／4r²&quot;], 0, &quot;(2r)²＝4r²，距離也要平方。&quot;, &quot;9/4 份&quot;], [&quot;乙丙距離 r，F乙丙 是多少？&quot;, [&quot;k×Mm／r²&quot;, &quot;k×9Mm／r²&quot;], 0, &quot;丙帶 M、乙帶 m。&quot;, &quot;1 份&quot;], [&quot;甲乙的力是乙丙的幾倍？&quot;, [&quot;3&quot;, &quot;9/4&quot;, &quot;4/9&quot;], 1, &quot;9/4÷1。&quot;, &quot;9/4 倍 → 選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>3</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>1/3</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>9/4</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>4/9</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">假設甲的帶電量為 9M、乙的帶電量為 m、丙的帶電量為 M。則 F<sub>甲乙</sub>：F<sub>乙丙</sub>＝9Mm／(2r)²：Mm／r²＝9/4：1。</p></div>
+</article>
+<article class="card" data-chapter="4-1 靜電" id="q33" data-answer="B">
+  <div class="q-head"><span class="num">33</span><div><span class="source">九上第三次段考範圍練習卷 題組四第 2 小題（第 33 題）</span><h2>4-1　靜電</h2></div></div>
+  <div class="context"><strong>題組四</strong><p>庫洛使用特殊的數學模式來定量帶電物體彼此之間的電力作用。如附圖所示，甲、乙、丙為三個完全相同的金屬小球，若不需考慮靜電感應，且三顆小球的體積非常小，請回答下列問題：</p><div class="figure"><img src="img/third-midterm-range/g4.png" alt="題組四附圖" loading="lazy" style="max-width:min(100%,400px)"></div></div><p class="stem">假設甲、乙兩球皆帶有＋Q 的電量，當兩球相距 r 時，彼此間的靜電力大小定義為 F。若丙球帶有＋9Q 的電量，與甲球相距 3r，則關於此時甲、丙兩球間受力情形的敘述，下列何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;甲給丙的力、丙給甲的力，哪個大？&quot;, [&quot;甲給丙&quot;, &quot;丙給甲&quot;, &quot;一樣大&quot;], 2, &quot;它們是作用力和反作用力。&quot;, &quot;大小相等，(A) 錯&quot;], [&quot;電量乘積從 Q×Q 變成 Q×9Q，力變成幾倍？&quot;, [&quot;3 倍&quot;, &quot;9 倍&quot;, &quot;81 倍&quot;], 1, &quot;靜電力和電量乘積成正比。&quot;, &quot;先變 9 倍&quot;], [&quot;距離從 r 變成 3r，力變成幾倍？&quot;, [&quot;1/3&quot;, &quot;1/9&quot;, &quot;1/6&quot;], 1, &quot;和距離的平方成反比：1÷3²。&quot;, &quot;再變 1/9&quot;], [&quot;最後的靜電力是多少？&quot;, [&quot;F&quot;, &quot;3F&quot;, &quot;9F&quot;], 0, &quot;9×1/9。&quot;, &quot;仍為 F → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>丙球的帶電量較大，故丙球施予甲球的靜電力大於甲球施予丙球的靜電力</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>雖然甲、丙兩球距離較遠，但兩球受到的靜電力大小皆仍為 F</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>甲、丙兩球的電量乘積變為原來的 9 倍，故兩球間的靜電力大小為 9F</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>因為電量乘積與距離皆增加，甲、丙兩球間的靜電力大小將變為 3F</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">(A) 甲、丙兩球間的靜電力互為作用力與反作用力，故作用力大小必相等；(B) 根據靜電力與電荷量乘積成正比且與距離平方成反比的原理，甲、丙兩球的電荷乘積變為 9 倍，而距離 3 倍後的平方也是 9 倍，兩者比例相互抵消後使得靜電力大小依然維持為 F。</p></div>
+</article>
+<section class="sec-head" id="s4"><h3>4. 電壓與電流的測量（4-2、4-3）</h3><p>共 6 題</p><p class="kw">重點：安培計串聯、伏特計並聯；正接正、負接負；量程先大後小</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>安培計</td><td>和待測物串聯；電阻很小，不能直接接在電池兩端</td></tr><tr><td>伏特計</td><td>和待測物並聯；電阻很大</td></tr><tr><td>接法</td><td>「＋」端接電池正極那一邊，「－」端接負極那一邊</td></tr><tr><td>電池符號</td><td>長線是正極，短線是負極；電流由正極流出</td></tr><tr><td>讀數</td><td>看導線接哪個端子，就讀那一排刻度</td></tr><tr><td>換量程</td><td>先用大量程；測得的值小於較小的量程，再換小量程，讀得較準</td></tr></table></div></div></section>
+<article class="card" data-chapter="4-3 電流與電路" id="q1" data-answer="A">
+  <div class="q-head"><span class="num">01</span><div><span class="source">九上第三次段考範圍練習卷 第 1 題</span><h2>4-3　電流與電路</h2></div></div>
+  <p class="stem">使用安培計測量電流時，下列選項動作何者錯誤？</p>
+  
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>與待測物並聯</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>與待測物串聯</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>正極端子與電池正極相接</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>負極端子與電池負極相接</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">安培計的電阻很小，要和待測物「串聯」，讓同一股電流流過安培計；並聯會造成短路，可能燒壞安培計，所以 (A) 錯誤。正極端子接電池正極那一端、負極端子接負極那一端，(C)、(D) 都正確。（本題解析為本站撰寫）</p></div>
+</article>
+<article class="card" data-chapter="4-3 電流與電路" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">九上第三次段考範圍練習卷 第 11 題</span><h2>4-3　電流與電路</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q11.png" alt="第 11 題附圖" loading="lazy" style="max-width:min(100%,520px)"></div><p class="stem">以安培計測量流經燈泡的電流，下列哪一種電路的連接法是正確的？（電路圖見附圖 A～D）</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;安培計要和燈泡怎麼接？&quot;, [&quot;串聯&quot;, &quot;並聯&quot;], 0, &quot;要讓同一股電流流過。&quot;, &quot;圖 C、D 是並聯，刪掉&quot;], [&quot;電池符號的長線是哪一極？&quot;, [&quot;正極&quot;, &quot;負極&quot;], 0, &quot;長正短負。&quot;, &quot;圖中電池左邊是正極&quot;], [&quot;電流從正極出發，先經過燈泡，再從安培計的哪一端流入？&quot;, [&quot;下端&quot;, &quot;上端&quot;], 0, &quot;沿著左邊往下走，經過燈泡後往上到安培計。&quot;, &quot;下端要接＋ → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>電路圖 A</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>電路圖 B</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>電路圖 C</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>電路圖 D</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">安培計要與待測物串聯，且正極接電池正極端，負極接電池負極端。</p></div>
+</article>
+<article class="card" data-chapter="4-2 電壓與電池的連接" id="q20" data-answer="C">
+  <div class="q-head"><span class="num">20</span><div><span class="source">九上第三次段考範圍練習卷 第 20 題</span><h2>4-2　電壓與電池的連接</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q20.png" alt="第 20 題附圖" loading="lazy" style="max-width:min(100%,240px)"></div><p class="stem">如圖，電路中伏特計是測量下列何者兩端的電位差？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;伏特計要和待測物怎麼接？&quot;, [&quot;串聯&quot;, &quot;並聯&quot;], 1, &quot;伏特計跨接在待測物的兩端。&quot;, &quot;找和伏特計並聯的元件&quot;], [&quot;伏特計的左、右兩端，直接連到哪個燈泡的兩端？&quot;, [&quot;甲&quot;, &quot;乙&quot;], 0, &quot;沿著左、右兩條直線往上看。&quot;, &quot;和甲並聯 → 選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>甲、乙兩燈泡</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>電池</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>甲燈泡</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>乙燈泡</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">伏特計與甲燈泡並聯，與乙燈泡沒有並聯，所以是測量甲燈泡兩端的電位差。</p></div>
+</article>
+<article class="card" data-chapter="4-2 電壓與電池的連接" id="q28" data-answer="C">
+  <div class="q-head"><span class="num">28</span><div><span class="source">九上第三次段考範圍練習卷 題組二第 1 小題（第 28 題）</span><h2>4-2　電壓與電池的連接</h2></div></div>
+  <div class="context"><strong>題組二</strong><p><u>建豪</u>測得一未知電路之電壓如附圖，試回答下列各題：</p><div class="figure"><img src="img/third-midterm-range/g2.png" alt="題組二附圖" loading="lazy" style="max-width:min(100%,420px)"></div></div><p class="stem"><u>建豪</u>測得電壓約為多少？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;b 導線接在哪一個端子？&quot;, [&quot;3 V&quot;, &quot;15 V&quot;, &quot;30 V&quot;], 2, &quot;看圖右下角。&quot;, &quot;滿刻度是 30 V&quot;], [&quot;0 到 10（30 V 那一排）之間分成 10 小格，一小格是多少？&quot;, [&quot;0.1 V&quot;, &quot;0.5 V&quot;, &quot;1 V&quot;], 2, &quot;10÷10。&quot;, &quot;一小格 1 V&quot;], [&quot;指針指在第 2 小格，電壓是多少？&quot;, [&quot;0.2 V&quot;, &quot;1 V&quot;, &quot;2 V&quot;], 2, &quot;2×1。&quot;, &quot;2 V → 選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>0.2 V</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>1 V</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>2 V</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>0.4 V</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">b 接在 30 V 的端子，要讀最大刻度是 30 的那一排。指針指在第 2 小格，共 30 小格：30×(2/30)＝2（伏特）。</p></div>
+</article>
+<article class="card" data-chapter="4-2 電壓與電池的連接" id="q29" data-answer="C">
+  <div class="q-head"><span class="num">29</span><div><span class="source">九上第三次段考範圍練習卷 題組二第 2 小題（第 29 題）</span><h2>4-2　電壓與電池的連接</h2></div></div>
+  <div class="context"><strong>題組二</strong><p><u>建豪</u>測得一未知電路之電壓如附圖，試回答下列各題：</p><div class="figure"><img src="img/third-midterm-range/g2.png" alt="題組二附圖" loading="lazy" style="max-width:min(100%,420px)"></div></div><p class="stem"><u>建豪</u>若欲獲得較正確的讀數，a、b 兩導線之接點應是下列哪種操作方式？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;上一小題量到大約 2 V，用哪個量程最準？&quot;, [&quot;3 V&quot;, &quot;15 V&quot;, &quot;30 V&quot;], 0, &quot;量程要比待測值大，而且愈接近愈好。&quot;, &quot;用 3 V 量程&quot;], [&quot;要換的是哪一條導線？&quot;, [&quot;a&quot;, &quot;b&quot;], 1, &quot;a 接的是共用的負極端子，不用動。&quot;, &quot;b 換接至 3 V → 選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>a 換接至 3 V 處</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>a 換接至 15 V 處</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>b 換接至 3 V 處</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>b 換接至 15 V 處</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">待測電壓小於 3 V，但很接近 3 V。所以把 b 換接到 3 V 的端子，指針偏轉較大，讀得比較準。</p></div>
+</article>
+<article class="card" data-chapter="4-3 電流與電路" id="q36" data-answer="A">
+  <div class="q-head"><span class="num">36</span><div><span class="source">九上第三次段考範圍練習卷 題組六第 1 小題（第 36 題）</span><h2>4-3　電流與電路</h2></div></div>
+  <div class="context"><strong>題組六</strong><p>三個完全相同的燈泡聯結如附圖，S 表單刀開關，Ⓐ 表安培計，電池輸出總電壓為 3 伏特，每一個燈泡電阻為 3 歐姆，則：</p><div class="figure"><img src="img/third-midterm-range/g6.png" alt="題組六附圖" loading="lazy" style="max-width:min(100%,400px)"></div></div><p class="stem">下列何者正確？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;電池符號長線在左邊，電流從哪邊流出？&quot;, [&quot;左邊&quot;, &quot;右邊&quot;], 0, &quot;長線是正極，電流由正極流出。&quot;, &quot;電流沿左邊往上&quot;], [&quot;電流先到 a 點還是 b 點？&quot;, [&quot;a 點&quot;, &quot;b 點&quot;], 0, &quot;經過燈泡 Ⅰ 之後先碰到 a。&quot;, &quot;正接頭接 a，(C)、(D) 錯&quot;], [&quot;安培計和哪個燈泡串聯在同一條路上？&quot;, [&quot;燈泡 Ⅰ&quot;, &quot;燈泡 Ⅱ&quot;, &quot;燈泡 Ⅲ&quot;], 0, &quot;看 a、b 之間接著誰。&quot;, &quot;讀數是燈泡 Ⅰ 的電流 → 選 (A)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>安培計「正」接頭接 a 點，其讀數為燈泡 Ⅰ 的電流</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>安培計「正」接頭接 a 點，其讀數為燈泡 Ⅱ 的電流</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>安培計「正」接頭接 b 點，其讀數為燈泡 Ⅲ 的電流</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>安培計「正」接頭接 b 點，其讀數為燈泡 Ⅰ 的電流</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="steps">電池左邊（長線）是正極，電流由左邊上來，經過燈泡 Ⅰ 到 a 點，再流過安培計到 b 點，所以「正」接頭要接 a 點。安培計和燈泡 Ⅰ 串聯，讀數就是燈泡 Ⅰ 的電流。（本題解析為本站撰寫）</p></div>
+</article>
+<section class="sec-head" id="s5"><h3>5. 歐姆定律與串並聯（4-4）</h3><p>共 5 題</p><p class="kw">重點：V＝I×R；串聯電流相同、電壓相加；並聯電壓相同、電流相加</p><div class="summary"><h4>📊 重點整理</h4><div class="table-wrap"><table><tr><th>主題</th><th>重點</th></tr><tr><td>歐姆定律</td><td>V＝IR；符合歐姆定律時，電阻不隨電壓、電流改變</td></tr><tr><td>串聯</td><td>電流相同；總電壓＝各電壓相加；總電阻＝各電阻相加</td></tr><tr><td>並聯</td><td>電壓相同；總電流＝各支路電流相加；電阻小的支路電流大</td></tr><tr><td>並聯的電流比</td><td>I₁：I₂＝R₂：R₁（和電阻成反比）</td></tr><tr><td>開關斷路</td><td>那條支路沒有電流，重新看剩下的燈泡怎麼連接</td></tr></table></div></div></section>
+<article class="card" data-chapter="4-4② 串聯與並聯電路" id="q17" data-answer="B">
+  <div class="q-head"><span class="num">17</span><div><span class="source">九上第三次段考範圍練習卷 第 17 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q17.png" alt="第 17 題附圖" loading="lazy" style="max-width:min(100%,340px)"></div><p class="stem">如圖所示的電路中，流經 3 歐姆、6 歐姆、4 歐姆電阻器的電流分別為 I₁、I₂、I₃，則 I₁：I₂：I₃＝？（註：圖中的鋸齒線為電阻之電路符號）</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;3 歐姆和 6 歐姆怎麼連接？&quot;, [&quot;串聯&quot;, &quot;並聯&quot;], 1, &quot;電流在這裡分成兩條路。&quot;, &quot;並聯，兩端電壓相同&quot;], [&quot;電壓相同時，I₁×3＝I₂×6，I₁：I₂ 是多少？&quot;, [&quot;1：2&quot;, &quot;2：1&quot;, &quot;3：6&quot;], 1, &quot;電阻小的電流大，比例要倒過來。&quot;, &quot;I₁：I₂＝2：1&quot;], [&quot;I₃ 和 I₁、I₂ 的關係是？&quot;, [&quot;I₃＝I₁＋I₂&quot;, &quot;I₃＝I₁－I₂&quot;, &quot;I₃＝I₁&quot;], 0, &quot;兩條路的電流會合後流過 4 歐姆。&quot;, &quot;比例是 2＋1＝3&quot;], [&quot;三個電流的比是？&quot;, [&quot;1：2：3&quot;, &quot;2：1：3&quot;, &quot;2：1：4&quot;], 1, &quot;把前兩步合起來。&quot;, &quot;2：1：3 → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>1：2：3</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>2：1：3</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>3：6：4</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>4：6：3</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">並聯電壓相同，V＝IR＝I₁×3＝I₂×6，I₁：I₂＝2：1。I₃＝I₁＋I₂，比例上是 2＋1＝3，故 I₁：I₂：I₃＝2：1：3。</p></div>
+</article>
+<article class="card" data-chapter="4-4② 串聯與並聯電路" id="q23" data-answer="D">
+  <div class="q-head"><span class="num">23</span><div><span class="source">九上第三次段考範圍練習卷 第 23 題｜95 基測Ⅱ</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q23.png" alt="第 23 題附圖" loading="lazy" style="max-width:min(100%,260px)"></div><p class="stem">電路裝置如圖所示，假設電路中的三個鎢絲燈泡完全相同，且遵守歐姆定律。已知通過 a 處的電流為 0.8 A，則下列何者最可能是通過 b 處的電流？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;每個燈泡電阻是 R，上方、下方支路的電阻各是多少？&quot;, [&quot;2R 和 R&quot;, &quot;R 和 2R&quot;, &quot;R 和 R&quot;], 0, &quot;上方兩個燈泡串聯，下方只有一個。&quot;, &quot;上 2R、下 R&quot;], [&quot;兩條支路並聯，什麼相同？&quot;, [&quot;電流&quot;, &quot;電壓&quot;, &quot;電阻&quot;], 1, &quot;並聯時兩端接在一起。&quot;, &quot;電壓相同，電流和電阻成反比&quot;], [&quot;上方電流 0.8 A，下方電流是多少？&quot;, [&quot;0.4 A&quot;, &quot;0.8 A&quot;, &quot;1.6 A&quot;], 2, &quot;下方電阻是一半，電流是 2 倍。&quot;, &quot;0.8×2＝1.6 A&quot;], [&quot;b 處是總電流，是多少？&quot;, [&quot;1.6 A&quot;, &quot;2.4 A&quot;, &quot;3.2 A&quot;], 1, &quot;0.8＋1.6。&quot;, &quot;2.4 A → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>0.8 A</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>1.2 A</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>1.6 A</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>2.4 A</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">上方支路有 2 個燈泡，電阻是下方支路的 2 倍；並聯電壓相同，所以下方電流是上方的 2 倍。0.8×2＋0.8＝2.4（A）。</p></div>
+</article>
+<article class="card" data-chapter="4-4① 電阻與歐姆定律" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">九上第三次段考範圍練習卷 第 24 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <p class="stem">若一電阻符合歐姆定律，則電阻的大小與串聯的總電池數成什麼比？</p>
+  
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>正比</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>反比</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>無關</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>不是正比，但串聯的總電池數愈多電阻會愈大</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="steps">物質的電阻不受電壓及電流的改變而改變。串聯電池愈多，電壓和電流一起變大，但電壓÷電流的比值（電阻）不變。</p></div>
+</article>
+<article class="card" data-chapter="4-4② 串聯與並聯電路" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">九上第三次段考範圍練習卷 第 25 題｜99 基測Ⅱ</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure"><img src="img/third-midterm-range/q25.png" alt="第 25 題附圖" loading="lazy" style="max-width:min(100%,240px)"></div><p class="stem">電路裝置如附圖所示，通過安培計的電流為 1 A。若三個電阻器的電阻均為 R 歐姆，且均符合歐姆定律，導線、安培計及電池的電阻可忽略不計，則在接通開關 S 後，通過安培計的電流應為下列何者？</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;S 還沒接通時，電流會流過幾個電阻器？&quot;, [&quot;1 個&quot;, &quot;2 個&quot;, &quot;3 個&quot;], 0, &quot;上面兩個電阻器都要經過 S 才能通電。&quot;, &quot;只有最下面那個，電流 1 A&quot;], [&quot;S 接通後，三個電阻器怎麼連接？&quot;, [&quot;串聯&quot;, &quot;並聯&quot;], 1, &quot;三個電阻器的左、右兩端都接在一起。&quot;, &quot;並聯，每個的電壓都等於電池電壓&quot;], [&quot;每個電阻器的電流是多少？&quot;, [&quot;1/3 A&quot;, &quot;1 A&quot;, &quot;3 A&quot;], 1, &quot;電壓和電阻都和原來那個相同。&quot;, &quot;各 1 A&quot;], [&quot;安培計量的是總電流，是多少？&quot;, [&quot;1 A&quot;, &quot;2 A&quot;, &quot;3 A&quot;], 2, &quot;1＋1＋1。&quot;, &quot;3 A → 選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>1/3 A</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>1 A</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>2 A</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>3 A</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="steps">並聯電路，電壓相同，且三個電阻也相同，則三電阻通過的電流皆相等，為 1 A。總電流為分支電流的總和 1 A＋1 A＋1 A＝3 A。</p></div>
+</article>
+<article class="card" data-chapter="4-4② 串聯與並聯電路" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">九上第三次段考範圍練習卷 題組六第 2 小題（第 37 題）</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="context"><strong>題組六</strong><p>三個完全相同的燈泡聯結如附圖，S 表單刀開關，Ⓐ 表安培計，電池輸出總電壓為 3 伏特，每一個燈泡電阻為 3 歐姆，則：</p><div class="figure"><img src="img/third-midterm-range/g6.png" alt="題組六附圖" loading="lazy" style="max-width:min(100%,400px)"></div></div><p class="stem">承上題，若安培計的內電阻不計，當開關 S 打開成斷路時，安培計讀數為多少安培？</p><p class="adapted">原卷為填充題（答案：0.5 安培），本站改成選擇題方便批改。</p>
+  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;S 打開後，哪個燈泡沒有電流？&quot;, [&quot;燈泡 Ⅰ&quot;, &quot;燈泡 Ⅱ&quot;, &quot;燈泡 Ⅲ&quot;], 1, &quot;看 S 接在哪一條路上。&quot;, &quot;剩下 Ⅰ 和 Ⅲ&quot;], [&quot;燈泡 Ⅰ 和 Ⅲ 怎麼連接，總電阻是多少？&quot;, [&quot;串聯，6 歐姆&quot;, &quot;並聯，1.5 歐姆&quot;, &quot;串聯，3 歐姆&quot;], 0, &quot;只有一條路，電阻相加：3＋3。&quot;, &quot;總電阻 6 歐姆&quot;], [&quot;電流是多少？&quot;, [&quot;0.5 安培&quot;, &quot;1 安培&quot;, &quot;2 安培&quot;], 0, &quot;I＝V÷R＝3÷6。&quot;, &quot;0.5 安培 → 選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>1/3 安培</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>0.5 安培</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>1 安培</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>1.5 安培</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="steps">S 斷路時，燈泡 Ⅱ 沒有電流，只剩燈泡 Ⅰ 和 Ⅲ 串聯。V＝IR，3＝I×（3＋3），I＝0.5（安培）。</p></div>
+</article>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(Math.min(6.2,w/90,3.4*w/h)*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('理化九上第三次段考範圍練習卷 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      if(m.key)body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='理化九上第三次段考範圍練習卷_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
