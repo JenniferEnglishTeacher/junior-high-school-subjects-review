@@ -23,6 +23,7 @@
 - 英文｜英文錯題，依單字、文法分類（3 題）：`english/wrong-questions.html`
 - 生物（自然）｜生物錯題，依章節概念分類（58 題，依章節分類）：`biology/wrong-questions.html`
 - 國中生物練習卷｜七年級各節、各章與全冊練習卷（13 份、208 題）：`biology/practice/index.html`；數學的在 `math/practice/index.html`。題目用 `chapter-data/<科>/chapters.json` 的 `practice` 接到章節頁。
+- 國中地科練習卷｜九上第三次段考範圍（1 份、25 題）：`earth-science/practice/index.html`。
 - 國中國文練習卷｜七上、九上第七至九課與八年級全冊（8 份、178 題）：`chinese/practice/index.html`。
 - 歷史｜歷史錯題，依時代分章（51 題，6 章：先秦、秦漢、魏晉南北朝・隋唐、宋元、明清前期、清末；每章附重點整理與事件比較表）：`history/wrong-questions.html`
 - 理化｜九上第二次段考（仁愛國中 113 上，35 題，依章節分 5 區，附引導解題與含圖錯題 DOCX）：`physics-chemistry/grade-9/second-midterm-renai113.html`
