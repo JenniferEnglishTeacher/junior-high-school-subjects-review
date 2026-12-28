@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-W53 錯題檢討</title>
+<style>
+:root{--ink:#1f3a2c;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#4a8465;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#e8f2ec;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}.figure.q img{max-width:460px;margin:0 auto}</style></head><body>
+<a class="dashboard-link" href="../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<style>.subj{margin-top:26px;padding:12px 18px;border-radius:16px;background:#244b5a;color:#fff;scroll-margin-top:70px}.subj h2{margin:0;font-size:1.6rem;color:#fff}.subj p{margin:2px 0 0;color:#dbe7ea}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}</style><header><h1>2026-W53 錯題檢討</h1><p>2026/12/28～2027/1/3，共 128 題（國文）。本週上課只檢討這一頁；同樣的題目也已併入各科「錯題」累積區的對應章節。每題選擇答案後立即顯示正確答案與詳解，作答完可下載錯題詳解 DOCX（含圖）。</p><nav class="jump"><a href="./index.html">← 所有週次</a><a href="#s-chinese">國文（128）</a></nav></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 128</span></div>
+<main>
+<section class="subj" id="s-chinese"><h2>國文</h2><p>128 題</p></section>
+<section class="sec-head" id="chinese-1"><h3>1. 形音義單元11：形近字（2026-W53）</h3><p>78 題</p></section>
+<article class="card" id="w53-zh1" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">01</span><div><span class="source">形音義單元11 第1組第1題・📅 2026-W53</span><h2>君子遠「ㄆㄠˊ」廚</h2></div></div>
+  <p class="stem">選出正確的字：君子遠「ㄆㄠˊ」廚</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh1" value="A"><span class="letter">A</span><span>袍</span></label><label class="option"><input type="radio" name="w53-zh1" value="B"><span class="letter">B</span><span>咆</span></label><label class="option"><input type="radio" name="w53-zh1" value="C"><span class="letter">C</span><span>庖</span></label><label class="option"><input type="radio" name="w53-zh1" value="D"><span class="letter">D</span><span>匏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>君子遠庖廚：比喻君子有仁心。「庖」是廚房、廚師（广部，和房屋有關），所以寫「君子遠庖廚」。圈的「袍」是長衣（衣部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：君子遠庖廚</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh2" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">02</span><div><span class="source">形音義單元11 第1組第3題・📅 2026-W53</span><h2>黃「ㄆㄠˊ」加身</h2></div></div>
+  <p class="stem">選出正確的字：黃「ㄆㄠˊ」加身</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh2" value="A"><span class="letter">A</span><span>袍</span></label><label class="option"><input type="radio" name="w53-zh2" value="B"><span class="letter">B</span><span>咆</span></label><label class="option"><input type="radio" name="w53-zh2" value="C"><span class="letter">C</span><span>庖</span></label><label class="option"><input type="radio" name="w53-zh2" value="D"><span class="letter">D</span><span>匏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>黃袍加身：指被擁戴為皇帝。「袍」是長衣（衣部），所以寫「黃袍加身」。圈的「庖」是廚房、廚師（广部，和房屋有關），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：黃袍加身</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh3" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">03</span><div><span class="source">形音義單元11 第1組第5題・📅 2026-W53</span><h2>「ㄆㄠˊ」哮</h2></div></div>
+  <p class="stem">選出正確的字：「ㄆㄠˊ」哮</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh3" value="A"><span class="letter">A</span><span>袍</span></label><label class="option"><input type="radio" name="w53-zh3" value="B"><span class="letter">B</span><span>咆</span></label><label class="option"><input type="radio" name="w53-zh3" value="C"><span class="letter">C</span><span>庖</span></label><label class="option"><input type="radio" name="w53-zh3" value="D"><span class="letter">D</span><span>匏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>咆哮：大聲怒吼。「咆」是大聲吼叫（口部），所以寫「咆哮」。圈的「匏」是葫蘆一類的瓜，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：咆哮</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh4" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">04</span><div><span class="source">形音義單元11 第1組第6題・📅 2026-W53</span><h2>同「ㄆㄠˊ」</h2></div></div>
+  <p class="stem">選出正確的字：同「ㄆㄠˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh4" value="A"><span class="letter">A</span><span>袍</span></label><label class="option"><input type="radio" name="w53-zh4" value="B"><span class="letter">B</span><span>咆</span></label><label class="option"><input type="radio" name="w53-zh4" value="C"><span class="letter">C</span><span>庖</span></label><label class="option"><input type="radio" name="w53-zh4" value="D"><span class="letter">D</span><span>匏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>同袍：軍人之間的互稱。「袍」是長衣（衣部），所以寫「同袍」。圈的「咆」是大聲吼叫（口部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：同袍</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh5" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">05</span><div><span class="source">形音義單元11 第1組第7題・📅 2026-W53</span><h2>「ㄆㄠˊ」瓜</h2></div></div>
+  <p class="stem">選出正確的字：「ㄆㄠˊ」瓜</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh5" value="A"><span class="letter">A</span><span>袍</span></label><label class="option"><input type="radio" name="w53-zh5" value="B"><span class="letter">B</span><span>咆</span></label><label class="option"><input type="radio" name="w53-zh5" value="C"><span class="letter">C</span><span>庖</span></label><label class="option"><input type="radio" name="w53-zh5" value="D"><span class="letter">D</span><span>匏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「匏」是葫蘆一類的瓜，所以寫「匏瓜」。圈的「咆」是大聲吼叫（口部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：匏瓜</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh6" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">06</span><div><span class="source">形音義單元11 第1組第9題・📅 2026-W53</span><h2>「ㄆㄠˊ」怒</h2></div></div>
+  <p class="stem">選出正確的字：「ㄆㄠˊ」怒</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh6" value="A"><span class="letter">A</span><span>袍</span></label><label class="option"><input type="radio" name="w53-zh6" value="B"><span class="letter">B</span><span>咆</span></label><label class="option"><input type="radio" name="w53-zh6" value="C"><span class="letter">C</span><span>庖</span></label><label class="option"><input type="radio" name="w53-zh6" value="D"><span class="letter">D</span><span>匏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「咆」是大聲吼叫（口部），所以寫「咆怒」。圈的「匏」是葫蘆一類的瓜，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：咆怒</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh7" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">07</span><div><span class="source">形音義單元11 第2組第2題・📅 2026-W53</span><h2>雲「ㄅㄧㄣˋ」</h2></div></div>
+  <p class="stem">選出正確的字：雲「ㄅㄧㄣˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh7" value="A"><span class="letter">A</span><span>鬢</span></label><label class="option"><input type="radio" name="w53-zh7" value="B"><span class="letter">B</span><span>殯</span></label><label class="option"><input type="radio" name="w53-zh7" value="C"><span class="letter">C</span><span>臏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>雲鬢：像雲一樣濃密柔美的鬢髮。「鬢」是耳朵前面的頭髮（髟部，和毛髮有關），所以寫「雲鬢」。圈的「殯」是把靈柩送去安葬（歹部，和死亡有關），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：雲鬢</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh8" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">08</span><div><span class="source">形音義單元11 第2組第3題・📅 2026-W53</span><h2>「ㄅㄧㄣˋ」角</h2></div></div>
+  <p class="stem">選出正確的字：「ㄅㄧㄣˋ」角</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh8" value="A"><span class="letter">A</span><span>鬢</span></label><label class="option"><input type="radio" name="w53-zh8" value="B"><span class="letter">B</span><span>殯</span></label><label class="option"><input type="radio" name="w53-zh8" value="C"><span class="letter">C</span><span>臏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「鬢」是耳朵前面的頭髮（髟部，和毛髮有關），所以寫「鬢角」。圈的「殯」是把靈柩送去安葬（歹部，和死亡有關），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：鬢角</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh9" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">09</span><div><span class="source">形音義單元11 第2組第5題・📅 2026-W53</span><h2>出「ㄅㄧㄣˋ」</h2></div></div>
+  <p class="stem">選出正確的字：出「ㄅㄧㄣˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh9" value="A"><span class="letter">A</span><span>鬢</span></label><label class="option"><input type="radio" name="w53-zh9" value="B"><span class="letter">B</span><span>殯</span></label><label class="option"><input type="radio" name="w53-zh9" value="C"><span class="letter">C</span><span>臏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>出殯：把靈柩送到墓地。「殯」是把靈柩送去安葬（歹部，和死亡有關），所以寫「出殯」。圈的「鬢」是耳朵前面的頭髮（髟部，和毛髮有關），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：出殯</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh10" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">10</span><div><span class="source">形音義單元11 第2組第7題・📅 2026-W53</span><h2>耳「ㄅㄧㄣˋ」廝磨</h2></div></div>
+  <p class="stem">選出正確的字：耳「ㄅㄧㄣˋ」廝磨</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh10" value="A"><span class="letter">A</span><span>鬢</span></label><label class="option"><input type="radio" name="w53-zh10" value="B"><span class="letter">B</span><span>殯</span></label><label class="option"><input type="radio" name="w53-zh10" value="C"><span class="letter">C</span><span>臏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>耳鬢廝磨：耳旁的鬢髮相互摩擦，形容親暱。「鬢」是耳朵前面的頭髮（髟部，和毛髮有關），所以寫「耳鬢廝磨」。圈的「臏」是膝蓋骨（肉部，和身體有關），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：耳鬢廝磨</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh11" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">11</span><div><span class="source">形音義單元11 第3組第2題・📅 2026-W53</span><h2>「ㄏㄨㄤˊ」帝</h2></div></div>
+  <p class="stem">選出正確的字：「ㄏㄨㄤˊ」帝</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh11" value="A"><span class="letter">A</span><span>惶</span></label><label class="option"><input type="radio" name="w53-zh11" value="B"><span class="letter">B</span><span>皇</span></label><label class="option"><input type="radio" name="w53-zh11" value="C"><span class="letter">C</span><span>煌</span></label><label class="option"><input type="radio" name="w53-zh11" value="D"><span class="letter">D</span><span>遑</span></label><label class="option"><input type="radio" name="w53-zh11" value="E"><span class="letter">E</span><span>隍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「皇」是君主，也有盛大的意思，所以寫「皇帝」。圈的「煌」是光明（火部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：皇帝</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh12" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">12</span><div><span class="source">形音義單元11 第3組第5題・📅 2026-W53</span><h2>「ㄏㄨㄤˊ」恐</h2></div></div>
+  <p class="stem">選出正確的字：「ㄏㄨㄤˊ」恐</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh12" value="A"><span class="letter">A</span><span>惶</span></label><label class="option"><input type="radio" name="w53-zh12" value="B"><span class="letter">B</span><span>皇</span></label><label class="option"><input type="radio" name="w53-zh12" value="C"><span class="letter">C</span><span>煌</span></label><label class="option"><input type="radio" name="w53-zh12" value="D"><span class="letter">D</span><span>遑</span></label><label class="option"><input type="radio" name="w53-zh12" value="E"><span class="letter">E</span><span>隍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「惶」是害怕、不安（心部），所以寫「惶恐」。圈的「遑」是匆忙，也指空閒（辵部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：惶恐</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh13" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">13</span><div><span class="source">形音義單元11 第3組第6題・📅 2026-W53</span><h2>富麗堂「ㄏㄨㄤˊ」</h2></div></div>
+  <p class="stem">選出正確的字：富麗堂「ㄏㄨㄤˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh13" value="A"><span class="letter">A</span><span>惶</span></label><label class="option"><input type="radio" name="w53-zh13" value="B"><span class="letter">B</span><span>皇</span></label><label class="option"><input type="radio" name="w53-zh13" value="C"><span class="letter">C</span><span>煌</span></label><label class="option"><input type="radio" name="w53-zh13" value="D"><span class="letter">D</span><span>遑</span></label><label class="option"><input type="radio" name="w53-zh13" value="E"><span class="letter">E</span><span>隍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>富麗堂皇：絢爛美麗、氣勢宏偉。「皇」是君主，也有盛大的意思，所以寫「富麗堂皇」。圈的「隍」是城牆外的壕溝（阜部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：富麗堂皇</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh14" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">14</span><div><span class="source">形音義單元11 第3組第7題・📅 2026-W53</span><h2>驚「ㄏㄨㄤˊ」</h2></div></div>
+  <p class="stem">選出正確的字：驚「ㄏㄨㄤˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh14" value="A"><span class="letter">A</span><span>惶</span></label><label class="option"><input type="radio" name="w53-zh14" value="B"><span class="letter">B</span><span>皇</span></label><label class="option"><input type="radio" name="w53-zh14" value="C"><span class="letter">C</span><span>煌</span></label><label class="option"><input type="radio" name="w53-zh14" value="D"><span class="letter">D</span><span>遑</span></label><label class="option"><input type="radio" name="w53-zh14" value="E"><span class="letter">E</span><span>隍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「惶」是害怕、不安（心部），所以寫「驚惶」。圈的「皇」是君主，也有盛大的意思，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：驚惶</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh15" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">15</span><div><span class="source">形音義單元11 第3組第8題・📅 2026-W53</span><h2>「ㄏㄨㄤˊ」宮</h2></div></div>
+  <p class="stem">選出正確的字：「ㄏㄨㄤˊ」宮</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh15" value="A"><span class="letter">A</span><span>惶</span></label><label class="option"><input type="radio" name="w53-zh15" value="B"><span class="letter">B</span><span>皇</span></label><label class="option"><input type="radio" name="w53-zh15" value="C"><span class="letter">C</span><span>煌</span></label><label class="option"><input type="radio" name="w53-zh15" value="D"><span class="letter">D</span><span>遑</span></label><label class="option"><input type="radio" name="w53-zh15" value="E"><span class="letter">E</span><span>隍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「皇」是君主，也有盛大的意思，所以寫「皇宮」。圈的「遑」是匆忙，也指空閒（辵部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：皇宮</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh16" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">16</span><div><span class="source">形音義單元11 第3組第11題・📅 2026-W53</span><h2>燈火輝「ㄏㄨㄤˊ」</h2></div></div>
+  <p class="stem">選出正確的字：燈火輝「ㄏㄨㄤˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh16" value="A"><span class="letter">A</span><span>惶</span></label><label class="option"><input type="radio" name="w53-zh16" value="B"><span class="letter">B</span><span>皇</span></label><label class="option"><input type="radio" name="w53-zh16" value="C"><span class="letter">C</span><span>煌</span></label><label class="option"><input type="radio" name="w53-zh16" value="D"><span class="letter">D</span><span>遑</span></label><label class="option"><input type="radio" name="w53-zh16" value="E"><span class="letter">E</span><span>隍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「煌」是光明（火部），所以寫「燈火輝煌」。圈的「隍」是城牆外的壕溝（阜部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：燈火輝煌</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh17" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">17</span><div><span class="source">形音義單元11 第3組第13題・📅 2026-W53</span><h2>池「ㄏㄨㄤˊ」</h2></div></div>
+  <p class="stem">選出正確的字：池「ㄏㄨㄤˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh17" value="A"><span class="letter">A</span><span>惶</span></label><label class="option"><input type="radio" name="w53-zh17" value="B"><span class="letter">B</span><span>皇</span></label><label class="option"><input type="radio" name="w53-zh17" value="C"><span class="letter">C</span><span>煌</span></label><label class="option"><input type="radio" name="w53-zh17" value="D"><span class="letter">D</span><span>遑</span></label><label class="option"><input type="radio" name="w53-zh17" value="E"><span class="letter">E</span><span>隍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>池隍：護城河。有水叫池，沒有水叫隍。「隍」是城牆外的壕溝（阜部），所以寫「池隍」。圈的「煌」是光明（火部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：池隍</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh18" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">18</span><div><span class="source">形音義單元11 第4組第1題・📅 2026-W53</span><h2>「ㄓˊ」班</h2></div></div>
+  <p class="stem">選出正確的字：「ㄓˊ」班</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh18" value="A"><span class="letter">A</span><span>植</span></label><label class="option"><input type="radio" name="w53-zh18" value="B"><span class="letter">B</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh18" value="C"><span class="letter">C</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh18" value="D"><span class="letter">D</span><span>直</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>值班：輪到自己當班。「值」是價錢，也指輪到（人部），所以寫「值班」。圈的「直」是不彎曲、坦率，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：值班</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh19" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">19</span><div><span class="source">形音義單元11 第4組第3題・📅 2026-W53</span><h2>一「ㄓˊ」</h2></div></div>
+  <p class="stem">選出正確的字：一「ㄓˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh19" value="A"><span class="letter">A</span><span>植</span></label><label class="option"><input type="radio" name="w53-zh19" value="B"><span class="letter">B</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh19" value="C"><span class="letter">C</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh19" value="D"><span class="letter">D</span><span>直</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「直」是不彎曲、坦率，所以寫「一直」。圈的「植」是栽種、樹立，也指草木（木部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：一直</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh20" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">20</span><div><span class="source">形音義單元11 第4組第4題・📅 2026-W53</span><h2>「ㄓˊ」率</h2></div></div>
+  <p class="stem">選出正確的字：「ㄓˊ」率</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh20" value="A"><span class="letter">A</span><span>植</span></label><label class="option"><input type="radio" name="w53-zh20" value="B"><span class="letter">B</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh20" value="C"><span class="letter">C</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh20" value="D"><span class="letter">D</span><span>直</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>直率：坦白爽快。「直」是不彎曲、坦率，所以寫「直率」。圈的「殖」是生育、孳生（歹部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：直率</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh21" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">21</span><div><span class="source">形音義單元11 第4組第5題・📅 2026-W53</span><h2>耿「ㄓˊ」</h2></div></div>
+  <p class="stem">選出正確的字：耿「ㄓˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh21" value="A"><span class="letter">A</span><span>植</span></label><label class="option"><input type="radio" name="w53-zh21" value="B"><span class="letter">B</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh21" value="C"><span class="letter">C</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh21" value="D"><span class="letter">D</span><span>直</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>耿直：正直爽快。「直」是不彎曲、坦率，所以寫「耿直」。圈的「殖」是生育、孳生（歹部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：耿直</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh22" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">22</span><div><span class="source">形音義單元11 第4組第6題・📅 2026-W53</span><h2>筆「ㄓˊ」</h2></div></div>
+  <p class="stem">選出正確的字：筆「ㄓˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh22" value="A"><span class="letter">A</span><span>植</span></label><label class="option"><input type="radio" name="w53-zh22" value="B"><span class="letter">B</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh22" value="C"><span class="letter">C</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh22" value="D"><span class="letter">D</span><span>直</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「直」是不彎曲、坦率，所以寫「筆直」。圈的「植」是栽種、樹立，也指草木（木部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：筆直</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh23" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">23</span><div><span class="source">形音義單元11 第4組第9題・📅 2026-W53</span><h2>生「ㄓˊ」</h2></div></div>
+  <p class="stem">選出正確的字：生「ㄓˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh23" value="A"><span class="letter">A</span><span>植</span></label><label class="option"><input type="radio" name="w53-zh23" value="B"><span class="letter">B</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh23" value="C"><span class="letter">C</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh23" value="D"><span class="letter">D</span><span>直</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「殖」是生育、孳生（歹部），所以寫「生殖」。圈的「直」是不彎曲、坦率，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：生殖</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh24" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">24</span><div><span class="source">形音義單元11 第4組第10題・📅 2026-W53</span><h2>「ㄓˊ」物</h2></div></div>
+  <p class="stem">選出正確的字：「ㄓˊ」物</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh24" value="A"><span class="letter">A</span><span>植</span></label><label class="option"><input type="radio" name="w53-zh24" value="B"><span class="letter">B</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh24" value="C"><span class="letter">C</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh24" value="D"><span class="letter">D</span><span>直</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「植」是栽種、樹立，也指草木（木部），所以寫「植物」。圈的「直」是不彎曲、坦率，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：植物</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh25" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">25</span><div><span class="source">形音義單元11 第4組第11題・📅 2026-W53</span><h2>「ㄓˊ」黨營私</h2></div></div>
+  <p class="stem">選出正確的字：「ㄓˊ」黨營私</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh25" value="A"><span class="letter">A</span><span>植</span></label><label class="option"><input type="radio" name="w53-zh25" value="B"><span class="letter">B</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh25" value="C"><span class="letter">C</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh25" value="D"><span class="letter">D</span><span>直</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>植黨營私：樹立黨羽，以謀求私利。「植」是栽種、樹立，也指草木（木部），所以寫「植黨營私」。圈的「殖」是生育、孳生（歹部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：植黨營私</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh26" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">26</span><div><span class="source">形音義單元11 第5組第1題・📅 2026-W53</span><h2>「ㄐㄩㄝˊ」起</h2></div></div>
+  <p class="stem">選出正確的字：「ㄐㄩㄝˊ」起</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh26" value="A"><span class="letter">A</span><span>攫</span></label><label class="option"><input type="radio" name="w53-zh26" value="B"><span class="letter">B</span><span>矍</span></label><label class="option"><input type="radio" name="w53-zh26" value="C"><span class="letter">C</span><span>掘</span></label><label class="option"><input type="radio" name="w53-zh26" value="D"><span class="letter">D</span><span>崛</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>崛起：突然興起。「崛」是高起、突出（山部，像山一樣突起），所以寫「崛起」。圈的「攫」是用手抓取、奪取（手部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：崛起</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh27" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">27</span><div><span class="source">形音義單元11 第5組第2題・📅 2026-W53</span><h2>「ㄐㄩㄝˊ」奪</h2></div></div>
+  <p class="stem">選出正確的字：「ㄐㄩㄝˊ」奪</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh27" value="A"><span class="letter">A</span><span>攫</span></label><label class="option"><input type="radio" name="w53-zh27" value="B"><span class="letter">B</span><span>矍</span></label><label class="option"><input type="radio" name="w53-zh27" value="C"><span class="letter">C</span><span>掘</span></label><label class="option"><input type="radio" name="w53-zh27" value="D"><span class="letter">D</span><span>崛</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>攫奪：搶奪。「攫」是用手抓取、奪取（手部），所以寫「攫奪」。圈的「崛」是高起、突出（山部，像山一樣突起），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：攫奪</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh28" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">28</span><div><span class="source">形音義單元11 第5組第3題・📅 2026-W53</span><h2>採「ㄐㄩㄝˊ」</h2></div></div>
+  <p class="stem">選出正確的字：採「ㄐㄩㄝˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh28" value="A"><span class="letter">A</span><span>攫</span></label><label class="option"><input type="radio" name="w53-zh28" value="B"><span class="letter">B</span><span>矍</span></label><label class="option"><input type="radio" name="w53-zh28" value="C"><span class="letter">C</span><span>掘</span></label><label class="option"><input type="radio" name="w53-zh28" value="D"><span class="letter">D</span><span>崛</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「掘」是挖（手部），所以寫「採掘」。圈的「矍」是驚慌注視的樣子（上面有兩個「目」），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：採掘</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh29" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">29</span><div><span class="source">形音義單元11 第5組第4題・📅 2026-W53</span><h2>挖「ㄐㄩㄝˊ」</h2></div></div>
+  <p class="stem">選出正確的字：挖「ㄐㄩㄝˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh29" value="A"><span class="letter">A</span><span>攫</span></label><label class="option"><input type="radio" name="w53-zh29" value="B"><span class="letter">B</span><span>矍</span></label><label class="option"><input type="radio" name="w53-zh29" value="C"><span class="letter">C</span><span>掘</span></label><label class="option"><input type="radio" name="w53-zh29" value="D"><span class="letter">D</span><span>崛</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「掘」是挖（手部），所以寫「挖掘」。圈的「矍」是驚慌注視的樣子（上面有兩個「目」），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：挖掘</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh30" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">30</span><div><span class="source">形音義單元11 第5組第5題・📅 2026-W53</span><h2>「ㄐㄩㄝˊ」然</h2></div></div>
+  <p class="stem">選出正確的字：「ㄐㄩㄝˊ」然</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh30" value="A"><span class="letter">A</span><span>攫</span></label><label class="option"><input type="radio" name="w53-zh30" value="B"><span class="letter">B</span><span>矍</span></label><label class="option"><input type="radio" name="w53-zh30" value="C"><span class="letter">C</span><span>掘</span></label><label class="option"><input type="radio" name="w53-zh30" value="D"><span class="letter">D</span><span>崛</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>矍然：吃驚注視的樣子。「矍」是驚慌注視的樣子（上面有兩個「目」），所以寫「矍然」。圈的「掘」是挖（手部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：矍然</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh31" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">31</span><div><span class="source">形音義單元11 第5組第7題・📅 2026-W53</span><h2>齊人「ㄐㄩㄝˊ」金</h2></div></div>
+  <p class="stem">選出正確的字：齊人「ㄐㄩㄝˊ」金</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh31" value="A"><span class="letter">A</span><span>攫</span></label><label class="option"><input type="radio" name="w53-zh31" value="B"><span class="letter">B</span><span>矍</span></label><label class="option"><input type="radio" name="w53-zh31" value="C"><span class="letter">C</span><span>掘</span></label><label class="option"><input type="radio" name="w53-zh31" value="D"><span class="letter">D</span><span>崛</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>齊人攫金：比喻被利欲蒙蔽了心智，行事不顧後果。「攫」是用手抓取、奪取（手部），所以寫「齊人攫金」。圈的「崛」是高起、突出（山部，像山一樣突起），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：齊人攫金</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh32" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">32</span><div><span class="source">形音義單元11 第6組第1題・📅 2026-W53</span><h2>年「ㄌㄧㄥˊ」</h2></div></div>
+  <p class="stem">選出正確的字：年「ㄌㄧㄥˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh32" value="A"><span class="letter">A</span><span>伶</span></label><label class="option"><input type="radio" name="w53-zh32" value="B"><span class="letter">B</span><span>鈴</span></label><label class="option"><input type="radio" name="w53-zh32" value="C"><span class="letter">C</span><span>齡</span></label><label class="option"><input type="radio" name="w53-zh32" value="D"><span class="letter">D</span><span>聆</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「齡」是歲數（齒部，從牙齒看年紀），所以寫「年齡」。圈的「聆」是仔細聽（耳部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：年齡</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh33" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">33</span><div><span class="source">形音義單元11 第6組第3題・📅 2026-W53</span><h2>掩耳盜「ㄌㄧㄥˊ」</h2></div></div>
+  <p class="stem">選出正確的字：掩耳盜「ㄌㄧㄥˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh33" value="A"><span class="letter">A</span><span>伶</span></label><label class="option"><input type="radio" name="w53-zh33" value="B"><span class="letter">B</span><span>鈴</span></label><label class="option"><input type="radio" name="w53-zh33" value="C"><span class="letter">C</span><span>齡</span></label><label class="option"><input type="radio" name="w53-zh33" value="D"><span class="letter">D</span><span>聆</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>掩耳盜鈴：比喻妄想瞞騙他人，結果卻只是欺騙自己而已。「鈴」是金屬做的響器（金部），所以寫「掩耳盜鈴」。圈的「齡」是歲數（齒部，從牙齒看年紀），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：掩耳盜鈴</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh34" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">34</span><div><span class="source">形音義單元11 第6組第4題・📅 2026-W53</span><h2>名「ㄌㄧㄥˊ」</h2></div></div>
+  <p class="stem">選出正確的字：名「ㄌㄧㄥˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh34" value="A"><span class="letter">A</span><span>伶</span></label><label class="option"><input type="radio" name="w53-zh34" value="B"><span class="letter">B</span><span>鈴</span></label><label class="option"><input type="radio" name="w53-zh34" value="C"><span class="letter">C</span><span>齡</span></label><label class="option"><input type="radio" name="w53-zh34" value="D"><span class="letter">D</span><span>聆</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「伶」是演戲的人，也指靈巧（人部），所以寫「名伶」。圈的「鈴」是金屬做的響器（金部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：名伶</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh35" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">35</span><div><span class="source">形音義單元11 第6組第6題・📅 2026-W53</span><h2>「ㄌㄧㄥˊ」鐺</h2></div></div>
+  <p class="stem">選出正確的字：「ㄌㄧㄥˊ」鐺</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh35" value="A"><span class="letter">A</span><span>伶</span></label><label class="option"><input type="radio" name="w53-zh35" value="B"><span class="letter">B</span><span>鈴</span></label><label class="option"><input type="radio" name="w53-zh35" value="C"><span class="letter">C</span><span>齡</span></label><label class="option"><input type="radio" name="w53-zh35" value="D"><span class="letter">D</span><span>聆</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「鈴」是金屬做的響器（金部），所以寫「鈴鐺」。圈的「齡」是歲數（齒部，從牙齒看年紀），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：鈴鐺</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh36" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">36</span><div><span class="source">形音義單元11 第6組第7題・📅 2026-W53</span><h2>門「ㄌㄧㄥˊ」</h2></div></div>
+  <p class="stem">選出正確的字：門「ㄌㄧㄥˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh36" value="A"><span class="letter">A</span><span>伶</span></label><label class="option"><input type="radio" name="w53-zh36" value="B"><span class="letter">B</span><span>鈴</span></label><label class="option"><input type="radio" name="w53-zh36" value="C"><span class="letter">C</span><span>齡</span></label><label class="option"><input type="radio" name="w53-zh36" value="D"><span class="letter">D</span><span>聆</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「鈴」是金屬做的響器（金部），所以寫「門鈴」。圈的「齡」是歲數（齒部，從牙齒看年紀），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：門鈴</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh37" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">37</span><div><span class="source">形音義單元11 第6組第8題・📅 2026-W53</span><h2>「ㄌㄧㄥˊ」牙俐齒</h2></div></div>
+  <p class="stem">選出正確的字：「ㄌㄧㄥˊ」牙俐齒</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh37" value="A"><span class="letter">A</span><span>伶</span></label><label class="option"><input type="radio" name="w53-zh37" value="B"><span class="letter">B</span><span>鈴</span></label><label class="option"><input type="radio" name="w53-zh37" value="C"><span class="letter">C</span><span>齡</span></label><label class="option"><input type="radio" name="w53-zh37" value="D"><span class="letter">D</span><span>聆</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>伶牙俐齒：形容人口才好，能言善道。「伶」是演戲的人，也指靈巧（人部），所以寫「伶牙俐齒」。圈的「聆」是仔細聽（耳部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：伶牙俐齒</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh38" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">38</span><div><span class="source">形音義單元11 第6組第9題・📅 2026-W53</span><h2>天賜遐「ㄌㄧㄥˊ」</h2></div></div>
+  <p class="stem">選出正確的字：天賜遐「ㄌㄧㄥˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh38" value="A"><span class="letter">A</span><span>伶</span></label><label class="option"><input type="radio" name="w53-zh38" value="B"><span class="letter">B</span><span>鈴</span></label><label class="option"><input type="radio" name="w53-zh38" value="C"><span class="letter">C</span><span>齡</span></label><label class="option"><input type="radio" name="w53-zh38" value="D"><span class="letter">D</span><span>聆</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>天賜遐齡：上天所賜予的高齡，多用在為男性長者祝壽時的頌詞。「齡」是歲數（齒部，從牙齒看年紀），所以寫「天賜遐齡」。圈的「鈴」是金屬做的響器（金部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：天賜遐齡</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh39" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">39</span><div><span class="source">形音義單元11 第6組第10題・📅 2026-W53</span><h2>高「ㄌㄧㄥˊ」</h2></div></div>
+  <p class="stem">選出正確的字：高「ㄌㄧㄥˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh39" value="A"><span class="letter">A</span><span>伶</span></label><label class="option"><input type="radio" name="w53-zh39" value="B"><span class="letter">B</span><span>鈴</span></label><label class="option"><input type="radio" name="w53-zh39" value="C"><span class="letter">C</span><span>齡</span></label><label class="option"><input type="radio" name="w53-zh39" value="D"><span class="letter">D</span><span>聆</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「齡」是歲數（齒部，從牙齒看年紀），所以寫「高齡」。圈的「鈴」是金屬做的響器（金部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：高齡</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh40" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">40</span><div><span class="source">形音義單元11 第7組第1題・📅 2026-W53</span><h2>皇「ㄉㄧˋ」</h2></div></div>
+  <p class="stem">選出正確的字：皇「ㄉㄧˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh40" value="A"><span class="letter">A</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh40" value="B"><span class="letter">B</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh40" value="C"><span class="letter">C</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh40" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「帝」是君主，所以寫「皇帝」。圈的「諦」是仔細，也指真正的道理（言部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：皇帝</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh41" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">41</span><div><span class="source">形音義單元11 第7組第2題・📅 2026-W53</span><h2>「ㄉㄧˋ」結</h2></div></div>
+  <p class="stem">選出正確的字：「ㄉㄧˋ」結</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh41" value="A"><span class="letter">A</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh41" value="B"><span class="letter">B</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh41" value="C"><span class="letter">C</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh41" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>締結：訂立（條約、盟約）。「締」是結合、訂立（糸部，像繩子打結），所以寫「締結」。圈的「諦」是仔細，也指真正的道理（言部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：締結</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh42" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">42</span><div><span class="source">形音義單元11 第7組第3題・📅 2026-W53</span><h2>根深「ㄉㄧˋ」固</h2></div></div>
+  <p class="stem">選出正確的字：根深「ㄉㄧˋ」固</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh42" value="A"><span class="letter">A</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh42" value="B"><span class="letter">B</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh42" value="C"><span class="letter">C</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh42" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>根深蒂固：比喻根基堅固，不可動搖。「蒂」是花果和枝莖相連的地方（艸部），所以寫「根深蒂固」。圈的「帝」是君主，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：根深蒂固</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh43" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">43</span><div><span class="source">形音義單元11 第7組第4題・📅 2026-W53</span><h2>芥「ㄉㄧˋ」</h2></div></div>
+  <p class="stem">選出正確的字：芥「ㄉㄧˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh43" value="A"><span class="letter">A</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh43" value="B"><span class="letter">B</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh43" value="C"><span class="letter">C</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh43" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>芥蒂：心裡的疙瘩、不愉快。「蒂」是花果和枝莖相連的地方（艸部），所以寫「芥蒂」。圈的「帝」是君主，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：芥蒂</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh44" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">44</span><div><span class="source">形音義單元11 第7組第5題・📅 2026-W53</span><h2>「ㄉㄧˋ」國</h2></div></div>
+  <p class="stem">選出正確的字：「ㄉㄧˋ」國</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh44" value="A"><span class="letter">A</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh44" value="B"><span class="letter">B</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh44" value="C"><span class="letter">C</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh44" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「帝」是君主，所以寫「帝國」。圈的「締」是結合、訂立（糸部，像繩子打結），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：帝國</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh45" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">45</span><div><span class="source">形音義單元11 第7組第7題・📅 2026-W53</span><h2>「ㄉㄧˋ」造</h2></div></div>
+  <p class="stem">選出正確的字：「ㄉㄧˋ」造</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh45" value="A"><span class="letter">A</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh45" value="B"><span class="letter">B</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh45" value="C"><span class="letter">C</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh45" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>締造：創立。「締」是結合、訂立（糸部，像繩子打結），所以寫「締造」。圈的「諦」是仔細，也指真正的道理（言部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：締造</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh46" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">46</span><div><span class="source">形音義單元11 第7組第8題、牛刀小試・形近字第11題・📅 2026-W53</span><h2>洗耳「ㄉㄧˋ」聽</h2></div></div>
+  <p class="stem">選出正確的字：洗耳「ㄉㄧˋ」聽</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh46" value="A"><span class="letter">A</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh46" value="B"><span class="letter">B</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh46" value="C"><span class="letter">C</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh46" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>洗耳諦聽：專心、恭敬的聆聽。「諦」是仔細，也指真正的道理（言部），所以寫「洗耳諦聽」。圈的「帝」是君主，意思不合。牛刀小試再考一次時圈的是「締」（結合、訂立（糸部，像繩子打結）），也不對。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：洗耳諦聽</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh47" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">47</span><div><span class="source">形音義單元11 第7組第9題・📅 2026-W53</span><h2>真「ㄉㄧˋ」</h2></div></div>
+  <p class="stem">選出正確的字：真「ㄉㄧˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh47" value="A"><span class="letter">A</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh47" value="B"><span class="letter">B</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh47" value="C"><span class="letter">C</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh47" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>真諦：真正的道理。「諦」是仔細，也指真正的道理（言部），所以寫「真諦」。圈的「蒂」是花果和枝莖相連的地方（艸部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：真諦</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh48" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">48</span><div><span class="source">形音義單元11 第8組第1題・📅 2026-W53</span><h2>「ㄐㄩˋ」聞</h2></div></div>
+  <p class="stem">選出正確的字：「ㄐㄩˋ」聞</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh48" value="A"><span class="letter">A</span><span>劇</span></label><label class="option"><input type="radio" name="w53-zh48" value="B"><span class="letter">B</span><span>據</span></label><label class="option"><input type="radio" name="w53-zh48" value="C"><span class="letter">C</span><span>遽</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>遽聞：突然聽到。「遽」是匆忙、突然（辵部），所以寫「遽聞」。圈的「劇」是猛烈，也指戲（刀部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：遽聞</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh49" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">49</span><div><span class="source">形音義單元11 第8組第2題・📅 2026-W53</span><h2>收「ㄐㄩˋ」</h2></div></div>
+  <p class="stem">選出正確的字：收「ㄐㄩˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh49" value="A"><span class="letter">A</span><span>劇</span></label><label class="option"><input type="radio" name="w53-zh49" value="B"><span class="letter">B</span><span>據</span></label><label class="option"><input type="radio" name="w53-zh49" value="C"><span class="letter">C</span><span>遽</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「據」是憑藉、占有（手部），所以寫「收據」。圈的「劇」是猛烈，也指戲（刀部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：收據</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh50" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">50</span><div><span class="source">形音義單元11 第8組第3題・📅 2026-W53</span><h2>「ㄐㄩˋ」烈</h2></div></div>
+  <p class="stem">選出正確的字：「ㄐㄩˋ」烈</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh50" value="A"><span class="letter">A</span><span>劇</span></label><label class="option"><input type="radio" name="w53-zh50" value="B"><span class="letter">B</span><span>據</span></label><label class="option"><input type="radio" name="w53-zh50" value="C"><span class="letter">C</span><span>遽</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「劇」是猛烈，也指戲（刀部），所以寫「劇烈」。圈的「遽」是匆忙、突然（辵部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：劇烈</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh51" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">51</span><div><span class="source">形音義單元11 第8組第6題・📅 2026-W53</span><h2>「ㄐㄩˋ」理力爭</h2></div></div>
+  <p class="stem">選出正確的字：「ㄐㄩˋ」理力爭</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh51" value="A"><span class="letter">A</span><span>劇</span></label><label class="option"><input type="radio" name="w53-zh51" value="B"><span class="letter">B</span><span>據</span></label><label class="option"><input type="radio" name="w53-zh51" value="C"><span class="letter">C</span><span>遽</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>據理力爭：依據道理，盡力爭取。「據」是憑藉、占有（手部），所以寫「據理力爭」。圈的「遽」是匆忙、突然（辵部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：據理力爭</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh52" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">52</span><div><span class="source">形音義單元11 第8組第7題・📅 2026-W53</span><h2>急「ㄐㄩˋ」</h2></div></div>
+  <p class="stem">選出正確的字：急「ㄐㄩˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh52" value="A"><span class="letter">A</span><span>劇</span></label><label class="option"><input type="radio" name="w53-zh52" value="B"><span class="letter">B</span><span>據</span></label><label class="option"><input type="radio" name="w53-zh52" value="C"><span class="letter">C</span><span>遽</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>急遽：快速、突然。「遽」是匆忙、突然（辵部），所以寫「急遽」。圈的「據」是憑藉、占有（手部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：急遽</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh53" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">53</span><div><span class="source">形音義單元11 第8組第8題・📅 2026-W53</span><h2>戲「ㄐㄩˋ」</h2></div></div>
+  <p class="stem">選出正確的字：戲「ㄐㄩˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh53" value="A"><span class="letter">A</span><span>劇</span></label><label class="option"><input type="radio" name="w53-zh53" value="B"><span class="letter">B</span><span>據</span></label><label class="option"><input type="radio" name="w53-zh53" value="C"><span class="letter">C</span><span>遽</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「劇」是猛烈，也指戲（刀部），所以寫「戲劇」。圈的「據」是憑藉、占有（手部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：戲劇</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh54" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">54</span><div><span class="source">形音義單元11 第9組第2題・📅 2026-W53</span><h2>「ㄧˋ」世</h2></div></div>
+  <p class="stem">選出正確的字：「ㄧˋ」世</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh54" value="A"><span class="letter">A</span><span>弈</span></label><label class="option"><input type="radio" name="w53-zh54" value="B"><span class="letter">B</span><span>亦</span></label><label class="option"><input type="radio" name="w53-zh54" value="C"><span class="letter">C</span><span>奕</span></label><label class="option"><input type="radio" name="w53-zh54" value="D"><span class="letter">D</span><span>翌</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>奕世：累世、世世代代。「奕」是盛大、累積（下面是「大」），所以寫「奕世」。圈的「弈」是下棋（下面「廾」是兩隻手），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：奕世</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh55" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">55</span><div><span class="source">形音義單元11 第9組第3題・📅 2026-W53</span><h2>「ㄧˋ」晨</h2></div></div>
+  <p class="stem">選出正確的字：「ㄧˋ」晨</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh55" value="A"><span class="letter">A</span><span>弈</span></label><label class="option"><input type="radio" name="w53-zh55" value="B"><span class="letter">B</span><span>亦</span></label><label class="option"><input type="radio" name="w53-zh55" value="C"><span class="letter">C</span><span>奕</span></label><label class="option"><input type="radio" name="w53-zh55" value="D"><span class="letter">D</span><span>翌</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>翌晨：第二天早上。「翌」是「明」的意思，指第二（天、年），所以寫「翌晨」。圈的「亦」是「也」的意思，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：翌晨</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh56" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">56</span><div><span class="source">形音義單元11 第9組第4題・📅 2026-W53</span><h2>「ㄧˋ」步「ㄧˋ」趨</h2></div></div>
+  <p class="stem">「ㄧˋ」步「ㄧˋ」趨：兩個空格都填同一個字，是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh56" value="A"><span class="letter">A</span><span>弈</span></label><label class="option"><input type="radio" name="w53-zh56" value="B"><span class="letter">B</span><span>亦</span></label><label class="option"><input type="radio" name="w53-zh56" value="C"><span class="letter">C</span><span>奕</span></label><label class="option"><input type="radio" name="w53-zh56" value="D"><span class="letter">D</span><span>翌</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>亦步亦趨：形容事事追隨或仿傚別人。「亦」是「也」的意思，所以寫「亦步亦趨」。圈的「奕」是盛大、累積（下面是「大」），意思不合。</p><p class="key"><strong>解題關鍵：</strong>亦＝也。別人走，他「也」走；別人跑，他「也」跑。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh57" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">57</span><div><span class="source">形音義單元11 第9組第5題・📅 2026-W53</span><h2>「ㄧˋ」然</h2></div></div>
+  <p class="stem">選出正確的字：「ㄧˋ」然</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh57" value="A"><span class="letter">A</span><span>弈</span></label><label class="option"><input type="radio" name="w53-zh57" value="B"><span class="letter">B</span><span>亦</span></label><label class="option"><input type="radio" name="w53-zh57" value="C"><span class="letter">C</span><span>奕</span></label><label class="option"><input type="radio" name="w53-zh57" value="D"><span class="letter">D</span><span>翌</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>亦然：也是這樣。「亦」是「也」的意思，所以寫「亦然」。圈的「翌」是「明」的意思，指第二（天、年），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：亦然</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh58" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">58</span><div><span class="source">形音義單元11 第9組第6題・📅 2026-W53</span><h2>對「ㄧˋ」</h2></div></div>
+  <p class="stem">選出正確的字：對「ㄧˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh58" value="A"><span class="letter">A</span><span>弈</span></label><label class="option"><input type="radio" name="w53-zh58" value="B"><span class="letter">B</span><span>亦</span></label><label class="option"><input type="radio" name="w53-zh58" value="C"><span class="letter">C</span><span>奕</span></label><label class="option"><input type="radio" name="w53-zh58" value="D"><span class="letter">D</span><span>翌</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>對弈：兩人下棋。「弈」是下棋（下面「廾」是兩隻手），所以寫「對弈」。圈的「亦」是「也」的意思，意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：對弈</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh59" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">59</span><div><span class="source">形音義單元11 第9組第10題・📅 2026-W53</span><h2>神采「ㄧˋ ㄧˋ」</h2></div></div>
+  <p class="stem">選出正確的字：神采「ㄧˋ ㄧˋ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh59" value="A"><span class="letter">A</span><span>弈弈</span></label><label class="option"><input type="radio" name="w53-zh59" value="B"><span class="letter">B</span><span>亦亦</span></label><label class="option"><input type="radio" name="w53-zh59" value="C"><span class="letter">C</span><span>奕奕</span></label><label class="option"><input type="radio" name="w53-zh59" value="D"><span class="letter">D</span><span>翌翌</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>神采奕奕：形容人精神飽滿、容光煥發。「奕」是盛大、累積（下面是「大」），所以寫「神采奕奕」。圈的「弈」是下棋（下面「廾」是兩隻手），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：神采奕奕</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh60" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">60</span><div><span class="source">形音義單元11 第10組第1題・📅 2026-W53</span><h2>此情不「ㄩˊ」</h2></div></div>
+  <p class="stem">選出正確的字：此情不「ㄩˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh60" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh60" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh60" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh60" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh60" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh60" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>此情不渝：感情不改變。「渝」是改變（水部），所以寫「此情不渝」。圈的「褕」是華美的衣服（衣部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：此情不渝</p><p class="adapted">考卷上原本選：F</p></div>
+</article>
+<article class="card" id="w53-zh61" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">61</span><div><span class="source">形音義單元11 第10組第2題・📅 2026-W53</span><h2>「ㄩˊ」揚</h2></div></div>
+  <p class="stem">選出正確的字：「ㄩˊ」揚</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh61" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh61" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh61" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh61" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh61" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh61" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>揄揚：稱讚、宣揚。「揄」是拉、引，也用在「揶揄」（手部），所以寫「揄揚」。圈的「逾」是越過、超過（辵部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：揄揚</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh62" data-answer="F" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">62</span><div><span class="source">形音義單元11 第10組第4題・📅 2026-W53</span><h2>「ㄩˊ」衣甘食</h2></div></div>
+  <p class="stem">選出正確的字：「ㄩˊ」衣甘食</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh62" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh62" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh62" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh62" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh62" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh62" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：F</p><p>褕衣甘食：華服美食，苟偷一時的安樂。「褕」是華美的衣服（衣部），所以寫「褕衣甘食」。圈的「揄」是拉、引，也用在「揶揄」（手部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：褕衣甘食</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh63" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">63</span><div><span class="source">形音義單元11 第10組第5題・📅 2026-W53</span><h2>短垣自「ㄩˊ」</h2></div></div>
+  <p class="stem">選出正確的字：短垣自「ㄩˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh63" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh63" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh63" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh63" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh63" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh63" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>短垣自逾：比喻自己不遵守禮法。「逾」是越過、超過（辵部），所以寫「短垣自逾」。圈的「愉」是快樂（心部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：短垣自逾</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh64" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">64</span><div><span class="source">形音義單元11 第10組第6題・📅 2026-W53</span><h2>揶「ㄩˊ」</h2></div></div>
+  <p class="stem">選出正確的字：揶「ㄩˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh64" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh64" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh64" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh64" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh64" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh64" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>揶揄：嘲笑、戲弄。「揄」是拉、引，也用在「揶揄」（手部），所以寫「揶揄」。圈的「褕」是華美的衣服（衣部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：揶揄</p><p class="adapted">考卷上原本選：F</p></div>
+</article>
+<article class="card" id="w53-zh65" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">65</span><div><span class="source">形音義單元11 第10組第7題・📅 2026-W53</span><h2>歡「ㄩˊ」</h2></div></div>
+  <p class="stem">選出正確的字：歡「ㄩˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh65" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh65" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh65" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh65" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh65" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh65" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>「愉」是快樂（心部），所以寫「歡愉」。圈的「瑜」是美玉、玉的光彩（玉部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：歡愉</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh66" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">66</span><div><span class="source">形音義單元11 第10組第8題・📅 2026-W53</span><h2>「ㄩˊ」快</h2></div></div>
+  <p class="stem">選出正確的字：「ㄩˊ」快</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh66" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh66" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh66" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh66" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh66" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh66" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>「愉」是快樂（心部），所以寫「愉快」。圈的「渝」是改變（水部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：愉快</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh67" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">67</span><div><span class="source">形音義單元11 第10組第10題・📅 2026-W53</span><h2>「ㄩˊ」悅</h2></div></div>
+  <p class="stem">選出正確的字：「ㄩˊ」悅</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh67" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh67" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh67" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh67" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh67" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh67" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>「愉」是快樂（心部），所以寫「愉悅」。圈的「瑜」是美玉、玉的光彩（玉部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：愉悅</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh68" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">68</span><div><span class="source">形音義單元11 第10組第11題・📅 2026-W53</span><h2>「ㄩˊ」時不候</h2></div></div>
+  <p class="stem">選出正確的字：「ㄩˊ」時不候</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh68" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh68" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh68" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh68" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh68" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh68" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>逾時不候：超過時間就不等。「逾」是越過、超過（辵部），所以寫「逾時不候」。圈的「揄」是拉、引，也用在「揶揄」（手部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：逾時不候</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh69" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">69</span><div><span class="source">形音義單元11 第10組第12題、牛刀小試・形近字第9題・📅 2026-W53</span><h2>瑕不掩「ㄩˊ」</h2></div></div>
+  <p class="stem">選出正確的字：瑕不掩「ㄩˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh69" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh69" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh69" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh69" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh69" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh69" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>瑕不掩瑜：玉上的斑點蓋不住玉的光彩，比喻缺點遮不住優點。「瑜」是美玉、玉的光彩（玉部），所以寫「瑕不掩瑜」。圈的「逾」是越過、超過（辵部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：瑕不掩瑜</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh70" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">70</span><div><span class="source">形音義單元11 第10組第13題・📅 2026-W53</span><h2>「ㄩˊ」伽</h2></div></div>
+  <p class="stem">選出正確的字：「ㄩˊ」伽</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh70" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh70" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh70" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh70" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh70" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh70" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「瑜伽」是梵語譯音，固定寫「瑜」。「渝」是改變（水部），不能用在這裡。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：瑜伽</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh71" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">71</span><div><span class="source">形音義單元11 第10組第14題・📅 2026-W53</span><h2>「ㄩˊ」越</h2></div></div>
+  <p class="stem">選出正確的字：「ㄩˊ」越</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh71" value="A"><span class="letter">A</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh71" value="B"><span class="letter">B</span><span>瑜</span></label><label class="option"><input type="radio" name="w53-zh71" value="C"><span class="letter">C</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh71" value="D"><span class="letter">D</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh71" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh71" value="F"><span class="letter">F</span><span>褕</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「逾」是越過、超過（辵部），所以寫「逾越」。圈的「愉」是快樂（心部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：逾越</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh72" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">72</span><div><span class="source">形音義單元11 牛刀小試・形近字第4題・📅 2026-W53</span><h2>「ㄆㄠˊ」瓜空懸</h2></div></div>
+  <p class="stem">選出正確的字：「ㄆㄠˊ」瓜空懸</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh72" value="A"><span class="letter">A</span><span>袍</span></label><label class="option"><input type="radio" name="w53-zh72" value="B"><span class="letter">B</span><span>咆</span></label><label class="option"><input type="radio" name="w53-zh72" value="C"><span class="letter">C</span><span>庖</span></label><label class="option"><input type="radio" name="w53-zh72" value="D"><span class="letter">D</span><span>匏</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>匏瓜空懸：比喻有才能的人卻不為世所用。「匏」是葫蘆一類的瓜，所以寫「匏瓜空懸」。圈的「庖」是廚房、廚師（广部，和房屋有關），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：匏瓜空懸</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh73" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">73</span><div><span class="source">形音義單元11 牛刀小試・形近字第5題・📅 2026-W53</span><h2>「ㄆㄠˊ」丁解牛</h2></div></div>
+  <p class="stem">選出正確的字：「ㄆㄠˊ」丁解牛</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh73" value="A"><span class="letter">A</span><span>咆</span></label><label class="option"><input type="radio" name="w53-zh73" value="B"><span class="letter">B</span><span>袍</span></label><label class="option"><input type="radio" name="w53-zh73" value="C"><span class="letter">C</span><span>匏</span></label><label class="option"><input type="radio" name="w53-zh73" value="D"><span class="letter">D</span><span>庖</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>庖丁解牛：比喻對事物了解透澈，做事能得心應手，運用自如。「庖」是廚房、廚師（广部，和房屋有關），所以寫「庖丁解牛」。圈的「咆」是大聲吼叫（口部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：庖丁解牛</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh74" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">74</span><div><span class="source">形音義單元11 牛刀小試・形近字第6題・📅 2026-W53</span><h2>取「ㄉㄧˋ」違法</h2></div></div>
+  <p class="stem">選出正確的字：取「ㄉㄧˋ」違法</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh74" value="A"><span class="letter">A</span><span>帝</span></label><label class="option"><input type="radio" name="w53-zh74" value="B"><span class="letter">B</span><span>締</span></label><label class="option"><input type="radio" name="w53-zh74" value="C"><span class="letter">C</span><span>蒂</span></label><label class="option"><input type="radio" name="w53-zh74" value="D"><span class="letter">D</span><span>諦</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>取締：依法查禁。「締」是結合、訂立（糸部，像繩子打結），所以寫「取締違法」。圈的「蒂」是花果和枝莖相連的地方（艸部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：取締違法</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh75" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">75</span><div><span class="source">形音義單元11 牛刀小試・形近字第7題・📅 2026-W53</span><h2>綠色「ㄓˊ」物</h2></div></div>
+  <p class="stem">選出正確的字：綠色「ㄓˊ」物</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh75" value="A"><span class="letter">A</span><span>值</span></label><label class="option"><input type="radio" name="w53-zh75" value="B"><span class="letter">B</span><span>殖</span></label><label class="option"><input type="radio" name="w53-zh75" value="C"><span class="letter">C</span><span>直</span></label><label class="option"><input type="radio" name="w53-zh75" value="D"><span class="letter">D</span><span>植</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「植」是栽種、樹立，也指草木（木部），所以寫「綠色植物」。圈的「值」是價錢，也指輪到（人部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：綠色植物</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh76" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">76</span><div><span class="source">形音義單元11 牛刀小試・形近字第8題・📅 2026-W53</span><h2>不「ㄏㄨㄤˊ」寧處</h2></div></div>
+  <p class="stem">選出正確的字：不「ㄏㄨㄤˊ」寧處</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh76" value="A"><span class="letter">A</span><span>煌</span></label><label class="option"><input type="radio" name="w53-zh76" value="B"><span class="letter">B</span><span>遑</span></label><label class="option"><input type="radio" name="w53-zh76" value="C"><span class="letter">C</span><span>皇</span></label><label class="option"><input type="radio" name="w53-zh76" value="D"><span class="letter">D</span><span>惶</span></label><label class="option"><input type="radio" name="w53-zh76" value="E"><span class="letter">E</span><span>隍</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>不遑寧處：形容做事非常盡心，忙於處理與應付，不敢稍有怠緩。「遑」是匆忙，也指空閒（辵部），所以寫「不遑寧處」。圈的「隍」是城牆外的壕溝（阜部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：不遑寧處</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh77" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">77</span><div><span class="source">形音義單元11 牛刀小試・形近字第10題・📅 2026-W53</span><h2>人云「ㄧˋ」云</h2></div></div>
+  <p class="stem">選出正確的字：人云「ㄧˋ」云</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh77" value="A"><span class="letter">A</span><span>亦</span></label><label class="option"><input type="radio" name="w53-zh77" value="B"><span class="letter">B</span><span>翌</span></label><label class="option"><input type="radio" name="w53-zh77" value="C"><span class="letter">C</span><span>奕</span></label><label class="option"><input type="radio" name="w53-zh77" value="D"><span class="letter">D</span><span>弈</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>人云亦云：別人說什麼，自己也隨聲附和。形容沒有獨自的見解，只會盲從跟隨。「亦」是「也」的意思，所以寫「人云亦云」。圈的「奕」是盛大、累積（下面是「大」），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：人云亦云</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh78" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：形近字（2026-W53）">
+  <div class="q-head"><span class="num">78</span><div><span class="source">形音義單元11 牛刀小試・形近字第12題・📅 2026-W53</span><h2>信守不「ㄩˊ」</h2></div></div>
+  <p class="stem">選出正確的字：信守不「ㄩˊ」</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh78" value="A"><span class="letter">A</span><span>逾</span></label><label class="option"><input type="radio" name="w53-zh78" value="B"><span class="letter">B</span><span>渝</span></label><label class="option"><input type="radio" name="w53-zh78" value="C"><span class="letter">C</span><span>褕</span></label><label class="option"><input type="radio" name="w53-zh78" value="D"><span class="letter">D</span><span>揄</span></label><label class="option"><input type="radio" name="w53-zh78" value="E"><span class="letter">E</span><span>愉</span></label><label class="option"><input type="radio" name="w53-zh78" value="F"><span class="letter">F</span><span>瑜</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>信守不渝：遵守約定，不改變。「渝」是改變（水部），所以寫「信守不渝」。圈的「愉」是快樂（心部），意思不合。</p><p class="key"><strong>解題關鍵：</strong>正確寫法：信守不渝</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<section class="sec-head" id="chinese-2"><h3>2. 形音義單元11：一字多音・注音（2026-W53）</h3><p>11 題</p></section>
+<article class="card" id="w53-zh79" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">79</span><div><span class="source">形音義單元11 一字多音第4題①・📅 2026-W53</span><h2>「倒」垃圾</h2></div></div>
+  <p class="stem">「倒」垃圾：「倒」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh79" value="A"><span class="letter">A</span><span>ㄉㄠˋ</span></label><label class="option"><input type="radio" name="w53-zh79" value="B"><span class="letter">B</span><span>ㄉㄠˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>把垃圾倒出來，「倒」讀 ㄉㄠˋ。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh80" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">80</span><div><span class="source">形音義單元11 一字多音第9題①・📅 2026-W53</span><h2>「倒」臺</h2></div></div>
+  <p class="stem">「倒」臺：「倒」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh80" value="A"><span class="letter">A</span><span>ㄉㄠˋ</span></label><label class="option"><input type="radio" name="w53-zh80" value="B"><span class="letter">B</span><span>ㄉㄠˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>政權或公司垮掉，「倒」讀 ㄉㄠˇ。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh81" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">81</span><div><span class="source">形音義單元11 一字多音第11題①、牛刀小試・一字多音第8題・📅 2026-W53</span><h2>不「勝」枚舉</h2></div></div>
+  <p class="stem">不「勝」枚舉：「勝」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh81" value="A"><span class="letter">A</span><span>ㄕㄥ</span></label><label class="option"><input type="radio" name="w53-zh81" value="B"><span class="letter">B</span><span>ㄕㄥˋ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>多到舉不盡，勝＝盡，「勝」讀 ㄕㄥ。</p><p class="key"><strong>解題關鍵：</strong>「勝」：禁得起、盡，讀 ㄕㄥ（高處不勝寒、美不勝收）；贏、超越、優美，讀 ㄕㄥˋ（戰勝、略勝一籌、勝地）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh82" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">82</span><div><span class="source">形音義單元11 一字多音第15題①、牛刀小試・一字多音第1題・📅 2026-W53</span><h2>「倒」車</h2></div></div>
+  <p class="stem">「倒」車：「倒」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh82" value="A"><span class="letter">A</span><span>ㄉㄠˋ</span></label><label class="option"><input type="radio" name="w53-zh82" value="B"><span class="letter">B</span><span>ㄉㄠˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>車子往後退，「倒」讀 ㄉㄠˋ。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh83" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">83</span><div><span class="source">形音義單元11 一字多音第16題①・📅 2026-W53</span><h2>「叨」擾</h2></div></div>
+  <p class="stem">「叨」擾：「叨」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh83" value="A"><span class="letter">A</span><span>ㄉㄠ</span></label><label class="option"><input type="radio" name="w53-zh83" value="B"><span class="letter">B</span><span>ㄊㄠ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>打擾別人、受人招待時說的客氣話，「叨」讀 ㄊㄠ。</p><p class="key"><strong>解題關鍵：</strong>「叨」：話多，讀 ㄉㄠ（嘮叨）；客氣話，讀 ㄊㄠ（叨擾、叨光、叨教）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh84" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">84</span><div><span class="source">形音義單元11 一字多音第32題①・📅 2026-W53</span><h2>跌「倒」</h2></div></div>
+  <p class="stem">跌「倒」：「倒」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh84" value="A"><span class="letter">A</span><span>ㄉㄠˋ</span></label><label class="option"><input type="radio" name="w53-zh84" value="B"><span class="letter">B</span><span>ㄉㄠˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>人跌下去躺在地上，「倒」讀 ㄉㄠˇ。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh85" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">85</span><div><span class="source">形音義單元11 一字多音第34題①・📅 2026-W53</span><h2>「長」跑</h2></div></div>
+  <p class="stem">「長」跑：「長」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh85" value="A"><span class="letter">A</span><span>ㄔㄤˊ</span></label><label class="option"><input type="radio" name="w53-zh85" value="B"><span class="letter">B</span><span>ㄓㄤˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>跑很長的距離，「長」讀 ㄔㄤˊ。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh86" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">86</span><div><span class="source">形音義單元11 一字多音第41題①・📅 2026-W53</span><h2>繩子「長」十公尺</h2></div></div>
+  <p class="stem">繩子「長」十公尺：「長」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh86" value="A"><span class="letter">A</span><span>ㄔㄤˊ</span></label><label class="option"><input type="radio" name="w53-zh86" value="B"><span class="letter">B</span><span>ㄓㄤˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>十公尺是繩子的長度，「長」讀 ㄔㄤˊ。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh87" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">87</span><div><span class="source">形音義單元11 牛刀小試・一字多音第2題・📅 2026-W53</span><h2>流水「濺」濺</h2></div></div>
+  <p class="stem">流水「濺」濺：「濺」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh87" value="A"><span class="letter">A</span><span>ㄐㄧㄢˋ</span></label><label class="option"><input type="radio" name="w53-zh87" value="B"><span class="letter">B</span><span>ㄐㄧㄢ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「流水濺濺」是流水的聲音，「濺」讀 ㄐㄧㄢ。</p><p class="key"><strong>解題關鍵：</strong>「濺」：液體往四面噴，讀 ㄐㄧㄢˋ（水花四濺）；流水的聲音，讀 ㄐㄧㄢ（流水鳴濺濺）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh88" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">88</span><div><span class="source">形音義單元11 牛刀小試・一字多音第6題・📅 2026-W53</span><h2>尊敬師「長」</h2></div></div>
+  <p class="stem">尊敬師「長」：「長」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh88" value="A"><span class="letter">A</span><span>ㄔㄤˊ</span></label><label class="option"><input type="radio" name="w53-zh88" value="B"><span class="letter">B</span><span>ㄓㄤˇ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「師長」是老師和長輩，指年紀大、輩分高的人，「長」讀 ㄓㄤˇ。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh89" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・注音（2026-W53）">
+  <div class="q-head"><span class="num">89</span><div><span class="source">形音義單元11 牛刀小試・一字多音第7題・📅 2026-W53</span><h2>嘮「叨」不休</h2></div></div>
+  <p class="stem">嘮「叨」不休：「叨」的正確注音是哪一個？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh89" value="A"><span class="letter">A</span><span>ㄉㄠ</span></label><label class="option"><input type="radio" name="w53-zh89" value="B"><span class="letter">B</span><span>ㄊㄠ</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「嘮叨」是話很多，「叨」讀 ㄉㄠ。</p><p class="key"><strong>解題關鍵：</strong>「叨」：話多，讀 ㄉㄠ（嘮叨）；客氣話，讀 ㄊㄠ（叨擾、叨光、叨教）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-3"><h3>3. 形音義單元11：一字多音・字義（2026-W53）</h3><p>19 題</p></section>
+<article class="card" id="w53-zh90" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">90</span><div><span class="source">形音義單元11 一字多音第4題②・📅 2026-W53</span><h2>「倒」垃圾</h2></div></div>
+  <p class="stem">「倒」垃圾：「倒」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh90" value="A"><span class="letter">A</span><span>垮臺、失敗</span></label><label class="option"><input type="radio" name="w53-zh90" value="B"><span class="letter">B</span><span>把物體或液體傾倒出來</span></label><label class="option"><input type="radio" name="w53-zh90" value="C"><span class="letter">C</span><span>反過來、相反的</span></label><label class="option"><input type="radio" name="w53-zh90" value="D"><span class="letter">D</span><span>反而。表示出乎意料之外</span></label><label class="option"><input type="radio" name="w53-zh90" value="E"><span class="letter">E</span><span>向後退</span></label><label class="option"><input type="radio" name="w53-zh90" value="F"><span class="letter">F</span><span>卻</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「倒垃圾」：把垃圾倒出來，所以「倒」是「把物體或液體傾倒出來」，讀 ㄉㄠˋ。圈的是「卻」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：F</p></div>
+</article>
+<article class="card" id="w53-zh91" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">91</span><div><span class="source">形音義單元11 一字多音第7題②・📅 2026-W53</span><h2>那「倒」未必</h2></div></div>
+  <p class="stem">那「倒」未必：「倒」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh91" value="A"><span class="letter">A</span><span>向後退</span></label><label class="option"><input type="radio" name="w53-zh91" value="B"><span class="letter">B</span><span>反過來、相反的</span></label><label class="option"><input type="radio" name="w53-zh91" value="C"><span class="letter">C</span><span>垮臺、失敗</span></label><label class="option"><input type="radio" name="w53-zh91" value="D"><span class="letter">D</span><span>卻</span></label><label class="option"><input type="radio" name="w53-zh91" value="E"><span class="letter">E</span><span>人或豎立的物體因本身或外來因素而橫躺下來</span></label><label class="option"><input type="radio" name="w53-zh91" value="F"><span class="letter">F</span><span>把物體或液體傾倒出來</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「那倒未必」：意思是「那卻不一定」，倒＝卻，所以「倒」是「卻」，讀 ㄉㄠˋ。圈的是「垮臺、失敗」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh92" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">92</span><div><span class="source">形音義單元11 一字多音第8題②・📅 2026-W53</span><h2>「叨」光</h2></div></div>
+  <p class="stem">「叨」光：「叨」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh92" value="A"><span class="letter">A</span><span>表示承受的謙詞</span></label><label class="option"><input type="radio" name="w53-zh92" value="B"><span class="letter">B</span><span>話多、饒舌</span></label><label class="option"><input type="radio" name="w53-zh92" value="C"><span class="letter">C</span><span>表示超過本分的謙詞</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「叨光」：接受別人的好處，說感謝的客氣話，所以「叨」是「表示承受的謙詞」，讀 ㄊㄠ。圈的是「話多、饒舌」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「叨」：話多，讀 ㄉㄠ（嘮叨）；客氣話，讀 ㄊㄠ（叨擾、叨光、叨教）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh93" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">93</span><div><span class="source">形音義單元11 一字多音第9題②・📅 2026-W53</span><h2>「倒」臺</h2></div></div>
+  <p class="stem">「倒」臺：「倒」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh93" value="A"><span class="letter">A</span><span>垮臺、失敗</span></label><label class="option"><input type="radio" name="w53-zh93" value="B"><span class="letter">B</span><span>卻</span></label><label class="option"><input type="radio" name="w53-zh93" value="C"><span class="letter">C</span><span>反而。表示出乎意料之外</span></label><label class="option"><input type="radio" name="w53-zh93" value="D"><span class="letter">D</span><span>人或豎立的物體因本身或外來因素而橫躺下來</span></label><label class="option"><input type="radio" name="w53-zh93" value="E"><span class="letter">E</span><span>把物體或液體傾倒出來</span></label><label class="option"><input type="radio" name="w53-zh93" value="F"><span class="letter">F</span><span>反過來、相反的</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「倒臺」：政權或公司垮掉，所以「倒」是「垮臺、失敗」，讀 ㄉㄠˇ。圈的是「把物體或液體傾倒出來」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh94" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">94</span><div><span class="source">形音義單元11 一字多音第11題②・📅 2026-W53</span><h2>不「勝」枚舉</h2></div></div>
+  <p class="stem">不「勝」枚舉：「勝」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh94" value="A"><span class="letter">A</span><span>盡</span></label><label class="option"><input type="radio" name="w53-zh94" value="B"><span class="letter">B</span><span>指禁得起、承受得了</span></label><label class="option"><input type="radio" name="w53-zh94" value="C"><span class="letter">C</span><span>美好的、優越的</span></label><label class="option"><input type="radio" name="w53-zh94" value="D"><span class="letter">D</span><span>在戰爭或競爭中取得優勢</span></label><label class="option"><input type="radio" name="w53-zh94" value="E"><span class="letter">E</span><span>超越</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「不勝枚舉」：多到舉不盡，勝＝盡，所以「勝」是「盡」，讀 ㄕㄥ。圈的是「美好的、優越的」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「勝」：禁得起、盡，讀 ㄕㄥ（高處不勝寒、美不勝收）；贏、超越、優美，讀 ㄕㄥˋ（戰勝、略勝一籌、勝地）。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh95" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">95</span><div><span class="source">形音義單元11 一字多音第12題②・📅 2026-W53</span><h2>摔「倒」</h2></div></div>
+  <p class="stem">摔「倒」：「倒」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh95" value="A"><span class="letter">A</span><span>反而。表示出乎意料之外</span></label><label class="option"><input type="radio" name="w53-zh95" value="B"><span class="letter">B</span><span>人或豎立的物體因本身或外來因素而橫躺下來</span></label><label class="option"><input type="radio" name="w53-zh95" value="C"><span class="letter">C</span><span>向後退</span></label><label class="option"><input type="radio" name="w53-zh95" value="D"><span class="letter">D</span><span>垮臺、失敗</span></label><label class="option"><input type="radio" name="w53-zh95" value="E"><span class="letter">E</span><span>卻</span></label><label class="option"><input type="radio" name="w53-zh95" value="F"><span class="letter">F</span><span>把物體或液體傾倒出來</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「摔倒」：人跌下去躺在地上，所以「倒」是「人或豎立的物體因本身或外來因素而橫躺下來」，讀 ㄉㄠˇ。圈的是「垮臺、失敗」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh96" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">96</span><div><span class="source">形音義單元11 一字多音第13題②・📅 2026-W53</span><h2>專「長」</h2></div></div>
+  <p class="stem">專「長」：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh96" value="A"><span class="letter">A</span><span>事物兩端的距離大的</span></label><label class="option"><input type="radio" name="w53-zh96" value="B"><span class="letter">B</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh96" value="C"><span class="letter">C</span><span>年紀大、輩分高的人</span></label><label class="option"><input type="radio" name="w53-zh96" value="D"><span class="letter">D</span><span>長度</span></label><label class="option"><input type="radio" name="w53-zh96" value="E"><span class="letter">E</span><span>專精的技能或者長處</span></label><label class="option"><input type="radio" name="w53-zh96" value="F"><span class="letter">F</span><span>增進、增加</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>「專長」：專精的技能，所以「長」是「專精的技能或者長處」，讀 ㄔㄤˊ。圈的是「主管、領導人」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh97" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">97</span><div><span class="source">形音義單元11 一字多音第14題②・📅 2026-W53</span><h2>出奇制「勝」</h2></div></div>
+  <p class="stem">出奇制「勝」：「勝」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh97" value="A"><span class="letter">A</span><span>指禁得起、承受得了</span></label><label class="option"><input type="radio" name="w53-zh97" value="B"><span class="letter">B</span><span>盡</span></label><label class="option"><input type="radio" name="w53-zh97" value="C"><span class="letter">C</span><span>在戰爭或競爭中取得優勢</span></label><label class="option"><input type="radio" name="w53-zh97" value="D"><span class="letter">D</span><span>超越</span></label><label class="option"><input type="radio" name="w53-zh97" value="E"><span class="letter">E</span><span>美好的、優越的</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>「出奇制勝」：用別人想不到的方法取勝，所以「勝」是「在戰爭或競爭中取得優勢」，讀 ㄕㄥˋ。圈的是「美好的、優越的」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「勝」：禁得起、盡，讀 ㄕㄥ（高處不勝寒、美不勝收）；贏、超越、優美，讀 ㄕㄥˋ（戰勝、略勝一籌、勝地）。</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh98" data-answer="F" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">98</span><div><span class="source">形音義單元11 一字多音第15題②・📅 2026-W53</span><h2>「倒」車</h2></div></div>
+  <p class="stem">「倒」車：「倒」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh98" value="A"><span class="letter">A</span><span>反而。表示出乎意料之外</span></label><label class="option"><input type="radio" name="w53-zh98" value="B"><span class="letter">B</span><span>垮臺、失敗</span></label><label class="option"><input type="radio" name="w53-zh98" value="C"><span class="letter">C</span><span>卻</span></label><label class="option"><input type="radio" name="w53-zh98" value="D"><span class="letter">D</span><span>反過來、相反的</span></label><label class="option"><input type="radio" name="w53-zh98" value="E"><span class="letter">E</span><span>人或豎立的物體因本身或外來因素而橫躺下來</span></label><label class="option"><input type="radio" name="w53-zh98" value="F"><span class="letter">F</span><span>向後退</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：F</p><p>「倒車」：車子往後退，所以「倒」是「向後退」，讀 ㄉㄠˋ。圈的是「卻」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh99" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">99</span><div><span class="source">形音義單元11 一字多音第17題②・📅 2026-W53</span><h2>「長」高</h2></div></div>
+  <p class="stem">「長」高：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh99" value="A"><span class="letter">A</span><span>滋生、發育</span></label><label class="option"><input type="radio" name="w53-zh99" value="B"><span class="letter">B</span><span>長度</span></label><label class="option"><input type="radio" name="w53-zh99" value="C"><span class="letter">C</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh99" value="D"><span class="letter">D</span><span>年紀大、輩分高的人</span></label><label class="option"><input type="radio" name="w53-zh99" value="E"><span class="letter">E</span><span>專精的技能或者長處</span></label><label class="option"><input type="radio" name="w53-zh99" value="F"><span class="letter">F</span><span>增進、增加</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「長高」：身體發育，變高，所以「長」是「滋生、發育」，讀 ㄓㄤˇ。圈的是「專精的技能或者長處」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh100" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">100</span><div><span class="source">形音義單元11 一字多音第32題②・📅 2026-W53</span><h2>跌「倒」</h2></div></div>
+  <p class="stem">跌「倒」：「倒」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh100" value="A"><span class="letter">A</span><span>人或豎立的物體因本身或外來因素而橫躺下來</span></label><label class="option"><input type="radio" name="w53-zh100" value="B"><span class="letter">B</span><span>向後退</span></label><label class="option"><input type="radio" name="w53-zh100" value="C"><span class="letter">C</span><span>卻</span></label><label class="option"><input type="radio" name="w53-zh100" value="D"><span class="letter">D</span><span>反過來、相反的</span></label><label class="option"><input type="radio" name="w53-zh100" value="E"><span class="letter">E</span><span>把物體或液體傾倒出來</span></label><label class="option"><input type="radio" name="w53-zh100" value="F"><span class="letter">F</span><span>垮臺、失敗</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「跌倒」：人跌下去躺在地上，所以「倒」是「人或豎立的物體因本身或外來因素而橫躺下來」，讀 ㄉㄠˇ。圈的是「卻」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「倒」：人或東西躺下、垮掉，讀 ㄉㄠˇ（跌倒、倒閉）；傾倒、往後、相反、反而，都讀 ㄉㄠˋ（倒垃圾、倒車、倒掛）。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh101" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">101</span><div><span class="source">形音義單元11 一字多音第33題②・📅 2026-W53</span><h2>部「長」</h2></div></div>
+  <p class="stem">部「長」：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh101" value="A"><span class="letter">A</span><span>事物兩端的距離大的</span></label><label class="option"><input type="radio" name="w53-zh101" value="B"><span class="letter">B</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh101" value="C"><span class="letter">C</span><span>增進、增加</span></label><label class="option"><input type="radio" name="w53-zh101" value="D"><span class="letter">D</span><span>滋生、發育</span></label><label class="option"><input type="radio" name="w53-zh101" value="E"><span class="letter">E</span><span>年紀大、輩分高的人</span></label><label class="option"><input type="radio" name="w53-zh101" value="F"><span class="letter">F</span><span>專精的技能或者長處</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>「部長」：一個部的主管，所以「長」是「主管、領導人」，讀 ㄓㄤˇ。圈的是「增進、增加」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh102" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">102</span><div><span class="source">形音義單元11 一字多音第34題②・📅 2026-W53</span><h2>「長」跑</h2></div></div>
+  <p class="stem">「長」跑：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh102" value="A"><span class="letter">A</span><span>事物兩端的距離大的</span></label><label class="option"><input type="radio" name="w53-zh102" value="B"><span class="letter">B</span><span>長度</span></label><label class="option"><input type="radio" name="w53-zh102" value="C"><span class="letter">C</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh102" value="D"><span class="letter">D</span><span>增進、增加</span></label><label class="option"><input type="radio" name="w53-zh102" value="E"><span class="letter">E</span><span>滋生、發育</span></label><label class="option"><input type="radio" name="w53-zh102" value="F"><span class="letter">F</span><span>專精的技能或者長處</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「長跑」：跑很長的距離，所以「長」是「事物兩端的距離大的」，讀 ㄔㄤˊ。圈的是「增進、增加」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh103" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">103</span><div><span class="source">形音義單元11 一字多音第35題②・📅 2026-W53</span><h2>特「長」</h2></div></div>
+  <p class="stem">特「長」：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh103" value="A"><span class="letter">A</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh103" value="B"><span class="letter">B</span><span>年紀大、輩分高的人</span></label><label class="option"><input type="radio" name="w53-zh103" value="C"><span class="letter">C</span><span>事物兩端的距離大的</span></label><label class="option"><input type="radio" name="w53-zh103" value="D"><span class="letter">D</span><span>滋生、發育</span></label><label class="option"><input type="radio" name="w53-zh103" value="E"><span class="letter">E</span><span>專精的技能或者長處</span></label><label class="option"><input type="radio" name="w53-zh103" value="F"><span class="letter">F</span><span>長度</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>「特長」：特別擅長的地方，所以「長」是「專精的技能或者長處」，讀 ㄔㄤˊ。圈的是「年紀大、輩分高的人」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh104" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">104</span><div><span class="source">形音義單元11 一字多音第36題②・📅 2026-W53</span><h2>師「長」</h2></div></div>
+  <p class="stem">師「長」：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh104" value="A"><span class="letter">A</span><span>增進、增加</span></label><label class="option"><input type="radio" name="w53-zh104" value="B"><span class="letter">B</span><span>長度</span></label><label class="option"><input type="radio" name="w53-zh104" value="C"><span class="letter">C</span><span>滋生、發育</span></label><label class="option"><input type="radio" name="w53-zh104" value="D"><span class="letter">D</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh104" value="E"><span class="letter">E</span><span>年紀大、輩分高的人</span></label><label class="option"><input type="radio" name="w53-zh104" value="F"><span class="letter">F</span><span>專精的技能或者長處</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>「師長」：老師和長輩，所以「長」是「年紀大、輩分高的人」，讀 ㄓㄤˇ。圈的是「滋生、發育」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh105" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">105</span><div><span class="source">形音義單元11 一字多音第38題②・📅 2026-W53</span><h2>首「長」</h2></div></div>
+  <p class="stem">首「長」：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh105" value="A"><span class="letter">A</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh105" value="B"><span class="letter">B</span><span>增進、增加</span></label><label class="option"><input type="radio" name="w53-zh105" value="C"><span class="letter">C</span><span>事物兩端的距離大的</span></label><label class="option"><input type="radio" name="w53-zh105" value="D"><span class="letter">D</span><span>滋生、發育</span></label><label class="option"><input type="radio" name="w53-zh105" value="E"><span class="letter">E</span><span>專精的技能或者長處</span></label><label class="option"><input type="radio" name="w53-zh105" value="F"><span class="letter">F</span><span>年紀大、輩分高的人</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>「首長」：機關的最高主管，所以「長」是「主管、領導人」，讀 ㄓㄤˇ。圈的是「滋生、發育」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh106" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">106</span><div><span class="source">形音義單元11 一字多音第40題②・📅 2026-W53</span><h2>「長」程</h2></div></div>
+  <p class="stem">「長」程：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh106" value="A"><span class="letter">A</span><span>增進、增加</span></label><label class="option"><input type="radio" name="w53-zh106" value="B"><span class="letter">B</span><span>年紀大、輩分高的人</span></label><label class="option"><input type="radio" name="w53-zh106" value="C"><span class="letter">C</span><span>滋生、發育</span></label><label class="option"><input type="radio" name="w53-zh106" value="D"><span class="letter">D</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh106" value="E"><span class="letter">E</span><span>事物兩端的距離大的</span></label><label class="option"><input type="radio" name="w53-zh106" value="F"><span class="letter">F</span><span>專精的技能或者長處</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>「長程」：很遠的路程，所以「長」是「事物兩端的距離大的」，讀 ㄔㄤˊ。圈的是「滋生、發育」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh107" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">107</span><div><span class="source">形音義單元11 一字多音第41題②・📅 2026-W53</span><h2>繩子「長」十公尺</h2></div></div>
+  <p class="stem">繩子「長」十公尺：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh107" value="A"><span class="letter">A</span><span>滋生、發育</span></label><label class="option"><input type="radio" name="w53-zh107" value="B"><span class="letter">B</span><span>事物兩端的距離大的</span></label><label class="option"><input type="radio" name="w53-zh107" value="C"><span class="letter">C</span><span>年紀大、輩分高的人</span></label><label class="option"><input type="radio" name="w53-zh107" value="D"><span class="letter">D</span><span>增進、增加</span></label><label class="option"><input type="radio" name="w53-zh107" value="E"><span class="letter">E</span><span>長度</span></label><label class="option"><input type="radio" name="w53-zh107" value="F"><span class="letter">F</span><span>主管、領導人</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>「繩子長十公尺」：十公尺是繩子的長度，所以「長」是「長度」，讀 ㄔㄤˊ。圈的是「主管、領導人」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：F</p></div>
+</article>
+<article class="card" id="w53-zh108" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多音・字義（2026-W53）">
+  <div class="q-head"><span class="num">108</span><div><span class="source">形音義單元11 一字多音第42題②・📅 2026-W53</span><h2>「長」他人志氣</h2></div></div>
+  <p class="stem">「長」他人志氣：「長」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh108" value="A"><span class="letter">A</span><span>長度</span></label><label class="option"><input type="radio" name="w53-zh108" value="B"><span class="letter">B</span><span>專精的技能或者長處</span></label><label class="option"><input type="radio" name="w53-zh108" value="C"><span class="letter">C</span><span>主管、領導人</span></label><label class="option"><input type="radio" name="w53-zh108" value="D"><span class="letter">D</span><span>增進、增加</span></label><label class="option"><input type="radio" name="w53-zh108" value="E"><span class="letter">E</span><span>年紀大、輩分高的人</span></label><label class="option"><input type="radio" name="w53-zh108" value="F"><span class="letter">F</span><span>滋生、發育</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>「長他人志氣」：增加別人的氣勢，所以「長」是「增進、增加」，讀 ㄓㄤˇ。圈的是「主管、領導人」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「長」：距離大、長度、專長，讀 ㄔㄤˊ；年紀大、發育、主管、增加，讀 ㄓㄤˇ。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<section class="sec-head" id="chinese-4"><h3>4. 形音義單元11：一字多義（2026-W53）</h3><p>12 題</p></section>
+<article class="card" id="w53-zh109" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">109</span><div><span class="source">形音義單元11 一字多義第14題・📅 2026-W53</span><h2>仙女下「凡」</h2></div></div>
+  <p class="stem">仙女下「凡」：「凡」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh109" value="A"><span class="letter">A</span><span>塵世、俗世</span></label><label class="option"><input type="radio" name="w53-zh109" value="B"><span class="letter">B</span><span>平庸、平常</span></label><label class="option"><input type="radio" name="w53-zh109" value="C"><span class="letter">C</span><span>總共</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>仙女從天上來到人間，凡＝人間，所以選「塵世、俗世」。圈的是「總共」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「凡」有三個意思：平常（非凡、不同凡響）、人間（凡間、下凡）、總共（不知凡幾）。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh110" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">110</span><div><span class="source">形音義單元11 一字多義第15題・📅 2026-W53</span><h2>物「以」類聚</h2></div></div>
+  <p class="stem">物「以」類聚：「以」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh110" value="A"><span class="letter">A</span><span>用、使用</span></label><label class="option"><input type="radio" name="w53-zh110" value="B"><span class="letter">B</span><span>按照、依憑</span></label><label class="option"><input type="radio" name="w53-zh110" value="C"><span class="letter">C</span><span>因為、由於</span></label><label class="option"><input type="radio" name="w53-zh110" value="D"><span class="letter">D</span><span>表示偏正關係</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>同類的東西會依照類別聚在一起，所以選「按照、依憑」。圈的是「用、使用」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「以」：用（以身作則）、按照（物以類聚）、因為（不以物喜）、表示方位時間界限（以上、以來）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh111" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">111</span><div><span class="source">形音義單元11 一字多義第18題・📅 2026-W53</span><h2>「適」才</h2></div></div>
+  <p class="stem">「適」才：「適」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh111" value="A"><span class="letter">A</span><span>剛才</span></label><label class="option"><input type="radio" name="w53-zh111" value="B"><span class="letter">B</span><span>相合、相當</span></label><label class="option"><input type="radio" name="w53-zh111" value="C"><span class="letter">C</span><span>正好、恰好</span></label><label class="option"><input type="radio" name="w53-zh111" value="D"><span class="letter">D</span><span>舒服、自得</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>適才＝剛才，所以選「剛才」。圈的是「正好、恰好」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「適」：舒服（舒適）、符合（適合、適時）、正好（適足以）、剛才（適才）。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh112" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">112</span><div><span class="source">形音義單元11 一字多義第19題・📅 2026-W53</span><h2>不同「凡」響</h2></div></div>
+  <p class="stem">不同「凡」響：「凡」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh112" value="A"><span class="letter">A</span><span>平庸、平常</span></label><label class="option"><input type="radio" name="w53-zh112" value="B"><span class="letter">B</span><span>總共</span></label><label class="option"><input type="radio" name="w53-zh112" value="C"><span class="letter">C</span><span>塵世、俗世</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>不同凡響＝和平常的不一樣，所以選「平庸、平常」。圈的是「總共」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「凡」有三個意思：平常（非凡、不同凡響）、人間（凡間、下凡）、總共（不知凡幾）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh113" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">113</span><div><span class="source">形音義單元11 一字多義第20題、牛刀小試・一字多義第2題・📅 2026-W53</span><h2>自命不「凡」</h2></div></div>
+  <p class="stem">自命不「凡」：「凡」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh113" value="A"><span class="letter">A</span><span>總共</span></label><label class="option"><input type="radio" name="w53-zh113" value="B"><span class="letter">B</span><span>平庸、平常</span></label><label class="option"><input type="radio" name="w53-zh113" value="C"><span class="letter">C</span><span>塵世、俗世</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>自命不凡＝自以為不平常、很了不起，所以選「平庸、平常」。圈的是「塵世、俗世」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「凡」有三個意思：平常（非凡、不同凡響）、人間（凡間、下凡）、總共（不知凡幾）。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh114" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">114</span><div><span class="source">形音義單元11 一字多義第22題・📅 2026-W53</span><h2>大「將」</h2></div></div>
+  <p class="stem">大「將」：「將」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh114" value="A"><span class="letter">A</span><span>或、且</span></label><label class="option"><input type="radio" name="w53-zh114" value="B"><span class="letter">B</span><span>統率士兵的人</span></label><label class="option"><input type="radio" name="w53-zh114" value="C"><span class="letter">C</span><span>快要</span></label><label class="option"><input type="radio" name="w53-zh114" value="D"><span class="letter">D</span><span>把</span></label><label class="option"><input type="radio" name="w53-zh114" value="E"><span class="letter">E</span><span>進步</span></label><label class="option"><input type="radio" name="w53-zh114" value="F"><span class="letter">F</span><span>以、用</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>大將＝帶兵的人，所以選「統率士兵的人」。圈的是「進步」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「將」：進步（日就月將）、把（將門關好）、快要（行將就木）、用（將功折罪）、或（將信將疑）、帶兵的人（大將）。</p><p class="adapted">考卷上原本選：E</p></div>
+</article>
+<article class="card" id="w53-zh115" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">115</span><div><span class="source">形音義單元11 一字多義第23題・📅 2026-W53</span><h2>「適」合</h2></div></div>
+  <p class="stem">「適」合：「適」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh115" value="A"><span class="letter">A</span><span>剛才</span></label><label class="option"><input type="radio" name="w53-zh115" value="B"><span class="letter">B</span><span>舒服、自得</span></label><label class="option"><input type="radio" name="w53-zh115" value="C"><span class="letter">C</span><span>正好、恰好</span></label><label class="option"><input type="radio" name="w53-zh115" value="D"><span class="letter">D</span><span>相合、相當</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>適合＝符合、相配，所以選「相合、相當」。圈的是「舒服、自得」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「適」：舒服（舒適）、符合（適合、適時）、正好（適足以）、剛才（適才）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh116" data-answer="E" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">116</span><div><span class="source">形音義單元11 一字多義第25題、牛刀小試・一字多義第7題・📅 2026-W53</span><h2>日就月「將」</h2></div></div>
+  <p class="stem">日就月「將」：「將」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh116" value="A"><span class="letter">A</span><span>快要</span></label><label class="option"><input type="radio" name="w53-zh116" value="B"><span class="letter">B</span><span>統率士兵的人</span></label><label class="option"><input type="radio" name="w53-zh116" value="C"><span class="letter">C</span><span>或、且</span></label><label class="option"><input type="radio" name="w53-zh116" value="D"><span class="letter">D</span><span>以、用</span></label><label class="option"><input type="radio" name="w53-zh116" value="E"><span class="letter">E</span><span>進步</span></label><label class="option"><input type="radio" name="w53-zh116" value="F"><span class="letter">F</span><span>把</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：E</p><p>每天有成就，每月有進步，將＝進步，所以選「進步」。圈的是「把」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「將」：進步（日就月將）、把（將門關好）、快要（行將就木）、用（將功折罪）、或（將信將疑）、帶兵的人（大將）。</p><p class="adapted">考卷上原本選：F</p></div>
+</article>
+<article class="card" id="w53-zh117" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">117</span><div><span class="source">形音義單元11 牛刀小試・一字多義第1題・📅 2026-W53</span><h2>「適」時幫助</h2></div></div>
+  <p class="stem">「適」時幫助：「適」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh117" value="A"><span class="letter">A</span><span>停止、止息</span></label><label class="option"><input type="radio" name="w53-zh117" value="B"><span class="letter">B</span><span>相合、相當</span></label><label class="option"><input type="radio" name="w53-zh117" value="C"><span class="letter">C</span><span>平庸、平常</span></label><label class="option"><input type="radio" name="w53-zh117" value="D"><span class="letter">D</span><span>塵世、俗世</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>適時＝符合時機、時間剛好，所以選「相合、相當」。圈的是「停止、止息」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「適」：舒服（舒適）、符合（適合、適時）、正好（適足以）、剛才（適才）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh118" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">118</span><div><span class="source">形音義單元11 牛刀小試・一字多義第3題・📅 2026-W53</span><h2>「將」信將疑</h2></div></div>
+  <p class="stem">「將」信將疑：「將」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh118" value="A"><span class="letter">A</span><span>或、且</span></label><label class="option"><input type="radio" name="w53-zh118" value="B"><span class="letter">B</span><span>平庸、平常</span></label><label class="option"><input type="radio" name="w53-zh118" value="C"><span class="letter">C</span><span>停止、止息</span></label><label class="option"><input type="radio" name="w53-zh118" value="D"><span class="letter">D</span><span>總共</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>將信將疑＝又相信又懷疑，將＝或、且，所以選「或、且」。圈的是「平庸、平常」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「將」：進步（日就月將）、把（將門關好）、快要（行將就木）、用（將功折罪）、或（將信將疑）、帶兵的人（大將）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh119" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">119</span><div><span class="source">形音義單元11 牛刀小試・一字多義第5題・📅 2026-W53</span><h2>「偃」武修文</h2></div></div>
+  <p class="stem">「偃」武修文：「偃」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh119" value="A"><span class="letter">A</span><span>平庸、平常</span></label><label class="option"><input type="radio" name="w53-zh119" value="B"><span class="letter">B</span><span>停止、止息</span></label><label class="option"><input type="radio" name="w53-zh119" value="C"><span class="letter">C</span><span>相合、相當</span></label><label class="option"><input type="radio" name="w53-zh119" value="D"><span class="letter">D</span><span>總共</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>停止武備，提倡文教，偃＝停止，所以選「停止、止息」。圈的是「平庸、平常」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「偃」：停止（偃武修文、偃旗息鼓）、仆倒（風行草偃）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh120" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：一字多義（2026-W53）">
+  <div class="q-head"><span class="num">120</span><div><span class="source">形音義單元11 牛刀小試・一字多義第8題・📅 2026-W53</span><h2>「凡」間之物</h2></div></div>
+  <p class="stem">「凡」間之物：「凡」是什麼意思？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh120" value="A"><span class="letter">A</span><span>或、且</span></label><label class="option"><input type="radio" name="w53-zh120" value="B"><span class="letter">B</span><span>剛才</span></label><label class="option"><input type="radio" name="w53-zh120" value="C"><span class="letter">C</span><span>進步</span></label><label class="option"><input type="radio" name="w53-zh120" value="D"><span class="letter">D</span><span>塵世、俗世</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>凡間＝人間、俗世，所以選「塵世、俗世」。圈的是「剛才」，意思不合。</p><p class="key"><strong>解題關鍵：</strong>「凡」有三個意思：平常（非凡、不同凡響）、人間（凡間、下凡）、總共（不知凡幾）。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<section class="sec-head" id="chinese-5"><h3>5. 形音義單元11：注釋（2026-W53）</h3><p>8 題</p></section>
+<article class="card" id="w53-zh121" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：注釋（2026-W53）">
+  <div class="q-head"><span class="num">121</span><div><span class="source">形音義單元11 形近字注釋第1題・📅 2026-W53</span><h2>同袍</h2></div></div>
+  <p class="stem">「同袍」的意思是？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh121" value="A"><span class="letter">A</span><span>軍官與士兵無不服從命令。</span></label><label class="option"><input type="radio" name="w53-zh121" value="B"><span class="letter">B</span><span>引申為軍人之間的互稱。</span></label><label class="option"><input type="radio" name="w53-zh121" value="C"><span class="letter">C</span><span>比喻在上位者施行德政以教化人民，使人民順從。</span></label><label class="option"><input type="radio" name="w53-zh121" value="D"><span class="letter">D</span><span>比喻自己不遵守禮法。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>同袍：引申為軍人之間的互稱。</p><p class="key"><strong>解題關鍵：</strong>出自《詩經》「豈曰無衣？與子同袍」：一起穿戰袍的人＝軍中夥伴。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh122" data-answer="C" data-week="2026-W53" data-chapter="國文・形音義單元11：注釋（2026-W53）">
+  <div class="q-head"><span class="num">122</span><div><span class="source">形音義單元11 形近字注釋第2題・📅 2026-W53</span><h2>黃袍加身</h2></div></div>
+  <p class="stem">「黃袍加身」的意思是？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh122" value="A"><span class="letter">A</span><span>驚恐慌張，不知如何是好。</span></label><label class="option"><input type="radio" name="w53-zh122" value="B"><span class="letter">B</span><span>比喻用奇特、創新的方法取得好效果。</span></label><label class="option"><input type="radio" name="w53-zh122" value="C"><span class="letter">C</span><span>指被擁戴為皇帝。</span></label><label class="option"><input type="radio" name="w53-zh122" value="D"><span class="letter">D</span><span>有名的戲劇演員。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>黃袍加身：指被擁戴為皇帝。</p><p class="key"><strong>解題關鍵：</strong>黃袍是皇帝穿的衣服；宋太祖趙匡胤就是被部下披上黃袍當皇帝。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh123" data-answer="A" data-week="2026-W53" data-chapter="國文・形音義單元11：注釋（2026-W53）">
+  <div class="q-head"><span class="num">123</span><div><span class="source">形音義單元11 形近字注釋第17題・📅 2026-W53</span><h2>掩耳盜鈴</h2></div></div>
+  <p class="stem">「掩耳盜鈴」的意思是？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh123" value="A"><span class="letter">A</span><span>比喻妄想瞞騙他人，結果卻只是欺騙自己而已。</span></label><label class="option"><input type="radio" name="w53-zh123" value="B"><span class="letter">B</span><span>累世、世世代代。</span></label><label class="option"><input type="radio" name="w53-zh123" value="C"><span class="letter">C</span><span>指被擁戴為皇帝。</span></label><label class="option"><input type="radio" name="w53-zh123" value="D"><span class="letter">D</span><span>比喻自己不遵守禮法。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>掩耳盜鈴：比喻妄想瞞騙他人，結果卻只是欺騙自己而已。</p><p class="key"><strong>解題關鍵：</strong>摀住自己的耳朵去偷鈴，以為別人也聽不到。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53-zh124" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：注釋（2026-W53）">
+  <div class="q-head"><span class="num">124</span><div><span class="source">形音義單元11 形近字注釋第19題・📅 2026-W53</span><h2>根深蒂固</h2></div></div>
+  <p class="stem">「根深蒂固」的意思是？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh124" value="A"><span class="letter">A</span><span>接受別人的恩惠而表示感謝的話。</span></label><label class="option"><input type="radio" name="w53-zh124" value="B"><span class="letter">B</span><span>比喻被利欲蒙蔽了心智，行事不顧後果。</span></label><label class="option"><input type="radio" name="w53-zh124" value="C"><span class="letter">C</span><span>耳旁的鬢髮相互摩擦，形容親暱。</span></label><label class="option"><input type="radio" name="w53-zh124" value="D"><span class="letter">D</span><span>比喻根基堅固，不可動搖。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>根深蒂固：比喻根基堅固，不可動搖。</p><p class="key"><strong>解題關鍵：</strong>根很深、蒂很牢，所以動不了。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53-zh125" data-answer="B" data-week="2026-W53" data-chapter="國文・形音義單元11：注釋（2026-W53）">
+  <div class="q-head"><span class="num">125</span><div><span class="source">形音義單元11 形近字注釋第22題・📅 2026-W53</span><h2>人云亦云</h2></div></div>
+  <p class="stem">「人云亦云」的意思是？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh125" value="A"><span class="letter">A</span><span>形容做事非常盡心，忙於處理與應付，不敢稍有怠緩。</span></label><label class="option"><input type="radio" name="w53-zh125" value="B"><span class="letter">B</span><span>別人說什麼，自己也隨聲附和。形容沒有獨自的見解，只會盲從跟隨。</span></label><label class="option"><input type="radio" name="w53-zh125" value="C"><span class="letter">C</span><span>比喻對事物了解透澈，做事能得心應手，運用自如。</span></label><label class="option"><input type="radio" name="w53-zh125" value="D"><span class="letter">D</span><span>累世、世世代代。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>人云亦云：別人說什麼，自己也隨聲附和。形容沒有獨自的見解，只會盲從跟隨。</p><p class="key"><strong>解題關鍵：</strong>云＝說，亦＝也：別人說，他也跟著說。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53-zh126" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：注釋（2026-W53）">
+  <div class="q-head"><span class="num">126</span><div><span class="source">形音義單元11 形近字注釋第23題・📅 2026-W53</span><h2>亦步亦趨</h2></div></div>
+  <p class="stem">「亦步亦趨」的意思是？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh126" value="A"><span class="letter">A</span><span>既惶恐又驚慌。</span></label><label class="option"><input type="radio" name="w53-zh126" value="B"><span class="letter">B</span><span>偃息武備，提倡文教。</span></label><label class="option"><input type="radio" name="w53-zh126" value="C"><span class="letter">C</span><span>別人說什麼，自己也隨聲附和。形容沒有獨自的見解，只會盲從跟隨。</span></label><label class="option"><input type="radio" name="w53-zh126" value="D"><span class="letter">D</span><span>形容事事追隨或仿傚別人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>亦步亦趨：形容事事追隨或仿傚別人。</p><p class="key"><strong>解題關鍵：</strong>步＝走，趨＝快走：別人走他也走，別人跑他也跑。和「人云亦云」比較：一個是跟著「做」，一個是跟著「說」。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh127" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：注釋（2026-W53）">
+  <div class="q-head"><span class="num">127</span><div><span class="source">形音義單元11 形近字注釋第24題・📅 2026-W53</span><h2>奕世</h2></div></div>
+  <p class="stem">「奕世」的意思是？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh127" value="A"><span class="letter">A</span><span>驚視的樣子。</span></label><label class="option"><input type="radio" name="w53-zh127" value="B"><span class="letter">B</span><span>絢爛美麗、氣勢宏偉。</span></label><label class="option"><input type="radio" name="w53-zh127" value="C"><span class="letter">C</span><span>形容對事情的真假，無法明確判斷。</span></label><label class="option"><input type="radio" name="w53-zh127" value="D"><span class="letter">D</span><span>累世、世世代代。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>奕世：累世、世世代代。</p><p class="key"><strong>解題關鍵：</strong>奕＝累積、重疊，世＝世代。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53-zh128" data-answer="D" data-week="2026-W53" data-chapter="國文・形音義單元11：注釋（2026-W53）">
+  <div class="q-head"><span class="num">128</span><div><span class="source">形音義單元11 一字多音注釋第3題・📅 2026-W53</span><h2>出奇制勝</h2></div></div>
+  <p class="stem">「出奇制勝」的意思是？</p>
+  <div class="options"><label class="option"><input type="radio" name="w53-zh128" value="A"><span class="letter">A</span><span>舉起重鼎而折斷了脛骨。比喻能力小而負任重。</span></label><label class="option"><input type="radio" name="w53-zh128" value="B"><span class="letter">B</span><span>軍官與士兵無不服從命令。</span></label><label class="option"><input type="radio" name="w53-zh128" value="C"><span class="letter">C</span><span>比喻在上位者施行德政以教化人民，使人民順從。</span></label><label class="option"><input type="radio" name="w53-zh128" value="D"><span class="letter">D</span><span>比喻用奇特、創新的方法取得好效果。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>出奇制勝：比喻用奇特、創新的方法取得好效果。</p><p class="key"><strong>解題關鍵：</strong>奇＝特別的方法，制勝＝取得勝利。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.textContent.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('2026-W53 錯題詳解（2026/12/28～2027/1/3）',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='2026-W53錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+hint}});
+  }
+  show();
+});
+</script></body></html>
+
