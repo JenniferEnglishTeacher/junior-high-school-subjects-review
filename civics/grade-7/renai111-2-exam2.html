@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 七下第二次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 七下第二次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 下 七年級第二次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="社會中的團體" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 1 題</span><h2>七下 3-1　社會中的團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>下表是智孝在課堂上報告某個專題的部分內容，根據表中資料判斷，下列何者最有可能是她報告的主題？團體內容進行期間車禍受難者救援推動強制汽車責任保險1990～1996年協會法通過推動兩性工作平等法通婦女新知基金會1990～2001年過董氏基金會推動菸害防制法通過1991～1997年(Ａ)傳播媒體擬定公共政策(Ｂ)民間團體設定公共議題(Ｃ)公共意見影響政策制定(Ｄ)民間團體舉辦公民投票。。</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>傳播媒體擬定公共政策</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>民間團體設定公共議題</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>公共意見影響政策制定</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>民間團體舉辦公民投票。。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 2 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>1927年蔣渭水等人組臺灣民眾黨，這是臺灣歷史上第一個政黨，曾舉辦多次演講會，討論民權、自治等概念。請問：舉辦演講會顯示出下列哪個志願結社的特徵？(Ａ)民間性(Ｂ)非營利性(Ｃ)自主性(Ｄ)組織性。</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>民間性</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>非營利性</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>自主性</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>組織性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會中的團體" id="q3" data-answer="A">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 3 題</span><h2>七下 3-1　社會中的團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>下列四種團體的目的，哪個屬於滿足情感需求的目的？(Ａ)阿雅參加教會團契，希望認識更多朋友(Ｂ)小娟參加籃球社，希望能夠增加自己的籃球技巧(Ｃ)小沁參加同學組的讀書會，希望段考名次能更進步(Ｄ)曉萱參加愛盲基金會有聲書錄音志工隊，希望幫助視障者。</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>阿雅參加教會團契，希望認識更多朋友</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>小娟參加籃球社，希望能夠增加自己的籃球技巧</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>小沁參加同學組的讀書會，希望段考名次能更進步</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>曉萱參加愛盲基金會有聲書錄音志工隊，希望幫助視障者。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會中的團體" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 4 題</span><h2>七下 3-1　社會中的團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>參與學校的社團活動，成為國中學生參與團體的難忘經驗與人生記憶。下列四位學生談論到參加社團對自己的影響，何者是以達成共同目標為目的？(Ａ)雅筑：「我參加國樂社，發現自己愈來愈進步，更勇於表現自己。在那個環境裡，因為大家目標一致，讓我有自學的動力。」(Ｂ)丞傑：「我國一參加攝影社、國二參加烹飪社。因為我不是很喜歡念書，所以想藉由社團來探索興趣，了解自己。」(Ｃ)怡甄：「在籃球隊裡，我們會一起為了下次能進入到全國比賽而努力。」(Ｄ)宜德：「我因為參加管樂團，學會與不同的人相處。曾經在社團跟學長姊起過衝突，因此學習到化解矛盾的方法。」。</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>雅筑：「我參加國樂社，發現自己愈來愈進步，更勇於表現自己。在那個環境裡，因為大家目標一致，讓我有自學的動力。」</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>丞傑：「我國一參加攝影社、國二參加烹飪社。因為我不是很喜歡念書，所以想藉由社團來探索興趣，了解自己。」</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>怡甄：「在籃球隊裡，我們會一起為了下次能進入到全國比賽而努力。」</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>宜德：「我因為參加管樂團，學會與不同的人相處。曾經在社團跟學長姊起過衝突，因此學習到化解矛盾的方法。」。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 5 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>喜憨兒社會福利基金會簡介如下:其社會事業有烘焙工坊及餐廳，提供點心、蛋糕及麵包，讓顧客可以在網路及實體商店選購，將賺取的經費用在心智障礙者的終生照顧、終生教育上。依照畫線部分的敘述與志願結社的特徵配對，何者正確? (Ａ)民間性(Ｂ)非營利性(Ｃ)自主性(Ｄ)組織性</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>民間性</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>非營利性</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>自主性</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>組織性</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q6" data-answer="A">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 6 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>財團法人中華民國消費者文教基金會集結消費者的力量，讓消費者的聲音被聽見。依照對公共生活的影響，何者正確? (Ａ)擴大個人的影響力(Ｂ)增進社會公共利益(Ｃ)影響與監督政府施政(Ｄ)保障人民權益。</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>擴大個人的影響力</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>增進社會公共利益</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>影響與監督政府施政</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>保障人民權益。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q7" data-answer="A">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 7 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>酒駕一直是社會大眾關心的議題，儘管其刑責一直加重，酒駕肇事的事件還是屢見不鮮。在臺北市議會中，議員首提讓酒駕者到殯儀館洗大體的建議，他列舉美國、泰國都有這樣的處罰案例，訴求這樣才能具有嚇阻效果。根據畫線部分的敘述，市議員在議會拋出議題引發討論，這是公共意見的哪種特性？(Ａ)公開性(Ｂ)差異性(Ｃ)不穩定性(Ｄ)影響性。傳統的新聞媒體獲得大量資訊後，經編輯、篩選與刪減，製成新聞傳播給閱聽人。面對大量的資訊，媒體要如何做選擇？由於媒體的主要收入來自於廣告，因此能吸引閱聽人的題材，就是媒體偏好的素材，而媒體的定位和資源也會影響新聞主題的選擇，例如：若媒體受財團控制，就有可能為財團服務，選擇性的傳遞訊息。在科技快速發展下，傳統新聞媒體式微與自媒體興盛。從資訊自由化與多元化的角度而言，網路爆料、網路紅人與不限主題的直播，或許是一種進步，但假新聞、不實爆料、網路霸凌、網路公審等有違傳播倫理的行為，不禁</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q8" data-answer="B">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 8 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="context"><strong>題組（第 8～10 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-8-10.png" alt="第 8～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>傳統的新聞媒體，如何傳遞訊息給閱聽人？(Ａ)主要擔任政府的擴音器(Ｂ)篩選訊息內容，製播新聞(Ｃ)由閱聽人自己選擇新聞內容(Ｄ)由閱聽人製播新聞，再次傳播。</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>主要擔任政府的擴音器</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>篩選訊息內容，製播新聞</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>由閱聽人自己選擇新聞內容</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>由閱聽人製播新聞，再次傳播。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 9 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="context"><strong>題組（第 8～10 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-8-10.png" alt="第 8～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>根據上文，傳播媒體製播吸引閱聽人的題材，最主要的目的為何？(Ａ)引導民意趨向(Ｂ)贏得收視率，賺取廣告費(Ｃ)傳遞事實真相，善盡社會責任(Ｄ)擔任政府的宣傳者，呼應政府要求。</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>引導民意趨向</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>贏得收視率，賺取廣告費</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>傳遞事實真相，善盡社會責任</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>擔任政府的宣傳者，呼應政府要求。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 10 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="context"><strong>題組（第 8～10 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-8-10.png" alt="第 8～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>下列何者最為符合上述文本所要傳遞的訊息？(Ａ)傳統媒體的自律功能已被新媒體所突破(Ｂ)傳統媒體與新媒體都需要建立媒體倫理(Ｃ)廣告應該退出媒體，才能維持媒體中立(Ｄ)科技的進步，新媒體已經取代傳統媒體。</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>傳統媒體的自律功能已被新媒體所突破</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>傳統媒體與新媒體都需要建立媒體倫理</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>廣告應該退出媒體，才能維持媒體中立</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>科技的進步，新媒體已經取代傳統媒體。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q11" data-answer="C">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 11 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>以下是臺灣芒草心慈善協會的相關介紹──芒草心是(甲)由一群服務街友的第一線人員組成，一開始(乙)和各國第一線服務人員進行經驗交流，近期(丙)採用更實務的角度協助無家者。在協助就業方面，他們(丁)規畫並執行無家者自立方案，連結各種就業管道，讓無家者有經濟自立的機會。有關此協會的相關分析，下列哪一項最為恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>「甲」可看出想提升民眾關注此議題的企圖</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>「乙」顯示該團體主要滿足人際情感的需求</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>「丙」能夠展現實現公平正義的公民德性</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>「丁」想展現理性尊重參與公共事務的態度。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 12 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>每當風災期間，部分災區居民將受災狀況與景象，透過社群網站或即時通訊軟體傳播，讓其他閱聽人得以了解實際情形。下列何者最能說明此種社會現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>網路發達提升閱聽人媒體識讀能力</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>網路發達改變民眾公共參與的模式</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>網路發達擴大了城鄕間的資訊差距</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>網路發達使閱聽人受限成為訊息接收者。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q13" data-answer="D">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 13 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>「置入性行銷」就是把廣告隱藏在新聞或戲劇之中，以「自然而然」的方式，讓我們在看戲劇或新聞的時候，不知不覺接觸到廣告資訊，進而支持某個政府政策或購買某項商品。在新聞中的「置入性行銷」可能就存在著問題。新聞的「置入性行銷」，就是俗稱的「業配文」，被許多學者與資深媒體人認為嚴重影響新聞倫理及專業。因此英國以及我國的國家通訊傳播委員會(NCC)一律禁止廣電媒體的新聞節目採用「置入性行銷」，以保護新聞專業繼續被大眾信任。根據上文敘述，下列何種作法能直接避免閱聽人落入「置入性行銷」的陷阱？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>培養分辨不實廣告資訊的能力</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>透過主動製播媒體來進行監督</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>藉由多樣化的管道來蒐集資訊</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>提升解讀媒體隱藏價值的能力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="社會中的團體" id="q14" data-answer="C">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 14 題</span><h2>七下 3-1　社會中的團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>子晴向品妍介紹她(甲)參加以環境保護為目的的荒野保護協會，該團體的志工群組依不同面向的任務分成不同單位，如附表所示(乙)志工群組解說教育棲地工作委員會委員會氣候變遷鄉土關懷教育委員委員會會子晴參加的是鄉土關懷委員會，此單位的任務是研究所關注環境議題的相關政策法令後，(丙)於立法院相關會議中提出建言，期望能改善環境被破壞等問題。品妍聽完後也認同該團體的行動，(丁)決定每月定額捐款支持。針對文中畫線部分的解讀，哪一項正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>甲──參加組織成員以滿足情感需求為目的</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>乙──任務分組呈現其民間性</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>丙──與政府互動上有自主性</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>丁──自發性捐款行為展現出自主性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q15" data-answer="C">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 15 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>中華社會福利聯合勸募協會將社會大眾的「愛心捐款」做恰當分配以發揮最大效益，嘉惠更多弱勢，其募款來源與分配給補助對象的情形如下圖。請根據上文與下圖中內容判斷，下列對該團體的說明何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 16 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>民國111年11月26日國舉行全國性公民投票,由行政院中央選舉委員會主辦,凡符合資格的公民可對本次修憲公投進行投票。這種政府主動探取公共意見的方式與下列何者屬於相同性質?</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>柯媽媽關心車禍受難者權益，向立法院陳情希望能成功推動汽機車強制險通過</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>農民團體不滿政府作物天害補償措施，而到農委會示威抗議</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>民眾向多位立法委員表示，拆遷補助金根本不夠</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>政府推動某項政策前,先行對該政策進行民意調查,了解民眾想法與態度,以作為施政過程中的參考。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 17 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>某國政府對「核能發電」議題進行長期的民意調查，下表為西元2005年至2020年期間，每隔5年的調查結果統計資料。上述此種長期的民意調查，其目的應與下列何者關係最為密切？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 18 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>公共意見能影響政府的施政，在民主政治中扮演重要的角色。就公共意見的意義來看，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>公共意見是指多數人的意見，因此是超過半數以上民眾的共識</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>公共意見必須由政黨匯集民眾的意見才能形成，並具備公信力</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>民主社會中公共意見是多元的，因此可以和國家公共事務無關</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>公共意見屬於民眾公開表達的意見，也是個人言論自由的展現。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 19 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>有關公共意見特色，下列何者符合公共意見影響性的敘述? (Ａ)關於敬老年金發放，支持者與反對者各有立場(Ｂ)民眾透過參加公聽會，發表對同婚立法的意見(Ｃ)民間團體舉辦遊行，希望民眾能重視環保議題(Ｄ)由於人民持續抗議，政府決定暫緩實施新政策。</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>關於敬老年金發放，支持者與反對者各有立場</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>民眾透過參加公聽會，發表對同婚立法的意見</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>民間團體舉辦遊行，希望民眾能重視環保議題</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>由於人民持續抗議，政府決定暫緩實施新政策。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q20" data-answer="C">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 20 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>小治：「昨天偶像劇中男主角用的手機好炫喔！我也想要有一支相同的手機。」老師：「其實很多節目中出現的產品都是由廠商贊助，希望透過戲劇達到行銷的目的，因此，作為閱聽人應注意戲劇節目的引導效果。」根據上述對話內容判斷，下列何者最可能是老師所強調的概念？(Ａ)認識自我實現的意義(Ｂ)分辨不實廣告的資訊(Ｃ)解讀媒體隱含的意涵(Ｄ)了解主流文化的發展。</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>認識自我實現的意義</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>分辨不實廣告的資訊</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>解讀媒體隱含的意涵</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>了解主流文化的發展。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q21" data-answer="B">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 21 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>鈺雯關注一起國土開發案，她研究資料後發現，該開發案若實際執行，將破壞當地生態與水土保持，甚至造成土石流災害，所以環境影響評估審核未通過，因而開發案無法執行，但兩家媒體分別報導卻大不相同，這樣的差異恐造成何種影響？國土開發案↙↘○○日報╳╳時報政府嚴格把關政府刻意卡關保護自然生態阻撓經濟發展(Ａ)閱聽人接觸多元訊息，對媒體更為信任(Ｂ)媒體提供錯誤訊息，造成閱聽人的誤判(Ｃ)政府施政受到媒體的監督，無法濫權(Ｄ)只有持特定立場的媒體，報導較為客觀。</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>閱聽人接觸多元訊息，對媒體更為信任</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>媒體提供錯誤訊息，造成閱聽人的誤判</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>政府施政受到媒體的監督，無法濫權</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>只有持特定立場的媒體，報導較為客觀。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 22 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>鴻達和朋友分享自己的近況如下。根據內容判斷，下列敘述何者正確？我認為關心公共議題能使社會變得更好，因此我常參與「gov零時政府」的活動，表達自己的意見，也發現許多和我想法相同的民眾，藉由這個社群團體，我們能運用公民力量與政府對話，並喚起其他人關注這些問題。(Ａ)公共議題資訊龐雜，民眾無法抱持中立提供建言(Ｂ)民眾公共意見的產生，將加深政府與社會的對立(Ｃ)政府施政依法而行，民眾不應干涉影響行政效率(Ｄ)民眾公開表達意見，才能加以彙整而產生影響力。</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>公共議題資訊龐雜，民眾無法抱持中立提供建言</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>民眾公共意見的產生，將加深政府與社會的對立</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>政府施政依法而行，民眾不應干涉影響行政效率</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>民眾公開表達意見，才能加以彙整而產生影響力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 23 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>人安基金會針對街友等弱勢團體提供救助，盼這群在夾縫中求生存的「艱苦人」，感受社會溫暖，勇敢自立。下列關於人安基金會的成立，是屬於何種法規所保障的何種權利？(Ａ)《憲法》，結社自由權(Ｂ)《民法》，智慧財產權(Ｃ)《人民團體法》，言論自由權(Ｄ)《集會遊行法》，集會自由權。</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>《憲法》，結社自由權</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>《民法》，智慧財產權</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>《人民團體法》，言論自由權</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>《集會遊行法》，集會自由權。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q24" data-answer="A">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 24 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>為了抑制不實資訊的負面影響，「臺灣媒體教育觀察基金會」與「優質新聞發展協會」共同成立臺灣事實查核中心，其運作如下:台灣事實查核中心三階段查核查核員初稿另一查核員複核總編審(文字、文體、邏輯性)核查公有疑義顧問布諮議委員會公布臺灣事實查核中心的設立，與下列何種媒體現象有關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>媒體為求快速與獨家報導，未善盡查證之責</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>媒體未針對不同的意見給予平衡報導而失公正</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>媒體在標題或內容中不自覺加入自己的立場</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>媒體強化性別、階級的刻板印象與歧視。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 25 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>某航空公司空服員罷工事件，＊＊日報設定議題如下:「空服員未善盡職責，只為自己利益致使公司受到重大損失及消費者權益受損。」媒體刻意強調事件導因及過錯皆來自空服員而非公司的決策，沒有公平的讓罷工空服員也能表達意見。上述是媒體可能產生下列哪一種現象? (Ａ)媒體報導未善盡查證訊息之真假(Ｂ)媒體報導內容造假(Ｃ)媒體報導內容存在隱藏性歧視(Ｄ)媒體報導有特定立場。</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>媒體報導未善盡查證訊息之真假</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>媒體報導內容造假</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>媒體報導內容存在隱藏性歧視</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>媒體報導有特定立場。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 26 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>某媒體常在網站上以虛擬動畫呈現新聞内容,但因表現方式有時過於血腥暴力,引起與論譴責。民間團體呼籲該媒體應顧及報導對社會可能產生的負面影響,勿以商業利益為優先考量。上述團體的訴求内容,主要凸顯出下列何項議題的重要性? </p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>資訊科技的多元發展</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>社會團體的監督力量</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>新聞報導的自由程度</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>傳播媒體的社會責任。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q27" data-answer="D">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 27 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>公民監督國會聯盟是以持續監督國會，提出評鑑報告，淘汰不適任立委，改善國會生態為目標的民間團體。每個會期都會藉由統計立委出席率、提案數等資料，提出優秀及待觀察立委名單讓民眾參考。根據上文，請問：公民監督國會聯盟能對社會產生影響，與下列何者最相關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>人民志願結社即能改變政府政策</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>完整的組織有助於參與政府決定</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>隸屬於政府組織因此可決定政策</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>主動探究議題獨立運作不受支配。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q28" data-answer="D">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 28 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>臺灣咾咕嶼協會於屏東小琉球製作結合趣味議題的菸蒂投票箱,放置在遊客熱點盼改變癮君子隨手丟菸蒂行為,也提醒「勿讓小小蒂成為海洋殺手之一」下列關於「臺灣咾咕嶼協會」的敘述何者正確?</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>參加該團體為人民的集會自由</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>是非志願團體</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>是情感需求的團體</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>可發揮影響公共生活的力量。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q29" data-answer="D">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 29 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>甲國政府自2019年起，要求記者須通過關於國家領袖思想的考試後，才能取得記者證，藉以強化他們對國家領袖的忠誠。下圖是近年該國政府核發記者證數量的變化，而下表則是無國界記者組織提出的全球新聞自由指數報告中，該國近年的排名狀況，排名越前面代表新聞自由程度越高。根據相關資訊判斷，關於甲國政府的此項作法，下列敘述何者最合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 30 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>下表為衛生福利部統計處，針對106年至108年各地方政府社會處(局)所管轄的志工身分別所做的統計數據。根據表中內容判斷，下列敘述何者正確？年度總人數公教員工家庭管理學生其他男女男女男女男女106 288,591 10,071 13,619 4,153 76,339 18,651 23,994 58,887 82,877 107 302,398 10,71 13,470 4,897 78,795 18,258 23,794 61,023 91,450 1 108 321,743 11,776 15,863 6,121 81,491 18,786 25,073 65,876 96,757 </p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>男性相較女性更積極參與公共事務</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>社會具有男性負責家務的刻板印象</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>民眾參與志願服務的意願逐年提高</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>需具備一定教育水準才能擔任志工。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q31" data-answer="D">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 31 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>新冠肺炎除了嚴重的疫情之外，還出現各種謠言擾亂不安的民心，如衛生紙廠商以不當行銷手法加上媒體報導造謠臺灣紙材即將因缺乏而漲價，引發民眾恐慌，大肆搶購衛生紙亂象。以下何者最適合用來說明上文中媒體所產生的現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>媒體報導可能有特定政黨立場</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>媒體報導內容存在隱藏性歧視</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>媒體未根據不同立場平衡報導</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>媒體報導未必能反映真實現象。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 32 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>下圖是國發會針對網路訊息查證所進行的調查，請根據圖中資料判斷，推論下列哪一個年齡層最具有媒體識讀能力？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>12-19歲的青少年</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>20-29歲的青年人</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>50-64歲的中年人</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>65歲以上的老人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 33 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>33幾名同學分別搜尋關於志願結社的資料，哪一位的內容摘要可看出志願結社較能發揮公民自治的精神？(Ａ)小燕：為追求效率，採規畫性的運作過程(Ｂ)小瑞：有共同的目標，進行制度化的分工(Ｃ)小琇：成員自主決定行動，不受政府控制(Ｄ)小玟：非以營利為目的，成員不分配利潤。</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>小燕：為追求效率，採規畫性的運作過程</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>小瑞：有共同的目標，進行制度化的分工</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>小琇：成員自主決定行動，不受政府控制</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>小玟：非以營利為目的，成員不分配利潤。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q34" data-answer="D">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 34 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>近年來，許多無法到場參與政治行動的民眾，會透過網路捐錢響應某項政治行動的募資，表達對該項議題的支持，不僅讓募資迅速達標，也讓議題有經費運作。請問：上述內容顯示了何種公共參與的現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>公共參與的內容從多樣逐漸單一</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>閱聽人能主動製作媒體進行宣傳</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>媒體讓每個人有公平發聲的機會</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>網路改變了人們公共參與的模式。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q35" data-answer="A">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 35 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>為了彌補政府政策規畫的不足，國家發展委員會建置設立「公共政策網路參與平臺」讓人民有機會直接從網路上對公共政策提出意見。請問：依據上述內容，「公共政策網路參與平臺」的設立是屬於公共意見的哪個特性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>公開性</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>差異性</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>不穩定性</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>影響性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q36" data-answer="C">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 36 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>丹丹在早餐時間瀏覽新聞，看到以下四則報導，由報導主題判斷，何者顯示志願結社能夠監督政府施政？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>第一則:創世基金會年前募集發票救助植物人，希望讓他們的家庭過個好年</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>第二則:蛋商公會表示由於禽流感雞隻死亡導致雞蛋產量減少，市售雞蛋價格全面調漲</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>第三則；藥師公會針對市面上缺藥問題呼籲衛生福利部提出政策，保障民眾用藥權益</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>第四則:因不滿勞資協商未果，華航機師工會展開罷工要求華航公司提高員工權益。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 37 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>新聞報導:「某國的『愛國聯盟』推動2022年罷免總統的連署活動,近二個月內全國各地民眾所簽署的連署書已達到1000多萬份,超過法定門檻的700萬份,該國的中央選舉委員會召開記者會宣布『罷免現任總統』投票正式啟動,於2022年10月10日由全國具有投票權的民眾行使罷免權。」上述「愛國聯盟」透過簽署連署書的活動來表達罷免現任總統的訴求,其做法主要在彰顯出公共意見的哪些特性?</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>差異性、公開性</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>公開性、不穩定性</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>影響性、不穩定性</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>公開性、影響性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 38 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>報載:「配合新冠肺炎防疫,創世基金會超過百場活動停辦,全臺17間安養院尿布預算尚缺2千萬,基金會希望民眾捐助發票、現金幫助基金會買尿布,讓植物人及弱勢家庭得到更多的支持與照顧。」上述可看出志願結社的何項特徵?</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>民間性</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>自主性</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>非營利性(D組織性</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="媒體與媒體識讀" id="q39" data-answer="B">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 39 題</span><h2>七下 3-4　媒體與媒體識讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam2/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>桃子在網路上找到一則社論,講述臺灣修訂性別平等法案的過程:從1990年到2005年間,台灣進行了一連串性別平等法案的制定與修正,會產生這種『性別平等革命』,是因當時婦女團體的倡議與民間的熱烈響應。根據內容判斷,下列何者最可能是上述社論的主題?</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>媒體可設定公共意見的議題</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>志願結社對公共生活的影響</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>公民投票可影響施政的方向</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>民意代表可為人民表達意見。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q40" data-answer="C">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 40 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="context"><strong>題組（第 40～41 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-40-41.png" alt="第 40～41 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>根據上文,下列團體何者性質與董氏基金會相同?</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>新北市政府</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>台積電公司</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>桃園市空服員職業工會</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>美國在臺協會。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q41" data-answer="D">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 41 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="context"><strong>題組（第 40～41 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-40-41.png" alt="第 40～41 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 40 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-2-exam2/q40.png" alt="第 40 題題目"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>畫底線處的內容是指志願結社的哪一個特徵?</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>非營利性</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>民間性</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>組織性</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>自主性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 42 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="context"><strong>題組（第 42～43 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-42-43.png" alt="第 42～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>根據上文所述，請問：林獻堂與蔣渭水成立的臺灣文化協會產生下列何種影響？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>提供民眾休閒聯誼的管道</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>增進當時民眾的公共參與</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>成為政治上反對黨的角色</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>擴大個人政治上的影響力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="志願結社" id="q43" data-answer="A">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 43 題</span><h2>七下 3-2　志願結社</h2></div></div>
+  <div class="context"><strong>題組（第 42～43 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-42-43.png" alt="第 42～43 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 42 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-2-exam2/q42.png" alt="第 42 題題目"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>若以人民結社的角度來分析，下列推論何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q44" data-answer="A">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 44 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>根據「遠見雜誌」的調查內容，下列有關「公共意見」之描述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>媒體進行民調是一種匯集公共意見的管道過程</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>只有在政府制定政策前提出的方為公共意見</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>此項討論議題與民眾生活利益無關，因此不屬於公共意見</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>此份民調結果對於政府的施政完全不具影響力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="公共意見" id="q45" data-answer="D">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 111 下 七年級第二次段考 第 45 題</span><h2>七下 3-3　公共意見</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai111-2-exam2/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 44 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-2-exam2/q44.png" alt="第 44 題題目"></div></div><div class="figure qimg"><img src="img/renai111-2-exam2/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>根據畫底線文字，凸顯公共意見具有下列何種特性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>民眾對於特定議題積極參與討論</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>同一個議題往往會有不同意見而存在複雜性</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>議題的討論對人民生活具有影響性</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>隨著時空變化，民意的趨向會發生變動。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 下 七年級第二次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 七下第二次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 七下第二次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
