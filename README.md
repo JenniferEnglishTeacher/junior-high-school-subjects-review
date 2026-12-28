@@ -30,6 +30,7 @@
 - 地科｜九上第二次段考（仁愛國中 113 上，50 題，依主題分 6 區，答案自行解出、非官方答案）：`earth-science/grade-9/second-midterm-renai113.html`
 - 地理｜九上第二次段考（仁愛國中 113 上，40 題，依主題分 5 區，附引導解題與含圖錯題 DOCX）：`geography/grade-9/second-midterm-renai113.html`
 - 歷史｜九上第二次段考（仁愛國中 113 上，40 題，依主題分 6 章，附重點整理表、原卷圖與含圖錯題 DOCX）：`history/grade-9/second-midterm-renai113.html`
+- 歷史｜九上第三次段考範圍練習卷（35 題，依主題分 6 區，附重點整理、引導解題、附圖與錯題 DOCX）：`history/grade-9/third-midterm-range.html`
 - 公民｜公民錯題，依章節概念分類（84 題）：`civics/wrong-questions.html`
 
 學生可在完成測驗後下載個人錯題、答案與詳解 DOCX（形音義每個小單元、書本單元的每一區做完後皆可下載；共用程式：`shared/mistake-docx.js`）。
