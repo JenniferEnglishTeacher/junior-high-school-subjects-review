@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英文 九下第一次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>英文 九下第一次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 下 九年級第一次段考試題，收錄 50 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 50</span></div>
+<main>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 1 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>A) (B) (C)</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q2" data-answer="B">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 2 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>A) Bob (B) Bob Mark (C) Bob Mark Ted Mark Ted Ted</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>Bob</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>Bob Mark</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>Bob Mark Ted Mark Ted Ted</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q3" data-answer="B">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 3 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>A) (B) (C)</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q4" data-answer="A">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 4 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>A) You should do that because it’s your first day at work. (B) You should choose carefully. (C) What about the white shirt with black dots?</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>You should do that because it’s your first day at work.</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>You should choose carefully.</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>What about the white shirt with black dots</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q5" data-answer="A">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 5 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>A) Of course. He’s nice to people around him. (B) Of course. Put-down humor is common, but not funny. (C) Of course not. He helps those in need.</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>Of course. He’s nice to people around him.</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>Of course. Put-down humor is common, but not funny.</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>Of course not. He helps those in need.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q6" data-answer="A">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 6 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>A) No wonder everyone enjoys talking to him. (B) He’s mean to people around him. (C) What’s your humor style?</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>No wonder everyone enjoys talking to him.</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>He’s mean to people around him.</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>What’s your humor style</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 7 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>A) It means nothing to Mark. (B) It is something Mark has to get over. (C) It is too hard for Mark to get it through.</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>It means nothing to Mark.</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>It is something Mark has to get over.</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>It is too hard for Mark to get it through.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 8 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>A) He has to borrow money for a plane ticket. (B) He wants the woman to remember him after he leaves. (C) He is running late for the plane.</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>He has to borrow money for a plane ticket.</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>He wants the woman to remember him after he leaves.</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>He is running late for the plane.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q9" data-answer="A">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 9 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>A) Never let our hobbies become our jobs. (B) Hobbies will make us happy and bring us joy. (C) People with hobbies are less likely to feel bored.likely可能地</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>Never let our hobbies become our jobs.</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>Hobbies will make us happy and bring us joy.</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>People with hobbies are less likely to feel bored.likely可能地</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聽力：三大題型與練習方法" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 10 題</span><h2>12-9　聽力：三大題型與練習方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>A) She plans to change her hometown for the better. (B) She plans to run the family business. (C) She plans to open a bookstore in her hometown.第二部份：綜合測驗：每題請選出最合適的答案80%</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>She plans to change her hometown for the better.</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>She plans to run the family business.</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>She plans to open a bookstore in her hometown.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="單字（四）副詞" id="q11" data-answer="C">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 11 題</span><h2>11-4　單字（四）副詞</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>Student: Our school is not _________ away from my house. Teacher: That’s why you shouldn’t be late. </p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>fake</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>fur</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>far</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>further</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="both…and／either…or／not only…but also" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 12 題</span><h2>9-6　both…and／either…or／not only…but also</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>Dora has to do some shopping with her grandma, and _________ ___________ Diego. </p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>so has</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>neither has</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>so does</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>neither does</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="連綴動詞 look／sound／smell／taste／feel" id="q13" data-answer="A">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 13 題</span><h2>6-1　連綴動詞 look／sound／smell／taste／feel</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>This dog seems _________. What should we do now? </p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>dying</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>die</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>dead</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>death</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="單字（一）名詞" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 14 題</span><h2>11-1　單字（一）名詞</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>Do you know the name on the _____________? </p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>either</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>envelope</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>error</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>explain</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="片語總複習" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 15 題</span><h2>11-5　片語總複習</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>It’s not funny at all when you ___________ people around. You should always respect them. </p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>put up</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>put down</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>put out</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>put away</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="單字（一）名詞" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 16 題</span><h2>11-1　單字（一）名詞</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>Ray and his wife don’t have any ___________, so they don’t have enough money to buy their own house. </p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>wishes</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>prizes</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>seeds</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>savings</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="被動語態：現在與過去" id="q17" data-answer="B">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 17 題</span><h2>10-1　被動語態：現在與過去</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>A student who was riding a bike was ___________ by a car. After that, he was taken to a hospital right away. </p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>woken up</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>knocked down</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>kicked down</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>cheered up</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="時態總整理" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 18 題</span><h2>5-11　時態總整理</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>I _____________ get up early when I was a kid. </p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>use to</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>used to</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>am used to</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>get used to</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="too…to／so…that／enough to" id="q19" data-answer="A">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 19 題</span><h2>6-7　too…to／so…that／enough to</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>Which sentence is correct? </p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>The comic books are so funny that I want to read them one more time.</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>The problem is too hard for me to work it out.</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>Helen has gone to Tokyo three times.</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>Dad asked me don’t talk with my mouth full.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="接 V-ing 還是 to V 的動詞" id="q20" data-answer="B">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 20 題</span><h2>7-7　接 V-ing 還是 to V 的動詞</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>I must remember __________ a card to my teachers and my classmates on Christmas. </p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>send</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>to send</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>sent</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>sending</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="過去進行式 was／were＋V-ing" id="q21" data-answer="A">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 21 題</span><h2>5-5　過去進行式 was／were＋V-ing</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>My mom ____________ dinner when I came home, and she was so absorbed in her work that she didn’t notice me ___________ behind her. absorbed專注的</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>was making; standing</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>makes; stand</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>made; to stand</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>has made; was standing</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="間接問句" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 22 題</span><h2>9-10　間接問句</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>Chandler doesn’t know __________ he should tell Monica _______ he falls in love with her. </p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>which; that</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>whether; who</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>which; x</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>whether; that</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="關係代名詞（一）主格 who／which／that" id="q23" data-answer="A">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 23 題</span><h2>9-11　關係代名詞（一）主格 who／which／that</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>Penny’s pet is the dog _______ tail is short and white, and it loves _______________ with a comb. </p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>whose; being brushed</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>which; to brush</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>whose; brushing</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>which; to be brushing</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="後位修飾與分詞片語" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 24 題</span><h2>9-13　後位修飾與分詞片語</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>Do you know the men _________? </p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>who Mom are talking</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>that are laughed by Mr. Yang every day</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>who gave away the food and water in front of the church last Sunday</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>Kevin had you to pick up</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="間接問句" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 25 題</span><h2>9-10　間接問句</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>Can you tell me _____________? </p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>how can I spot the fake news</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>where I can buy</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>when will they arrive at the restaurant</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>what they can do after the earthquake</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="if 條件句" id="q26" data-answer="C">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 26 題</span><h2>9-4　if 條件句</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>Rick promises me that he will put off the plan as long as Teresa _____________ her mind. </p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>will change</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>changed</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>changes</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>has changed</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q27" data-answer="C">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 27 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 27～30 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-27-30.png" alt="第 27～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>A) talk (B) talking (C) to talk (D) talked</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>talk</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>talking</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>to talk</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>talked</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 28 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 27～30 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-27-30.png" alt="第 27～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>A) having (B) had (C) has (D) have</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>having</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>had</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>has</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>have</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q29" data-answer="A">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 29 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 27～30 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-27-30.png" alt="第 27～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>A) until (B), after (C) as soon as (D) because</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>until</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>, after</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>as soon as</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>because</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q30" data-answer="B">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 30 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 27～30 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-27-30.png" alt="第 27～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>A) There use to be (B) There was (C) There will have (D) There had</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>There use to be</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>There was</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>There will have</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>There had</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q31" data-answer="B">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 31 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 31～35 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-31-35.png" alt="第 31～35 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>A) has (B) is (C) have (D) are</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>has</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>is</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>have</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>are</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 32 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 31～35 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-31-35.png" alt="第 31～35 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>A) to solve their parents’ problems (B) to work with their family (C) to do some cleaning and cooking (D) to learn something new or just play around</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>to solve their parents’ problems</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>to work with their family</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>to do some cleaning and cooking</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>to learn something new or just play around</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 33 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 31～35 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-31-35.png" alt="第 31～35 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>A) In (B) At (C) On (D) For</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>In</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>At</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>On</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>For</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q34" data-answer="B">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 34 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 31～35 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-31-35.png" alt="第 31～35 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>A) will happen (B) happens (C) happened (D) happen</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>will happen</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>happens</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>happened</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>happen</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="克漏字與選句填空" id="q35" data-answer="C">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 35 題</span><h2>12-7　克漏字與選句填空</h2></div></div>
+  <div class="context"><strong>題組（第 31～35 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-31-35.png" alt="第 31～35 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>A) either, or (B) neither, nor (C) not only, but also (D) so, that</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>either, or</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>neither, nor</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>not only, but also</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>so, that</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q36" data-answer="A">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 36 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 36～40 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-36-40.png" alt="第 36～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>What is the purpose of the poster? </p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>Calling for action to save the old street.</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>Touring the old street and the town.</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>Telling people to rebuild the street.</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>Introducing the history of the old street.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q37" data-answer="C">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 37 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 36～40 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-36-40.png" alt="第 36～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>Where can you probably see the poster? </p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>At the newest department store.</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>In a university.</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>On the website of the city government.</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>At a supermarket.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q38" data-answer="D">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 38 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 36～40 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-36-40.png" alt="第 36～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>Which is NOT a good way to enjoy the old street? </p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>Taking a walk.</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>Taking pictures.</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>Talking to the local people.</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>Taking a tour bus and passing it.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q39" data-answer="C">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 39 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 36～40 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-36-40.png" alt="第 36～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>If you see the poster and want to show support for the local people, what should you do? </p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>Go to the old street and stand up there.</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>Give money to people living there.</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>Go to the meeting on the morning of June 13.</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>Drive your car to hit Town Hall.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q40" data-answer="D">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 40 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 36～40 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-36-40.png" alt="第 36～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>Which of the following is true? </p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>The old street will be closed for a month.</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>Visitors are allowed to directly go to the old street on Jul.1 st to Jul. 15 th.</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>All of the houses in the old street will be torn down.</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>People who were against the city government’s plan</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：細節與是非題" id="q41" data-answer="C">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 41 題</span><h2>12-2　閱讀：細節與是非題</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>According to the first paragraph, something effective means it </p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>moves quickly</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>saves time</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>works well</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>smells good</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：細節與是非題" id="q42" data-answer="A">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 42 題</span><h2>12-2　閱讀：細節與是非題</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>Why is SoundSleep safer than sleep drugs? </p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>It doesn’t cause any serious side effects.</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>It was tested on 60 volunteers.</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>It has been used for about hundreds of years.</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>It’s easy to use.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：細節與是非題" id="q43" data-answer="D">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 43 題</span><h2>12-2　閱讀：細節與是非題</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>Based on the reading, SoundSleep works by </p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>releasing drugs into your body.</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>helping your eyes stay closed.</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>tricking your brain into that it’s time to sleep.</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>providing a relaxing smell.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：細節與是非題" id="q44" data-answer="B">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 44 題</span><h2>12-2　閱讀：細節與是非題</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>According to the reading, which is true? </p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>Being sleepy during the day is one of the side effects of having sleep drugs.</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>People can buy SoundSleep Lavender Spray at a store.</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>People should be very careful when they use SoundSleep Lavender Spray.</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>SoundSleep Lavender Spray must be prescribed by a doctor.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：細節與是非題" id="q45" data-answer="A">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 45 題</span><h2>12-2　閱讀：細節與是非題</h2></div></div>
+  <div class="context"><strong>題組（第 41～45 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-41-45.png" alt="第 41～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>What is the main purpose of the passage? </p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>It makes people believe something and buy it.</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>It explains how something works.</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>It discusses the pros and cons of something.</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>It describes how something is made.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q46" data-answer="A">
+  <div class="q-head"><span class="num">46</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 46 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 46～50 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-46-50.png" alt="第 46～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q46.png" alt="第 46 題題目"></div><p class="stem" hidden>What is the purpose of this chart? </p>
+  <div class="options"><label class="option"><input type="radio" name="q46" value="A"><span class="letter">A</span><span>To explain the facts about depression.</span></label><label class="option"><input type="radio" name="q46" value="B"><span class="letter">B</span><span>To introduce five different kinds of depression.</span></label><label class="option"><input type="radio" name="q46" value="C"><span class="letter">C</span><span>To show why people know little about depression.</span></label><label class="option"><input type="radio" name="q46" value="D"><span class="letter">D</span><span>To tell what kind of people may have depression.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q47" data-answer="D">
+  <div class="q-head"><span class="num">47</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 47 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 46～50 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-46-50.png" alt="第 46～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q47.png" alt="第 47 題題目"></div><p class="stem" hidden>From the chart, which is true about depression? </p>
+  <div class="options"><label class="option"><input type="radio" name="q47" value="A"><span class="letter">A</span><span>People with depression are losers.</span></label><label class="option"><input type="radio" name="q47" value="B"><span class="letter">B</span><span>It is easy to get away from depression.</span></label><label class="option"><input type="radio" name="q47" value="C"><span class="letter">C</span><span>People with depression never get better.</span></label><label class="option"><input type="radio" name="q47" value="D"><span class="letter">D</span><span>Anyone may feel down because of depression.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q48" data-answer="B">
+  <div class="q-head"><span class="num">48</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 48 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 46～50 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-46-50.png" alt="第 46～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q48.png" alt="第 48 題題目"></div><p class="stem" hidden>According to the chart, what can you do to cure depression more easily? </p>
+  <div class="options"><label class="option"><input type="radio" name="q48" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q48" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q48" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q48" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q49" data-answer="A">
+  <div class="q-head"><span class="num">49</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 49 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 46～50 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-46-50.png" alt="第 46～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q49.png" alt="第 49 題題目"></div><p class="stem" hidden>What may get better mean in the chart? </p>
+  <div class="options"><label class="option"><input type="radio" name="q49" value="A"><span class="letter">A</span><span>Live happily ever after.</span></label><label class="option"><input type="radio" name="q49" value="B"><span class="letter">B</span><span>Two heads are better than one.</span></label><label class="option"><input type="radio" name="q49" value="C"><span class="letter">C</span><span>Actions speak louder than words.</span></label><label class="option"><input type="radio" name="q49" value="D"><span class="letter">D</span><span>Practice makes perfect.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="閱讀：圖表、時刻表與多文本" id="q50" data-answer="B">
+  <div class="q-head"><span class="num">50</span><div><span class="source">仁愛國中 111 下 九年級第一次段考 第 50 題</span><h2>12-6　閱讀：圖表、時刻表與多文本</h2></div></div>
+  <div class="context"><strong>題組（第 46～50 題）</strong><div class="figure"><img src="img/renai111-2-exam1/ctx-46-50.png" alt="第 46～50 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam1/q50.png" alt="第 50 題題目"></div><p class="stem" hidden>After reading this, Andy would like to know how to help people with depression, what key word should he type in Google Search? </p>
+  <div class="options"><label class="option"><input type="radio" name="q50" value="A"><span class="letter">A</span><span>causes of depression</span></label><label class="option"><input type="radio" name="q50" value="B"><span class="letter">B</span><span>the treatment of depression</span></label><label class="option"><input type="radio" name="q50" value="C"><span class="letter">C</span><span>losers with depression</span></label><label class="option"><input type="radio" name="q50" value="D"><span class="letter">D</span><span>personality and depression</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 下 九年級第一次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('英文 九下第一次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='英文 九下第一次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
