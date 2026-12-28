@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理化 八下第三次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>理化 八下第三次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 下 八年級第三次段考試題，收錄 36 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 36</span></div>
+<main>
+<article class="card" data-chapter="認識有機化合物" id="q1" data-answer="D">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 1 題</span><h2>5-1　認識有機化合物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>下圖為兩種有機化合物的結構示意圖,根據其原子的組成與結構判斷,下列敘述何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>兩化合物的結構相似,因此具有相似的物理性質</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>兩化合物都屬於烴類</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>兩化合物皆不溶於水</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>兩化合物燃燒後均會產生二氧化碳</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識有機化合物" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 2 題</span><h2>5-1　認識有機化合物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>實驗室的桌上有三支沒有貼標籤的試管，分別裝有純水、戊酸戊酯、乙酸三種液體。品妤將三支試管任意標上甲、乙、丙，並進行以下實驗：實驗一：搧聞試管內的液體，只有甲試管內的液體具有香味。實驗二：用潮溼的藍色石蕊試紙檢驗試管內的液體，只有乙試管的液體可讓試紙變紅色。試問甲~丙試管中的液體，分別為下列何者? </p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>乙酸、戊酸戊酯、純水</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>戊酸戊酯、純水、乙酸</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>戊酸戊酯、乙酸、純水</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>純水、戊酸戊酯、乙酸</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="烴類與石化燃料" id="q3" data-answer="A">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 3 題</span><h2>5-2①　烴類與石化燃料</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>小函放學回家，一進門就聞到廚房傳來食物的香味。走進廚房，看到媽媽在瓦斯爐上烹煮麻油雞湯，正打開料理米酒準備調味。小函捨不得離開廚房，想跟媽媽聊聊廚房有關的有機化學。下列是她們的談話內容，哪一個正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>料理米酒中的酒精成分可溶於水，水溶液成中性</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>瓦斯爐燃燒的天然氣主要成分是有臭味的烴類</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>麻油有特殊氣味，是難溶於水且密度比水大的酯類</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>雞肉中的蛋白質成分是合成聚合物</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="烴類與石化燃料" id="q4" data-answer="B">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 4 題</span><h2>5-2①　烴類與石化燃料</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>下列甲～丁的分子模型中，斜影、灰、黑球分別代表氧、氫、碳原子。此四個分子中有幾個屬於醇類化合物？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>1</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>2</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>3</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>4</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="醇、有機酸與酯" id="q5" data-answer="D">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 5 題</span><h2>5-2②　醇、有機酸與酯</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>書本上記載，進行脂肪合成的反應式為：「脂肪酸＋X→脂肪＋水」，已知脂肪酸是一種有機酸，而脂肪是一種酯類，則物質X應屬於下列何種物質？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>無機鹽類物質</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>有機烴類物質</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>無機酸性物質</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>有機醇類物質。班級：</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聚合物與衣料" id="q6" data-answer="B">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 6 題</span><h2>5-4　聚合物與衣料</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>阿拉伯膠樹生長於巴基斯坦、印度等地區,其學名為「Acacia senegal」，在分類上屬於豆科、金合歡屬。此樹幹流出的汁液可製成阿拉伯膠，阿拉伯膠是由多種聚合物混合而成，而這些聚合物主要由碳水化合物構成。阿拉伯膠應用非常廣泛，常作為工業上的黏著劑或天然植物膠。試問下列何者也是由碳水化合物聚合而成? </p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>葡萄糖</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>纖維素</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>蛋白質</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>脂肪</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聚合物與衣料" id="q7" data-answer="A">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 7 題</span><h2>5-4　聚合物與衣料</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>3D畫筆是一種立體繪圖工具，利用熱塑性塑膠的材料特性製作立體物品。若以「」代表聚合物中的小分子，上述塑膠材料特性和其結構示意圖的配對，最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>加熱後會熔化</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>加熱後會熔化</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>加熱後不會熔化</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>加熱後不會熔化</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聚合物與衣料" id="q8" data-answer="B">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 8 題</span><h2>5-4　聚合物與衣料</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>外食者常使用聚丙烯(簡稱PP)的塑膠容器盛裝食物。已知丙烯和甲烷一樣屬於烴類，且聚丙烯耐酸鹼、耐碰撞、可盛裝熱食，且屬於鏈狀聚合物。下列有關PP材質的相關敘述，何者錯誤? </p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>「聚丙烯耐酸鹼」屬於化學性質</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>聚丙烯是由碳、氫和氧三種原子所組成</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>丙烯是小分子有機化合物</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>聚丙烯屬於熱塑性聚合物</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識有機化合物" id="q9" data-answer="C">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 9 題</span><h2>5-1　認識有機化合物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>下列哪一種有機化合物的組成元素種類最多？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>甘油</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>蔗糖</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>蛋白質</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>脂肪酸</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="認識有機化合物" id="q10" data-answer="C">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 10 題</span><h2>5-1　認識有機化合物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>關於生活中的有機化合物，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>所有的醣類都是聚合物</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>蛋白質的性質會因為溫度而改變，但不受酸鹼值影響</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>油脂是由碳、氫、氧元素所成組成的小分子化合物</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>動物性脂肪在常溫下通常呈液態</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力的種類與三要素" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 11 題</span><h2>6-1①　力的種類與三要素</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>請判斷下列的現象中，哪些是接觸力所造成的？甲.在桌上滾動的彈珠逐漸停下來乙.摩擦過的塑膠尺會吸引小紙片丙.用手將籃球投向籃框丁.樹葉漂浮在水面上戊.用彈弓將石塊射出己.雨滴由空中掉落到地面庚.用手將氣球壓扁辛.鐵粉被吸引而分布在磁鐵的四周壬.果實成熟後會掉落地面癸.斷線的風箏被強風吹往高處。</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>甲丙丁庚壬癸</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>乙丙己庚辛壬</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>乙丙丁己辛癸</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>甲丙丁戊庚癸</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="彈簧與虎克定律" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 12 題</span><h2>6-1②　彈簧與虎克定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>甲、乙、丙三條完全相同的彈簧懸掛在一根水平橫桿上，甲彈簧無懸掛物品，乙彈簧懸掛重量為W 1公克重的砝碼，丙彈簧懸掛重量為W 1公克重及W 2公克重的砝碼，靜止平衡時，三者的長度關係如圖所示。若三條彈簧質量均很小忽略不計，且乙、丙兩彈簧在取下砝碼後，均可恢復原長，由上述資訊判斷W 1：W 2應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>1：2</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>2：1</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>2：3</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>3：2</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="彈簧與虎克定律" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 13 題</span><h2>6-1②　彈簧與虎克定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>如右圖(一)所示，對彈簧秤甲兩端同時施以方向相反、大小同為100 gw的水平力，彈簧秤甲仍保持靜止平衡狀態，讀數為X甲。如右圖(二)所示，彈簧秤乙吊掛在支架下，對其施以鉛直向下、大小為100 gw的力，彈簧秤乙保持靜止平衡狀態，讀數為X乙。若彈簧秤的重量很輕可以忽略，且過程中兩彈簧秤均未超過彈性限度，則X甲、X乙應為多少？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>X甲＝0，X乙＝100 gw</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>X甲＝100 gw，X乙＝0</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>X甲＝100 gw，X乙＝100 gw</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>X甲＝200 gw，X乙＝100 gw</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="彈簧與虎克定律" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 14 題</span><h2>6-1②　彈簧與虎克定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>小華利用圖(一)的直尺與彈簧進行力的測量實驗，彈簧的伸長量與吊掛的物體重量關係如圖(二)所示。今將1.0kgw的甲物體放置於磅秤上，再以彈簧秤吊掛後緩緩拉起，如圖(三)，則過程中彈簧伸長量與磅秤讀數的關係應為下列何者?圖一圖二圖三</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="彈簧與虎克定律" id="q15" data-answer="C">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 15 題</span><h2>6-1②　彈簧與虎克定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>將砝碼掛在彈簧秤下，彈簧伸長後，砝碼呈靜止狀態，則下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>彈力與重力平衡</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>彈力與重力大小相等，方向相反</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>若彈簧突然斷裂，則彈力消失，重力也同時消失</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>重力與彈力作用於一直線上</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="摩擦力" id="q16" data-answer="A">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 16 題</span><h2>6-2　摩擦力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>下圖為木塊靜置於粗糙平面上，及其所受外力與摩擦力之關係圖，則下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>手未施力時，木塊呈靜止狀態，受到的靜摩擦力為10gw</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>當施力為7gw時，木塊呈靜止狀態，受到的靜摩擦力為7gw</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>當施力為12gw時，木塊呈運動狀態，受到的動摩擦力為7gw</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>欲將木塊拉動，至少需施力10gw</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="摩擦力" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 17 題</span><h2>6-2　摩擦力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>將甲、乙、丙三塊材質相同，但大小不同的金屬塊以不同方式堆疊後，放在同一水平桌面上，如圖所示，若拉動金屬塊所需最小的力分別為F 1、F 2、F 3，且過程中金屬塊皆未傾倒，則三力的大小關係為何? </p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>F 1＞F 2＞F 3</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>F 2＞F 3＞F 1</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>F 1＞F 3＞F 2</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>F 1＝F 2＝F 3</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="摩擦力" id="q18" data-answer="A">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 18 題</span><h2>6-2　摩擦力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>下圖中，甲、乙、丙三個相同木塊放置在水平桌面上，被施予不同方向的力，木塊均靜止不動。請問哪一個木塊所受的摩擦力最大? </p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>一樣</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力的合成與平衡" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 19 題</span><h2>6-1③　力的合成與平衡</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>如圖，小霞以大小不同的兩力F 1及F 2，分別按住質量相同的甲、乙兩物體，使兩者均保持靜止狀態。已知F 1大小為500gw、F 2大小為800 gw，則甲、乙兩者所受牆面摩擦力及合力大小的比較，下列何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>所受摩擦力:甲＜乙、所受合力:甲＝乙</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>所受摩擦力:甲＝乙、所受合力:甲＜乙</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>所受摩擦力:甲＜乙、所受合力:甲＜乙</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>所受摩擦力:甲＝乙、所受合力:甲＝乙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="彈簧與虎克定律" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 20 題</span><h2>6-1②　彈簧與虎克定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>如圖(一)所示，在一原長為10 cm的彈簧下，吊掛一個重量為600 gw的金屬塊，靜止平衡時彈簧的全長為15 cm。如圖(二)所示，改將此彈簧與金屬塊置於水平桌面上，彈簧一端連接牆壁，另一端連接金屬塊，對金屬塊施予一個大小為600 gw，水平向左的拉力，靜止平衡時彈簧全長為14 cm。已知彈簧在實驗後皆能恢復原長，若忽略彈簧質量的影響，則此金屬塊所受桌面摩擦力的大小及方向，應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>40 gw，方向向左</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>40 gw，方向向右</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>120 gw，方向向左</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>120 gw，方向向右</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="固體壓力" id="q21" data-answer="B">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 21 題</span><h2>6-3　固體壓力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>阿麗、大明上完壓力的單元後，兩人對於壓力提出了自己的想法如下:阿麗:相同的瓶子以不同的方式放在海綿上，海綿凹陷程度愈明顯，代表瓶子重量愈重。大明:在裝有靜止液體的瓶子內，因為液面下各處壓力相等，所以液體表面為水平面。關於兩人的描述正確與否,下列何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>兩人皆正確</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>兩人皆不正確</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>阿麗正確,大明不正確</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>阿麗不正確,大明正確</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="固體壓力" id="q22" data-answer="A">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 22 題</span><h2>6-3　固體壓力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>小潘擺出下圖中的甲、乙兩種姿勢並維持靜止不動，若兩種姿勢中，小潘對地面的作用力大小分別為F甲、F乙,對地面的壓力大小分別為P甲、P乙,則下列關係何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>F甲＝F乙, P甲</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>F甲＝F乙, P甲＝P乙</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>F甲</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>F甲</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="液體壓力" id="q23" data-answer="B">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 23 題</span><h2>6-4　液體壓力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>左下圖為利用帕斯卡原理設計的機械，左、右兩端平臺的面積分別為4m²、2m²。若體重40kgw的靜香站在右端平臺上，則左端平臺所增加的壓力為多少kgw/m²? (不計平臺的重量與摩擦力) </p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>10</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>20</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>40</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>80</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="大氣壓力" id="q24" data-answer="D">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 24 題</span><h2>6-5　大氣壓力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>在一大氣壓的環境下，靜置於水平桌面的兩裝置如右上圖所示。圖中P、R兩點位於玻璃管內的液面，Q、S兩點位於玻璃管外容器內的液面，其中哪兩個點的氣壓為一大氣壓？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>P、Q</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>R、S</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>P、R</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>Q、S</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="浮體、沉體與解題" id="q25" data-answer="B">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 25 題</span><h2>6-6②　浮體、沉體與解題</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>如圖所示，相同重量的四艘船，甲、乙為空船，丙、丁兩船載滿相同重量的貨物，所受浮力大小順序為何？（密度：海水＞淡水）</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>甲＝乙＞丙＝丁</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>甲＝乙＜丙＝丁</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>乙＞甲＞丁＞丙</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>丁＞丙＞乙＞甲</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="浮體、沉體與解題" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 26 題</span><h2>6-6②　浮體、沉體與解題</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>有一個以密度為2.5 g／cm 3的材質製成之容器甲，將其置入另一盛水容器中，容器甲會浮在水面上，如右圖所示。若用手扶住容器甲，並在容器甲內倒滿水，釋放之，待靜止平衡後，容器甲的浮沉情形最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="浮力原理" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 27 題</span><h2>6-6①　浮力原理</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>某容器內裝有兩種不互溶的液體，今取甲~丙三個規格相同的彈簧秤，彈簧秤下端以不同長度的細繩分別懸掛體積、密度皆相同的鐵球，再將鐵球浸入此容器中的不同位置後保持靜止不動，如圖所示。若不考慮細繩的重量與細繩所受的浮力，且物質間皆不發生化學反應，則此時三個彈簧秤的讀數大小關係為何? </p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>甲＞乙＞丙</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>丙＞乙＞甲</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>甲＝乙＝丙</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>丙＞甲＝乙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="浮體、沉體與解題" id="q28" data-answer="C">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 28 題</span><h2>6-6②　浮體、沉體與解題</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-2-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>浮沉子是十七世紀法國哲學家笛卡兒(Ren&#x27;e Descartes)所發明。浮沉子種類繁多，其中一種是溫差浮沉子，如圖所示。其原理是浮沉子在熱水區，因石油醚(密度小、沸點低且不溶於水)受熱，產生的石油醚蒸氣會將水排出，使得浮沉子上升;當遇冷時，石油醚蒸氣又變回液態，使水進入浮沉子裡而讓其下降，如此反覆運作。則下列敘述何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>浮沉子下沉過程中其浮力≥重力</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>石油醚從液態變成氣態,屬於吸熱的化學變化</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>透過浮沉子內的水量來改變平均密度，使其上升或下降</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>若石油醚改用酒精代替，浮沉子的上升或下降效果會更佳</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聚合物與衣料" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 29 題</span><h2>5-4　聚合物與衣料</h2></div></div>
+  <div class="context"><strong>題組（第 29～30 題）</strong><div class="figure"><img src="img/renai111-2-exam3/ctx-29-30.png" alt="第 29～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>根據本文，「柔珠」屬於下列何種物質？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>天然聚合物</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>合成聚合物</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>碳水化合物</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>無機化合物</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="聚合物與衣料" id="q30" data-answer="A">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 30 題</span><h2>5-4　聚合物與衣料</h2></div></div>
+  <div class="context"><strong>題組（第 29～30 題）</strong><div class="figure"><img src="img/renai111-2-exam3/ctx-29-30.png" alt="第 29～30 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 29 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-2-exam3/q29.png" alt="第 29 題題目"></div></div><div class="figure qimg"><img src="img/renai111-2-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>下列物質(單個)的粒子大小比較，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>碳原子＜乙烯＜柔珠</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>柔珠＜碳原子＜乙烯</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>乙烯＜柔珠＜碳原子</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>乙烯＜碳原子＜柔珠</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="肥皂與清潔劑" id="q31" data-answer="A">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 31 題</span><h2>5-3　肥皂與清潔劑</h2></div></div>
+  <div class="context"><strong>題組（第 31～33 題）</strong><div class="figure"><img src="img/renai111-2-exam3/ctx-31-33.png" alt="第 31～33 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>有關黃太太製作的手工皂，下列敘述何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>此手工皂的主要成分是脂肪酸鈉</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>加熱過程中，黃太太會聞到水果的香氣</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>若在製作過程中加入濃硫酸，可使反應速率變快</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>加熱完成後，如果倒入飽和食鹽水，則白色固體肥皂會沉澱在溶液底部</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="肥皂與清潔劑" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 32 題</span><h2>5-3　肥皂與清潔劑</h2></div></div>
+  <div class="context"><strong>題組（第 31～33 題）</strong><div class="figure"><img src="img/renai111-2-exam3/ctx-31-33.png" alt="第 31～33 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 31 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-2-exam3/q31.png" alt="第 31 題題目"></div></div><div class="figure qimg"><img src="img/renai111-2-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>黃太太將製作好的手工皂分送鄰居李阿姨。李阿姨告訴她自己也有製作手工皂，但是她的製作方法是於混合時不加熱，混合後將肥皂靜置在模具中三個星期以上，即可使用。有關李阿姨與黃太太製作肥皂方法的異同，下列敘述何者正確</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>兩種不同方式製造出的肥皂酸鹼性不同</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>黃太太與李阿姨製作出的肥皂，其清潔原理並不相同</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>使用相同等重原料且完全反應後，利用加熱法製作出的肥皂量會比較多</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>黃太太利用加熱的方法製作肥皂,不用靜置數星期的時間,是因為高溫可以使皂化反應的速率提高</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="肥皂與清潔劑" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 33 題</span><h2>5-3　肥皂與清潔劑</h2></div></div>
+  <div class="context"><strong>題組（第 31～33 題）</strong><div class="figure"><img src="img/renai111-2-exam3/ctx-31-33.png" alt="第 31～33 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 31 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-2-exam3/q31.png" alt="第 31 題題目"></div></div><div class="figure qimg"><img src="img/renai111-2-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>關於肥皂的特性，黃太太和家人們分別進行了以下的發表，哪一位的說法最為合理？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>黃太太：由石蕊試紙的測試實驗，可知肥皂水溶液的pH值應該小於7</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>黃先生：將肥皂放入裝有油和水的試管中，加以搖晃後，並沒有任何改變</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>黃大哥：肥皂是有機化合物，也是電解質</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>黃小妹：肥皂的密度介於油和水之間，所以可以將分層的油和水混合在一起</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="浮力原理" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 34 題</span><h2>6-6①　浮力原理</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai111-2-exam3/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-2-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>此物體由碰觸到水面至沒入水中的過程中，P點所受水壓的大小與方向，下列何者正確?選項水壓的大小水壓的方向</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>逐漸變大↓</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>不變↓</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>逐漸變大↑</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>不變↑</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="浮力原理" id="q35" data-answer="C">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 35 題</span><h2>6-6①　浮力原理</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai111-2-exam3/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 34 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-2-exam3/q34.png" alt="第 34 題題目"></div></div><div class="figure qimg"><img src="img/renai111-2-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>此物體由碰觸到水面至沒入水中的過程中，彈簧秤讀數與物體沉入深度的關係應為下列何者?</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="浮力原理" id="q36" data-answer="A">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 111 下 八年級第三次段考 第 36 題</span><h2>6-6①　浮力原理</h2></div></div>
+  <div class="context"><strong>題組（第 34～36 題）</strong><div class="figure"><img src="img/renai111-2-exam3/ctx-34-36.png" alt="第 34～36 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 14、34 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-2-exam3/q14.png" alt="第 14 題題目"></div><div class="figure"><img src="img/renai111-2-exam3/q34.png" alt="第 34 題題目"></div></div><div class="figure qimg"><img src="img/renai111-2-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>此物體沒入水中時呈現靜止狀態(如圖三所示)，此時正受到哪力的作用而平衡? </p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>物體的重力、水給物體的浮力、彈簧的拉力</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>物體的重力、水給物體的壓力、彈簧的拉力</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>物體的重力、水給物體的浮力、水給物體的壓力、彈簧的拉力</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>因為靜止，所以不受任何外力</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 下 八年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('理化 八下第三次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='理化 八下第三次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
