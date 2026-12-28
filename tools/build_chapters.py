@@ -426,7 +426,8 @@ class Practice:
 PQCSS = ('<style>article.pq{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(14px,3vw,24px)}'
          'article.pq img{display:block;max-width:100%;height:auto;margin:10px 0;border-radius:8px;background:#fff}'
          '.psol{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}.psol summary{cursor:pointer;font-weight:800;color:var(--c2)}'
-         'article.q.practice .stem img,.pexp img{max-width:100%;height:auto}</style>')
+         'article.q.practice .stem img,.pexp img{max-width:100%;height:auto}'
+         'article.pq img.eq,article.q.practice img.eq{display:inline-block;vertical-align:middle;margin:.18em .08em;border-radius:0;object-fit:contain}</style>')
 HEAD = '''<!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="stylesheet" href="../../shared/chapter.css?v={ver}">
