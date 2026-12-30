@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>國文 九上第三次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>國文 九上第三次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 上 九年級第三次段考試題，收錄 44 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 44</span></div>
+<main>
+<article class="card" data-chapter="形近字辨析" id="q1" data-answer="B">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 1 題</span><h2>2-1　形近字辨析</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>A）脫泥帶水（B）衣衫襤褸。</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>脫泥帶水</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>衣衫襤褸。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="形近字辨析" id="q2" data-answer="A">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 2 題</span><h2>2-1　形近字辨析</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>A）梵宇僧樓（B）交通癱渙。</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>梵宇僧樓</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>交通癱渙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="形近字辨析" id="q3" data-answer="A">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 3 題</span><h2>2-1　形近字辨析</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>A）獨擅勝場（B）貪求無靨。</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>獨擅勝場</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>貪求無靨。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="形近字辨析" id="q4" data-answer="B">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 4 題</span><h2>2-1　形近字辨析</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>A）聰敏慧頡（B）鳩佔鵲巢。</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>聰敏慧頡</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>鳩佔鵲巢。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="形近字辨析" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 5 題</span><h2>2-1　形近字辨析</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>A）劍及屨及（B）思慮縝密。</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>劍及屨及</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>思慮縝密。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="容易讀錯的字" id="q6" data-answer="B">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 6 題</span><h2>1-1　容易讀錯的字</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>A）棠「棣」：ㄌ一ˋ（B）掛「冠」：ㄍㄨㄢ。</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>棠「棣」：ㄌ一ˋ</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>掛「冠」：ㄍㄨㄢ。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="容易讀錯的字" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 7 題</span><h2>1-1　容易讀錯的字</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>A）「查」先生：ㄔㄚˊ（B）棕「櫚」：ㄌㄩˊ。</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>「查」先生：ㄔㄚˊ</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>棕「櫚」：ㄌㄩˊ。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="容易讀錯的字" id="q8" data-answer="A">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 8 題</span><h2>1-1　容易讀錯的字</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>A）作「揖」：ㄧ（B）「踅」一趟：ㄓㄜˊ。</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>作「揖」：ㄧ</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>「踅」一趟：ㄓㄜˊ。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="容易讀錯的字" id="q9" data-answer="A">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 9 題</span><h2>1-1　容易讀錯的字</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>A）粗「獷」：ㄍㄨㄤˇ（B）魑「魅」魍魎：ㄨㄟˋ。</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>粗「獷」：ㄍㄨㄤˇ</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>魑「魅」魍魎：ㄨㄟˋ。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="容易讀錯的字" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 10 題</span><h2>1-1　容易讀錯的字</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>A）仕途坎「坷」：ㄎㄜ(B）好萊「塢」：ㄨˋ。</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>仕途坎「坷」：ㄎㄜ</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>好萊「塢」：ㄨˋ。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詞語解釋" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 11 題</span><h2>3-2　詞語解釋</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>關於下列詞語的解釋，正確的哪些？（甲）漏斷：遺漏偏頗（乙）魑魅魍魎：比喻各式各樣的壞人（丙）縹緲：高遠而看不清楚的樣子（丁）庶幾：或許可以（戊）沆瀣一氣：彼此的志趣和理想一致，共同奮鬥（己）微言大義：精微的語言中所隱含的深奧意義(庚)瞠乎其後：喻落後很多追趕不上(辛)一盞寒泉「薦」秋菊：推舉(壬)「開發」酒錢：開拓、開闢。</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>甲丙戊庚壬</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>乙丙丁己庚</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>乙丙戊辛壬</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>乙戊丁己辛。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="一字多義" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 12 題</span><h2>3-1　一字多義</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>下列選項「」中的字義，哪一個選項前後意思相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>生機「勃」勃／「勃」然大怒</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>削足適「履」／如「履」薄冰</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>大義「凜」然／「凜」不可犯</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>邪說「誣」民／遭受「誣」賴。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="成語運用" id="q13" data-answer="D">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 13 題</span><h2>3-3　成語運用</h2></div></div>
+  <div class="context"><strong>題組（第 13～14 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-13-14.png" alt="第 13～14 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>下列選項中，何者所表達的情感與本詞相同? </p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>故園東望路漫漫，雙袖龍鐘淚不乾</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>人生到處知何似</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>中原亂，簪纓散，幾時收</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>過盡千帆皆不是，斜暉脈脈水悠悠，腸斷白蘋洲。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詞語解釋" id="q14" data-answer="C">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 14 題</span><h2>3-2　詞語解釋</h2></div></div>
+  <div class="context"><strong>題組（第 13～14 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-13-14.png" alt="第 13～14 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>以下「」中的詞語，何者的意義前後相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>運動後洗澡，「通體」舒暢／我「大體」同意你的意見</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>在等待放榜消息的這段時間，只好「賦閒」在家／不上班的日子可以過得「閒散」</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>武林高手總是「混跡」於普通人之中／他「隱身」在茂密的草叢裡，以躲避敵軍的追捕班級：</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>警察專科學校的「前身」是警察學校／《楚辭》是古典詩歌浪漫主義的「濫觴」。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="成語運用" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 15 題</span><h2>3-3　成語運用</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>「芒刺在背」比喻因畏忌而極度不安，「泰然自若」則形容在緊急或危難的情況時，仍能沉著鎮定而不驚惶失措，兩者的意思相反。下列成語的組合，何者前後亦為相反的關係? </p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>觥籌交錯/聲色犬馬</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>粗茶淡飯/山珍海味</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>茹毛飲血/被髮左衽</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>杯中之物/瓊漿玉液。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="小說流變與章回小說" id="q16" data-answer="C">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 16 題</span><h2>8-8　小說流變與章回小說</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>下列關於「小說」的說明，何者敘述完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>三國演義為歷史章回小說，取材自三國志，以魏、蜀、吳三國的戰爭謀略為內容，加以渲染，情節完全忠於史實</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>西遊記是遊記章回小說，描寫唐三藏師徒四人前往西天取經途中所見之風土人情，寫景文辭新穎，不落俗套</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>聊齋志異一書中多描述狐仙鬼魅的故事，是清代發展成熟的文言短篇神怪小說，兼具魏晉志怪與唐代傳奇之特色</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>老殘遊記是譴責小說，由老殘行醫各地的見聞，揭露明末酷吏虐民、腐敗政治，亦側寫行醫所見之奇症怪病。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="小說流變與章回小說" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 17 題</span><h2>8-8　小說流變與章回小說</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>『令狐沖道：「教主莫怪，晚輩決計不入日月神教。」這兩句話朗朗說來，斬釘截鐵，絕無轉圜餘地。向問天道：「那卻是為何？你瞧不起日月神教嗎？」令狐沖指著雪地上十餘具屍首，說道：「日月神教中盡是這些人，晚輩雖然不肖，卻也羞與為伍。再說，晚輩已答應了定閒師太，要去當恆山派的掌門。」』根據上文，令狐沖的性格可以用下面哪一句話代表？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>豪爽正義，嫉惡如仇</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>行事瘋癲，放浪形骸</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>悲天憫人，宅心仁厚</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>有為有守，擇善固執。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詞的常識" id="q18" data-answer="C">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 18 題</span><h2>8-5　詞的常識</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>「析字」是透過對某些字的拆合，引申出某種道理，在中國文字遊戲中為常見的一種形式，特別是常被運用在字謎或對聯當中。下列聯語何者並未運用析字技巧？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>日月明朝昏，山風嵐自起。石皮破仍堅，古木枯不死</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>一大天空日月明，良月更朗；山石岩前古木枯，此木為柴</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>客上天然居，居然天上客；僧遊雲隱寺，寺隱雲遊僧</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>可人何當來？意若重千里。永言詠黃鵠，志士心未已。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="蔡珠兒〈我們的饕餮時代〉" id="q19" data-answer="B">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 19 題</span><h2>12-20　蔡珠兒〈我們的饕餮時代〉</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>在現代「飲食文學」中，作家往往會透過食物來寄託與抒發人生的感觸，下列敘述何者不符合這樣的創作手法？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>雖然我已經略微改變了母親所製蘿蔔糕的滋味，但是，我喜歡在年節慶日重複母親往昔的動作，於那動作情景間，回憶某種溫馨難忘的滋味。（林文月〈蘿蔔糕〉）</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>台灣人善烹豬腳，不過製作豬腳先得具備起碼的清潔，草率的豬販沒耐心拔除豬毛，往往用火烤掉表皮上的毛；懶惰的廚師也隨便沖洗即算搞定。（焦桐〈論豬腳〉）</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>總要有點滄桑才懂得吃鹹魚，經過打磨有過閱歷的舌頭，才能披沙瀝金醜裡識美，析破那腥臊渾沌的味覺迷陣。（蔡珠兒〈紅燜廚娘〉）</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>沒有放糖的檸檬汁，鹽醃漬的青芒果，那種酸，好像初初嘗到生命裡的一種失落、悵惘，一種不嚴重的感傷。（蔣勳〈恆久的滋味〉）。背面尚有試題</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="新詩閱讀" id="q20" data-answer="C">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 20 題</span><h2>13-5　新詩閱讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>「古道後面一條／小小盲腸／風起時／隱隱作痛／一截潰瘍的／鄉愁」（羅任玲）此詩中為何以盲腸譬喻鄉愁？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>詩人因病而想起故鄉</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>將鄉愁隱隱藏於不為人知的角落，不去理會</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>鄉愁如盲腸疾病，看似微不足道，其實無法忽視</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>詩人在異鄉罹患盲腸炎，乏人照顧，所以思念家人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="句意推論：這句話最接近" id="q21" data-answer="D">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 21 題</span><h2>13-1　句意推論：這句話最接近</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>『想像虛構原是一切文學的共性，即使它有著現實世界的經驗為基底。就「虛」與「實」的相對義而言，「小說」也不盡然是「純屬虛構」的產物，多的是站在現實世界的經驗基底上去發揮想像的作品。至於以「我」去敘述作品，那個「我」就一定是作者自己，才能被認定是「散文」。這個觀念恐怕會對一向「自由」慣了的「散文」，，反而窒礙了它的創造空間。』根據文意，畫線處填入下列何者最為恰當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>卸去非必要的桎梏</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>建立極重要的圭臬</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>形成極重要的借鏡</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>加上非必要的枷鎖。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="蔡珠兒〈我們的饕餮時代〉" id="q22" data-answer="B">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 22 題</span><h2>12-20　蔡珠兒〈我們的饕餮時代〉</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>〈我們的饕餮時代〉是一篇以「零食」為主題，結合自身經驗與客觀現象，來探討飲食趨勢與社會發展間的關連。下列從文章中摘選出的文句，何者作者的主觀判斷意味最濃厚？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>臺灣的零食市場一年高達一百億新台幣，如果把速食、泡麵和糕點麵包都算上，還要暴增幾倍</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>零食速食和冰淇淋銷量高漲，不是因為品味或者歡樂，極可能是療傷止痛的避難所，以脂肪窒息焦慮，用糖漿淹死憂傷</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>二次大戰期間，由於管制油糖，糖果成了難得的奢侈品，玉米花的需求於是大增，消耗量比戰前暴漲了三倍</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>布朗奈的呼籲雖然深得各方響應，然而也有人批評，</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="蔡珠兒〈我們的饕餮時代〉" id="q23" data-answer="B">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 23 題</span><h2>12-20　蔡珠兒〈我們的饕餮時代〉</h2></div></div>
+  <div class="context"><strong>題組（第 23～23 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-23-23.png" alt="第 23～23 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>依上文，對於「青蛙」這項食材，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>簞瓢屢空的長安人家會捕食青蛙，是近年長安水患頻仍的原因</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>粵東地區的人對於青蛙趨之若鶩，青蛙是當地膾炙人口的宴客菜餚</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>青蛙對農作物收成有舉足輕重的影響，許多官府整年禁止捕捉青蛙</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>青蛙性質屬熱，食之可使人龍騰虎躍、龜鶴遐齡，故可多食用無妨。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詩、詞、曲閱讀" id="q24" data-answer="A">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 24 題</span><h2>14-5　詩、詞、曲閱讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>以下是阿杰對蘇軾〈卜算子〉的理解與分析，但其中有一處理解有誤，請幫他挑出錯誤的地方？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>「缺月掛疏桐，漏斷人初靜」點出詞作的時間是在中秋節的深夜時分，因為無人團聚所以更凸顯自己的孤單淒涼</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>「誰見幽人獨往來？縹緲孤鴻影」利用「幽人」和「孤鴻」相互補充，使抽象的孤獨氛圍自然渲染，「孤」與「獨」兩相映照，前用「縹緲」後接「影」字，都更增加迷離飄忽的感覺</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>「驚起卻回頭，有恨無人省」此句寫「孤鴻」受驚嚇而頻頻回頭看的動作，藉此動作來投射自己「內心懷憂卻無人理解」的心理狀態</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>「揀盡寒枝不肯棲，寂寞沙洲冷」「孤鴻」不棲於木本是天性，但特意將鴻「擬人」強調孤鴻選擇甘於寂寞，不願高棲，藉此暗示高潔自許，不願與世俗同流的精神。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文言說理與評論" id="q25" data-answer="A">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 25 題</span><h2>14-3　文言說理與評論</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>蘇洵〈衡論上．遠慮〉：「聖人之任腹心之臣也，尊之如父師，愛之如兄弟，握手入臥內，同起居寢食。______________________。」依據文意推判，畫線處應填入下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>知無不言，言無不盡</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>前事不忘，後事之師</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>水能載舟，亦能覆舟</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>十步之澤，必有芳草。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文言說理與評論" id="q26" data-answer="C">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 26 題</span><h2>14-3　文言說理與評論</h2></div></div>
+  <div class="context"><strong>題組（第 26～26 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-26-26.png" alt="第 26～26 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>關於本文的分析，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>敘寫景物的荒涼，藉以表達秋日淒清的愁思</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>老殘感嘆有識之士多獨善其身，不能戮力報國</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>朝臣權貴們多懦弱無為，老殘為此感到痛心疾首</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>老殘憂心國家前景，但知無力回天而想回鄉歸隱。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="劉鶚〈大明湖〉" id="q27" data-answer="D">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 27 題</span><h2>9-14　劉鶚〈大明湖〉</h2></div></div>
+  <div class="context"><strong>題組（第 27～28 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-27-28.png" alt="第 27～28 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>有關本文的解說，下列何者有誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>齊人只是乞丐，不可能有一妻一妾</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>每天要偷鄰居一隻雞，鄰居哪有那麼多雞</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>孟子向梁、齊兩國君求官，擺明不尊重周天子</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>以上三點，都是金庸自出機杼，自創出來的。背面尚有試題</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="劉鶚〈大明湖〉" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 28 題</span><h2>9-14　劉鶚〈大明湖〉</h2></div></div>
+  <div class="context"><strong>題組（第 27～28 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-27-28.png" alt="第 27～28 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>下列關於大明湖一文的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>全文以順敘法寫作，中間夾有插敘</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>由「歷下此亭古，濟南名士多」可以想見歷下亭已斑駁不堪</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>以「紅的火紅，白的雪白，青的靛青，綠的碧綠」描寫出春天萬紫千紅的美景</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>文中穿插對聯，猜謎，古典詩詞等，豐富遊記內容。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="細節判讀與合理推論" id="q29" data-answer="B">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 29 題</span><h2>13-3　細節判讀與合理推論</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>洪素麗橘與柚：「□天的美，□天的味道，盡在橘與柚了，李白詩云：『人煙寒橘柚，□色老梧桐』，冷色的柚子，暖色的橘子，就是這樣道出了□天的恬淡與豐美來。」文中□的季節為同一個，下列何組詞語所指稱的季節與之相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>水仙、殘菊、臘月</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>蘆荻、殘荷、霜降</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>韶光、煙花、寒食</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>藕花、繁蔭、黃梅。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文言故事與人物" id="q30" data-answer="D">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 30 題</span><h2>14-2　文言故事與人物</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>李漁蟹：「予於飲食之美，無一物不能言之，且無壹物不窮其想象，竭其幽渺而言之；獨於蟹螯壹物，心能嗜之，口能甘之，無論終身壹日，皆不能忘之。至其可嗜可甘與不可忘之故，則絕口不能形容之。」根據這段文字，下列何句最能看出李漁對蟹的鍾愛？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>獨於蟹螯壹物</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>竭其幽渺而言之</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>心能嗜之，口能甘之</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>則絕口不能形容之</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="文言故事與人物" id="q31" data-answer="A">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 31 題</span><h2>14-2　文言故事與人物</h2></div></div>
+  <div class="context"><strong>題組（第 31～31 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-31-31.png" alt="第 31～31 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>這段文字最適合用來提醒下列哪一位學生？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>閱讀文章總是快速讀過而不求甚解的婷婷</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>做事拖拖拉拉，總是不見棺材不掉淚的阿宇</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>凡事謹慎，卻因太過小心而畏首畏尾的阿杉</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>好吃懶做，能做就不站、能躺就不坐的阿西。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="句意推論：這句話最接近" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 32 題</span><h2>13-1　句意推論：這句話最接近</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>任何人的語言都是這樣，每句話都是警句，那是會叫人受不了的。語言不是一句一句寫出來的，「加」在一起的。語言不能像蓋房子一樣，一塊磚一塊磚，疊起來，那樣就會成為「堆砌」。語言的美不在一句一句的話，而在話與話之間的關係。包世臣論王羲之的字，說單看一個一個的字，並不怎麼好看，但是字的各部分，字與字之間「如老翁攜帶幼孫，顧盼有情，痛癢相關」。（汪曾祺〈中國文學的語言問題〉）依據上文，作者認為文學語言之美主要在於下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>自然平易，不事雕琢</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>疏密相間，氣脈連屬</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>去蕪存菁，造語凝練</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>內容豐富，層次嚴謹。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詞的常識" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 33 題</span><h2>8-5　詞的常識</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>下列對話中有關敬謙詞與題辭的運用，何者完全正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>黃藥師：明日起我要陪小女去華山論劍，不在島中/一燈大師：祝愛女一切順利，稱霸武林</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>托雷：周六是家嚴慈雙壽，午間12:00敬備薄酌，邀請您闔府到寒舍小聚/完顏洪烈：真是北堂萱茂！內人與我會準時赴約，為老人家祝壽</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>郭靖：昨晚蓉兒生了個胖小子，我打算取名為郭破虜/楊康：恭賀你祥瑞弄璋！周晬當天，我們要好好喝一杯</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>梅超風：明天我要到丐幫請令授業傳授我打狗棒法/魯有腳：尊師在此領域執牛耳，但此功只傳給幫主。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="蘇軾〈記承天夜遊〉" id="q34" data-answer="B">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 34 題</span><h2>9-5　蘇軾〈記承天夜遊〉</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>蘇軾記承天夜遊寫下「庭下如積水空明，水中藻荇交橫，蓋竹柏影也」的景色，請問此景為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>雨後積水未乾的庭院</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>竹柏影相互掩映之美</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>月光下湖面波光粼粼</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>陡峭懸崖的幽靜空谷。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詩、詞、曲閱讀" id="q35" data-answer="A">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 35 題</span><h2>14-5　詩、詞、曲閱讀</h2></div></div>
+  <div class="context"><strong>題組（第 35～35 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-35-35.png" alt="第 35～35 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>「眾裡尋他千百度，驀然回首，那人卻在，燈火闌珊處。」所表現的意涵，與下列何者最接近? </p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>終日尋春不見春，芒鞋踏破嶺頭雲。歸來偶把梅花嗅，春在枝頭已十分</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>回首向來蕭瑟處，歸去，也無風雨也無晴</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>香霧薄，透重幕，惆悵謝家池閣。紅燭背，繡幃垂，夢長君不知</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>妾家越水邊，搖艇入江煙。既覓同心侶，復采同心蓮。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詩、詞、曲閱讀" id="q36" data-answer="B">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 36 題</span><h2>14-5　詩、詞、曲閱讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>「笑語盈盈暗香去」的「暗香」本指梅花香，根據上下文可知在此借指的是</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>東風</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>美人</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>月影</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>燈火。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詩、詞、曲閱讀" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 37 題</span><h2>14-5　詩、詞、曲閱讀</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>本闋詞所描述的季節和下列何者相同? </p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>不覺商意滿林薄，蕭然萬籟涵虛清</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>近寒食雨草萋萋，著麥苗風柳映堤</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>一川煙草，滿城風絮，梅子黃時雨</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>六出飛花入戶時，坐看青竹變瓊枝。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="題組：記敘與抒情文" id="q38" data-answer="D">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 38 題</span><h2>13-8　題組：記敘與抒情文</h2></div></div>
+  <div class="context"><strong>題組（第 38～39 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-38-39.png" alt="第 38～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>根據上文，下列選項何者最能闡發上文的主旨？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>回首向來蕭瑟處，也無風雨也無情</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>春蠶到死絲方盡，蠟炬成灰淚始乾</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>昔人已乘黃鶴去，此地空餘黃鶴樓</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>莫道群生性命微，一般骨肉一般皮</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="題組：記敘與抒情文" id="q39" data-answer="D">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 39 題</span><h2>13-8　題組：記敘與抒情文</h2></div></div>
+  <div class="context"><strong>題組（第 38～39 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-38-39.png" alt="第 38～39 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>關於上文的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>說明一般人喜食燕窩，是因為燕窩具有潤沛清血養顏美容的功效</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>說明由於燕子是愛家的鳥類，因此大量採摘燕窩可促進燕子繁衍</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>說明燕窩的分類及價格，「官燕」是燕窩中的極品，且價格最高</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>燕窩不斷被採摘，燕子仍鍥而不舍築巢，直到築出「血</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詩、詞、曲閱讀" id="q40" data-answer="B">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 40 題</span><h2>14-5　詩、詞、曲閱讀</h2></div></div>
+  <div class="context"><strong>題組（第 40～41 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-40-41.png" alt="第 40～41 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>根據詩意，如果作者想為這首新詩再添一個能代表自己心境的副標題，下列何者最適當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>花開堪折直須折</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>此情可待成追憶</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>曾經滄海難為水</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>貧賤夫妻百事哀。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="詩、詞、曲閱讀" id="q41" data-answer="D">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 41 題</span><h2>14-5　詩、詞、曲閱讀</h2></div></div>
+  <div class="context"><strong>題組（第 40～41 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-40-41.png" alt="第 40～41 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>下列何者是作者在詩中最積極的作為? </p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="題組：記敘與抒情文" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 42 題</span><h2>13-8　題組：記敘與抒情文</h2></div></div>
+  <div class="context"><strong>題組（第 42～44 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-42-44.png" alt="第 42～44 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>「你倒有硬骨頭，竟敢對朕頂撞！起去！你這頂帽兒，便留在這裡吧！」皇帝說這句話的目的為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>測試尹章垓的忠心</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>要罷尹章垓的官職</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>對尹章垓無可奈何</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>要砍殺尹章垓的頭。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="題組：記敘與抒情文" id="q43" data-answer="C">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 43 題</span><h2>13-8　題組：記敘與抒情文</h2></div></div>
+  <div class="context"><strong>題組（第 42～44 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-42-44.png" alt="第 42～44 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>下列何者可正確說明陳家洛初潛入時的情形？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>委身床下，靜觀其變</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>藏身門後，屏息以待</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>居高觀望，靜候時機</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>大搖大擺，旁若無人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="題組：記敘與抒情文" id="q44" data-answer="A">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 44 題</span><h2>13-8　題組：記敘與抒情文</h2></div></div>
+  <div class="context"><strong>題組（第 42～44 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-42-44.png" alt="第 42～44 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>依照本文內容，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>皇帝對於尹章垓的建議不以為然</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>陳家洛換上武官衣服，以濫竽充數之術混入衙門</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>陳家洛早知道皇帝微服出巡，準備夜深刺殺皇帝</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>尹章垓告訴皇帝應窮兵黷武，否則人民將會怨聲載道。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 上 九年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('國文 九上第三次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='國文 九上第三次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+

@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理化 九上第三次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>理化 九上第三次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 上 九年級第三次段考試題，收錄 40 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 40</span></div>
+<main>
+<article class="card" data-chapter="靜電" id="q1" data-answer="A">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 1 題</span><h2>4-1　靜電</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>當一帶負電物體靠近一個金屬板時，則金屬板內帶正、負電的粒子分布將會變成下列哪一個圖形？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="靜電" id="q2" data-answer="A">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 2 題</span><h2>4-1　靜電</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>將質量輕且不帶電的金屬球甲，用絕緣線懸吊。再將以絕緣棒支撐的帶電金屬球乙靠近甲至兩者可接觸的距離內，則下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>甲先被乙吸引而與乙接觸，然後被乙排斥，最後離開乙</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>甲被乙排斥，不可能碰觸到乙</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>甲先被乙排斥，然後被乙吸引與乙接觸</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>甲被乙吸引，然後一直與乙保持接觸狀態。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="靜電" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 3 題</span><h2>4-1　靜電</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>如圖甲表示兩個帶電量均為q的電荷，距離r時，兩者間靜電力大小為F；如圖乙，當兩者距離增加為2r時，1其靜電力大小變為4 F；如圖丙，當電荷的電量變為2q，而距離仍為r時，其靜電力大小則增加為4F。請問若今有兩個帶電量分別為2q、5q的電荷，且兩者距離3r，則兩者間的靜電力大小為F的幾倍？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>7/3</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>10/3</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>1/3</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>10/9。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電流與電路" id="q4" data-answer="D">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 4 題</span><h2>4-3　電流與電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>關於導體和絕緣體的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>導體皆為金屬，絕緣體皆為非金屬</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>導體的正電荷可以移動，絕緣體則否</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>導體與絕緣體中的電子都可以自由移動</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>導體通常使用感應起電，絕緣體通常使用摩擦起電。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電流與電路" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 5 題</span><h2>4-3　電流與電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>小琪取一個電池與兩個燈泡串聯形成通路，今欲測量其中一個燈泡兩端的電壓，請問下列哪一種接法最合適？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q6" data-answer="A">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 6 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>下列哪一項是對電阻的最佳描述？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>電阻就是電路中物體兩端電壓與電流的比值</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>電阻就是電路中燈泡明暗程度的表現</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>電阻就是電路中燈泡冷熱程度的表現</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>電阻就是電路中電子流速的快慢。1(共4頁)班級：</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="串聯與並聯電路" id="q7" data-answer="B">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 7 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>將甲、乙、丙三個燈泡連接成下列四種電路，若甲燈泡燒壞之後，哪一個電路只剩下丙燈泡會發光？(B)</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電壓與電池的連接" id="q8" data-answer="B">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 8 題</span><h2>4-2　電壓與電池的連接</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>地震後停電，小宇手邊有兩個1.5 V的電池及一支標示需3 V的自製簡易手電筒，試問下列的電路何者可讓手電筒發揮正常功能？(C)</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="串聯與並聯電路" id="q9" data-answer="C">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 9 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>取5個規格相同的燈泡A、B、C、D、E，連接如下圖，則5個燈泡發亮的程度關係為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>A＝B＝C＝D＝E</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>A＞B＞C＞D＞E</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>C＝D＝E＞A＝B</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>C＝D＞E＞A＝B。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="串聯與並聯電路" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 10 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>如右圖，甲、乙兩燈泡的電阻分別為3Ω和2Ω，電流分別為I甲和I乙，燈泡兩端的電壓分別為V甲和V乙，則下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>I甲＝I乙，V甲＝V乙</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>I甲＝I乙，V甲＞V乙</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>I甲＞I乙，V甲＜V乙</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>I甲＜I乙，V甲＞V乙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="串聯與並聯電路" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 11 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>如圖，電路中有兩個串聯的燈泡I和燈泡II，若要使用安培計測量流經燈泡I的電流，則甲～丁何者為適合安培計擺放的位置？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>甲乙丙丁</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>甲乙</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>乙丙</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>甲丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="串聯與並聯電路" id="q12" data-answer="D">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 12 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>電路中，有三個並聯的燈泡與三個安培計，如圖，已知通過甲、乙、丙燈泡的電流分別為2A、3A、5A，則此時三個安培計的讀數分別為A 1、A 2、A 3，下列何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>A 1</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>A 2</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>A 3</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>總電流</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 13 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>將截面積相同、長度不同的銅線a和b並聯後接到電路中且通電，，下列何者錯誤? </p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>銅線a、b的電阻R a＞R b</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>銅線a、b兩端的電壓V a</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>通過銅線a、b的電流I a</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>若銅線a、b並聯後的總電阻為R c，R c＜R b</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 14 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>超導體是導電性極佳的導體，當溫度降至特定溫度以下時，電子在運動過程中不會受到電路阻力的影響，此現象稱為零電阻。一般導體的電阻大小與溫度關係為何? </p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>溫度越高，電阻越小</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>溫度越高，電阻越大</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>溫度提高的過程，電阻先大後小</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>溫度提高的過程，電阻先小後大</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="靜電" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 15 題</span><h2>4-1　靜電</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>簡易萊頓瓶(可儲存靜電)，其製作步驟如下: (1)在兩個塑膠杯外緣貼上鋁箔（不必用膠水），盡量保持平整服貼。(2)將兩個塑膠杯套在一起，內、外層的鋁箔之間不可接觸；內層塑膠杯再延伸出一條鋁箔出來(在兩個塑膠杯中間塞入一小片鋁箔)。(3)手持外杯鋁箔處，並將摩擦過帶負電的塑膠尺接觸鋁箔條，並重複數次。請問，萊頓瓶期內、外層鋁箔所帶電性分別為何? </p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>內杯帶正電、外杯帶正電</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>內杯帶負電、外杯帶正電</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>內杯帶正電、外杯帶負電</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>內杯帶負電、外杯帶負電</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q16" data-answer="D">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 16 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>圖為三個電阻器的電壓（V）與電流（I）關係，R 1電阻是由兩個R 2電阻串聯而成，R 3電阻則是兩個R 2電阻並聯而成。假設R 4電阻是由R 1和R 3並聯而成，則代表R 4的直線會落在圖中的哪一區？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>甲區</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>乙區</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>丙區</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>丁區2(共4頁)</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="串聯與並聯電路" id="q17" data-answer="B">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 17 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>如圖，電路中，已知3Ω電阻的電流為4安培，求電阻R為多少歐姆？(Ａ) 1 (Ｂ) 2 (Ｃ) 3 (Ｄ) 4。(C)</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>1</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>2</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>3</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>4。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="串聯與並聯電路" id="q18" data-answer="C">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 18 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>已知所有燈泡的規格均相同，通過圖(一)甲燈泡的電流大小為2A，試問圖(二)安培計的讀數為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>3</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>4</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>5</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>6。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="串聯與並聯電路" id="q19" data-answer="C">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 19 題</span><h2>4-4②　串聯與並聯電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>附圖電路中，甲燈泡的電阻是乙燈泡的2倍，在開關未接通前，通過乙燈泡的電流為2安培。則開關接通後，下列敘述何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>通過甲的電流為4安培</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>通過乙燈泡的電流會變小</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>通過電池的電流為3安培</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>總電阻變大</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 20 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>小明測量電阻器兩端的電壓與通過電流的關係結果如圖所示，則電阻器的電阻為多少歐姆？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>0.05</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>0.15</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>15</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>20</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="靜電" id="q21" data-answer="D">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 21 題</span><h2>4-1　靜電</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>下列關於重力和靜電力的比較，下列何者錯誤? </p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>重力的大小和質量的乘積成正比</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>靜電力的大小和電量的乘積成正比</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>兩者大小皆跟距離平方成反比</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>重力為接觸力，但靜電力為超距力</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="靜電" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 22 題</span><h2>4-1　靜電</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>如圖，兩個固定不動的小球，各帶+Q及-Q的電量(Q&gt;0)今在兩球連心線上的某位置再放一電量+q(q&gt;0的小球，發現此小球受合力向左，則此小球所放的位置可能為</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>甲區</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>乙區</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>丙區</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>甲區或丙區。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="靜電" id="q23" data-answer="D">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 23 題</span><h2>4-1　靜電</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>兩位置固定的帶電金屬小球A、B，若A金屬球帶電量為+9Q，而B金屬球的帶電量為+4Q，兩球心相距為20公尺，今在兩者連心線上置一金屬球，欲使其受力為零，則此金屬球距A多少公尺? </p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>6</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>8</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>10</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>12</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電流與電路" id="q24" data-answer="A">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 24 題</span><h2>4-3　電流與電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>小明製作一簡單燈泡電路，發現燈泡太亮，為了讓燈泡變暗些，他用一條甲金屬串接在電路中，如圖所示，發現燈泡卻變得太暗。若將甲金屬作各種處理後，再沿其長軸接回原處，則下列哪一種處理方法可使燈泡的亮度介於甲加入前後兩者之間？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>將甲金屬長度剪去一半</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>將甲金屬長度拉長一倍</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>將甲金屬厚度剖切掉一半</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>將甲金屬長度剪去一半，再將厚度剖切掉一半</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電流與電路" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 25 題</span><h2>4-3　電流與電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>如圖為電路及導線放大之示意圖。在燈泡發光期間，有關導線中帶電質點的運動情形，下列何者正確？（⊕表示帶正電的質子，○－表示帶負電的自由電子）</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>○－向上，⊕向下</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>○－向上，⊕不動</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>○－不動，⊕向下</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>○－向下，⊕不動。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 26 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>為了同時測量一電阻器中的電流及兩端電壓，下列哪一種電路的接法是正確的？(C)</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q27" data-answer="C">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 27 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>若伏特計、毫安培計的讀數，如圖，則鎳鉻絲的電阻為多少歐姆？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>2÷0.1</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>2÷100</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>10÷0.1</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>20÷10。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="簡單機械" id="q28" data-answer="C">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 28 題</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>若小明藉由附圖的滑輪組裝置，想要拉起120 kgw的物體，至少需施力多少kgw？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>30</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>40</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>60</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>120。3(共4頁)</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電流與電路" id="q29" data-answer="D">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 29 題</span><h2>4-3　電流與電路</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>下列各種電路中，何者燈泡最亮？（設電池及燈泡均相同）(C)</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="簡單機械" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 30 題</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>如圖所示，無摩擦力的斜面上放置A、B兩木塊，吊於定滑輪兩邊達平衡，若B木塊的質量為600g，試問A木塊的質量為多少g？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>400</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>450</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>800</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>900。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="能量轉換與能源" id="q31" data-answer="C">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 31 題</span><h2>3-5　能量轉換與能源</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>有關能源的敘述，何者錯誤? </p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>煤、石油和天然氣都屬於化石燃料</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>潮汐和洋流發電屬於海洋能源的應用</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>風力發電不易受到地理位置的限制</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>太陽能發電是利用光能產生電流，理論上不會消耗物質。【</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="簡單機械" id="q32" data-answer="C">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 32 題</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="context"><strong>題組（第 32～34 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-32-34.png" alt="第 32～34 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>爸爸要阿康先去搬木材，阿康覺得如果可以設簡單機械搬運木材可以省力很多。請問，如果營區要設置簡單機械，哪個組合最省力？(定滑輪、動滑輪半徑皆為5公分，輪、軸半徑比為5、1) (B)</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="簡單機械" id="q33" data-answer="B">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 33 題</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="context"><strong>題組（第 32～34 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-32-34.png" alt="第 32～34 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>如果阿康須以甲、乙、丙、丁四種方式，將等重的木材移至相同的高度h的營區，如圖，比較阿康對物體所作的功，何者正確？（摩擦力忽略不計）</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>甲＞乙＞丙＝丁</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>甲＝乙＝丙＝丁</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>甲＝丁＞乙＞丙</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>丁＞甲＞乙＞丙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="簡單機械" id="q34" data-answer="D">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 34 題</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="context"><strong>題組（第 32～34 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-32-34.png" alt="第 32～34 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>如果阿康利用滑輪以甲、乙、丙三種方式將木材重量為600牛頓的物體等速抬高2公尺(不計滑輪、繩子的重量與摩擦力)。則施力F 1、F 2與F 3的作用距離比為多少? </p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力矩與槓桿原理" id="q35" data-answer="A">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 35 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="context"><strong>題組（第 35～36 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-35-36.png" alt="第 35～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>上述釣竿上的捲線器是利用哪種簡單機械？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>輪軸</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>定滑輪</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>動滑輪</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>螺旋。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力矩與槓桿原理" id="q36" data-answer="C">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 36 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="context"><strong>題組（第 35～36 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-35-36.png" alt="第 35～36 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>如果魚掙扎時的平均施力為200牛頓，釣線捲了大約30公尺，則請問阿康平均施力多少牛頓？大約作了多少功？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="能量轉換與能源" id="q37" data-answer="B">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 37 題</span><h2>3-5　能量轉換與能源</h2></div></div>
+  <div class="context"><strong>題組（第 37～37 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-37-37.png" alt="第 37～37 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>以上四位學生中，何者敘述錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="能量轉換與能源" id="q38" data-answer="B">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 38 題</span><h2>3-5　能量轉換與能源</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>有關丁學生的敘述內容，最後負電荷是如何分布於球體的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>分布在球體中心</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>均勻分布在球體的表面</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>均勻分布在整個球體內部</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>分布在靠近塑膠棒的一端。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q39" data-answer="A">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 39 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="context"><strong>題組（第 39～40 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-39-40.png" alt="第 39～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>LED燈分長短腳，長腳必須接在「正極」，短腳必須接在「負極」，試以此判斷電池的甲、乙端依序應該分別為何種電極? </p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>正極、負極</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>負極、正極</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>正極、正極</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>負極、負極。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="電阻與歐姆定律" id="q40" data-answer="B">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 111 上 九年級第三次段考 第 40 題</span><h2>4-4①　電阻與歐姆定律</h2></div></div>
+  <div class="context"><strong>題組（第 39～40 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-39-40.png" alt="第 39～40 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>電路中，若將電阻改連接為300歐姆的電阻，則(1)流經LED燈的電流會如何改變? (2)燈泡的電壓會如何改變? </p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>(1)變大、(2)變大</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>(1)變小、(2)變小</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>(1)不變、(2)變小</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>(1)變小、(2)不變</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 上 九年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('理化 九上第三次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='理化 九上第三次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
