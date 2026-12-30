@@ -37,3 +37,8 @@
 - 公民｜公民錯題，依章節概念分類（84 題）：`civics/wrong-questions.html`
 
 學生可在完成測驗後下載個人錯題、答案與詳解 DOCX（形音義每個小單元、書本單元的每一區做完後皆可下載；共用程式：`shared/mistake-docx.js`）。
+
+## 模考頁加強功能（`mock-exams/mock-plus.js`、`mock-plus.css`）
+
+- 目前用於 113 年一模 1～2 冊英語閱讀與聽力（`mock-exams/113/1-2/`）：即時批改、作答紀錄、篩選未作答／答錯／★ 標記、重做錯題、錯題與標記 DOCX、句子朗讀、聽力音檔（整份連續播放）。
+- 新的模考頁載入這兩個檔案與 `shared/mistake-docx.js`，再呼叫 `MockPlus.init({key,title,filename,tts})` 就能使用。
