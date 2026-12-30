@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理化 八上第一次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>理化 八上第一次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 上 八年級第一次段考試題，收錄 35 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 35</span></div>
+<main>
+<article class="card" data-chapter="物質三態、物理與化學變化" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 1 題</span><h2>2-1①　物質三態、物理與化學變化</h2></div></div>
+  <div class="context"><strong>題組（第 1～2 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-1-2.png" alt="第 1～2 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>下列哪一項不會是可以觀察到的現象？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>有部分的冰塊浮出水面</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>玻璃杯外側的杯壁會有些許小水滴</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>當冰塊融化後測量水溫看到溫度標示在0 o C以下</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>即使冰塊融化後水位也可能維持不變。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="物質三態、物理與化學變化" id="q2" data-answer="C">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 2 題</span><h2>2-1①　物質三態、物理與化學變化</h2></div></div>
+  <div class="context"><strong>題組（第 1～2 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-1-2.png" alt="第 1～2 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 1 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-1-exam1/q01.png" alt="第 1 題題目"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>在室溫為25 o C的時候，取一玻璃片蓋住杯子上方，並靜置兩天，會看到小水滴的出現嗎？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>有小水滴出現在杯子外側下緣</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>有小水滴出現在杯子外側上緣</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>有小水滴出現在杯子內側上緣</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>以上位置都有出現小水滴。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="科學方法與變因" id="q3" data-answer="A">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 3 題</span><h2>1-1②　科學方法與變因</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>3D列印是目前蠻常見的一種電腦數值控制機，可以依照圖檔設計輸出作品。其原理為將塑料加熱，大約到200 o C就會開始熔化，噴嘴會移動到圖檔的位置將塑料擠出，然後再冷卻塑形而成。關於3D列印的方式，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>當加熱器將塑料加熱至燃點時，塑料就會熔化</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>若加熱器的溫度不夠，可能會造成塑料堵住出料口</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>熔化後的塑料，接觸到周遭較冷的空氣就會開始凝固</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>完成後作品若接觸到火焰的高溫，仍然有可能熔化。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="長度測量與估計值" id="q4" data-answer="A">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 4 題</span><h2>1-2①　長度測量與估計值</h2></div></div>
+  <div class="context"><strong>題組（第 4～5 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-4-5.png" alt="第 4～5 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>上述的這幾個方法中，以下敘述哪一個是錯誤的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>使用腳掌測量得到的數字最大，最貼近實際長度</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>使用步伐長度測量時，需要注意每一步伐的長度是否相等</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>使用塑膠繩時，測量值需要加上估計值表示</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>推動腳踏車移動，需要注意車輪滾動的路徑是否在同一直線上。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="長度測量與估計值" id="q5" data-answer="C">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 5 題</span><h2>1-2①　長度測量與估計值</h2></div></div>
+  <div class="context"><strong>題組（第 4～5 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-4-5.png" alt="第 4～5 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 4 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-1-exam1/q04.png" alt="第 4 題題目"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>測量時需要注意被測物與工具之間的比例關係，以免因兩者懸殊太大而造成誤差。根據此觀點，這四種方法哪一種較為適合用來測量操場長度？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>步伐距離</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>腳掌長度</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>塑膠繩</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>腳踏車輪。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="科學方法與變因" id="q6" data-answer="D">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 6 題</span><h2>1-1②　科學方法與變因</h2></div></div>
+  <div class="context"><strong>題組（第 6～7 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-6-7.png" alt="第 6～7 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>關於數據表格與圖表的關係，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>曲線A對應到硝酸鉀</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>溫度越高，100g的水所能溶解的硝酸鉀越多</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>在不同水溫下，氯化鈉對水的溶解度都差不多</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>可以從此表推測出100 o C以上的溶解度。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶解度與飽和溶液" id="q7" data-answer="A">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 7 題</span><h2>2-2②　溶解度與飽和溶液</h2></div></div>
+  <div class="context"><strong>題組（第 6～7 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-6-7.png" alt="第 6～7 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>在30 o C時，取40公克的硝酸鉀溶於100公克的水中，是否完全溶解呢？還需要繼續加熱嗎？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>已完全溶解，不需加熱</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>尚未溶解，需加熱至40 o C</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>尚未溶解，需加熱至60 o C</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>尚未溶解，需加熱至80 o C。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶解度與飽和溶液" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 8 題</span><h2>2-2②　溶解度與飽和溶液</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>在60 o C時，取200公克的水與100公克的硝酸鉀混合，水溶液中有出現沉澱嗎？此時的重量百分濃度是多少呢？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>有沉澱，濃度為50</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>有沉澱，濃度為60</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>沒有沉澱，濃度為33.3</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>沒有沉澱，濃度為60</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶解度與飽和溶液" id="q9" data-answer="D">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 9 題</span><h2>2-2②　溶解度與飽和溶液</h2></div></div>
+  <div class="context"><strong>題組（第 9～10 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-9-11.png" alt="第 9～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>比較乙丙丁三燒杯中的糖水濃度大小</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶解度與飽和溶液" id="q10" data-answer="C">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 10 題</span><h2>2-2②　溶解度與飽和溶液</h2></div></div>
+  <div class="context"><strong>題組（第 9～10 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-9-11.png" alt="第 9～10 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>可以判斷出原本甲燒杯中的糖水是否為飽和糖水嗎？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>可以，因為加入丁燒杯後產生沉澱</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>可以，加入清水後就變成不飽和</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>可以，若秤量沉澱的糖為2g即為飽和</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>不行，無法以沉澱判斷是否飽和。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="純物質、混合物與分離方法" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 11 題</span><h2>2-1②　純物質、混合物與分離方法</h2></div></div>
+  <div class="context"><strong>題組（第 11～12 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-11-12.png" alt="第 11～12 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>在操作此實驗的過程中，下列注意事項何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>先將雙氧水裝入錐形瓶內，再自甲處滴入二氧化錳</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>收集氣體的過程中，水面若是往漏斗高處升高，可以打開橡皮塞，避免液體衝出</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>薊頭漏斗的底部需要淹沒在水面下，避免氣體從漏斗逸出</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>一看到反應發生產生氣泡，就可以開始收集氣體。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氧氣和二氧化碳的製備" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 12 題</span><h2>2-3②　氧氣和二氧化碳的製備</h2></div></div>
+  <div class="context"><strong>題組（第 11～12 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-11-12.png" alt="第 11～12 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>在製造氧氣的實驗，會加入雙氧水和二氧化錳進行反應，關於此反應的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>二氧化錳除了加快反應的過程，也可以增加氧氣的總生成量</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>使用高濃度的雙氧水可以加快反應進行，氧氣的總產量也會增加</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>反應完後，二氧化錳不會殘留在錐形瓶中</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>產生的氧氣具有可燃性，可讓線香燃燒旺盛。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶液與濃度" id="q13" data-answer="B">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 13 題</span><h2>2-2①　溶液與濃度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>喝汽水的時候，常常會遇到以下兩種狀況：狀況一：將汽水瓶蓋打開時，會有氣泡冒出。。狀況二：喝完汽水後，有打嗝的情形發生關於這兩種狀況的解釋，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>狀況一為瓶蓋打開時，瓶內壓力減少，造成氣體溶解度下降</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>狀況一為瓶蓋打開時，外部空氣進入，造成氣體溶解度下降</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>狀況二為汽水進入體內，溫度升高，造成氣體溶解度下降</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>狀況二為汽水進入體內，溫度升高，造成氣體從汽水中釋出。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="體積的測量" id="q14" data-answer="A">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 14 題</span><h2>1-2②　體積的測量</h2></div></div>
+  <div class="context"><strong>題組（第 14～15 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-14-15.png" alt="第 14～15 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>關於這三種方法的敘述，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>A方法所使用的工具最小刻度為1mm</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>B方法所使用的工具最小刻度為0.1cm</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>C方法可能會造成更大的誤差</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>C方法所使用的工具最小刻度為0.01cm。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="體積的測量" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 15 題</span><h2>1-2②　體積的測量</h2></div></div>
+  <div class="context"><strong>題組（第 14～15 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-14-15.png" alt="第 14～15 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>進一步使用排水法測量銅板體積、上皿天平測量銅板質量，得到下表的結果。下列敘述何者錯誤？質量3個1g砝碼＋1個500mg砝碼片體積0.4cm 3 </p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>使用排水法測量時，測量10個銅板會比測量1個來得準確</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>測量中有使用到500mg的砝碼片，質量應該記為3.5g</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>將質量與體積相除，可以得到銅板的密度為8.75g/cm 3</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>得知銅的密度為8.96g/cm 3，推測一元銅板可能不是純物質。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="密度的意義與計算" id="q16" data-answer="B">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 16 題</span><h2>1-4①　密度的意義與計算</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>有兩塑膠杯，分別裝有體積100cm 3、溫度為4 o C的水，將其中一杯放入冰箱，凝固成密度為0.92g/cm 3的冰塊。將冰塊倒入另一裝有水的塑膠杯，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>在冰塊融化前，可測得冰塊與水的總體積為200cm 3</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>在冰塊融化前，可測得冰塊與水的總質量為200g</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>當冰塊融化後，可測得總體積為192cm 3</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>當冰塊融化後，可測得總質量為192g。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="密度的意義與計算" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 17 題</span><h2>1-4①　密度的意義與計算</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>將10g的金、銀、鉛和鋁，以高溫熔化後倒入模具中做成正立方體，由大到小分別為鋁&gt;銀&gt;鉛&gt;金，則何者的密度最小？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>金</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>銀</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>鉛</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>鋁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="密度的測量與圖形" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 18 題</span><h2>1-4②　密度的測量與圖形</h2></div></div>
+  <div class="context"><strong>題組（第 18～19 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-18-19.png" alt="第 18～19 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>量筒的質量為多少？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>58g</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>70g</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>82g</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>94g。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="密度的測量與圖形" id="q19" data-answer="C">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 19 題</span><h2>1-4②　密度的測量與圖形</h2></div></div>
+  <div class="context"><strong>題組（第 18～19 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-18-19.png" alt="第 18～19 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>X液體的密度為多少？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>1.0 g/cm 3</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>1.1 g/cm 3</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>1.2 g/cm 3</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>1.3 g/cm 3。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶解度與飽和溶液" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 20 題</span><h2>2-2②　溶解度與飽和溶液</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>常溫常壓下，燒杯內有飽和的食鹽水溶液100g，若想要改變此食鹽水的重量百分濃度，下列哪一個方法最適當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>蒸發掉10g的水</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>再加入10g的食鹽</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>倒掉10g的水</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>加入10g的水。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶解度與飽和溶液" id="q21" data-answer="A">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 21 題</span><h2>2-2②　溶解度與飽和溶液</h2></div></div>
+  <div class="context"><strong>題組（第 21～22 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-21-22.png" alt="第 21～22 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>若不考慮水的蒸發，降溫前後蔗糖的溶解度變化應為如何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>飽和溶液，溶解度變小</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>飽和溶液，溶解度變大</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>未飽和溶液，溶解度不變</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>未飽和溶液，溶解度變小。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶解度與飽和溶液" id="q22" data-answer="B">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 22 題</span><h2>2-2②　溶解度與飽和溶液</h2></div></div>
+  <div class="context"><strong>題組（第 21～22 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-21-22.png" alt="第 21～22 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>溫度固定在25 o C，再加入些許水於燒杯中，發現燒杯底部仍然有蔗糖結晶存在，此杯蔗糖水溶液的濃度變化如何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>增加</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>不變</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>減少</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>看加入的水量而定。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="物質三態、物理與化學變化" id="q23" data-answer="D">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 23 題</span><h2>2-1①　物質三態、物理與化學變化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>水是一種在地球上容易觀察到三態變化的物質，在常溫下是液態水，溫度低於熔點凝固成冰，溫度高於沸點會汽化成水蒸氣。下列有關於水的敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>固態時水分子的位置固定，所以無法任意改變冰塊的形狀</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>4 o C時的液態水密度為1g/cm 3，投入冰塊會上浮</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>水蒸氣狀態時，水分子可以自由移動，沒有固定的體積與形狀</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>水分子需要獲得足夠能量才能汽化，所以當溫度達到沸點時才會產生水蒸氣。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="空氣的組成與性質" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 24 題</span><h2>2-3①　空氣的組成與性質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>大氣中的氣體大多無色無味，很不容易察覺到它們的存在，但是可以透過物質的性質來分辨氣體的種類。現有A, B, C三個廣口瓶，分別裝有一種氣體，進行性質測試，結果如表格所示。已知這三種氣體可能為空氣、氧氣和二氧化碳，根據實驗結果，A, B, C三瓶中的氣體成分可能為下列哪一種？瓶號插入點燃的線香通入澄清石灰水通入水中A燃燒旺盛無明顯反應難溶B熄滅變白色混濁微溶C維持小火星無明顯反應難溶</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>氧氣、空氣、二氧化碳</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>空氣、氧氣、二氧化碳</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>氧氣、二氧化碳、空氣</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>二氧化碳、氧氣、空氣、。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="空氣的組成與性質" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 25 題</span><h2>2-3①　空氣的組成與性質</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>進行蠟燭燃燒的實驗，裝置如圖所示。觀察實驗結果，可以做出下列哪一項推論？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>蠟燭熄滅後，燒杯內只含有氮氣一種氣體</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>空氣只由氮氣和氧氣組成</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>空氣中可燃的氣體約佔1/5</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>空氣中可助燃的氣體約佔1/5。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="氧氣和二氧化碳的製備" id="q26" data-answer="A">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 26 題</span><h2>2-3②　氧氣和二氧化碳的製備</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>製作麵包時，會在麵團中加入烘焙粉攪拌均勻，靜置一段時間後再放進烤箱中烘烤。關於烘烤麵包的過程中，下列哪一項敘述屬於物理變化？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>將麵粉與水混合均勻形成麵團</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>麵團在烤箱中烘烤變成麵包</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>烘焙粉遇熱產生二氧化碳</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>麵團的表面因溫度過高顏色變深。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶液與濃度" id="q27" data-answer="A">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 27 題</span><h2>2-2①　溶液與濃度</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>金門盛產高粱酒，其中有一款商品為58度金門高粱酒，其中代表的意思為下列何者？品牌名稱：金門高粱酒。等級：特級酒精成分：58度。容量：600毫升主要原料：高粱、小麥。產品種類：白酒</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>容量為600ml，代表內含有348ml的酒精</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>一杯100g的高粱酒，內含有58g的酒精</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>若在100g的酒中加入等量的水，濃度減半，所含的酒精也減半</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>酒精濃度越高，越有可能是純物質。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="純物質、混合物與分離方法" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 28 題</span><h2>2-1②　純物質、混合物與分離方法</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>色層分析是利用物質在溶劑中，對濾紙吸附能力不同來分離混合物的方法。這次在色素原點上滴上清水，結果如圖所示，關於實驗結果的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>從色素a離原點最遠，代表色素a對濾紙的附著力較差</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>從結果來看，此色素只包含四種色素原料</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>為了要讓結果更明顯，可同時滴入水和酒精於原點處</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>從色素的分布位置，可以判斷出色素的移動速率d</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="純物質、混合物與分離方法" id="q29" data-answer="C">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 29 題</span><h2>2-1②　純物質、混合物與分離方法</h2></div></div>
+  <div class="context"><strong>題組（第 29～31 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-29-31.png" alt="第 29～31 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>在流程圖中，關於甲乙丙丁這四種物質的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>甲是食鹽</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>乙是純物質</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>丙是水</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>丁是木炭粉。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="純物質、混合物與分離方法" id="q30" data-answer="D">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 30 題</span><h2>2-1②　純物質、混合物與分離方法</h2></div></div>
+  <div class="context"><strong>題組（第 29～31 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-29-31.png" alt="第 29～31 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>關於分離過程中的敘述，何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>以濾紙過濾是利用水溶液中物質的顆粒大小不同</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>最後殘留下來的物質，也有可能是混合物</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>在蒸發皿中加熱，沸點低的會先蒸發</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>過濾後的濾液只有水。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="純物質、混合物與分離方法" id="q31" data-answer="D">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 31 題</span><h2>2-1②　純物質、混合物與分離方法</h2></div></div>
+  <div class="context"><strong>題組（第 29～31 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-29-31.png" alt="第 29～31 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>實驗過程中會用到下列的實驗方法，依照實驗設計的流程圖，排列出正確的使用順序。</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>甲丙丁乙</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>丙甲丁乙</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>乙甲丙丁</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>丙丁甲乙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="溶解度與飽和溶液" id="q32" data-answer="A">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 32 題</span><h2>2-2②　溶解度與飽和溶液</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>圖表顯示的是Z物質對水的溶解度與溫度的關係圖，現取50 o C的飽和溶液300g，慢慢冷卻至40 o C，不考慮水的蒸發，此溶液還是飽和嗎？看得到沉澱物嗎？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>是飽和溶液，有40g的Z析出</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>是飽和溶液，有20g的Z析出</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>是飽和溶液，沒有沉澱物</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>不是飽和溶液，也沒有沉澱物。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="物質三態、物理與化學變化" id="q33" data-answer="C">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 33 題</span><h2>2-1①　物質三態、物理與化學變化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam1/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>硫磺具有可燃性、濃硫酸滴在白紙上會出現黑色的碳、磁鐵可以吸引鐵塊、鑽石硬度大、鐵容易生鏽、奶油在冰箱中易凝固，以上對於物質的描述中，屬於化學性質的有幾項？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>1</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>2</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>3</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>4。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="物質三態、物理與化學變化" id="q34" data-answer="A">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 34 題</span><h2>2-1①　物質三態、物理與化學變化</h2></div></div>
+  <div class="context"><strong>題組（第 34～35 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-34-35.png" alt="第 34～35 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>屬於化學變化的有幾項？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>2</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>3</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>4</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>5。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="物質三態、物理與化學變化" id="q35" data-answer="D">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 111 上 八年級第一次段考 第 35 題</span><h2>2-1①　物質三態、物理與化學變化</h2></div></div>
+  <div class="context"><strong>題組（第 34～35 題）</strong><div class="figure"><img src="img/renai111-1-exam1/ctx-34-35.png" alt="第 34～35 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam1/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>屬於物理變化的有幾項？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>3</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>4</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>5</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>6。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 上 八年級第一次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('理化 八上第一次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='理化 八上第一次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
