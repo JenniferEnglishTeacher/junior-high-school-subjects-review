@@ -43,3 +43,11 @@
 
 - 目前用於 113 年一模 1～2 冊英語閱讀、聽力與社會（`mock-exams/113/1-2/`）：即時批改、作答紀錄、篩選未作答／答錯／★ 標記、重做錯題、錯題與標記 DOCX、句子朗讀、聽力音檔（整份連續播放）。
 - 新的模考頁載入這兩個檔案與 `shared/mistake-docx.js`，再呼叫 `MockPlus.init({key,title,filename,tts})` 就能使用。
+
+## 英語聽力頁（`mock-exams/listen.js`、`listen.css`、`listen-data/`）
+
+- 用於 110～114 年模擬考的英語聽力：每題獨立播放、逐句字幕（跟著兩遍錄音亮起）、點句重播、0.75×／0.9×／1×、選完立即批改、答題關鍵／錯誤選項／易聽錯處／單字、★ 標記、錯題與標記 DOCX。
+- 每份資料在 `listen-data/<key>.js`（`window.LISTEN`）：`lines` 是 `[說話者, 英文, 中譯, 開始秒, 結束秒]`，`off` 是第二遍比第一遍晚幾秒。音檔在各頁的 `audio/qNN.mp3`（單聲道 48 kbps）。
+- 查單字：`listen-data/lexicon.js` 是單字表，`shared/vocab-hover.js` 顯示中譯、發音與字卡（字卡連到 GSATlevel456vocabulary 網站）。新增聽力頁時，要把新單字補進單字表。
+- 113 年三模（1～5 冊）沒有原音檔，使用電腦合成語音；110 年第三次沒有題本，選項由本站編寫。
+- 歷屆會考英聽與聽力模擬題的清單在 `catalog.json` 的 `listening`，由 `tools/build_mock_index.py` 產生到總覽頁。
