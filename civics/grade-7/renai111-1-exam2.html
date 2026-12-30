@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 七上第二次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 七上第二次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 上 七年級第二次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="家庭功能" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 1 題</span><h2>七上 3-5　家庭功能</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>請閱讀以下內容，並回答問題：根據行政院內政部公布最新的資料顯示，全臺的家戶人口數持續下探，從1990年的4人，到2010年跌破3人來到2.92人，至2017年剩2.73人，連續27年下滑。根據統計，2017年國內2人以下的家庭人口戶數已占全國總戶42.3%，而3人以下的家庭人口戶數更占全國總戶數的70%。註：家戶人口是行政區總人數除以總戶數所得的數字（資料來源：民國106年村里鄰戶數及人口數，內政部戶政司）請問，根據上述資料，試分析我國家戶人口數逐年下滑的原因，與下列何者較無相關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>不婚、晚婚比例提高</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>少子化現象</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>高齡化</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>離鄉工作。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="配偶與婚姻" id="q2" data-answer="B">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 2 題</span><h2>七上 3-1　配偶與婚姻</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>小瓔的舅舅（新郎）和舅媽（新娘）結婚時，親友們共乘結婚禮車，每輛車中的成員和小瓔的關係如下表。請問：根據附表內容，下列敘述何者正確？禮車1司機、舅舅、舅媽、小瓔的媽媽禮車2司機、表妹、阿姨、姨丈註：司機均為新郎的同學，因此沒有親屬關係</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>禮車1中有小瓔的直系血親0人、旁系血親2人、姻親1人</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>禮車1中有小瓔的直系血親1人、旁系血親1人、姻親1人</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>禮車2中有小瓔的直系血親0人、旁系血親1人、姻親2人</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>禮車2中有小瓔的直系血親1人、旁系血親1人、姻親1人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="姻親" id="q3" data-answer="C">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 3 題</span><h2>七上 3-3　姻親</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>安妮亞小時候爸爸和媽媽就離婚了，安妮亞跟爸爸一起住。去年，爸爸再婚，安妮亞家有了一個新媽媽，新媽媽也有一個小孩，現在安妮亞家共有四個人。請問：安妮亞的家庭是屬於哪種家庭生活模式或組成方式？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>隔代教養家庭</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>頂客家庭</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>重組家庭</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>跨國婚姻家庭。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血親與親等" id="q4" data-answer="A">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 4 題</span><h2>七上 3-2　血親與親等</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>洛伊德的爸爸在中國工作，兩個月回來臺灣一次，洛伊德和媽媽每天透過視訊和爸爸聯絡。請問：洛伊德的家庭是屬於哪種家庭生活模式或組成方式？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>兩地家庭</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>單親家庭</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>重組家庭</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>折衷家庭。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血親與親等" id="q5" data-answer="A">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 5 題</span><h2>七上 3-2　血親與親等</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>「月圓，人團圓」小瓔的親屬習慣在中秋節時團圓聚餐，當天聚餐的親屬有：祖父、父親、母親、伯父、伯母、堂哥、姑姑。請問：與小瓔沒有血親關係的親屬有幾人？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>1人</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>2人</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>3人</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>4人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="姻親" id="q6" data-answer="D">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 6 題</span><h2>七上 3-3　姻親</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>星期天，小瓔的阿姨在醫院生下一名男孩，小瓔和外婆、媽媽去醫院探望阿姨。聽姨丈說，阿姨在生產過程中很辛苦，會在醫院休息三天。由於姨丈在外縣市上班，工作忙碌，未來阿姨會回娘家坐月子。坐月子是傳統的華人習俗，其目的班級：為了讓產婦在產後可以得到妥善照顧。請問：依據上述內容，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>小瓔的阿姨生下一名男孩傳承家族的血緣是家庭的保護與照顧功能</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>小瓔和外婆屬於旁系血親的親屬關係</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>小瓔的阿姨在上述情境中，受到家庭經濟方面的協助</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>小瓔了解到華人有產婦坐月子的習俗，是學習社會化的過程。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭功能" id="q7" data-answer="D">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 7 題</span><h2>七上 3-5　家庭功能</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>媽媽們每年各項收入金額單位：美元社交服務專員（規畫暑廚師（準備三餐）7,935 9,492期活動）私人司機（載送子5,300理髮師（剪頭髮）339女）教師／家教（課業8,200個人助理（跑腿購物）1,868輔導）兒童照護員（照顧24,648會計員（家庭財務管理）693子女）女僕兼家管（打掃）5,707室內設計師（居家布置）857總計65,039許多全職媽媽每天忙著照顧小孩、煮飯燒菜、整理家務，但幾乎都沒領酬勞。假如這些勞務能支薪，你有想過可能值多少錢嗎？上表是美國保險網站Insure.com分析，美國的全職媽媽全年家務勞動工作，若依據部分行業薪資數據，應該可達6.5萬美元（約新臺幣188.5萬元）。請問：依據上述內容，下列敘述正確的有哪幾項？(甲)家務勞動應該是有價值的(乙)全職媽媽在家庭上貢獻頗多(丙)全職媽媽在家裡的休閒時間很少(丁)全職媽媽沒有外出工作，應該仍有經濟自主權</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>甲乙</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>乙丙丁</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>甲乙丙丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="親屬間的權利與義務" id="q8" data-answer="B">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 8 題</span><h2>七上 3-4　親屬間的權利與義務</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>下表是《民法》親屬編修正前與修正後的比較表，請依據平權家庭的概念，思考下列法律修正的理由何者較不適合？有關民法親屬編修正項目修正理由修正前的規定修正後的規定以夫之住所為住所由夫妻雙方協議</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>性別平權主子女姓氏子女從父姓由父母雙方協議之</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>兒童人權未成年子女由父母共同行使負由父行使之</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>兒童人權親權擔當父母對教養子女之間意見不一致時，以子女的</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>兒童人權最佳利益作為考量</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭暴力與保護令" id="q9" data-answer="D">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 9 題</span><h2>七上 3-9　家庭暴力與保護令</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>衛福部人員表示，近年家暴數增加，一方面是政府努力宣導，讓大眾知道家暴可以求助；另一方面修法增加責任通報人員。請問：部分人員對於家庭暴力事件有責任依法通報，其所依據的法律應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>《民法》</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>《性別平等教育法》</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>《兒童及少年福利與權益保障法》</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>《家庭暴力防治法》。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭暴力與保護令" id="q10" data-answer="D">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 10 題</span><h2>七上 3-9　家庭暴力與保護令</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>根據防治家庭暴力概念判斷，有關家庭暴力的概念與防治管道，下列敘述何者說法最正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>女性家庭地位提高是發生家暴主因</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>遭同居的親密伴侶施暴不列入家暴案件統計</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>家暴受害者可以請求警察局核發保護令</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>受害者可撥打110或113專線求助。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="親屬間的權利與義務" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 11 題</span><h2>七上 3-4　親屬間的權利與義務</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>政府希望試辦「以房養老」政策，協助有房屋卻沒有現金的近貧老人，可以用房屋換取生活所需的現金。由上述可知，政府「以房養老」是在協助家庭的何項功能？(Ａ)保護與照顧功能(Ｂ)生育功能(Ｃ)教育功能(Ｄ)經濟功能。</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>保護與照顧功能</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>生育功能</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>教育功能</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>經濟功能。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="姻親" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 12 題</span><h2>七上 3-3　姻親</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>隔壁的汪奶奶前來拜訪，看到旺豪正在掃地，而有了附圖中的對話。對話內容顯示的意義應與下列何者最相關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>現代社會女性地位高於男性</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>傳統家庭教育功能已經消失</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>個人的社會化過程深受家庭成員的影響</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>社會變遷造成倫理觀念崩壞.</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭型態" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 13 題</span><h2>七上 3-6　家庭型態</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>小真與小宇是國中同學，20年後兩人還成為姻親。請問：上述小真與小宇兩人關係的轉變，最有可能是發生了下列何事？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>小真與小宇兩人結為夫妻</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>小宇的哥哥與小真的姊姊結婚</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>小真與小宇的哥哥結婚</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>小宇的媽媽收養小真。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血親與親等" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 14 題</span><h2>七上 3-2　血親與親等</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>力豪慢跑時遇到了三位親戚，相遇地點如圖所示。若力豪與這三位親戚相遇的先後順序為直系血親、姻親、旁系血親，則他的慢跑路線最可能為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="配偶與婚姻" id="q15" data-answer="A">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 15 題</span><h2>七上 3-1　配偶與婚姻</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>新婚的阿清和依玲，預計明年為家裡添一個小寶寶，婚後他倆與阿清的大哥、大嫂、公婆住一起。下列相關敘述何者正確？(甲)阿清和依玲互為配偶(乙)依玲與阿清的大嫂互為妯娌(丙)他們組成的家庭型態為擴展家庭(丁)依玲和阿清的父母是直系血親</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>乙丙丁</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>甲丙丁</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>甲乙丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血親與親等" id="q16" data-answer="C">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 16 題</span><h2>七上 3-2　血親與親等</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>年節到來，卉美寄賀年卡到四個親戚家拜年，於賀年卡內文中問候親戚家的每位成員，內文如下表所示。依照內容判斷，哪一個親戚家較可能屬於折衷家庭的家庭型態？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>期待大姨丈、二姨丈再陪我玩桌遊喔</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>祝福爺爺、奶奶和小姑姑平安健康</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>麻煩舅舅幫我向外婆、舅媽、表弟問好。</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>歡迎大伯、嬸嬸、表叔和堂妹來看花燈</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭型態" id="q17" data-answer="B">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 17 題</span><h2>七上 3-6　家庭型態</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>國中生家茜是新住民之子，母親來自越南，父親生前務農，但在家茜國中八年級時病逝，母親目前在工廠從事代工，母女生計全靠媽媽微薄的薪水和之前的存款，她期許自己一定要考上公立高中，減輕母親負擔。請問：依畫線的部分，反映出現代家庭的何種變遷？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>家庭成員的減少</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>家庭勞動力的改變</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>工作環境的改變</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>婚姻觀念的轉變。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭型態" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 18 題</span><h2>七上 3-6　家庭型態</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>「收養」是指透過法律程序建立的親子關係，依我國(甲)法規定，若要收養必須向(乙)提出聲請。請問：上述中(甲)、(乙)依序應填入何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>《憲法》、法院</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>《憲法》、警察局</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>《民法》、警察局</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>《民法》、法院。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="配偶與婚姻" id="q19" data-answer="C">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 19 題</span><h2>七上 3-1　配偶與婚姻</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>女老師小真與影視紅星翔志結婚五年，育有一名3歲的兒子豆豆。翔志私生活複雜，經常徹夜不歸，還疑似有外遇。經過慎重考慮，身心俱疲的小真決定與翔志離婚，兩人近期為了爭取豆豆的撫養權對簿公堂。翔志主張自己收入比小真優渥，足以給豆豆豐衣足食的生活，然而法官最終將豆豆的親權判給小真。請問：下列何者最可能是法官判決的考量？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>翔志的演藝事業並非穩定的收入來源</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>幼兒與母親同住對於身心發展較有幫助</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>評估過往紀錄，考量豆豆之最佳利益</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>小真身為老師，具有較高的社會地位。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="配偶與婚姻" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 20 題</span><h2>七上 3-1　配偶與婚姻</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>基於性別平權的精神，下列關於家務勞動的敘述，何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>夫妻要共同分擔家務工作</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>夫妻各依其經濟能力共同分擔生活</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>夫妻之間不論是否外出工作，在家都有相等的經濟自主權</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>從事家事勞動者沒有自由使用家庭收入的權利。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="親屬間的權利與義務" id="q21" data-answer="C">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 21 題</span><h2>七上 3-4　親屬間的權利與義務</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>小米剛出生就被母親棄養，是在社工人員和育幼機構的幫助下才順利長大成人，而依我國(甲)法，子女若有被父母遺棄的情形，可向(乙)請求免除或減輕對父母的扶養義務。上文(甲)、(乙)依序應填入何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="配偶與婚姻" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 22 題</span><h2>七上 3-1　配偶與婚姻</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>阿凱的老婆即將臨盆，為了能在孩子出生後全心全意的照顧，阿凱開始研究我國有關「育嬰假」的法律規定。下列關於「育嬰假」的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>規定於《性別平等教育法》中</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>只有女性才可以請育嬰假</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>員工任職滿6個月後，在子女滿5歲前都可以申請</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>育嬰假的制定可以幫助提高生育率。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q23" data-answer="B">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 23 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>現代家庭結構改變，但現有已建住宅無法兼顧多元家庭型態需要，促成了合作住宅概念的興起，一群人一起出資興建符合他們共同需求的社區住宅，彼此形成互助網，營造友善的居住環境，例如：提供銀髮族照護支援以分擔照顧者辛勞。請問：依照上文所述，合作住宅概念的興起應與下列何項因素最相關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>生育率提高使得人口年輕化</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>高齡少子社會影響家庭型態</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>經濟蕭條大幅衝擊勞動環境</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>婚姻制度隨著時代變遷崩解。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q24" data-answer="C">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 24 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>附表為快樂國政府對家庭類型的統計表（2016～2019年），由該統計表所顯示的趨勢來看，快樂國政府應該正視下列何項問題？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭功能" id="q25" data-answer="B">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 25 題</span><h2>七上 3-5　家庭功能</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>附圖中，這對父母提出的疑問，屬於下列何類議題？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>家務分工</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>性別刻板印象</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>性別歧視</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>人性尊嚴。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="親屬間的權利與義務" id="q26" data-answer="D">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 26 題</span><h2>七上 3-4　親屬間的權利與義務</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>俗語說：「細漢偷挽匏，大漢偷牽牛」，意思是縱容小孩子的小錯誤，會使其養成惡習，長大後會更為變本加厲。請問這是在強調家庭哪一項功能的重要性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>保護與照顧的功能</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>經濟的功能</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>生育的功能</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>教育的功能。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="親屬間的權利與義務" id="q27" data-answer="B">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 27 題</span><h2>七上 3-4　親屬間的權利與義務</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>基於家庭倫理及優生學的考量，我國《民法》規定具有近親關係的血親及姻親間不得結婚。根據上述內容判斷，下列何種組合若登記結婚，其婚姻最可能是有效的? </p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>愛美與哥哥的養子</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>文琪與舅媽的弟弟</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>曉華與伯父的兒子</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>英俊與姑姑的女兒。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="親屬間的權利與義務" id="q28" data-answer="D">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 28 題</span><h2>七上 3-4　親屬間的權利與義務</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>某電視劇劇情簡介：「阿吉與太太、兩個小孩與岳父母同住，太太努力工作賺錢，他則是請育嬰假在家照顧小孩、料理家務，面對這樣的人生，他該如何成為岳父母心目中好女婿？」根據上述劇情，請問：下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>劇情中的家庭型態屬於核心家庭</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>育嬰假規定於《民法》中</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>阿吉的父母認為「男主外、女主內」，所以反對他請育嬰假，這是一種「性別偏見」的觀念</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>劇情中的親屬關係有血親、配偶及姻親關係。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭型態" id="q29" data-answer="D">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 29 題</span><h2>七上 3-6　家庭型態</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>杰凱與靜雯結婚後依法收養了晶晶，後來靜雯懷孕，生下了亮亮。關於四人的親屬關係，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>杰凱與靜雯結婚，兩人為法定血親</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>靜雯是晶晶的繼母，屬於姻親關係</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>晶晶和亮亮兩人之間屬於姻親關係</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>晶晶和杰凱兩人屬於擬制血親。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血親與親等" id="q30" data-answer="C">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 30 題</span><h2>七上 3-2　血親與親等</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>右圖為小皓家的親屬關係示意圖，他和爸爸都一樣是家中的獨子，請問：從此圖中看不到哪一種親屬關係？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>配偶</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>直系血親</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>旁系血親</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>姻親。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭型態" id="q31" data-answer="A">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 31 題</span><h2>七上 3-6　家庭型態</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>右圖是甲、乙、丙三個國家關於人口的部分資料。圖中內容顯示，丙國數值與甲、乙二國的差距隨時間逐漸擴大，關於丙國的此種現象，下列何項政策的影響程度最高？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>規畫全面的公共托育政策</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>修改法規延後退休年齡</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>推動長期老人居家護理服務</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>夫妻協商決定子女住所。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭暴力與保護令" id="q32" data-answer="D">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 32 題</span><h2>七上 3-9　家庭暴力與保護令</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>新聞報導：桃園市一名6歲男童疑遭吳姓母親、彭姓繼父以管教為理由，徒手或拿木棍毆打男童，導致男童頭部重傷、手腳骨折，昏迷被送往醫院急救，男童在加護病房2個月，仍不幸死亡，檢察官朝家暴重傷害致死罪嫌，追究吳女、彭男的罪責。根據上述新聞，請問：下列敘述何者有誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>新聞中所提及的家庭生活模式為重組家庭</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>家庭暴力的保護令必須由男童的親屬聲請</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>家暴的被害人除了家庭成員外，亦包括離婚的夫妻</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>家庭暴力是家務事，不需考量「法入家門」的觀念。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="配偶與婚姻" id="q33" data-answer="B">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 33 題</span><h2>七上 3-1　配偶與婚姻</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>政府試著透過修法推動「配偶間」、「親子間」、「手足間」的面向來落實家庭平權關係，下列是我國《民法》家庭平權的相關規定，何者能同時落實「配偶間」及「親子間」面向的平權精神？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>兄弟姐妹對於扶養父母須共同負擔平等的義務</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>夫妻離婚後的親權行使依子女的最佳利益決定</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>兄弟姐妹間不分性別享有平等繼承遺產的權利</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>夫妻姓氏對「妻冠夫姓」改為各自保有其姓氏。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q34" data-answer="A">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 34 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>台北市政府成立社區照顧關懷據點，由有意願的村里辦公處及民間團體參與設置，邀請當地民眾擔任志工，提供老人關懷訪視服務，並視當地需求，提供餐飲服務或辦理健康促進活動，希望透過在地化的社區照顧，使老人留在熟悉的環境中生活，同時提供家庭照顧者獲喘息的機會，以減輕家庭負擔。上述內容提及政府此項政策的實施，主要目的為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>因應家庭型態改變，彌補家庭功能不足</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>均衡家庭勞務分工，落實家庭平權</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>補助外籍看護津貼，減輕家庭經濟負擔</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>防治家庭暴力問題，限制行使親權。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q35" data-answer="D">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 35 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>新聞報導：「政府修法自2021年7月1日起，育嬰留職停薪津貼由6成薪調高至8成薪，另外放寬規定，夫妻可以同時申請育嬰留職停薪，並請領育嬰留停薪津貼。」根據上述新聞判斷，政府修訂此法，最可能與下列何種社會變遷的趨勢有關？</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭功能" id="q36" data-answer="B">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 36 題</span><h2>七上 3-5　家庭功能</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>剛開學，7年某班導師請同學們在課堂做簡短的自我介紹。請根據四位同學對家中成員的說明判斷，何人對其家庭型態或模式的敘述是錯誤的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>浩誠我和爸爸、媽媽住在一起，還有一個很黏人的弟弟，我的家是核心家庭。</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>雨揚我暑假和媽媽一起飛往美國住兩個月，由於爸爸在那邊工作忙碌，無法常回國團聚，我的家是單親家庭。</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>俊憲我的爸爸是印尼人，媽媽是臺灣人，我除了國語還會說印尼話，我的家是新住民家庭。</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>欣穎我和外婆的感情很好，因為我是她一手帶大的，爸媽只有過年才能回家團聚，我的家是隔代教養家庭。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="家庭功能" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 37 題</span><h2>七上 3-5　家庭功能</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>小臻某天下班回到家，和媽媽對話的部分內容如下：媽媽：你明天下班後，開車去這個地址接你大伯的兒子史帝芬，他從美國回來已隔離檢疫期滿。小臻：我曾經看過史帝芬嗎？我應該怎麼稱呼他？根據對話的內容，以及我國《民法》中的親屬關係判斷，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>媽媽回答小臻提問的稱呼是表哥</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>小臻和史帝芬之間屬於直系血親關係</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>圖中的人物皆因血緣而形成親屬</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>媽媽與史帝芬之間屬於姻親關係。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血親與親等" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 38 題</span><h2>七上 3-2　血親與親等</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>右圖是小德為家族旅行所規畫的房間分配情況。若小德的房間兩旁，分別都住了自己的直系血親，根據圖中內容判斷，她最可能是住在哪一個房間? </p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="血親與親等" id="q39" data-answer="B">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 39 題</span><h2>七上 3-2　血親與親等</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>右圖為小莉上歷史課西漢時代「外戚干政」所畫的歷史筆記，依圖上的內容，請問：西漢時代的「外戚」與皇帝在《民法》規定的親屬關係中為下列何種關係？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>直系血親</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>旁系血親</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>血親的配偶</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>配偶的血親的配偶。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="配偶與婚姻" id="q40" data-answer="C">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 40 題</span><h2>七上 3-1　配偶與婚姻</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>日本前天皇明仁與妻子美智子生下長子德仁、次子文仁和女兒清子，德仁與雅子結婚生下唯一的女兒愛子，文仁與紀子結婚生下長女真子、次女佳子及長子悠仁，德仁皇太子於2019年5月繼任天皇，雅子妃同時就任皇后。依日本《皇室典範》，日本皇室只有男性才可以繼承皇位，所以在2004年，日本政府開始著手修改法律，以允許女性可以繼承皇位為修法主要內容，但在文仁的妻子誕下兒子悠仁後，目前皇室的繼承順位為文仁為第一順位，悠仁為二順位，《皇室典範》修法暫緩。依據上文，請問：下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>愛子與悠仁是直系血親的親屬關係</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>日本皇室男女都享有繼承權</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>雅子與紀子是姻親的親屬關係</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>明仁與悠仁是旁系血親的親屬關係。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q41" data-answer="D">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 41 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>根據文章內容，文中曾經提及的家庭模式有下列哪些？(甲)頂客家庭(乙)單親家庭(丙)核心家庭(丁)重組家庭(戊)跨國婚姻家庭</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>甲丁戊</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>乙丁戊</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>甲乙丁</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>乙丙戊。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q42" data-answer="B">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 42 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 41 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-1-exam2/q41.png" alt="第 41 題題目"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>根據文章內容，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>武氏透過歸化的方式取得我國國籍</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>依據《性別平等教育法》，法院依孩子的最佳利益將孩子判給武氏撫養</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>武氏成立新住民關懷協會，展現公民追求社會正義的德性</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>武氏到工廠工作貼補家用是凸顯家庭經濟的功能。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q43" data-answer="C">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 43 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="context"><strong>題組（第 41～43 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-41-43.png" alt="第 41～43 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 41 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-1-exam2/q41.png" alt="第 41 題題目"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>依畫線的部分，反映出現代家庭的何種變遷？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>家庭成員的減少</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>家庭勞動力的改變</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>婚姻觀念的轉變</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>工作環境的改變。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q44" data-answer="D">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 44 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>根據(甲)圖的內容，試推論我國政府最可能提出下列哪項政策來減緩圖中人口趨勢？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>延長退休年齡以增加人力</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>免除家暴子女扶養義務</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>發放敬老津貼及老人福利</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>發放生育津貼與育兒補助。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="少子化與高齡化" id="q45" data-answer="A">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 111 上 七年級第二次段考 第 45 題</span><h2>七上 3-7　少子化與高齡化</h2></div></div>
+  <div class="context"><strong>題組（第 44～45 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-44-45.png" alt="第 44～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>根據(乙)圖的內容，面對國家未來的發展趨勢，請判斷政府最有可能採取何種政策較能立即有效解決工作年齡人口的壓力？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>政府投入經費建立長期照護制度</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>廣設公共托育中心以減輕年輕人的壓力</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>落實性別平等，推動家庭平權觀念</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>宣導兩個孩子不算少，三個孩子會更好。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 上 七年級第二次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 七上第二次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 七上第二次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
