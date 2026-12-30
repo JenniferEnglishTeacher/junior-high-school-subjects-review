@@ -23,6 +23,7 @@
 - 英文｜英文錯題，依單字、文法分類（4 題）：`english/wrong-questions.html`
 - 英文｜英文複習講義 單字與文法（10 題，答案除第 18 題外為本站自行解題）：`english/practice/review-p4.html`
 - 生物（自然）｜生物錯題，依章節概念分類（66 題，依章節分類）：`biology/wrong-questions.html`
+- 地科｜地科錯題，依章節概念分類（16 題，5 章：太陽系、四季、月相、日食與月食、潮汐；每章附重點整理表，每題附引導提問與詳解）：`earth-science/wrong-questions.html`。地科章節頁的錯題由這一頁和 `chapter-data/earth-science/wrong-cards.html` 一起提供。
 - 國中生物練習卷｜七年級各節、各章與全冊練習卷（15 份、284 題）：`biology/practice/index.html`；數學的在 `math/practice/index.html`。題目用 `chapter-data/<科>/chapters.json` 的 `practice` 接到章節頁。
 - 國中地科練習卷｜九上第三次段考範圍（1 份、25 題）：`earth-science/practice/index.html`。
 - 國中國文練習卷｜七上、九上第七至九課與八年級全冊（8 份、178 題）：`chinese/practice/index.html`。

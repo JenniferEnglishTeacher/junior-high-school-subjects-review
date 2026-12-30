@@ -309,6 +309,19 @@ class Wrong:
                      str(g) if g else guide_html(guides.get(qid)), a.h2.get_text(strip=True) if a.h2 else '')
 
 
+class WrongMulti(Wrong):
+    """錯題來自好幾個檔案（地科：自己的錯題頁＋理化、地理錯題中屬於地科的題目）"""
+    def __init__(self, paths):
+        self.parts = [Wrong(p) for p in paths]
+        self.q = {}
+        for x in self.parts:
+            assert not set(self.q) & set(x.q), '錯題編號重複'
+            self.q.update(x.q)
+
+    def card(self, qid, guides, seen):
+        return next(x for x in self.parts if qid in x.q).card(qid, guides, seen)
+
+
 class ExamPaper(Wrong):
     """整份段考卷、總複習卷的網頁（題目格式和錯題頁相同）。編號：civics/grade-9/second-midterm-renai113.html#q3"""
     kind = 'exam'
@@ -454,7 +467,7 @@ def build(sub, do_verify=False):
         if i in ok and ok[i]['author'].replace(' ', '') not in names:
             warn(f'影片 {i} 的頻道「{ok[i]["author"]}」和 channels.json 的名稱不同，請確認')
     past = Past(M['past']) if M.get('past') else None
-    wrong = (WrongChinese if M.get('wrong_type') == 'chinese' else Wrong)(M['wrong']) if M.get('wrong') else None
+    wrong = (WrongChinese if M.get('wrong_type') == 'chinese' else WrongMulti if isinstance(M['wrong'], list) else Wrong)(M['wrong']) if M.get('wrong') else None
     mock = Mock()
     six = M.get('layout') == 'math6'
     prac = Practice(M['practice']) if M.get('practice') else None
@@ -497,7 +510,7 @@ def build(sub, do_verify=False):
         used_r |= set(c.get('practice', []))
         X = [x.partition('#')[::2] for x in dict.fromkeys(c.get('exam', []))]
         used_x |= set(X)
-        have = {stem_key(wrong.q[w]) for w in W} if X and type(wrong) is Wrong else set()
+        have = {stem_key(wrong.q[w]) for w in W} if X and isinstance(wrong, Wrong) else set()
         X = [(p, q) for p, q in X if stem_key(exams[p].q[q]) not in have]  # 同一頁的錯題已經有的不重複放
         if six:
             quiz = ''

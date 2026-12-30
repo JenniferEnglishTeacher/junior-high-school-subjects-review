@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地科錯題互動測驗</title>
+<style>
+:root{--ink:#1f3a2c;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#4a8465;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#e8f2ec;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}.figure.q img{max-width:460px;margin:0 auto}</style></head><body>
+<a class="dashboard-link" href="../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>地科錯題</h1><p>依章節概念分類，共 16 題，每章開頭有重點整理表。每題選擇答案後立即顯示正確答案與詳解，作答完可下載錯題詳解 DOCX。</p><nav class="jump"><!--WB-NAV--><a href="#wb-es-solar">太陽系與八大行星（九上 7-1）</a><a href="#wb-es-seasons">地球公轉、四季與晝夜長短（九上 7-2）</a><a href="#wb-es-moon">月相與月球的運動（九上 7-3）</a><a href="#wb-es-eclipse">日食與月食（九上 7-3）</a><a href="#wb-es-tide">潮汐（九上 7-3）</a><!--/WB-NAV--></nav></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 16</span></div>
+<main>
+<!-- WRONG-BANK:START（自動產生：改 wrong-bank/*.json 後執行 tools/build_wrong_bank.py） -->
+<section class="sec-head" id="wb-es-solar"><h3>1. 太陽系與八大行星（九上 7-1）</h3><p>2 題</p><p class="kw">關鍵字：類地行星、類木行星、小行星帶、水星最小、木星最大</p><div class="summary"><h4>📊 八大行星分兩類</h4><div class="table-wrap"><table><tr><th></th><th>類地行星</th><th>類木行星</th></tr><tr><td>成員</td><td>水星、金星、地球、火星</td><td>木星、土星、天王星、海王星</td></tr><tr><td>體積、質量</td><td>小</td><td>大</td></tr><tr><td>密度</td><td>大（岩石）</td><td>小（氣體為主）</td></tr><tr><td>記一記</td><td>水星的體積、質量都最小</td><td>木星的體積、質量都最大，土星第二</td></tr></table></div><h4>📊 太陽系的其他成員</h4><div class="table-wrap"><table><tr><th>天體</th><th>重點</th></tr><tr><td>小行星</td><td>多在火星和木星軌道之間的小行星帶</td></tr><tr><td>彗星</td><td>冰和塵埃組成，靠近太陽時有彗尾，彗尾背向太陽</td></tr><tr><td>衛星</td><td>繞著行星轉，如月球</td></tr><tr><td>矮行星</td><td>如冥王星、穀神星</td></tr></table></div></div></section>
+<article class="card" id="w53d-es1" data-answer="A" data-week="2026-W53" data-chapter="太陽系與八大行星（九上 7-1）">
+  <div class="q-head"><span class="num">01</span><div><span class="source">九上地科三段範圍(1) 12/29・第8題・📅 2026-W53</span><h2>小行星帶的天體</h2></div></div>
+  <p class="stem">小行星帶內的天體主要為何者？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;「小行星帶」這個名字告訴我們什麼？&quot;, [&quot;很多小行星分布的地帶&quot;, &quot;很小的行星有一條帶子&quot;], 0, &quot;直接看名字。&quot;, &quot;主要是小行星&quot;], [&quot;小行星帶在哪兩顆行星之間？&quot;, [&quot;火星和木星&quot;, &quot;地球和火星&quot;], 0, &quot;在類地行星和類木行星的中間。&quot;, &quot;火星、木星之間 → 選 (A)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es1" value="A"><span class="letter">A</span><span>小行星</span></label><label class="option"><input type="radio" name="w53d-es1" value="B"><span class="letter">B</span><span>彗星</span></label><label class="option"><input type="radio" name="w53d-es1" value="C"><span class="letter">C</span><span>衛星</span></label><label class="option"><input type="radio" name="w53d-es1" value="D"><span class="letter">D</span><span>矮行星</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>小行星帶在火星和木星的軌道之間，是眾多小行星繞太陽公轉的地方，所以主要的天體是小行星，選 (A)。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：「如其名」。小行星帶＝小行星聚集的地帶。小行星帶裡只有穀神星被列為矮行星，不是主要的天體。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53d-es2" data-answer="B" data-week="2026-W53" data-chapter="太陽系與八大行星（九上 7-1）">
+  <div class="q-head"><span class="num">02</span><div><span class="source">九上地科三段範圍(1) 12/29・第12題・📅 2026-W53</span><h2>質量最小的行星</h2></div></div>
+  <p class="stem">下列為太陽系的行星，請問哪一顆行星的質量最小？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;天王星是類地行星還是類木行星？&quot;, [&quot;類木行星&quot;, &quot;類地行星&quot;], 0, &quot;木、土、天王、海王是一組。&quot;, &quot;類木行星，體積和質量都大 → 不選 (A)&quot;], [&quot;水星、金星、火星都是哪一類？&quot;, [&quot;類地行星&quot;, &quot;類木行星&quot;], 0, &quot;離太陽比較近的四顆。&quot;, &quot;類地行星，比較小&quot;], [&quot;離太陽最近、體積也最小的是哪一顆？&quot;, [&quot;水星&quot;, &quot;火星&quot;], 0, &quot;大小順序：水＜火＜金＜地。&quot;, &quot;水星的質量也最小，選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es2" value="A"><span class="letter">A</span><span>天王星</span></label><label class="option"><input type="radio" name="w53d-es2" value="B"><span class="letter">B</span><span>水星</span></label><label class="option"><input type="radio" name="w53d-es2" value="C"><span class="letter">C</span><span>金星</span></label><label class="option"><input type="radio" name="w53d-es2" value="D"><span class="letter">D</span><span>火星</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>八大行星中，水星的體積和質量都最小，選 (B)。天王星是類木行星，質量約是地球的 14.5 倍，是這四個選項裡最大的。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：水星「體積＋質量最小」。類地行星（水、金、地、火）小而重（密度大）；類木行星（木、土、天王、海王）大而輕（密度小），但是質量都比類地行星大。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="wb-es-seasons"><h3>2. 地球公轉、四季與晝夜長短（九上 7-2）</h3><p>6 題</p><p class="kw">關鍵字：地軸傾斜23.5°、夏至、冬至、春分、秋分、太陽直射、影子長短</p><div class="summary"><h4>📊 四個節氣（以臺灣為準）</h4><div class="table-wrap"><table><tr><th>日子</th><th>太陽直射</th><th>北半球晝夜</th><th>正午太陽、影子</th></tr><tr><td>春分 3/21</td><td>赤道</td><td>等長</td><td>中間</td></tr><tr><td>夏至 6/21</td><td>北回歸線</td><td>晝最長</td><td>最高、影子最短</td></tr><tr><td>秋分 9/23</td><td>赤道</td><td>等長</td><td>中間</td></tr><tr><td>冬至 12/22</td><td>南回歸線</td><td>夜最長</td><td>最低、影子最長</td></tr></table></div><h4>📊 看圖判斷的步驟</h4><div class="table-wrap"><table><tr><th>要判斷</th><th>看哪裡</th></tr><tr><td>是夏至還是冬至</td><td>北極端朝向太陽＝夏至；背向太陽＝冬至</td></tr><tr><td>晝夜哪個長</td><td>看整條緯線亮的部分長，還是暗的部分長</td></tr><tr><td>一年有幾天</td><td>最高點、最低點各 1 天；中間的位置 2 天</td></tr><tr><td>四季明不明顯</td><td>赤道不明顯；中緯度四季分明</td></tr><tr><td>住在哪個半球</td><td>看得到北極星、正午太陽在南方＝北半球</td></tr></table></div></div></section>
+<article class="card" id="w53d-es3" data-answer="A" data-week="2026-W53" data-chapter="地球公轉、四季與晝夜長短（九上 7-2）">
+  <div class="q-head"><span class="num">03</span><div><span class="source">九上地科三段範圍(1) 12/29・題組2(1)・📅 2026-W53</span><h2>哪些地點晝長夜短</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-9.png" alt="地球晝夜分布圖：甲、乙在北緯45°，丙、丁在赤道，戊、己在南緯45°，陽光從左邊照來" loading="lazy"></div><div class="context"><p>附圖為某時刻地球上晝夜分布示意圖，灰色部分表示夜晚區域，甲、乙、丙、丁、戊、己為地球表面上六個不同地點。</p></div><p class="stem">哪些地點的白天比夜晚長？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;看圖，北極是靠近陽光還是背向陽光？&quot;, [&quot;靠近陽光&quot;, &quot;背向陽光&quot;], 0, &quot;看地軸上端往哪邊傾斜，陽光從左邊來。&quot;, &quot;北極向陽 → 太陽直射北半球&quot;], [&quot;這時候北半球的晝夜長短是？&quot;, [&quot;晝長夜短&quot;, &quot;晝短夜長&quot;], 0, &quot;直射哪個半球，那個半球就是夏天。&quot;, &quot;北半球白天比較長&quot;], [&quot;哪兩個地點在北半球？&quot;, [&quot;甲、乙&quot;, &quot;丙、丁&quot;, &quot;戊、己&quot;], 0, &quot;看北緯 45° 那條線。&quot;, &quot;甲、乙，選 (A)&quot;], [&quot;丙在赤道，它的晝夜長短是？&quot;, [&quot;全年晝夜等長&quot;, &quot;晝長夜短&quot;], 0, &quot;赤道那條線永遠一半亮、一半暗。&quot;, &quot;丙不是 → (B) 錯&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es3" value="A"><span class="letter">A</span><span>甲、乙</span></label><label class="option"><input type="radio" name="w53d-es3" value="B"><span class="letter">B</span><span>甲、丙</span></label><label class="option"><input type="radio" name="w53d-es3" value="C"><span class="letter">C</span><span>丙、己</span></label><label class="option"><input type="radio" name="w53d-es3" value="D"><span class="letter">D</span><span>丁、己</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p>圖中北極向陽光那一邊傾斜，太陽直射北半球，所以北半球晝長夜短、南半球晝短夜長。甲、乙都在北緯 45°，白天比夜晚長，選 (A)。丙、丁在赤道，全年晝夜等長；戊、己在南緯 45°，晝短夜長。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：「太陽直射北半球」。看「整條緯線」亮的部分比較長還是暗的部分比較長，不是看那一點現在是白天還是晚上。乙現在在暗面，但它和甲同一條緯線，晝夜長短一樣。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53d-es4" data-answer="D" data-week="2026-W53" data-chapter="地球公轉、四季與晝夜長短（九上 7-2）">
+  <div class="q-head"><span class="num">04</span><div><span class="source">九上地科三段範圍(1) 12/29・題組2(2)・📅 2026-W53</span><h2>四季變化不明顯的地點</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-9.png" alt="地球晝夜分布圖：甲、乙在北緯45°，丙、丁在赤道，戊、己在南緯45°，陽光從左邊照來" loading="lazy"></div><div class="context"><p>附圖為某時刻地球上晝夜分布示意圖，灰色部分表示夜晚區域，甲、乙、丙、丁、戊、己為地球表面上六個不同地點。</p></div><p class="stem">若僅考慮太陽照射角度的影響，下列哪些地點的四季變化比較不明顯？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;四季的冷熱主要和什麼有關？&quot;, [&quot;太陽照射的角度&quot;, &quot;地球離太陽的遠近&quot;], 0, &quot;直射比斜射熱。&quot;, &quot;看照射角度變化大不大&quot;], [&quot;哪個緯度的照射角度，一年中變化最小？&quot;, [&quot;赤道&quot;, &quot;緯度 45°&quot;], 0, &quot;太陽直射點在南、北回歸線之間來回移動。&quot;, &quot;赤道附近一直都接近直射&quot;], [&quot;哪兩個地點在赤道上？&quot;, [&quot;丙、丁&quot;, &quot;乙、己&quot;], 0, &quot;看圖上標「赤道」的那條線。&quot;, &quot;丙、丁，選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es4" value="A"><span class="letter">A</span><span>甲、戊</span></label><label class="option"><input type="radio" name="w53d-es4" value="B"><span class="letter">B</span><span>乙、己</span></label><label class="option"><input type="radio" name="w53d-es4" value="C"><span class="letter">C</span><span>戊、己</span></label><label class="option"><input type="radio" name="w53d-es4" value="D"><span class="letter">D</span><span>丙、丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>丙、丁在赤道，一年中正午太陽的仰角都很高（最低也有 66.5°），照射角度變化小，所以四季不明顯，選 (D)。甲、乙、戊、己在南、北緯 45°，照射角度變化大（47°），四季分明。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：「太陽照射角度變化較小」。赤道→四季如夏、變化小；中緯度→四季分明。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53d-es5" data-answer="D" data-week="2026-W53" data-chapter="地球公轉、四季與晝夜長短（九上 7-2）">
+  <div class="q-head"><span class="num">05</span><div><span class="source">九上地科三段範圍(1) 12/29・題組3(1)・📅 2026-W53</span><h2>正午太陽位於 Z 點的那一天</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-11.png" alt="圖(一)：正午太陽位置 X、Y、Z，都在南方天空，X 最高、Z 最低，北極星在北方" loading="lazy"></div><div class="context"><p>圖(一)為波波一年來持續在正午時間觀察太陽在天空中位置的示意圖。他發現在 X 點時身影長度最短（影長小於身長），在 Y 點時身影長為身長的一半，在 Z 點時身影長度最長（影長大於身長）。〔94.基測Ⅱ〕</p></div><p class="stem">如圖(一)所示，若當天正午的太陽位於 Z 點時，則下列敘述何者正確？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;影子最長，表示正午的太陽在天空中？&quot;, [&quot;最低&quot;, &quot;最高&quot;], 0, &quot;太陽越低，影子越長。&quot;, &quot;Z 是最低的位置&quot;], [&quot;在北半球，正午太陽最低的是哪一天？&quot;, [&quot;夏至&quot;, &quot;春分&quot;, &quot;冬至&quot;], 2, &quot;冬天的太陽比較斜。&quot;, &quot;Z＝冬至&quot;], [&quot;冬至的晝夜長短是？&quot;, [&quot;晝短夜長&quot;, &quot;晝長夜短&quot;, &quot;晝夜等長&quot;], 0, &quot;冬天天黑得早。&quot;, &quot;(A)、(B) 都錯&quot;], [&quot;太陽一年來回一次，走到最低點有幾天？&quot;, [&quot;一天&quot;, &quot;兩天&quot;], 0, &quot;最高點、最低點是「折返點」，只到一次；中間會經過兩次。&quot;, &quot;一天，選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es5" value="A"><span class="letter">A</span><span>當天白晝較黑夜長</span></label><label class="option"><input type="radio" name="w53d-es5" value="B"><span class="letter">B</span><span>當天白晝與黑夜等長</span></label><label class="option"><input type="radio" name="w53d-es5" value="C"><span class="letter">C</span><span>一年中太陽會有兩天位於此點</span></label><label class="option"><input type="radio" name="w53d-es5" value="D"><span class="letter">D</span><span>一年中太陽會有一天位於此點</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>Z 點是一年中正午太陽最低、影子最長的位置，就是冬至。冬至一年只有一天，選 (D)。冬至當天晝短夜長，所以 (A)、(B) 都錯。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：(A)(B) 都要改成「白晝較黑夜短」；一年中只有「冬至正午」在此點。最高點 X（夏至）和最低點 Z（冬至）一年各一天；中間的 Y（春分、秋分）一年有兩天。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53d-es6" data-answer="B" data-week="2026-W53" data-chapter="地球公轉、四季與晝夜長短（九上 7-2）">
+  <div class="q-head"><span class="num">06</span><div><span class="source">九上地科三段範圍(1) 12/29・題組3(2)・📅 2026-W53</span><h2>波波住在哪裡</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-11.png" alt="圖(一)：正午太陽位置 X、Y、Z，都在南方天空，X 最高、Z 最低，北極星在北方" loading="lazy"></div><div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-12.png" alt="圖(二)：世界地圖，甲在北半球中高緯度，乙在北回歸線附近，丙在澳洲，丁在南美洲" loading="lazy"></div><div class="context"><p>圖(一)為波波一年來持續在正午時間觀察太陽在天空中位置的示意圖。他發現在 X 點時身影長度最短（影長小於身長），在 Y 點時身影長為身長的一半，在 Z 點時身影長度最長（影長大於身長）。〔94.基測Ⅱ〕</p></div><p class="stem">如圖(二)所示，下列何處可能為波波居住的位置？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;圖(一)看得到北極星，波波在哪個半球？&quot;, [&quot;北半球&quot;, &quot;南半球&quot;], 0, &quot;南半球看不到北極星。&quot;, &quot;北半球 → 剩甲、乙&quot;], [&quot;X 點是正午太陽最高的一天，在北半球是哪一天？&quot;, [&quot;夏至&quot;, &quot;冬至&quot;], 0, &quot;夏天的太陽最高。&quot;, &quot;X＝夏至&quot;], [&quot;夏至時陽光直射哪裡？&quot;, [&quot;北回歸線&quot;, &quot;赤道&quot;, &quot;南回歸線&quot;], 0, &quot;北緯 23.5°。&quot;, &quot;直射北回歸線&quot;], [&quot;X 點幾乎在頭頂正上方，波波住在哪裡附近？&quot;, [&quot;北回歸線附近的乙&quot;, &quot;緯度比較高的甲&quot;], 0, &quot;直射的地方，太陽才會在頭頂。&quot;, &quot;乙，選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es6" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="w53d-es6" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="w53d-es6" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="w53d-es6" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>圖(一)看得到北極星，而且正午太陽都在南方，所以波波在北半球，丙（澳洲）、丁（南美洲）不對。X 點（夏至）時太陽幾乎在頭頂正上方、影子最短，表示住在北回歸線附近，就是乙，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：「夏至 北回歸線 陽光直射」。先用北極星判斷半球，再用夏至的太陽高度判斷緯度：接近頭頂→北回歸線附近；緯度越高，太陽越低。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53d-es7" data-answer="C" data-week="2026-W53" data-chapter="地球公轉、四季與晝夜長短（九上 7-2）">
+  <div class="q-head"><span class="num">07</span><div><span class="source">九上地科三段範圍(1) 12/29・題組5(1)・📅 2026-W53</span><h2>由甲公轉到丙的晝夜變化</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-14.png" alt="地球公轉示意圖：甲、乙、丙、丁四個位置和公轉方向" loading="lazy"></div><div class="context"><p>如圖是地球公轉的示意圖，甲、乙、丙、丁可能是春分、夏至、秋分、冬至這四天，地球在公轉軌道上的位置（圖中未依順序排列）。</p></div><p class="stem">由圖中資料判斷，當地球由甲點公轉至丙點的過程中，在臺灣晝夜長短的變化如何？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;甲的位置，北極朝向太陽還是背向太陽？&quot;, [&quot;背向太陽&quot;, &quot;朝向太陽&quot;], 0, &quot;看甲的地軸上端往哪邊斜，太陽在右邊。&quot;, &quot;甲＝冬至&quot;], [&quot;丙的位置，北極朝向太陽還是背向太陽？&quot;, [&quot;背向太陽&quot;, &quot;朝向太陽&quot;], 1, &quot;太陽在丙的左邊。&quot;, &quot;丙＝夏至&quot;], [&quot;依照公轉方向，甲到丙中間經過哪一天？&quot;, [&quot;春分&quot;, &quot;秋分&quot;], 0, &quot;冬至之後是春天。&quot;, &quot;冬至→春分→夏至&quot;], [&quot;從冬至到夏至，臺灣的白天會？&quot;, [&quot;一直變長&quot;, &quot;先變長再變短&quot;], 0, &quot;冬至白天最短，夏至白天最長。&quot;, &quot;晝漸長、夜漸短，選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es7" value="A"><span class="letter">A</span><span>先晝漸長，夜漸短；再晝漸短，夜漸長</span></label><label class="option"><input type="radio" name="w53d-es7" value="B"><span class="letter">B</span><span>先晝漸短，夜漸長；再晝漸長，夜漸短</span></label><label class="option"><input type="radio" name="w53d-es7" value="C"><span class="letter">C</span><span>晝漸長，夜漸短</span></label><label class="option"><input type="radio" name="w53d-es7" value="D"><span class="letter">D</span><span>晝漸短，夜漸長</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>甲的北極背向太陽，是冬至；丙的北極朝向太陽，是夏至。公轉方向是 甲（冬至）→乙（春分）→丙（夏至）→丁（秋分）。從冬至到夏至，臺灣的白天一直變長、夜晚一直變短，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：甲冬至、乙春分、丙夏至、丁秋分。先看地軸：北極朝向太陽＝夏至，背向太陽＝冬至。冬至→夏至：晝漸長；夏至→冬至：晝漸短。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<article class="card" id="w53d-es8" data-answer="C" data-week="2026-W53" data-chapter="地球公轉、四季與晝夜長短（九上 7-2）">
+  <div class="q-head"><span class="num">08</span><div><span class="source">九上地科三段範圍(1) 12/29・題組5(2)・📅 2026-W53</span><h2>臺灣最熱時地球的位置</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-14.png" alt="地球公轉示意圖：甲、乙、丙、丁四個位置和公轉方向" loading="lazy"></div><div class="context"><p>如圖是地球公轉的示意圖，甲、乙、丙、丁可能是春分、夏至、秋分、冬至這四天，地球在公轉軌道上的位置（圖中未依順序排列）。</p></div><p class="stem">臺灣最熱的季節，是地球公轉至哪一位置附近？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;臺灣最熱是哪個季節？&quot;, [&quot;夏季&quot;, &quot;冬季&quot;], 0, &quot;七、八月。&quot;, &quot;找夏至的位置&quot;], [&quot;夏至時，地軸的北極端會？&quot;, [&quot;朝向太陽&quot;, &quot;背向太陽&quot;], 0, &quot;陽光直射北半球。&quot;, &quot;北極朝向太陽&quot;], [&quot;哪一個位置的北極端朝向太陽？&quot;, [&quot;丙&quot;, &quot;甲&quot;], 0, &quot;太陽在中間，看地軸上端往哪邊斜。&quot;, &quot;丙，選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es8" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="w53d-es8" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="w53d-es8" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="w53d-es8" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>臺灣在北半球，夏天最熱。丙的北極朝向太陽，陽光直射北回歸線，是夏至，選 (C)。甲是冬至，臺灣最冷的時候。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：丙＝夏至。季節看「北極有沒有朝向太陽」，不是看地球離太陽遠近。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="wb-es-moon"><h3>3. 月相與月球的運動（九上 7-3）</h3><p>4 題</p><p class="kw">關鍵字：新月、上弦月、滿月、下弦月、逆時鐘、東升西落</p><div class="summary"><h4>📊 四個月相</h4><div class="table-wrap"><table><tr><th>月相</th><th>農曆</th><th>亮哪一邊</th><th>升起→頭頂→落下</th></tr><tr><td>新月</td><td>初一</td><td>看不到</td><td>6 時→12 時→18 時</td></tr><tr><td>上弦月</td><td>初七、初八</td><td>西邊</td><td>12 時→18 時→24 時</td></tr><tr><td>滿月</td><td>十五</td><td>全亮</td><td>18 時→24 時→6 時</td></tr><tr><td>下弦月</td><td>22、23 日</td><td>東邊</td><td>24 時→6 時→12 時</td></tr></table></div><h4>📊 看圖判斷的步驟</h4><div class="table-wrap"><table><tr><th>步驟</th><th>做法</th></tr><tr><td>1. 找時間</td><td>面對太陽＝12 時，背對太陽＝24 時</td></tr><tr><td>2. 找方向</td><td>從北極上空看，地球逆時鐘自轉，轉過去的方向是東方</td></tr><tr><td>3. 找月相</td><td>日－月－地＝新月；日－地－月＝滿月</td></tr><tr><td>轉動方向</td><td>地球、月球的自轉和公轉都是逆時鐘</td></tr></table></div></div></section>
+<article class="card" id="w53d-es9" data-answer="D" data-week="2026-W53" data-chapter="月相與月球的運動（九上 7-3）">
+  <div class="q-head"><span class="num">09</span><div><span class="source">九上地科三段範圍(1) 12/29・第9題・📅 2026-W53</span><h2>月球自轉與公轉的方向</h2></div></div>
+  <p class="stem">從地球北極上空往下看地月系統，見月球轉動情形如何？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;從北極上空看，地球自轉是什麼方向？&quot;, [&quot;逆時鐘&quot;, &quot;順時鐘&quot;], 0, &quot;由西向東轉。&quot;, &quot;逆時鐘&quot;], [&quot;月球繞地球公轉是什麼方向？&quot;, [&quot;逆時鐘&quot;, &quot;順時鐘&quot;], 0, &quot;和地球自轉同方向。&quot;, &quot;逆時鐘&quot;], [&quot;月球自轉的方向呢？&quot;, [&quot;也是逆時鐘&quot;, &quot;是順時鐘&quot;], 0, &quot;月球永遠用同一面對著地球，自轉和公轉的方向、週期都一樣。&quot;, &quot;都是逆時鐘，選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es9" value="A"><span class="letter">A</span><span>自轉方向為順時鐘，公轉方向為逆時鐘</span></label><label class="option"><input type="radio" name="w53d-es9" value="B"><span class="letter">B</span><span>自轉方向為逆時鐘，公轉方向為順時鐘</span></label><label class="option"><input type="radio" name="w53d-es9" value="C"><span class="letter">C</span><span>自轉及公轉方向皆為順時鐘</span></label><label class="option"><input type="radio" name="w53d-es9" value="D"><span class="letter">D</span><span>自轉及公轉方向皆為逆時鐘</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>從北極上空往下看，地球的自轉、公轉，還有月球的自轉、公轉，全部都是逆時鐘方向，選 (D)。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：「背：月球與地球自轉、公轉方向相同」。從北極上空看，四個都是逆時鐘。</p><p class="adapted">考卷上原本選：B</p></div>
+</article>
+<article class="card" id="w53d-es10" data-answer="C" data-week="2026-W53" data-chapter="月相與月球的運動（九上 7-3）">
+  <div class="q-head"><span class="num">10</span><div><span class="source">九上地科三段範圍(1) 12/29・第19題・📅 2026-W53</span><h2>兩張月相照片相隔幾天</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-5.png" alt="圖(一)：甲照片東半邊亮，經過一段時間後，乙照片是滿月" loading="lazy"></div><div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-6.png" alt="圖(二)：太陽光從左邊來，月球在四個位置，地球自轉逆時鐘" loading="lazy"></div><p class="stem">某次出遊時，小明朝自己頭頂附近的天空拍攝得到甲照片，在 30 天內的某日舊地重遊，於同一地點朝自己頭頂附近的天空拍攝得到乙照片，兩張照片如圖(一)所示，其中白色部分是當時小明看到的月相。圖(二)是月球、地球與太陽光相對關係示意圖，黑點代表地球北極，參考圖(二)並根據月相與拍攝方位判斷，下列有關兩照片拍攝時間間隔的推論，何者較合理？〔104.會考〕</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;甲照片的月亮，亮的是哪一邊？&quot;, [&quot;東邊&quot;, &quot;西邊&quot;], 0, &quot;看圖上標的「東方」「西方」。&quot;, &quot;亮東邊&quot;], [&quot;亮東邊的半月是？&quot;, [&quot;下弦月（22、23 日）&quot;, &quot;上弦月（初七、初八）&quot;], 0, &quot;口訣：上弦亮西邊，下弦亮東邊。&quot;, &quot;甲＝下弦月&quot;], [&quot;乙照片的滿月大約是農曆幾日？&quot;, [&quot;15 日&quot;, &quot;1 日&quot;], 0, &quot;十五的月亮圓。&quot;, &quot;乙＝15 日左右&quot;], [&quot;從 22 日到下個月 15 日，大約幾天？&quot;, [&quot;7 天&quot;, &quot;14 天&quot;, &quot;21 天&quot;], 2, &quot;22 日→新月約 7 天→上弦約 7 天→滿月約 7 天。&quot;, &quot;約 21 天，選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es10" value="A"><span class="letter">A</span><span>相隔約 7 天</span></label><label class="option"><input type="radio" name="w53d-es10" value="B"><span class="letter">B</span><span>相隔約 14 天</span></label><label class="option"><input type="radio" name="w53d-es10" value="C"><span class="letter">C</span><span>相隔約 21 天</span></label><label class="option"><input type="radio" name="w53d-es10" value="D"><span class="letter">D</span><span>相隔約 30 天</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>甲照片亮的是「東邊」那一半，是下弦月，約農曆 22、23 日。乙照片是滿月，約農曆 15 日。下弦月之後要再經過新月、上弦月才到下一次滿月：約 7＋7＋7＝21 天，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：甲＝下弦 22、23 日，乙＝15 日。亮西邊＝上弦（初七、初八），亮東邊＝下弦（22、23 日）。題目是先拍甲、再拍乙，所以是從 22 日數到「下個月」的 15 日，不是倒著數 7 天。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<article class="card" id="w53d-es11" data-answer="D" data-week="2026-W53" data-chapter="月相與月球的運動（九上 7-3）">
+  <div class="q-head"><span class="num">11</span><div><span class="source">九上地科三段範圍(1) 12/29・第20題・📅 2026-W53</span><h2>甲處的人看到的月亮</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-7.png" alt="太陽光從右邊來，月球在 A（上）、B（左）、C（下）、D（右），甲在地球左側" loading="lazy"></div><p class="stem">如圖所示，甲處的人在不同的日子裡可能會看到下列哪種自然現象？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;甲在背對太陽的那一面，現在大約幾點？&quot;, [&quot;24 點&quot;, &quot;12 點&quot;, &quot;6 點&quot;], 0, &quot;面對太陽是中午 12 點。&quot;, &quot;半夜 24 點 → 太陽不會升起，(B) 錯&quot;], [&quot;地球逆時鐘自轉，甲接下來會往哪邊轉？&quot;, [&quot;往下（C 那邊）&quot;, &quot;往上（A 那邊）&quot;], 0, &quot;看圖中地球裡面的箭頭。&quot;, &quot;往下轉 → 下面是東方、上面是西方&quot;], [&quot;A 在甲的哪一方？&quot;, [&quot;西方&quot;, &quot;東方&quot;], 0, &quot;和自轉的方向相反。&quot;, &quot;A 在西方地平線&quot;], [&quot;半夜在西方地平線的月亮，是正要？&quot;, [&quot;落下&quot;, &quot;升起&quot;], 0, &quot;東升西落。&quot;, &quot;A 將沒入西方地平線，選 (D)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es11" value="A"><span class="letter">A</span><span>D 處月亮已升起且高掛天空</span></label><label class="option"><input type="radio" name="w53d-es11" value="B"><span class="letter">B</span><span>太陽從東邊地平線上升起</span></label><label class="option"><input type="radio" name="w53d-es11" value="C"><span class="letter">C</span><span>C 處月亮在南邊的地平線上</span></label><label class="option"><input type="radio" name="w53d-es11" value="D"><span class="letter">D</span><span>A 處月亮將沒入西方地平線</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>太陽在右邊，甲在地球的左邊（背對太陽），所以甲處是半夜 24 點。地球逆時鐘自轉，甲的西方在上面、東方在下面。A 在上面，是上弦月，半夜正要從西方落下，選 (D)。(A) D 在太陽那一邊，是新月，半夜看不到；(B) 半夜太陽不會升起；(C) C 是下弦月，這時正從「東方」升起，不是南邊。</p><p class="key"><strong>解題關鍵：</strong>先判斷時間：背對太陽＝24 點；再判斷方位：地球往東轉，轉過去的方向是東方。上弦月：中午升起、傍晚在頭頂、半夜落下。</p><p class="adapted">考卷上原本選：B</p><div class="figure"><img src="../earth-science/practice/img/g9a-exam3/a-3.png" alt="解析圖：甲處的時間、方位和各位置的月相" loading="lazy"></div></div>
+</article>
+<article class="card" id="w53d-es12" data-answer="C" data-week="2026-W53" data-chapter="月相與月球的運動（九上 7-3）">
+  <div class="q-head"><span class="num">12</span><div><span class="source">九上地科三段範圍(1) 12/29・題組4(2)・📅 2026-W53</span><h2>通話時臺灣看到的月相</h2></div></div>
+  <div class="figure q"><img src="../earth-science/practice/img/g9a-exam3/q-13.png" alt="太陽光從左邊來，地球在中間，月球在右邊；小安在地球左側，小蘋在地球右下方" loading="lazy"></div><div class="context"><p>在臺灣的小蘋打電話給旅居國外的小安，如圖為兩人通話時，所在位置的地球、月球與太陽光方向的相對位置示意圖。〔96.基測Ⅱ〕</p></div><p class="stem">下列何者為小蘋打電話時，在臺灣所能看到的月相？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;太陽光從圖的哪一邊來？&quot;, [&quot;左邊&quot;, &quot;右邊&quot;], 0, &quot;看箭頭。&quot;, &quot;太陽在左邊&quot;], [&quot;月球在地球的哪一邊？&quot;, [&quot;和太陽相反的那一邊&quot;, &quot;和太陽同一邊&quot;], 0, &quot;月球畫在右邊。&quot;, &quot;順序是 日－地－月&quot;], [&quot;日－地－月 排成一直線時，看到的月相是？&quot;, [&quot;滿月&quot;, &quot;新月&quot;], 0, &quot;月球亮的那一面正對地球。&quot;, &quot;滿月，選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es12" value="A"><span class="letter">A</span><span>新月</span></label><label class="option"><input type="radio" name="w53d-es12" value="B"><span class="letter">B</span><span>上弦月</span></label><label class="option"><input type="radio" name="w53d-es12" value="C"><span class="letter">C</span><span>滿月</span></label><label class="option"><input type="radio" name="w53d-es12" value="D"><span class="letter">D</span><span>下弦月</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>圖中太陽在左邊，月球在右邊，地球在中間，排成「日－地－月」。從地球看過去，月球亮的那一面整個對著我們，所以是滿月，選 (C)。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：在月球旁邊標「滿」。日－地－月→滿月（農曆 15 日左右）；日－月－地→新月（初一）。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="wb-es-eclipse"><h3>4. 日食與月食（九上 7-3）</h3><p>1 題</p><p class="kw">關鍵字：日全食、日環食、月全食、視直徑</p><div class="summary"><h4>📊 日食和月食</h4><div class="table-wrap"><table><tr><th></th><th>日食</th><th>月食</th></tr><tr><td>排列</td><td>日－月－地</td><td>日－地－月</td></tr><tr><td>農曆</td><td>初一</td><td>十五</td></tr><tr><td>原因</td><td>月球遮住太陽</td><td>月球進入地球的影子</td></tr><tr><td>看得到的範圍</td><td>只有一小區</td><td>晚上的地方都看得到</td></tr></table></div><h4>📊 日全食和日環食</h4><div class="table-wrap"><table><tr><th></th><th>日全食</th><th>日環食</th></tr><tr><td>月球離地球</td><td>比較近</td><td>比較遠</td></tr><tr><td>月球看起來</td><td>比太陽大或一樣大</td><td>比太陽小，遮不滿</td></tr></table></div></div></section>
+<article class="card" id="w53d-es13" data-answer="D" data-week="2026-W53" data-chapter="日食與月食（九上 7-3）">
+  <div class="q-head"><span class="num">13</span><div><span class="source">九上地科三段範圍(1) 12/29・第14題・📅 2026-W53</span><h2>月球變近時不會發生的現象</h2></div></div>
+  <p class="stem">若月球與地球的距離為目前的一半，則下列哪一種情況將不會發生？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;月球離我們變近，看起來會？&quot;, [&quot;變大&quot;, &quot;變小&quot;], 0, &quot;東西越近看起來越大。&quot;, &quot;月球的視直徑變大&quot;], [&quot;日環食時，月球看起來比太陽？&quot;, [&quot;小&quot;, &quot;大&quot;], 0, &quot;太陽的邊緣露出一圈光環。&quot;, &quot;月球太小，遮不滿&quot;], [&quot;月球看起來變成 2 倍大，還會遮不滿太陽嗎？&quot;, [&quot;不會，一定遮得滿&quot;, &quot;還是遮不滿&quot;], 0, &quot;現在月球和太陽看起來差不多大。&quot;, &quot;不會有日環食，選 (D)&quot;], [&quot;月食是誰進入誰的影子？&quot;, [&quot;月球進入地球的影子&quot;, &quot;地球進入月球的影子&quot;], 0, &quot;月食時排成 日－地－月。&quot;, &quot;月球變近，月食還是會發生&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es13" value="A"><span class="letter">A</span><span>月全食</span></label><label class="option"><input type="radio" name="w53d-es13" value="B"><span class="letter">B</span><span>月偏食</span></label><label class="option"><input type="radio" name="w53d-es13" value="C"><span class="letter">C</span><span>日全食</span></label><label class="option"><input type="radio" name="w53d-es13" value="D"><span class="letter">D</span><span>日環食</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p>日環食發生的條件是月球看起來比太陽小（視直徑比較小），遮不滿太陽。如果月球離地球只有現在的一半，月球看起來會變成約 2 倍大，一定能遮滿太陽，就不會有日環食，選 (D)。月食是月球進入地球的影子，月球變近時還是會發生。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：「視直徑≧太陽視直徑」→日全食。月球近、看起來大→日全食；月球遠、看起來小→日環食。</p><p class="adapted">考卷上原本選：A</p></div>
+</article>
+<section class="sec-head" id="wb-es-tide"><h3>5. 潮汐（九上 7-3）</h3><p>3 題</p><p class="kw">關鍵字：滿潮、乾潮、漲潮、退潮、12小時25分、大潮、小潮</p><div class="summary"><h4>📊 潮汐的名詞</h4><div class="table-wrap"><table><tr><th>名詞</th><th>意思</th></tr><tr><td>滿潮、乾潮</td><td>海水面最高、最低的「那一刻」</td></tr><tr><td>漲潮</td><td>乾潮→滿潮，海水面上升的過程</td></tr><tr><td>退潮</td><td>滿潮→乾潮，海水面下降的過程</td></tr><tr><td>大潮、小潮</td><td>初一、十五前後是大潮；上弦、下弦前後是小潮</td></tr></table></div><h4>📊 時間</h4><div class="table-wrap"><table><tr><th>從…到…</th><th>大約多久</th></tr><tr><td>滿潮→下一次滿潮</td><td>12 小時 25 分</td></tr><tr><td>滿潮→乾潮、乾潮→滿潮</td><td>6 小時 12 分</td></tr><tr><td>今天滿潮→明天同一次滿潮</td><td>晚約 50 分鐘</td></tr></table></div><h4>📊 原因</h4><div class="table-wrap"><table><tr><th>項目</th><th>重點</th></tr><tr><td>主要原因</td><td>月球和太陽的引力，月球影響比較大（比較近）</td></tr><tr><td>常見錯誤</td><td>潮汐是水面「升降」，不是洋流的「流動」</td></tr></table></div></div></section>
+<article class="card" id="w53d-es14" data-answer="B" data-week="2026-W53" data-chapter="潮汐（九上 7-3）">
+  <div class="q-head"><span class="num">14</span><div><span class="source">九上地科三段範圍(1) 12/29・第1題・📅 2026-W53</span><h2>潮汐現象的敘述</h2></div></div>
+  <p class="stem">有關潮汐現象，下列敘述何者正確？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;潮汐是海水面的什麼變化？&quot;, [&quot;上下升降&quot;, &quot;往一個方向流動&quot;], 0, &quot;看海邊的水位。&quot;, &quot;海水面一天約漲落兩次&quot;], [&quot;潮汐主要是什麼造成的？&quot;, [&quot;月球和太陽的引力&quot;, &quot;地球自轉帶動海水&quot;], 0, &quot;和月相有關。&quot;, &quot;引力 → (C) 錯&quot;], [&quot;月球和太陽，哪一個影響比較大？&quot;, [&quot;月球&quot;, &quot;太陽&quot;], 0, &quot;月球離地球近很多。&quot;, &quot;月球 → (A) 錯&quot;], [&quot;漲潮是從乾潮到滿潮，還是滿潮到乾潮？&quot;, [&quot;乾潮到滿潮&quot;, &quot;滿潮到乾潮&quot;], 0, &quot;「漲」就是往上升。&quot;, &quot;海水面逐漸上升，選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es14" value="A"><span class="letter">A</span><span>太陽對潮汐的影響較大</span></label><label class="option"><input type="radio" name="w53d-es14" value="B"><span class="letter">B</span><span>漲潮是海水面逐漸上升的過程</span></label><label class="option"><input type="radio" name="w53d-es14" value="C"><span class="letter">C</span><span>潮汐是地球自轉，帶動海水流動的現象</span></label><label class="option"><input type="radio" name="w53d-es14" value="D"><span class="letter">D</span><span>滿潮線的位置每天都一樣</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>海水面從乾潮慢慢上升到滿潮的過程叫漲潮，選 (B)。(A) 月球離地球比較近，影響比太陽大；(C) 潮汐主要是月球和太陽的引力造成的海水面升降；(D) 滿潮線的位置會隨日、地、月的位置改變，例如大潮時比較高。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：(C)「海水面一天漲落兩次」。潮汐＝海水面「上下」升降，原因是引力；帶動海水「流動」的是洋流。漲潮、退潮是過程，滿潮、乾潮是最高、最低的那一刻。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53d-es15" data-answer="B" data-week="2026-W53" data-chapter="潮汐（九上 7-3）">
+  <div class="q-head"><span class="num">15</span><div><span class="source">九上地科三段範圍(1) 12/29・第11題・📅 2026-W53</span><h2>乾潮到滿潮要多久</h2></div></div>
+  <p class="stem">小睿到某處海邊釣魚，此時恰為乾潮時刻，約再過多少時間會達到滿潮？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;一天大約有幾次滿潮、幾次乾潮？&quot;, [&quot;各 2 次&quot;, &quot;各 1 次&quot;], 0, &quot;臺灣大部分地方是半日潮。&quot;, &quot;2 次滿潮、2 次乾潮&quot;], [&quot;滿潮到下一次滿潮約多久？&quot;, [&quot;約 12 小時&quot;, &quot;約 24 小時&quot;], 0, &quot;約 24 小時 50 分有 2 次。&quot;, &quot;約 12 小時 25 分&quot;], [&quot;乾潮到滿潮是上面的幾分之幾？&quot;, [&quot;一半&quot;, &quot;一樣&quot;], 0, &quot;滿潮→乾潮→滿潮，走了兩段。&quot;, &quot;約 6 小時，選 (B)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es15" value="A"><span class="letter">A</span><span>3 個小時</span></label><label class="option"><input type="radio" name="w53d-es15" value="B"><span class="letter">B</span><span>6 個小時</span></label><label class="option"><input type="radio" name="w53d-es15" value="C"><span class="letter">C</span><span>12 個小時</span></label><label class="option"><input type="radio" name="w53d-es15" value="D"><span class="letter">D</span><span>24 個小時</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p>從滿潮到下一次滿潮約 12 小時 25 分。乾潮到滿潮是一半的時間，約 6 小時 12 分，選 (B)。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：滿潮→滿潮 12 hr，乾潮→滿潮 6 hr。先看清楚題目問的是「同一種潮」還是「乾潮到滿潮」。</p><p class="adapted">考卷上原本選：C</p></div>
+</article>
+<article class="card" id="w53d-es16" data-answer="C" data-week="2026-W53" data-chapter="潮汐（九上 7-3）">
+  <div class="q-head"><span class="num">16</span><div><span class="source">九上地科三段範圍(1) 12/29・第17題・📅 2026-W53</span><h2>哪一段時間是漲潮</h2></div></div>
+  <p class="stem">若今日安平沿海在早上 10：00 正達滿潮，則當日下列何段時間為漲潮時？</p><details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="[[&quot;10：00 滿潮，大約幾點會乾潮？&quot;, [&quot;16 時&quot;, &quot;22 時&quot;], 0, &quot;滿潮到乾潮約 6 小時。&quot;, &quot;約 16：12 乾潮&quot;], [&quot;下一次滿潮大約幾點？&quot;, [&quot;22 時&quot;, &quot;19 時&quot;], 0, &quot;乾潮再加 6 小時。&quot;, &quot;約 22：24 滿潮&quot;], [&quot;漲潮是哪一段？&quot;, [&quot;16～22 時&quot;, &quot;10～16 時&quot;], 0, &quot;漲潮＝乾潮到滿潮。&quot;, &quot;16～22 時&quot;], [&quot;哪個選項「整段」都在 16～22 時裡？&quot;, [&quot;17～20 時&quot;, &quot;20～24 時&quot;], 0, &quot;22 時以後又開始退潮。&quot;, &quot;17～20 時，選 (C)&quot;]]"></div></details>
+  <div class="options"><label class="option"><input type="radio" name="w53d-es16" value="A"><span class="letter">A</span><span>10 時～13 時</span></label><label class="option"><input type="radio" name="w53d-es16" value="B"><span class="letter">B</span><span>13 時～16 時</span></label><label class="option"><input type="radio" name="w53d-es16" value="C"><span class="letter">C</span><span>17 時～20 時</span></label><label class="option"><input type="radio" name="w53d-es16" value="D"><span class="letter">D</span><span>20 時～24 時</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p>10：00 滿潮，約 6 小時 12 分後（16：12）乾潮，再過 6 小時 12 分（22：24）又滿潮。漲潮是乾潮到滿潮：16：12～22：24。17～20 時整段都在裡面，選 (C)。20～24 時有一部分（22：24 以後）已經在退潮，不對。</p><p class="key"><strong>解題關鍵：</strong>老師紅筆：下次滿潮 22 時，22－6＝16，漲潮是 16～22 時。先寫出「滿潮→乾潮→滿潮」三個時間，再找整段都在漲潮時間裡的選項。</p><p class="adapted">考卷上原本選：D</p></div>
+</article>
+<!-- WRONG-BANK:END -->
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.textContent.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('地科錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='地科錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../shared/moe-dict.js?v=20261116" defer></script>
+</body></html>
+
