@@ -18,7 +18,13 @@ def apply(page, solf):
             print('missing card', n); continue
         card = m.group(0)
         card = re.sub(r'\s*<details class="guide">.*?</details>', '', card, flags=re.S)
-        g = json.dumps(d['g'], ensure_ascii=False)
+        steps = []
+        for i, st in enumerate(d['g']):
+            q, opts, k = st[0], list(st[1]), st[2]
+            r = (int(n) + i) % len(opts)  # 固定輪轉，正解不會永遠排第一
+            opts = opts[r:] + opts[:r]
+            steps.append([q, opts, (k - r) % len(opts)] + list(st[3:]))
+        g = json.dumps(steps, ensure_ascii=False)
         guide = f'\n  <details class="guide"><summary>🧭 引導解題：不會嗎？跟著提問一步一步想</summary><div class="gsteps" data-steps="{e(g)}"></div></details>'
         card = card.replace('\n  <div class="options">', guide + '\n  <div class="options">', 1)
         steps = '<br>'.join(e(x) for x in d['s'])
