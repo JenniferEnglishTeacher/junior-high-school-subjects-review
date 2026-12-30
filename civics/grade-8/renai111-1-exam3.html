@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公民 八上第三次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>公民 八上第三次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 上 八年級第三次段考試題，收錄 45 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 45</span></div>
+<main>
+<article class="card" data-chapter="政治參與與選舉原則" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 1 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>公共意見能影響政府的施政，在民主政治中扮演重要的角色。就公共意見的意義來看，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>公共意見是指多數人的意見，因此是超過半數以上民眾的共識</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>公共意見必須由政黨匯集民眾的意見才能形成，並具備公信力</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>民主社會中公共意見是多元的，因此通常和國家公共事務相關</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>公共意見屬於個人言論自由的展現，不一定跟公共事務有關。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q2" data-answer="D">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 2 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>下列是小芬觀察天龍國各政黨近日作為所整理的筆記。請依圖中內容判斷，何者較能展現「政黨依法組織政府」的功能？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>「平安黨」採用電話民調的結果，讓支持度最高的人代表該黨，登記參選下一屆的地方選舉。</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>「福氣黨」舉辦黨部辦公服務處啟用典禮，並呼籲附近的民眾若有任何的意見都可以到黨部反映。</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>「環保黨」透過記者會發表文宣，說明核電廠除役與核廢料儲存等後續處理成本頗高，並不如大眾想像中便宜。</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>「快樂黨」推出的候選人當選本屆的總統，任用黨內多數的同志來擔任各部會首長，希望能讓新政府順利運作。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利益團體" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 3 題</span><h2>八上 5-5　利益團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>利益團體與政黨皆是民眾向政府反映公共意見的重要媒介，下列關於兩者的敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>政黨希望獲得更多民眾的支持，但不會與利益團體進行合作</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>為了影響政府的政策，推派代表參選是利益團體主要的活動方式</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>政黨的成員數目通常比利益團體多，所以對政策的影響力非常大</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>為了讓主張能更有影響力，利益團體也會參與選舉的活動助選。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q4" data-answer="B">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 4 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>在西元2022年地方九合一大選時，設籍於臺北市的小梅首次參與選舉，並將她手中神聖的一票投給他心目中理想的候選人。依據我國法律規定，小梅應於臺北市設籍滿幾個月才有選舉的資格？</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>3個月</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>4個月</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>5個月</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>6個月。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 5 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>不分性別、收入、教育程度、宗教信仰、階級、黨派為何，只要符合投票資格的人民，人人都有投票權。請問：此為選舉的何項原則？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>平等原則</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>普通原則</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>直接原則</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>無記名原則。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q6" data-answer="A">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 6 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>下列是四個姐妹正在聊有關選舉的內容。若僅以年齡條件判斷，則四人的年齡由大到小排列，下列何者正確？小芬明年總統大選我就有投票的資格了。小湘我今年就可以登記參選立委了。小萍明年的公投我還沒資格去投票。小慈我當里長已經連任一次了。</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>小慈、小湘、小芬、小萍</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>小湘、小慈、小芬、小萍</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>小慈、小湘、小萍、小芬</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>小湘、小芬、小慈、小萍。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q7" data-answer="A">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 7 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>政府在推動重大政策時，無論經過多少次的修正，通常還是避免不了會有民眾有其他意見或批評，其最主要的原因是因為公共意見的哪兩種特性所致？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>複雜性、變動性</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>議題性、影響性</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>議題性、變動性</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>影響性、變動性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 8 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>下表有關我國公職人員的參選規定，何者正確？班級：公職人員參選層級連任次數的種類年齡</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>總統40歲中央不限制桃園市連選得連</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>35歲地方市長任一次直轄市山連選得連</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>地原住民26歲地方任一次區長</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>里長20歲地方不限制</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q9" data-answer="B">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 9 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>1990年代許多各地大學生，聯合對政府因國民大會久未改選之事件，表達抗議不滿，統稱為野百合學運或三月學運。學運進行到最後，總統與學運代表會面，並承諾政府會接受學生的訴求，才結束抗爭，並撤離中正紀念堂廣場，後來政府召開會議，並廢除《動員戡亂時期臨時條款》，全面改選國民大會，臺灣民主化也進入新的階段。請問我們可從上文中可以看出公共意見的哪些特性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>複雜性、變動性</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>議題性、影響性</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>議題性、變動性</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>影響性、變動性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q10" data-answer="B">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 10 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>我國食藥署於民國106年對日本核食進行風險評估，公布並表示日本食品健康風險已低於10萬分之一，符合可進口標準，但國內意見不一，最後於107年底舉行公投，共有八百多萬人投票反對日本核食進口，政府基於尊重公投結果，2年內仍維持不開放日本核食進口。請問關於上文，下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>國內民眾透過公民投票來表達公共意見</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>擁有文中的投票權必須符合設籍滿4個月的資格</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>須年滿18歲才可有投票權</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>此種表達方式可具體實現《憲法》中的創制複決權。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利益團體" id="q11" data-answer="D">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 11 題</span><h2>八上 5-5　利益團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>臺灣鐵路產業工會為抗議交通部對於臺鐵的相關政策，在臺北車站及立法院周邊集會遊行。警方針對集會活動周遭路段進行交通管制，呼籲用路人提早改道、配合指揮，避免造成交通堵塞。文中向政府表達意見的方式，與下列何者類型不同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>利用公民投票表示</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>向相關主管機關陳情</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>參與利益團體遊說</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>在報導該新聞的網站上留言。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q12" data-answer="C">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 12 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>西元2022年全臺大停電引發民怨，起因為臺電興達電廠機組的人為操作失誤，使得臺南龍崎超高壓變電所受到干擾跳脫，造成全臺高達549萬戶停電。最後臺電董座請辭，但外界仍要求經濟部長下臺，並希望政府提供有效的解決方式。由上文判斷，公共意見對於民主國家的重要性為何？(甲)作為施政的依據(乙)作為在野黨執政的基礎(丙)背離民意須負起政治責任(丁)符合民意才能順利推動政策。</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>甲乙丁</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>甲丙丁</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>乙丙丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q13" data-answer="C">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 13 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>針對國父紀念館景觀改造工程的規畫是否拆除圍牆問題，臺北市文資審議委員會要求國父紀念館辦1理公聽會，廣納里民的看法。下列何者是召開公聽會的主要目的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>政府希望改變少數民意，以主導政策</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>幫助政府了解單一民眾的想法，並作為決策依據</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>人民可直接反映民意，落實民意政治</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>人民可以透過地方民意代表表達公共意見。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 14 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>針對美國豬肉進口到臺灣的議題，有民眾認為只要檢驗合格，可以增加消費者的選擇而表示支持；有民眾則提出數據佐證，表示無論如何都無法接受進口美豬，雙方各執己見，最後政府基於公民投票的結果，決定開放豬肉的進口。請問上述內容並未呈現公共意見的哪一項特性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>影響性</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>變動性</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>複雜性</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>議題性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利益團體" id="q15" data-answer="C">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 15 題</span><h2>八上 5-5　利益團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>新聞報導：「歐洲某國發起針對該國與臺灣建立正式外交的請願案，5萬人的連署門檻已經通過，接下來將交由該國請願委員會審查是否送交國會討論。」下列相關分析何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>民眾意見的變動性對請願案有幫助</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>上述表達公共意見的方式屬於間接表達</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>民眾連署的結果呈現出公共意見的影響性</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>民眾只能針對地方的事務表達意見。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利益團體" id="q16" data-answer="C">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 16 題</span><h2>八上 5-5　利益團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>西元2022年初，南韓進行總統大選，當選人尹錫悅於上任前宣布，總統辦公室將從青瓦臺遷至國防部大樓。針對此事件進行民意調查，發現有53.7%的受訪者不支持總統辦公室搬遷，44.6%的受訪者則支持搬遷，請問與上述新聞相關的描述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>透過民調可看出南韓民眾政治參與的比例未過半</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>搬遷辦公室的議題並未顯示出複雜性</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>該新聞中民意呈現的方式屬於直接表達</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>透過媒體所做的調查可看出民意的變動性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利益團體" id="q17" data-answer="C">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 17 題</span><h2>八上 5-5　利益團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>俄烏戰事造成能源價格持續上漲，衝擊德國民生經濟，引發民怨。為回應民意，德國財政部長決定執行廣泛的救濟方案，例如發放社會福利金、降低能源稅比例等，但許多民眾對於財政部的該政策有著兩極的看法。請問從上述畫線處中政府與民眾的互動，可以看出公共意見的哪些特性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>穩定性、議題性</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>變動性、複雜性</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>複雜性、影響性</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>影響性、議題性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政黨與政黨政治" id="q18" data-answer="B">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 18 題</span><h2>八上 5-4　政黨與政黨政治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>仁人黨是該國的執政黨，黨主席向黨員們表示，想要多方面拓展選民的支持，爭取未來連任機會，請問黨主席應會採取下列何種方式來達成目的？</p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>匯集各方民意，向在野黨表達對於空氣汙染的不滿</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>迎合首次投票族群的思維，推舉年輕世代投入選舉</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>舉辦各種的集會遊行，向政府表達改革的理念</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>與利益團體合作，透過遊說來影響公共政策的制定。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="利益團體" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 19 題</span><h2>八上 5-5　利益團體</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>以下是四位對組織利益團體有興趣的朋友，他們聊到自己參與的團體對未來的期許，下列何者所述最不適當？</p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>琪琪：希望關懷獨居老人的議題被重視</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>協恩：透過助選能讓重要的議題被看見</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>婷如：藉由各種遊說活動來向政府施壓</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>宇霖：積極讓自己參加選舉並且被提名</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政黨與政黨政治" id="q20" data-answer="B">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 20 題</span><h2>八上 5-4　政黨與政黨政治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>公民課時，老師介紹政黨與利益團體的差異，並作了比較分析表，附表為阿忠抄寫的內容，其中哪一個項目錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政黨與政黨政治" id="q21" data-answer="A">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 21 題</span><h2>八上 5-4　政黨與政黨政治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>下表是台中市議會議員們在接受某個利益團體遊說前後，對於甲法案的態度變化情形：調查時間遊說前遊說後支持10％10％反對20％80％未表態70％10％下列何種說法最符合此表所呈現的結果？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>遊說前議員對於甲法案的看法並未明確</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>若遊說有效，可推論該團體應該傾向支持法案</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>在野黨的施壓改變議員對法案的立場</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>可看出媒體對公共意見很有影響力。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q22" data-answer="A">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 22 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q22.png" alt="第 22 題題目"></div><p class="stem" hidden> 32歲的張大海與張大山是一對雙胞胎，設籍在新北市板橋區，兩人都對政治有濃厚的興趣，哥哥想要擔任行政首長，弟弟想要擔任地方民意代表監督執政。依據我國相關法令，以下何種公職人員的選舉較符合他們參選的理想？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>哥哥選新北市市長，弟弟選市議員</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>哥哥選板橋區區長，弟弟選市議員</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>哥哥選台北市市長，弟弟選台北市市議員</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>哥哥選新北市市長，弟弟選立法委員。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q23" data-answer="B">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 23 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>我國《憲法》規定，選舉有四大原則，下列公職人員中，何者是由選民依據直接原則所選出？</p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>立法院院長</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>台中市和平區區長</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>基隆市民代表</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>省諮議員。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q24" data-answer="A">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 24 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>某國並沒有統一的國民身分證，最常被人用來證明身分的證件是駕照，但對於資源匱乏或有語言隔閡的少數族裔來說相對困難，規費及繁複的申請程序也是一種負擔。因此，若硬性規定選民一定要出示有照片的證件才能投票，等於是剝奪他們的投票權，請問下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>如同限制了投票身分，違反普通原則</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>無法讓國民公平的投票，違反平等原則</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>少數族裔需由他人幫忙代投，違反直接原則</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>須出示駕照才可領取選票，違反無記名原則。2</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q25" data-answer="C">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 25 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>今年底將舉行總統與立法委員選舉，請根據下圖大柯一家人的現況，判斷他們在此次選舉中的投票資格，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q26" data-answer="C">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 26 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>阿勳住在基隆市，平常都開車到台北市去上班，他的戶籍地則多年來都一直在老家宜蘭縣。當阿勳要投票選立委時，他應該在哪裡投票？</p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>基隆市</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>台北市</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>宜蘭縣</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>就近選擇其中一地均可。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q27" data-answer="B">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 27 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>在大安國，凡是家裡擁有執政黨黨籍的國民，其一張選票具可以雙倍計算，若繳稅金額為全國前五十名，可再另得一張票。請問上述大安國的選舉方式，已違反了民主國家的何種選舉原則？</p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>普通</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>平等</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>直接</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>無記名。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q28" data-answer="B">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 28 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>目前無黨籍的小美決定參加立法委員選舉，請問下列何種方式並非成為正式候選人的必要條件？</p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>向選舉委員會辦理參選登記，完成登記程序</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>加入政黨成為某一黨的黨員</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>戶籍設於該選舉區域已四個月以上</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>年齡已達23歲以上。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q29" data-answer="A">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 29 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>公職人員選舉依照職權劃分，可以分為行政機關公職人員和立法機關公職人員。下列有關兩者的敘述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>被宣告褫奪公權者，不可成為立法機關候選人</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>民選公職人員的任期為4到6年不等</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>為保持國家政局穩定，總統任期共可連任2次</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>行政機關的候選人參選年齡一定都高於立法機關候選人。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q30" data-answer="D">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 30 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>右表是三位公職人員的發言內容，就內容判斷，參選各公職人員的最甲我有權同意大法官的任用低年齡限制由小乙我會謹慎規劃本縣年度預算到大排序應為何丙我將積極興建鄉民活動中心者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>甲乙丙</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>乙甲丙</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>丙乙甲</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>甲丙乙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q31" data-answer="C">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 31 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>網路謠傳，11月26日修憲公投通過後，18歲就可登記參選直轄市市長與里長。中選會澄清，登記為候選人的年齡門檻，還是要依據憲法及相關法律規定修改，才會有所變動。請問關於上述澄清謠言的描述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>目前我國18歲僅能參與立法機關的選舉</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>18歲的公民尚無法擁有選舉權與複決權</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>上述所提及的相關法規為《公職人員選舉罷免法》</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>中選會的工作也包括參與修憲與解釋憲法。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 32 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="context"><strong>相關題目（原卷第 31 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-1-exam3/q31.png" alt="第 31 題題目"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>承上題，請問以下四人對於今年2022選舉的相關描述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>小安：「等我到了25歲時，我一定要出來參選本縣縣長」</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>小尼：「今年20歲的我，下一屆一定要如願選上里長」</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>小亞：「上次2018的公投案，我剛好達到年齡可以投票，今年的我已經可以參選市議員了</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>小家：「今年我剛好是可以選台北市長的最低年齡，五年後就可以選總統了</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政黨與政黨政治" id="q33" data-answer="B">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 33 題</span><h2>八上 5-4　政黨與政黨政治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>立法院於近日黨團協商「菸害防制法修正草案」，內容針對重要條文「擴大警示圖文至85%」及「禁止加味菸」進行討論，但遭到執政黨立委反對，故相關利益團體表示，主導修法的行政機關沒有明確說明2條文理由，導致立委不了解而造成重要條文仍無法通過。請問下列何者較符合上述內容概要？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>執政黨立委通常必採納利益團體的意見</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>利益團體對於法案修正常有監督的功能</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>在野黨在法案修正時常扮演重要角色</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>執政黨的法案通常都由在野黨提出反對意見。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政黨與政黨政治" id="q34" data-answer="A">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 34 題</span><h2>八上 5-4　政黨與政黨政治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>在現代民主政治的運作中，政黨具有許多功能，若以英國國會政治的發展為例，在國會選舉中，獲得席次最少的政黨，最可能無法發揮下列哪一項功能？【110教育會考補考】</p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>合法組織政府，負起政治責任</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>監督政府施政，確保分權制衡</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>教育社會大眾，引導公共意見</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>匯集人民意見，培養執政人才。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q35" data-answer="A">
+  <div class="q-head"><span class="num">35</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 35 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q35.png" alt="第 35 題題目"></div><p class="stem" hidden>阿倫打算放學後，完成公民老師交代的訪問作業，於是前往某候選人的競選總部，一開始先看到了「評鑑第一名的民意代表，懇請支持連任」的標語，再經過另一位候選人的競選總部，懸掛著「30歲新人，開創地方行政新氣象」的布條，最後前往今年27歲要參選地方行政公職的表姊家，圖是阿倫家周邊環境示意圖，根據圖中內容判斷，請問下列何者最可能是阿倫完成作業的訪問順序？【107教育會考改編】</p>
+  <div class="options"><label class="option"><input type="radio" name="q35" value="A"><span class="letter">A</span><span>213</span></label><label class="option"><input type="radio" name="q35" value="B"><span class="letter">B</span><span>214</span></label><label class="option"><input type="radio" name="q35" value="C"><span class="letter">C</span><span>432</span></label><label class="option"><input type="radio" name="q35" value="D"><span class="letter">D</span><span>412</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q36" data-answer="C">
+  <div class="q-head"><span class="num">36</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 36 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q36.png" alt="第 36 題題目"></div><p class="stem" hidden>近年來，「開放政府資料」的議題逐漸受到重視，公部門所開放資料的項目、瀏覽人數，及資料被下載次數也屢創新高，民眾可透過取得政府資訊，監督政府施政。未來，政府也研擬在不涉及機密的情況下，公開更3多的資訊。上述政府的作法，有助於落實下列何種目標？</p>
+  <div class="options"><label class="option"><input type="radio" name="q36" value="A"><span class="letter">A</span><span>提升人民的資訊倫理素養</span></label><label class="option"><input type="radio" name="q36" value="B"><span class="letter">B</span><span>強化垂直分權的監督機制</span></label><label class="option"><input type="radio" name="q36" value="C"><span class="letter">C</span><span>提供政治參與的多元管道</span></label><label class="option"><input type="radio" name="q36" value="D"><span class="letter">D</span><span>增進媒體教育文化的功能。【107教育會考】</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q37" data-answer="D">
+  <div class="q-head"><span class="num">37</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 37 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q37.png" alt="第 37 題題目"></div><p class="stem" hidden>附表呈現阿森在近幾年我國選舉資格的變化情形。根據表中內容判斷，阿森在2021至2022年之間，最可能發生了下列哪一件事？【111教育會考】地方選舉總統選舉年份投票資格參選資格2020具備不具備2021具備具備2022不具備具備</p>
+  <div class="options"><label class="option"><input type="radio" name="q37" value="A"><span class="letter">A</span><span>被政黨開除黨籍</span></label><label class="option"><input type="radio" name="q37" value="B"><span class="letter">B</span><span>遭法院判處褫奪公權</span></label><label class="option"><input type="radio" name="q37" value="C"><span class="letter">C</span><span>遭法院監護宣告</span></label><label class="option"><input type="radio" name="q37" value="D"><span class="letter">D</span><span>遷移戶籍至其他縣市</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政治參與與選舉原則" id="q38" data-answer="C">
+  <div class="q-head"><span class="num">38</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 38 題</span><h2>八上 5-1　政治參與與選舉原則</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q38.png" alt="第 38 題題目"></div><p class="stem" hidden>老師評論知識分子的表現時說到：「魏晉時期由於政權的腐化黑暗，文人們對於現實感到灰心，為了避免得罪當權者，紛紛轉而談玄說理，清談之風因此大盛，也是對現實環境的一種消極反抗。」請問何者為當時清談之風的興起原因？</p>
+  <div class="options"><label class="option"><input type="radio" name="q38" value="A"><span class="letter">A</span><span>景氣不佳生活困難，忙於生存難以談論</span></label><label class="option"><input type="radio" name="q38" value="B"><span class="letter">B</span><span>魏晉時期朝代安穩，清談之風正是時候</span></label><label class="option"><input type="radio" name="q38" value="C"><span class="letter">C</span><span>言論自由備受限制，政治參與降低</span></label><label class="option"><input type="radio" name="q38" value="D"><span class="letter">D</span><span>政權腐化文人崛起，清談學說助於改革【99基本學測二】</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="政黨與政黨政治" id="q39" data-answer="C">
+  <div class="q-head"><span class="num">39</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 39 題</span><h2>八上 5-4　政黨與政黨政治</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam3/q39.png" alt="第 39 題題目"></div><p class="stem" hidden>2019年，紐西蘭每三年一度的地方選舉揭曉，在當選議員中，19歲的台灣移民第二代王費雪（Fisher Wang）以第七高票進入市議會，成為當地最年輕的市議員，接到選舉結果時，他正結束在速食店的打工，他也表示在競選期間，不斷有人質疑他的年齡和亞裔身分，但很開心選民還是給了他機會，能為更多人服務，請問下列相關描述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q39" value="A"><span class="letter">A</span><span>紐西蘭的議員任期與我國任期相同</span></label><label class="option"><input type="radio" name="q39" value="B"><span class="letter">B</span><span>在我國若要成為議員候選人，需要在當地設籍滿六個月以上</span></label><label class="option"><input type="radio" name="q39" value="C"><span class="letter">C</span><span>他的年齡在台灣已經可以行使創制複決權</span></label><label class="option"><input type="radio" name="q39" value="D"><span class="letter">D</span><span>在我國，外國人只要符合年齡條件也可參選。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q40" data-answer="B">
+  <div class="q-head"><span class="num">40</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 40 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q40.png" alt="第 40 題題目"></div><p class="stem" hidden>請問下列關於三則案例的描述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q40" value="A"><span class="letter">A</span><span>案例1中因為該行為並未於投票所內進行，可不算賄選</span></label><label class="option"><input type="radio" name="q40" value="B"><span class="letter">B</span><span>案例2的行為會對投票意願有影響的可能</span></label><label class="option"><input type="radio" name="q40" value="C"><span class="letter">C</span><span>案例3的行為僅在排隊時攝影，應該不會干擾到投票</span></label><label class="option"><input type="radio" name="q40" value="D"><span class="letter">D</span><span>上述三個違規的相關法令，其內容都規範於《憲法》之中。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q41" data-answer="B">
+  <div class="q-head"><span class="num">41</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 41 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q41.png" alt="第 41 題題目"></div><p class="stem" hidden>以下關於選舉期間的行為與違反的選舉原則配對，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q41" value="A"><span class="letter">A</span><span>撕毀選票-直接原則</span></label><label class="option"><input type="radio" name="q41" value="B"><span class="letter">B</span><span>違法攝影-無記名原則</span></label><label class="option"><input type="radio" name="q41" value="C"><span class="letter">C</span><span>從事助選-普通原則</span></label><label class="option"><input type="radio" name="q41" value="D"><span class="letter">D</span><span>喧擾干預-平等原則</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="選舉制度與流程" id="q42" data-answer="D">
+  <div class="q-head"><span class="num">42</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 42 題</span><h2>八上 5-2　選舉制度與流程</h2></div></div>
+  <div class="context"><strong>題組（第 40～42 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-40-42.png" alt="第 40～42 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q42.png" alt="第 42 題題目"></div><p class="stem" hidden>請問下列四位選民在投票所內的舉動，何者仍屬於「符合法規」的行為？</p>
+  <div class="options"><label class="option"><input type="radio" name="q42" value="A"><span class="letter">A</span><span>未使用提供的印章，現場用手指來蓋選票</span></label><label class="option"><input type="radio" name="q42" value="B"><span class="letter">B</span><span>幫臥病在床的哥哥用他的身分證領取選票</span></label><label class="option"><input type="radio" name="q42" value="C"><span class="letter">C</span><span>排隊領票時，使用手機拍攝他人投票</span></label><label class="option"><input type="radio" name="q42" value="D"><span class="letter">D</span><span>在投票單上未圈選任何候選人就投入。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="罷免與公民投票" id="q43" data-answer="C">
+  <div class="q-head"><span class="num">43</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 43 題</span><h2>八上 5-3　罷免與公民投票</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q43.png" alt="第 43 題題目"></div><p class="stem" hidden>請比較上述兩國民眾對於此政策的反應，並找出兩份資料所顯示出的公共意見具有哪些共同的特性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q43" value="A"><span class="letter">A</span><span>影響性、變動性</span></label><label class="option"><input type="radio" name="q43" value="B"><span class="letter">B</span><span>變動性、複雜性</span></label><label class="option"><input type="radio" name="q43" value="C"><span class="letter">C</span><span>複雜性、議題性</span></label><label class="option"><input type="radio" name="q43" value="D"><span class="letter">D</span><span>議題性、不穩定性。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="罷免與公民投票" id="q44" data-answer="C">
+  <div class="q-head"><span class="num">44</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 44 題</span><h2>八上 5-3　罷免與公民投票</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q44.png" alt="第 44 題題目"></div><p class="stem" hidden>政策公布後，部分法國流行病學界人士接受媒體採訪時，表示政府的政策操之過急，希望民眾能多了解現況，試圖阻止政府維持解禁的政策。請問關於上述事件的描述，何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q44" value="A"><span class="letter">A</span><span>學界人士採直接表達意見的方式</span></label><label class="option"><input type="radio" name="q44" value="B"><span class="letter">B</span><span>在野黨可舉辦公聽會，鼓勵民眾支持解禁政策</span></label><label class="option"><input type="radio" name="q44" value="C"><span class="letter">C</span><span>總理需為其政策結果，負起相關政治責任</span></label><label class="option"><input type="radio" name="q44" value="D"><span class="letter">D</span><span>利益團體透過遊說影響該政策的執行。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="罷免與公民投票" id="q45" data-answer="A">
+  <div class="q-head"><span class="num">45</span><div><span class="source">仁愛國中 111 上 八年級第三次段考 第 45 題</span><h2>八上 5-3　罷免與公民投票</h2></div></div>
+  <div class="context"><strong>題組（第 43～45 題）</strong><div class="figure"><img src="img/renai111-1-exam3/ctx-43-45.png" alt="第 43～45 題題組文章"></div></div><div class="context"><strong>相關題目（原卷第 44 題，含題目用到的圖表）</strong><div class="figure"><img src="img/renai111-1-exam3/q44.png" alt="第 44 題題目"></div></div><div class="figure qimg"><img src="img/renai111-1-exam3/q45.png" alt="第 45 題題目"></div><p class="stem" hidden>承上題，若在學界人士的積極鼓吹下，法國總理決定暫緩口罩的解禁政策，可展現出公共意見的何種特性？</p>
+  <div class="options"><label class="option"><input type="radio" name="q45" value="A"><span class="letter">A</span><span>影響性</span></label><label class="option"><input type="radio" name="q45" value="B"><span class="letter">B</span><span>變動性</span></label><label class="option"><input type="radio" name="q45" value="C"><span class="letter">C</span><span>複雜性</span></label><label class="option"><input type="radio" name="q45" value="D"><span class="letter">D</span><span>議題性。《</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 上 八年級第三次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('公民 八上第三次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='公民 八上第三次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
