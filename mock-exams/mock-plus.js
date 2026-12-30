@@ -1,5 +1,6 @@
 /* 模考頁共用功能。用法：MockPlus.init({key, title, filename, tts:true})，需先載入 shared/mistake-docx.js
    - 點選即批改；作答與 ☆ 標記存在本機瀏覽器，重開頁面會保留
+   - 題幹裡的表格、資料框加上 data-box，下載 DOCX 時會排成獨立段落
    - 篩選：全部／未作答／答錯／☆ 標記；「重做錯題」只清掉答錯的題目
    - tts：.say 旁有 🔊，滑鼠停留也會朗讀
    - 聽力：.q 或 .intro 內的 <audio>，#playall 依序連續播放 */
@@ -49,10 +50,10 @@ function init(cfg){
   for(const q of list){const p=q.dataset.p&&document.getElementById(q.dataset.p),first=p&&!seen.has(p.id);if(first)seen.add(p.id);
    const names=[...(first&&p.dataset.fig?p.dataset.fig.split(','):[]),...(q.dataset.fig?[q.dataset.fig]:[])];
    const images=(await Promise.all(names.map(img))).filter(Boolean);
-   const s=$('.stem',q).cloneNode(true);$$('button,.gloss,.fig,audio',s).forEach(b=>b.remove());
+   const s=$('.stem',q).cloneNode(true);const bx=$$('[data-box]',s).flatMap(b=>{const l=lines(b);b.remove();return l;});$$('button,.gloss,.fig,audio',s).forEach(b=>b.remove());
    const e=$('.exp',q).cloneNode(true);$$('button',e).forEach(b=>b.remove());$$('p',e).forEach(x=>x.append(document.createElement('br')));
    const k=st.a[id(q)];
-   items.push({source:'原卷第 '+id(q)+' 題'+(st.s[id(q)]?' ★':''),box:first?lines(p):[],images,stem:s.innerHTML,options:$$('.opt',q).map(b=>optText(q,b.dataset.k)),
+   items.push({source:'原卷第 '+id(q)+' 題'+(st.s[id(q)]?' ★':''),box:[...(first?lines(p):[]),...bx],images,stem:s.innerHTML,options:$$('.opt',q).map(b=>optText(q,b.dataset.k)),
     selected:k?optText(q,k):'尚未作答',answer:optText(q,q.dataset.ans),explanation:e.innerHTML});}
   MistakeDocx.download(Object.assign({title:cfg.title+' '+o.name,subtitle:'同一題組的文章只附在該題組的第一題',items,filename:cfg.filename+'_'+o.name},o.extra));}
  $('#dl').onclick=()=>{const w=qs.filter(q=>st.a[id(q)]&&st.a[id(q)]!==q.dataset.ans);if(!w.length){alert('目前沒有答錯的題目。先作答，答錯的題目才會收進 DOCX。');return;}

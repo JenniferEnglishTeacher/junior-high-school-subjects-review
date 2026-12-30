@@ -20,6 +20,7 @@
 - 國文｜跨七、八、九年級｜語文常識（6 單元 340 題：詩詞中的季節、韻文常識、重要作家、歷代文學名著、會考基測題庫、搶鮮練習題；每區附重點整理）：`chinese/yuwen-changshi/`
 - 國文｜國文錯題（855 題，依題型分類：字音、字形、字義・詞語、成語運用、語文常識・文法修辭、課文理解、閱讀理解；一列一題、一點作答）：`chinese/grade-7/first-midterm-wrong-questions.html`
 - 英文｜115 年第二次模擬考（翰林，1～4 冊，43 題，附翻譯、逐項詳解與含圖錯題 DOCX；答案為本站自行解題）：`mock-exams/115/1-4/english-reading-hanlin.html`
+- 社會｜113 年第一次模擬考（1～2 冊，54 題，附逐項詳解與含圖錯題 DOCX；答案為本站自行解題）：`mock-exams/113/1-2/social.html`
 - 英文｜英文錯題，依單字、文法分類（4 題）：`english/wrong-questions.html`
 - 英文｜英文複習講義 單字與文法（10 題，答案除第 18 題外為本站自行解題）：`english/practice/review-p4.html`
 - 生物（自然）｜生物錯題，依章節概念分類（66 題，依章節分類）：`biology/wrong-questions.html`
@@ -40,5 +41,5 @@
 
 ## 模考頁加強功能（`mock-exams/mock-plus.js`、`mock-plus.css`）
 
-- 目前用於 113 年一模 1～2 冊英語閱讀與聽力（`mock-exams/113/1-2/`）：即時批改、作答紀錄、篩選未作答／答錯／★ 標記、重做錯題、錯題與標記 DOCX、句子朗讀、聽力音檔（整份連續播放）。
+- 目前用於 113 年一模 1～2 冊英語閱讀、聽力與社會（`mock-exams/113/1-2/`）：即時批改、作答紀錄、篩選未作答／答錯／★ 標記、重做錯題、錯題與標記 DOCX、句子朗讀、聽力音檔（整份連續播放）。
 - 新的模考頁載入這兩個檔案與 `shared/mistake-docx.js`，再呼叫 `MockPlus.init({key,title,filename,tts})` 就能使用。
