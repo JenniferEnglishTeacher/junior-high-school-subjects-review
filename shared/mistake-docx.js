@@ -28,14 +28,14 @@ function table(rows){if(!rows||!rows.length)return'';const cell=(c,h)=>`<w:tc><w
   return `<w:tbl><w:tblPr><w:tblW w:w="0" w:type="auto"/><w:jc w:val="center"/></w:tblPr>${rows.map((r,i)=>`<w:tr>${r.map(c=>cell(c,i===0)).join('')}</w:tr>`).join('')}</w:tbl>`+para('',{after:60})}
 function picture(im,n){const k=Math.min(1,600/im.width,560/im.height),cx=Math.round(im.width*k*9525),cy=Math.round(im.height*k*9525);
   return `<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:after="80"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${n}" name="image${n}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${n}" name="image${n}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rImg${n}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`}
-function build({title,subtitle,meta,items}){
+function build({title,subtitle,meta,items,countLabel,emptyText}){
   items=(items||[]).filter(m=>m&&m.selected&&m.selected!=='未作答'); // 只收「有作答但答錯」的題目
   const pics=[];
   let b=para(run(title,{bold:true,size:34,color:'0F6E6E'}),{after:100});
   if(subtitle)b+=para(run(subtitle,{size:21,color:'555555'}),{after:60});
   (meta||[]).forEach(t=>b+=para(run(t,{bold:true,size:22,color:'1F3B3B'}),{after:40,shade:'EEF6F5'}));
-  b+=para(run(`答錯共 ${items.length} 題　｜　下載時間：${new Date().toLocaleString('zh-TW')}`,{bold:true,size:21,color:'A33A35'}),{after:200});
-  if(!items.length)b+=para(run('這次作答的題目沒有答錯，沒有需要訂正的題目。',{size:24}),{after:120});
+  b+=para(run(`${countLabel||'答錯共'} ${items.length} 題　｜　下載時間：${new Date().toLocaleString('zh-TW')}`,{bold:true,size:21,color:'A33A35'}),{after:200});
+  if(!items.length)b+=para(run(emptyText||'這次作答的題目沒有答錯，沒有需要訂正的題目。',{size:24}),{after:120});
   items.forEach((m,i)=>{
     b+=para(run(`第 ${i+1} 題　${m.source||''}`,{bold:true,size:24,color:'0F6E6E'}),{before:i?240:0,after:80,border:'0F6E6E'});
     (m.box||[]).forEach(t=>b+=para(rich(t,{size:20,color:'444444'}),{shade:'FFF6E6',after:30}));
