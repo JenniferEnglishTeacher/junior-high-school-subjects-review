@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理化 九上第二次段考（仁愛國中 111 學年）｜互動測驗</title>
+<style>
+:root{--ink:#3a2a17;--muted:#6f6455;--paper:#fffdf8;--bg:#f4efe6;--accent:#9a6b35;--accent2:#d39b36;--bad:#a33a35;--line:#d8e2df}
+*{box-sizing:border-box} body{margin:0;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:var(--ink);background:linear-gradient(135deg,#e4f0ee,#f6efe2);line-height:1.65}
+.dashboard-link{position:fixed;left:16px;top:16px;z-index:10;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,253,248,.95);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(22,49,58,.12);backdrop-filter:blur(10px)}.dashboard-link:hover{border-color:var(--accent);color:var(--accent)}
+header{padding:48px 20px 30px;text-align:center} h1{margin:0;font-size:clamp(2rem,5vw,3.6rem);line-height:1.12} header p{max-width:760px;margin:14px auto;color:var(--muted)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+button{border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;background:var(--accent);color:white} button.secondary{background:#dfe9e6;color:var(--ink)} button.download{background:#244b5a} button[hidden]{display:none}.score{font-weight:800;min-width:160px;text-align:center}
+main{width:min(920px,calc(100% - 28px));margin:24px auto 80px;display:grid;gap:22px} .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 10px 30px rgba(22,49,58,.08)}
+.q-head{display:flex;gap:14px;align-items:center;margin-bottom:14px} .num{display:grid;place-items:center;min-width:52px;height:52px;border-radius:15px;background:var(--ink);color:white;font-weight:900} .source{color:var(--accent);font-weight:800;font-size:.9rem} h2{margin:0;font-size:1.18rem} .stem{font-size:1.08rem;font-weight:700}
+.context{background:#f2f7f5;border-left:4px solid var(--accent);padding:14px 16px;margin:14px 0;border-radius:0 12px 12px 0} .context p{margin:.35rem 0 0} .adapted{color:#73581c;background:#fff6dc;padding:8px 12px;border-radius:10px;font-size:.92rem}
+.options{display:grid;gap:10px} .option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:13px;padding:12px 14px;cursor:pointer;transition:.15s} .option:hover{border-color:var(--accent);transform:translateY(-1px)} .card.checked .option{cursor:default}.card.checked .option:hover{transform:none}.option input{margin-top:6px} .letter{font-weight:900;color:var(--accent)}
+.card.correct{border-color:#58a58f} .card.incorrect{border-color:#cf7771} .option.good{background:#e4f5ef;border-color:#58a58f} .option.bad{background:#fae8e6;border-color:#cf7771}
+.feedback{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px} .card.checked .feedback{display:block} .answer-line{font-weight:900;color:var(--accent)} .key{color:#244b5a} .table-wrap{overflow-x:auto;margin-top:12px} table{border-collapse:collapse;width:100%;font-size:.92rem} th,td{border:1px solid #cbd8d5;padding:8px;text-align:center} th{background:#244b5a;color:white}
+.unanswered{animation:shake .25s} @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}} @media print{.bar{display:none} body{background:white} .card{break-inside:avoid;box-shadow:none}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.jump a{padding:6px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;font-size:.92rem}.jump a:hover{border-color:var(--accent);color:var(--accent)}.sec-head{margin-top:14px;padding:4px 6px 0;scroll-margin-top:70px}.sec-head h3{margin:0;font-size:1.45rem;color:var(--accent)}.sec-head p{margin:2px 0 0;color:var(--muted)}.summary{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-top:10px}.summary h4{margin:14px 0 6px;color:var(--accent)}.summary h4:first-child{margin-top:0}.summary td{text-align:left;vertical-align:top}.summary td:first-child{font-weight:800;background:#f7efe2;white-space:nowrap}.figure{margin:6px 0 14px}.figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.figure.pair{grid-template-columns:1fr}}.kw{color:#73581c;background:#fff6dc;padding:6px 12px;border-radius:10px;font-size:.92rem;margin-top:8px}</style><style>.guide{margin:10px 0 12px;border:1px dashed #1f5fa8;border-radius:12px;background:#f7faff;padding:8px 12px}.guide summary{cursor:pointer;font-weight:800;color:#1f5fa8}.gstep{margin:10px 0;padding:10px 12px;background:#fff;border:1px solid #d6e2f0;border-radius:10px}.gstep .ask{font-weight:700;margin-bottom:6px}.gstep .ask b{color:#1f5fa8}.gchoices{display:flex;flex-wrap:wrap;gap:6px}.gchoices button{color:#17313a;opacity:1;border:1px solid #b9c9de;background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit}.gchoices button.no{background:#fbe5e7;border-color:#c0392b;color:#8e2a20}.gchoices button.yes{background:#e3f4ec;border-color:#2f8f6f;color:#1e6b50;font-weight:700}.ghint{color:#a33a35;font-size:.92rem;margin-top:6px}.gres{margin-top:8px;font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;background:#eef6ff;border-left:4px solid #1f5fa8;padding:6px 10px;border-radius:0 8px 8px 0}.gdone{font-weight:800;color:#2f8f6f;margin:8px 0 2px}.gprog{font-size:.85rem;color:#6a7a8a;margin-top:4px}.steps{font-family:"Cambria Math","Times New Roman","Microsoft JhengHei",serif;line-height:1.95;background:#f6f9fc;border-left:4px solid #1f5fa8;padding:8px 12px;border-radius:0 10px 10px 0}.figure img{max-width:520px}.context u{text-underline-offset:3px}.context .table-wrap{margin-top:10px}</style>
+<style>.qimg img,.context .figure img{width:auto!important;max-width:100%;height:auto;display:block}.qimg{margin:6px 0 12px}.context .figure{margin-top:8px}</style>
+</head><body>
+<a class="dashboard-link" href="../../index.html" aria-label="返回國中全科複習中心">← 返回總覽</a>
+<header><h1>理化 九上第二次段考（仁愛國中 111 學年）</h1><p>仁愛國中 111 上 九年級第二次段考試題，收錄 34 題選擇題（題目為原卷截圖，含附圖）。選完答案立即顯示學校公布的正確答案；全部作答完可下載錯題 DOCX（只收答錯的題目）。每題標出對應的章節，章節頁也收了這些題目。</p></header>
+<div class="bar"><button id="grade">結束作答並看整體成績</button><button class="download" id="downloadDocx" hidden>下載錯題詳解 DOCX</button><button class="secondary" id="reset">重新作答</button><span class="score" id="score">已作答 0 / 34</span></div>
+<main>
+<article class="card" data-chapter="牛頓第二運動定律" id="q1" data-answer="C">
+  <div class="q-head"><span class="num">01</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 1 題</span><h2>2-2①　牛頓第二運動定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q01.png" alt="第 1 題題目"></div><p class="stem" hidden>如附圖，將質量分別為m及2m的甲、乙兩物體置於光滑平面上，並以相同的拉力F拉動S的距離。此過程中，關於拉力對甲、乙兩物體的影響下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q1" value="A"><span class="letter">A</span><span>拉力做功：乙</span></label><label class="option"><input type="radio" name="q1" value="B"><span class="letter">B</span><span>拉力做功：甲</span></label><label class="option"><input type="radio" name="q1" value="C"><span class="letter">C</span><span>產生的加速度：甲</span></label><label class="option"><input type="radio" name="q1" value="D"><span class="letter">D</span><span>產生的加速度：乙</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="圓周運動與向心力" id="q2" data-answer="D">
+  <div class="q-head"><span class="num">02</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 2 題</span><h2>2-4①　圓周運動與向心力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q02.png" alt="第 2 題題目"></div><p class="stem" hidden>沛沛在遊樂場中搭乘旋轉秋千，秋千繞著O點做平行地面的等速率圓周運動，如附圖所示。請問當秋千在M處時，其所受到的向心力方向應為下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q2" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q2" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q2" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q2" value="D"><span class="letter">D</span><span>丁。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q3" data-answer="D">
+  <div class="q-head"><span class="num">03</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 3 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q03.png" alt="第 3 題題目"></div><p class="stem" hidden>一塊大石頭重20公斤重，如果阿康用15公斤重的力往上抬，石頭仍然不動，則下列敘述何者錯誤？</p>
+  <div class="options"><label class="option"><input type="radio" name="q3" value="A"><span class="letter">A</span><span>石頭給阿康的反作用力為15公斤重</span></label><label class="option"><input type="radio" name="q3" value="B"><span class="letter">B</span><span>石頭所受的合力為零</span></label><label class="option"><input type="radio" name="q3" value="C"><span class="letter">C</span><span>石頭給地面的作用力為5公斤重</span></label><label class="option"><input type="radio" name="q3" value="D"><span class="letter">D</span><span>地面給石頭的反作用力為20公斤重。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力矩與槓桿原理" id="q4" data-answer="C">
+  <div class="q-head"><span class="num">04</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 4 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q04.png" alt="第 4 題題目"></div><p class="stem" hidden>附圖為一均勻且靜止不動的正方形面板及長方形面板，當其四端均分別受相等大小的力作用時(以箭頭表示)，請問正方形面板及長方形面板的運動狀態為何？正方形面板長方形面板</p>
+  <div class="options"><label class="option"><input type="radio" name="q4" value="A"><span class="letter">A</span><span>不移動也不轉動移動且順時針轉動</span></label><label class="option"><input type="radio" name="q4" value="B"><span class="letter">B</span><span>不移動但順時針轉動不移動但逆時針轉動</span></label><label class="option"><input type="radio" name="q4" value="C"><span class="letter">C</span><span>不移動也不轉動不移動但逆時針轉動</span></label><label class="option"><input type="radio" name="q4" value="D"><span class="letter">D</span><span>不移動但逆時針轉動不移動但逆時針轉動</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力矩與槓桿原理" id="q5" data-answer="B">
+  <div class="q-head"><span class="num">05</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 5 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q05.png" alt="第 5 題題目"></div><p class="stem" hidden>安全逃生門（防火門）上方都有設置一個自動反彈關閉裝置，小軒想打開安全門，垂直施力F在距離門軸60公分的A點，如附圖所示。假設此時反彈的力量F 0是5公斤重，垂直作用在距離門軸30公分的B點，則打開門的施力F為多少公斤重？</p>
+  <div class="options"><label class="option"><input type="radio" name="q5" value="A"><span class="letter">A</span><span>2</span></label><label class="option"><input type="radio" name="q5" value="B"><span class="letter">B</span><span>2.5</span></label><label class="option"><input type="radio" name="q5" value="C"><span class="letter">C</span><span>3</span></label><label class="option"><input type="radio" name="q5" value="D"><span class="letter">D</span><span>3.5班級：</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q6" data-answer="A">
+  <div class="q-head"><span class="num">06</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 6 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q06.png" alt="第 6 題題目"></div><p class="stem" hidden>畢業旅行結束回到家，沛沛將兩個行李箱拉進家門，大行李箱25公斤重，小行李箱20公斤重。沛沛施50牛頓的力，花了10秒鐘，將大行李箱沿直線拉了8公尺拖進家門；接著施40牛頓的力，花了8秒鐘將小行李箱拉了4公尺拖進家門，則沛沛拉大行李箱時作功的功率為________瓦特，拉小行李箱時作功的功率為_____瓦特。空格應填入下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q6" value="A"><span class="letter">A</span><span>40; 20</span></label><label class="option"><input type="radio" name="q6" value="B"><span class="letter">B</span><span>50; 50</span></label><label class="option"><input type="radio" name="q6" value="C"><span class="letter">C</span><span>60; 30</span></label><label class="option"><input type="radio" name="q6" value="D"><span class="letter">D</span><span>80; 40</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q7" data-answer="C">
+  <div class="q-head"><span class="num">07</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 7 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q07.png" alt="第 7 題題目"></div><p class="stem" hidden>如附圖所示，用5牛頓向右的水平拉力作用於2公斤的靜止物體上，10秒後該物體的速度為10公尺/秒，則該物體所受的摩擦力為牛頓向。中應填入下列何者？</p>
+  <div class="options"><label class="option"><input type="radio" name="q7" value="A"><span class="letter">A</span><span>1;左</span></label><label class="option"><input type="radio" name="q7" value="B"><span class="letter">B</span><span>1;右</span></label><label class="option"><input type="radio" name="q7" value="C"><span class="letter">C</span><span>3;左</span></label><label class="option"><input type="radio" name="q7" value="D"><span class="letter">D</span><span>3;右</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="牛頓第三運動定律" id="q8" data-answer="C">
+  <div class="q-head"><span class="num">08</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 8 題</span><h2>2-3　牛頓第三運動定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q08.png" alt="第 8 題題目"></div><p class="stem" hidden>甲、乙兩船漂浮於水面，甲船上的人以繩子繫住乙船，並且用力拉乙船，則下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q8" value="A"><span class="letter">A</span><span>甲船不動，乙船向甲船靠近</span></label><label class="option"><input type="radio" name="q8" value="B"><span class="letter">B</span><span>乙船不動，甲船向乙船靠近</span></label><label class="option"><input type="radio" name="q8" value="C"><span class="letter">C</span><span>兩船皆動，並互相靠近</span></label><label class="option"><input type="radio" name="q8" value="D"><span class="letter">D</span><span>兩船皆不動。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="萬有引力" id="q9" data-answer="A">
+  <div class="q-head"><span class="num">09</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 9 題</span><h2>2-4②　萬有引力</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q09.png" alt="第 9 題題目"></div><p class="stem" hidden>附圖為一顆行星以橢圓形軌道繞著太陽運行，當行星在甲、乙、丙三個位置時，與太陽的距離分別為R甲、R乙、R丙，此時兩者之間的萬有引力大小分別為F甲、F乙、F丙。若運行的過程中，太陽與行星的質量變化忽略不計，且R甲＞R乙＞R丙，則下列關係何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q9" value="A"><span class="letter">A</span><span>F甲＜F乙＜F丙</span></label><label class="option"><input type="radio" name="q9" value="B"><span class="letter">B</span><span>F甲＝F乙＝F丙</span></label><label class="option"><input type="radio" name="q9" value="C"><span class="letter">C</span><span>F甲＞F乙＞F丙</span></label><label class="option"><input type="radio" name="q9" value="D"><span class="letter">D</span><span>F甲＝F丙≠F乙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q10" data-answer="C">
+  <div class="q-head"><span class="num">10</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 10 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q10.png" alt="第 10 題題目"></div><p class="stem" hidden>小軒參加學校運動會100公尺及200公尺短跑競賽，通過終點時，速率分別是8公尺/秒及6公尺/秒，請問小軒通過終點瞬間的動能哪一項比較大？為什麼？</p>
+  <div class="options"><label class="option"><input type="radio" name="q10" value="A"><span class="letter">A</span><span>100公尺短跑；因為路徑長比較小，體能損失比較少</span></label><label class="option"><input type="radio" name="q10" value="B"><span class="letter">B</span><span>200公尺短跑；因為路徑長比較大，加速時間比較久</span></label><label class="option"><input type="radio" name="q10" value="C"><span class="letter">C</span><span>100公尺短跑；因為通過終點速率比較大</span></label><label class="option"><input type="radio" name="q10" value="D"><span class="letter">D</span><span>200公尺短跑；因為通過終點速率比較小。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力學能守恆" id="q11" data-answer="B">
+  <div class="q-head"><span class="num">11</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 11 題</span><h2>3-2②　力學能守恆</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q11.png" alt="第 11 題題目"></div><p class="stem" hidden>沛沛到公園玩溜滑梯，考慮摩擦力的影響，由頂端靜止滑下過程中，他能量變化的情形，下列敘述何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q11" value="A"><span class="letter">A</span><span>動能增加，重力位能減少，力學能不變，遵守能量守恆</span></label><label class="option"><input type="radio" name="q11" value="B"><span class="letter">B</span><span>動能增加，重力位能減少，力學能減少，遵守能量守恆</span></label><label class="option"><input type="radio" name="q11" value="C"><span class="letter">C</span><span>動能減少，重力位能增加，力學能減少，遵守能量守恆</span></label><label class="option"><input type="radio" name="q11" value="D"><span class="letter">D</span><span>動能減少，重力位能增加，力學能不變，不遵守能量守恆。1</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="第二定律應用：v-t 圖、滑車與電梯" id="q12" data-answer="B">
+  <div class="q-head"><span class="num">12</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 12 題</span><h2>2-2②　第二定律應用：v-t 圖、滑車與電梯</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q12.png" alt="第 12 題題目"></div><p class="stem" hidden>一個質量為5公斤的物體，靜置於光滑水平面上，若先以50牛頓的水平力推10秒，再改以同方向20牛頓的水平力推10秒，其力與時間的關係如附圖所示。請問此物體在5秒時及15秒時的加速度大小比為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q12" value="A"><span class="letter">A</span><span>3：2</span></label><label class="option"><input type="radio" name="q12" value="B"><span class="letter">B</span><span>5：2</span></label><label class="option"><input type="radio" name="q12" value="C"><span class="letter">C</span><span>3：5</span></label><label class="option"><input type="radio" name="q12" value="D"><span class="letter">D</span><span>4：5。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="第二定律應用：v-t 圖、滑車與電梯" id="q13" data-answer="B">
+  <div class="q-head"><span class="num">13</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 13 題</span><h2>2-2②　第二定律應用：v-t 圖、滑車與電梯</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q13.png" alt="第 13 題題目"></div><p class="stem" hidden>甲、乙、丙三物體做直線運動，其速度與時間的關係如附圖所示。假設三物體的受力方向與其運動方向都在同一直線上，且質量分別為2公斤、3公斤、9公斤，若三物體所受合力大小分別為F甲、F乙、F丙，則其關係為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q13" value="A"><span class="letter">A</span><span>F乙＞F甲＞F丙</span></label><label class="option"><input type="radio" name="q13" value="B"><span class="letter">B</span><span>F丙＞F甲＞F乙</span></label><label class="option"><input type="radio" name="q13" value="C"><span class="letter">C</span><span>F丙＞F乙＞F甲</span></label><label class="option"><input type="radio" name="q13" value="D"><span class="letter">D</span><span>F甲＞F乙＞F丙。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="簡單機械" id="q14" data-answer="B">
+  <div class="q-head"><span class="num">14</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 14 題</span><h2>3-4　簡單機械</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q14.png" alt="第 14 題題目"></div><p class="stem" hidden>如附圖，將600公克重的燈具，以鋼釘固定在牆上A點，已知燈具支撐桿上的A點距離O點6公分、B點距離O點10公分。若忽略支撐桿的重量不計，請問此時鋼釘與牆壁的摩擦力為多少公克重？</p>
+  <div class="options"><label class="option"><input type="radio" name="q14" value="A"><span class="letter">A</span><span>600</span></label><label class="option"><input type="radio" name="q14" value="B"><span class="letter">B</span><span>1000</span></label><label class="option"><input type="radio" name="q14" value="C"><span class="letter">C</span><span>1200</span></label><label class="option"><input type="radio" name="q14" value="D"><span class="letter">D</span><span>6000。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q15" data-answer="B">
+  <div class="q-head"><span class="num">15</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 15 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q15.png" alt="第 15 題題目"></div><p class="stem" hidden>國軍新購買的Ｍ-651坦克重量為20公噸，發射出的砲彈重量為50kgw，若試射炮彈時經一段時間砲彈可飛行到2000m，若不考慮摩擦力，請問這段時間內坦克會向後倒退多少公尺？</p>
+  <div class="options"><label class="option"><input type="radio" name="q15" value="A"><span class="letter">A</span><span>3</span></label><label class="option"><input type="radio" name="q15" value="B"><span class="letter">B</span><span>5</span></label><label class="option"><input type="radio" name="q15" value="C"><span class="letter">C</span><span>8</span></label><label class="option"><input type="radio" name="q15" value="D"><span class="letter">D</span><span>10</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="牛頓第三運動定律" id="q16" data-answer="B">
+  <div class="q-head"><span class="num">16</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 16 題</span><h2>2-3　牛頓第三運動定律</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q16.png" alt="第 16 題題目"></div><p class="stem" hidden>仁愛國中60週年校慶當天下雨，於是待在教室很無聊的16班同學舉辦做功大賽，規定以雙手做正功最多為獲勝條件，請問哪兩位同學分別可以拿到冠軍和亞軍？(1)提著5kgw的書包在走廊以2m/s 2跑25m的枝蔓(2)背著10kgw的書包在走廊罰站20分鐘的裕家(3)吃掉5個500大卡便當只要10分鐘的冠綸(4)手舉1kgw的課本以5m/s向上50cm再向下50cm，共來回95次的雨璇(5)用10kgw的力向右以1m/s推講桌5m，再用相同的力以1m/s往左推5m的家葳(6)將10kgw的桌子以2m/s搬上4樓(1層3公尺)的麟甯</p>
+  <div class="options"><label class="option"><input type="radio" name="q16" value="A"><span class="letter">A</span><span>冠軍：冠綸亞軍：家葳</span></label><label class="option"><input type="radio" name="q16" value="B"><span class="letter">B</span><span>冠軍：家葳亞軍：麟甯</span></label><label class="option"><input type="radio" name="q16" value="C"><span class="letter">C</span><span>冠軍：雨璇亞軍：麟甯</span></label><label class="option"><input type="radio" name="q16" value="D"><span class="letter">D</span><span>冠軍：麟甯亞軍：雨璇</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q17" data-answer="D">
+  <div class="q-head"><span class="num">17</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 17 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q17.png" alt="第 17 題題目"></div><p class="stem" hidden>體重80kgw的大牛站在健康中心的磅秤上測量體重如下圖，則有關他的體重下列敘述何者錯誤? </p>
+  <div class="options"><label class="option"><input type="radio" name="q17" value="A"><span class="letter">A</span><span>大牛受到80kgw的萬有引力</span></label><label class="option"><input type="radio" name="q17" value="B"><span class="letter">B</span><span>大牛的質量</span></label><label class="option"><input type="radio" name="q17" value="C"><span class="letter">C</span><span>大牛吸引地球的力</span></label><label class="option"><input type="radio" name="q17" value="D"><span class="letter">D</span><span>磅秤給大牛的反作用力</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="動能與位能" id="q18" data-answer="D">
+  <div class="q-head"><span class="num">18</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 18 題</span><h2>3-2①　動能與位能</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q18.png" alt="第 18 題題目"></div><p class="stem" hidden>10kg的鐵球在月球上的重量為地球上的1/6，根據此現象可推測以下哪一個結論? </p>
+  <div class="options"><label class="option"><input type="radio" name="q18" value="A"><span class="letter">A</span><span>鐵球在月球的質量為地球上的1/6</span></label><label class="option"><input type="radio" name="q18" value="B"><span class="letter">B</span><span>鐵球受一相同外力，在月球上產生的加速度為地球上的1/6</span></label><label class="option"><input type="radio" name="q18" value="C"><span class="letter">C</span><span>鐵球自同一高度落下，在月球上所需時間為地球上的1/6</span></label><label class="option"><input type="radio" name="q18" value="D"><span class="letter">D</span><span>鐵球掛在彈性限度內的彈簧下，在月球的伸長量為地球上的1/6</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="能量轉換與能源" id="q19" data-answer="D">
+  <div class="q-head"><span class="num">19</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 19 題</span><h2>3-5　能量轉換與能源</h2></div></div>
+  <div class="figure qimg"><img src="img/renai111-1-exam2/q19.png" alt="第 19 題題目"></div><p class="stem" hidden>大牛說:「開車比騎機車安全，因為發生汽車和機車碰撞事故時，如果不考慮摩擦力且兩車的車速相同的情況下，機車所受到的撞擊力會比汽車來得大。」有關這句話是否正確，且原因為何? </p>
+  <div class="options"><label class="option"><input type="radio" name="q19" value="A"><span class="letter">A</span><span>正確，根據牛頓第二運動定律，質量較大的汽車會產生較大的撞擊力</span></label><label class="option"><input type="radio" name="q19" value="B"><span class="letter">B</span><span>錯誤，根據牛頓第二運動定律，質量較大的汽車會產生較大的撞擊力</span></label><label class="option"><input type="radio" name="q19" value="C"><span class="letter">C</span><span>正確，根據牛頓第三運動定律，兩車受力會相同</span></label><label class="option"><input type="radio" name="q19" value="D"><span class="letter">D</span><span>錯誤，根據牛頓第三運動定律，兩車受力會相同</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力矩與槓桿原理" id="q20" data-answer="D">
+  <div class="q-head"><span class="num">20</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 20 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="context"><strong>題組（第 20～22 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-20-22.png" alt="第 20～22 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q20.png" alt="第 20 題題目"></div><p class="stem" hidden>在裝置的左端2號位置掛2個砝碼，右端4號位置掛3個砝碼，則此時木尺的合力矩為多少公克重‧公分且方向為何？</p>
+  <div class="options"><label class="option"><input type="radio" name="q20" value="A"><span class="letter">A</span><span>1000逆時針</span></label><label class="option"><input type="radio" name="q20" value="B"><span class="letter">B</span><span>1000順時針</span></label><label class="option"><input type="radio" name="q20" value="C"><span class="letter">C</span><span>800逆時針</span></label><label class="option"><input type="radio" name="q20" value="D"><span class="letter">D</span><span>800順時針。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力矩與槓桿原理" id="q21" data-answer="D">
+  <div class="q-head"><span class="num">21</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 21 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="context"><strong>題組（第 20～22 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-20-22.png" alt="第 20～22 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q21.png" alt="第 21 題題目"></div><p class="stem" hidden>承第20題，想要使木尺達平衡，應在左端2號位置加掛幾個砝碼？</p>
+  <div class="options"><label class="option"><input type="radio" name="q21" value="A"><span class="letter">A</span><span>1</span></label><label class="option"><input type="radio" name="q21" value="B"><span class="letter">B</span><span>2</span></label><label class="option"><input type="radio" name="q21" value="C"><span class="letter">C</span><span>3</span></label><label class="option"><input type="radio" name="q21" value="D"><span class="letter">D</span><span>4。</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力矩與槓桿原理" id="q22" data-answer="D">
+  <div class="q-head"><span class="num">22</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 22 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="context"><strong>題組（第 20～22 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-20-22.png" alt="第 20～22 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q22.png" alt="第 22 題題目"></div><p class="stem" hidden>承第20題，想要使木尺達平衡，應將左端2號位置的2個砝碼，向左移動到幾號位置？</p>
+  <div class="options"><label class="option"><input type="radio" name="q22" value="A"><span class="letter">A</span><span>3</span></label><label class="option"><input type="radio" name="q22" value="B"><span class="letter">B</span><span>4</span></label><label class="option"><input type="radio" name="q22" value="C"><span class="letter">C</span><span>5</span></label><label class="option"><input type="radio" name="q22" value="D"><span class="letter">D</span><span>6。2</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力學能守恆" id="q23" data-answer="B">
+  <div class="q-head"><span class="num">23</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 23 題</span><h2>3-2②　力學能守恆</h2></div></div>
+  <div class="context"><strong>題組（第 23～25 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-23-25.png" alt="第 23～25 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q23.png" alt="第 23 題題目"></div><p class="stem" hidden>若細繩在鐵球到達B點時斷裂，則鐵球會沿哪一個軌跡運動? </p>
+  <div class="options"><label class="option"><input type="radio" name="q23" value="A"><span class="letter">A</span><span>甲</span></label><label class="option"><input type="radio" name="q23" value="B"><span class="letter">B</span><span>乙</span></label><label class="option"><input type="radio" name="q23" value="C"><span class="letter">C</span><span>丙</span></label><label class="option"><input type="radio" name="q23" value="D"><span class="letter">D</span><span>丁</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力學能守恆" id="q24" data-answer="B">
+  <div class="q-head"><span class="num">24</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 24 題</span><h2>3-2②　力學能守恆</h2></div></div>
+  <div class="context"><strong>題組（第 23～25 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-23-25.png" alt="第 23～25 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q24.png" alt="第 24 題題目"></div><p class="stem" hidden>請問從A點到B點的過程，鐵球的受力情形和力學能變化，下列何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q24" value="A"><span class="letter">A</span><span>合力</span></label><label class="option"><input type="radio" name="q24" value="B"><span class="letter">B</span><span>合力0力學能不變</span></label><label class="option"><input type="radio" name="q24" value="C"><span class="letter">C</span><span>合力</span></label><label class="option"><input type="radio" name="q24" value="D"><span class="letter">D</span><span>合力0力學能變小</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力學能守恆" id="q25" data-answer="D">
+  <div class="q-head"><span class="num">25</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 25 題</span><h2>3-2②　力學能守恆</h2></div></div>
+  <div class="context"><strong>題組（第 23～25 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-23-25.png" alt="第 23～25 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q25.png" alt="第 25 題題目"></div><p class="stem" hidden>鐵球從B點以後所能達到的最大高度? </p>
+  <div class="options"><label class="option"><input type="radio" name="q25" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q25" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="牛頓第二運動定律" id="q26" data-answer="B">
+  <div class="q-head"><span class="num">26</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 26 題</span><h2>2-2①　牛頓第二運動定律</h2></div></div>
+  <div class="context"><strong>題組（第 26～27 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-26-27.png" alt="第 26～27 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q26.png" alt="第 26 題題目"></div><p class="stem" hidden>請問消防氣墊可以緩衝落地的撞擊力，是根據什麼原理? </p>
+  <div class="options"><label class="option"><input type="radio" name="q26" value="A"><span class="letter">A</span><span>根據牛頓第二運動定律，氣墊可以減少速度變化而降低衝擊力</span></label><label class="option"><input type="radio" name="q26" value="B"><span class="letter">B</span><span>根據牛頓第二運動定律，氣墊可以延長接觸時間而降低衝擊力</span></label><label class="option"><input type="radio" name="q26" value="C"><span class="letter">C</span><span>根據牛頓第三運動定律，反作用力可以降低速度而減緩衝擊力</span></label><label class="option"><input type="radio" name="q26" value="D"><span class="letter">D</span><span>根據牛頓第三運動定律，作用力和反作用力可以互相抵銷而降低衝擊力</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力學能守恆" id="q27" data-answer="B">
+  <div class="q-head"><span class="num">27</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 27 題</span><h2>3-2②　力學能守恆</h2></div></div>
+  <div class="context"><strong>題組（第 26～27 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-26-27.png" alt="第 26～27 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q27.png" alt="第 27 題題目"></div><p class="stem" hidden>請問有關大牛落下的過程，下列敘述何者正確? </p>
+  <div class="options"><label class="option"><input type="radio" name="q27" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q27" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q27" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q27" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="牛頓第三運動定律" id="q28" data-answer="A">
+  <div class="q-head"><span class="num">28</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 28 題</span><h2>2-3　牛頓第三運動定律</h2></div></div>
+  <div class="context"><strong>題組（第 28～30 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-28-30.png" alt="第 28～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q28.png" alt="第 28 題題目"></div><p class="stem" hidden>請問當喬丹起跳時，腳給地面的作用力為多少牛頓? </p>
+  <div class="options"><label class="option"><input type="radio" name="q28" value="A"><span class="letter">A</span><span>2700</span></label><label class="option"><input type="radio" name="q28" value="B"><span class="letter">B</span><span>2000</span></label><label class="option"><input type="radio" name="q28" value="C"><span class="letter">C</span><span>1200</span></label><label class="option"><input type="radio" name="q28" value="D"><span class="letter">D</span><span>1800</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：A</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="動能與位能" id="q29" data-answer="D">
+  <div class="q-head"><span class="num">29</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 29 題</span><h2>3-2①　動能與位能</h2></div></div>
+  <div class="context"><strong>題組（第 28～30 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-28-30.png" alt="第 28～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q29.png" alt="第 29 題題目"></div><p class="stem" hidden>第 29 題（看圖作答）</p>
+  <div class="options"><label class="option"><input type="radio" name="q29" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q29" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q30" data-answer="B">
+  <div class="q-head"><span class="num">30</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 30 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="context"><strong>題組（第 28～30 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-28-30.png" alt="第 28～30 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q30.png" alt="第 30 題題目"></div><p class="stem" hidden>喬丹的整個起跳過程中，動能、位能的變化為下列何者? </p>
+  <div class="options"><label class="option"><input type="radio" name="q30" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q30" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="牛頓第三運動定律" id="q31" data-answer="D">
+  <div class="q-head"><span class="num">31</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 31 題</span><h2>2-3　牛頓第三運動定律</h2></div></div>
+  <div class="context"><strong>題組（第 31～32 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-31-32.png" alt="第 31～32 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q31.png" alt="第 31 題題目"></div><p class="stem" hidden>關於兩班的受力情形，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q31" value="A"><span class="letter">A</span><span>最初5秒雙方所受拉力相等，因此拉力會互相抵消</span></label><label class="option"><input type="radio" name="q31" value="B"><span class="letter">B</span><span>6</span></label><label class="option"><input type="radio" name="q31" value="C"><span class="letter">C</span><span>10秒後，10班所受摩擦力向右，3班所受摩擦力也向右</span></label><label class="option"><input type="radio" name="q31" value="D"><span class="letter">D</span><span>6</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q32" data-answer="B">
+  <div class="q-head"><span class="num">32</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 32 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="context"><strong>題組（第 31～32 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-31-32.png" alt="第 31～32 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q32.png" alt="第 32 題題目"></div><p class="stem" hidden>關於兩班對拔河繩所做的功，下列何者正確？</p>
+  <div class="options"><label class="option"><input type="radio" name="q32" value="A"><span class="letter">A</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="B"><span class="letter">B</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="C"><span class="letter">C</span><span>（看上方題目）</span></label><label class="option"><input type="radio" name="q32" value="D"><span class="letter">D</span><span>（看上方題目）</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：B</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="力矩與槓桿原理" id="q33" data-answer="D">
+  <div class="q-head"><span class="num">33</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 33 題</span><h2>3-3　力矩與槓桿原理</h2></div></div>
+  <div class="context"><strong>題組（第 33～34 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-33-34.png" alt="第 33～34 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q33.png" alt="第 33 題題目"></div><p class="stem" hidden>請問扭力的單位會和下列哪一個物理量相同？</p>
+  <div class="options"><label class="option"><input type="radio" name="q33" value="A"><span class="letter">A</span><span>體重80kgw的人所受的重力</span></label><label class="option"><input type="radio" name="q33" value="B"><span class="letter">B</span><span>1500kgw的汽車啟動後所具有的動能</span></label><label class="option"><input type="radio" name="q33" value="C"><span class="letter">C</span><span>抽水機抽取10公升地下水的功率</span></label><label class="option"><input type="radio" name="q33" value="D"><span class="letter">D</span><span>打開10kgw鐵門所需要的施力矩</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：D</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<article class="card" data-chapter="功與功率" id="q34" data-answer="C">
+  <div class="q-head"><span class="num">34</span><div><span class="source">仁愛國中 111 上 九年級第二次段考 第 34 題</span><h2>3-1　功與功率</h2></div></div>
+  <div class="context"><strong>題組（第 33～34 題）</strong><div class="figure"><img src="img/renai111-1-exam2/ctx-33-34.png" alt="第 33～34 題題組文章"></div></div><div class="figure qimg"><img src="img/renai111-1-exam2/q34.png" alt="第 34 題題目"></div><p class="stem" hidden>請問根據馬力的定義，一台200匹馬力的跑車引擎可以在10秒鐘內產生多少仟焦耳的能量？(g=10m/s 2) </p>
+  <div class="options"><label class="option"><input type="radio" name="q34" value="A"><span class="letter">A</span><span>500</span></label><label class="option"><input type="radio" name="q34" value="B"><span class="letter">B</span><span>1000</span></label><label class="option"><input type="radio" name="q34" value="C"><span class="letter">C</span><span>1500</span></label><label class="option"><input type="radio" name="q34" value="D"><span class="letter">D</span><span>2000 4</span></label></div>
+  <div class="feedback" aria-live="polite"><p class="answer-line">正確答案：C</p><p class="exp">依學校公布的答案卷。</p></div>
+</article>
+<p class="hint" style="text-align:center;color:var(--muted)">試題來源：仁愛國中 111 上 九年級第二次段考（學校公布的試題與答案卷）。</p>
+</main>
+<script>
+const cards=[...document.querySelectorAll('.card')];
+const downloadBtn=document.querySelector('#downloadDocx');
+let graded=false;
+
+function checkCard(card,revealUnanswered=false){
+  card.classList.remove('correct','incorrect','unanswered');
+  card.querySelectorAll('.option').forEach(option=>option.classList.remove('good','bad'));
+  const pick=card.querySelector('input:checked');
+  const answer=card.dataset.answer;
+  if(!pick&&!revealUnanswered)return {answered:false,correct:false};
+  card.classList.add('checked');
+  card.querySelectorAll('input').forEach(input=>{
+    const option=input.closest('.option');
+    if(input.value===answer)option.classList.add('good');
+    if(pick&&input===pick&&input.value!==answer)option.classList.add('bad');
+    input.disabled=true;
+  });
+  if(!pick)card.classList.add('unanswered');
+  else if(pick.value===answer)card.classList.add('correct');
+  else card.classList.add('incorrect');
+  return {answered:!!pick,correct:!!pick&&pick.value===answer};
+}
+
+function updateProgress(){
+  const answered=cards.filter(card=>card.querySelector('input:checked')).length;
+  const score=cards.filter(card=>card.querySelector('input:checked')?.value===card.dataset.answer).length;
+  document.querySelector('#score').textContent=`已作答 ${answered} / ${cards.length}・答對 ${score} 題`;
+  if(answered===cards.length){
+    graded=true;
+    const mistakeCount=cards.length-score;
+    downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+    downloadBtn.hidden=false;
+  }
+}
+
+cards.forEach(card=>card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  checkCard(card);
+  updateProgress();
+})));
+
+document.querySelector('#grade').addEventListener('click',()=>{
+  let score=0,first=null;
+  cards.forEach(c=>{
+    const result=checkCard(c,true);
+    if(!result.answered)first??=c;
+    if(result.correct)score++;
+  });
+  graded=true;
+  const mistakeCount=cards.length-score;
+  document.querySelector('#score').textContent=`得分 ${score} / ${cards.length}`;
+  downloadBtn.textContent=mistakeCount?`下載 ${mistakeCount} 題錯題詳解 DOCX`:'下載全對紀錄 DOCX';
+  downloadBtn.hidden=false;
+  if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+document.querySelector('#reset').addEventListener('click',()=>{
+  cards.forEach(c=>{
+    c.className='card';
+    c.querySelectorAll('input').forEach(i=>{i.checked=false;i.disabled=false});
+    c.querySelectorAll('.option').forEach(o=>o.classList.remove('good','bad'));
+  });
+  graded=false;
+  downloadBtn.hidden=true;
+  downloadBtn.textContent='下載錯題詳解 DOCX';
+  document.querySelector('#score').textContent=`已作答 0 / ${cards.length}`;
+  scrollTo({top:0,behavior:'smooth'});
+});
+
+function xmlEscape(value){
+  return String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+}
+
+function wordParagraph(text,{bold=false,size=22,color='000000',before=0,after=100}={}){
+  const safe=xmlEscape(text);
+  return `<w:p><w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="330" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Microsoft JhengHei" w:hAnsi="Microsoft JhengHei" w:eastAsia="Microsoft JhengHei"/><w:sz w:val="${size}"/><w:szCs w:val="${size}"/>${bold?'<w:b/><w:bCs/>':''}${color!=='000000'?`<w:color w:val="${color}"/>`:''}<w:lang w:eastAsia="zh-TW"/></w:rPr><w:t xml:space="preserve">${safe}</w:t></w:r></w:p>`;
+}
+
+function textBlock(text,options={}){
+  return String(text??'').split(/\r?\n/).filter(Boolean).map(line=>wordParagraph(line,options)).join('');
+}
+
+function collectMistakes(){
+  return cards.filter(c=>{
+    const pick=c.querySelector('input:checked');
+    return !!pick&&pick.value!==c.dataset.answer;
+  }).map(c=>{
+    const picked=c.querySelector('input:checked');
+    const feedback=[...c.querySelectorAll('.feedback p')];
+    return {
+      number:c.querySelector('.num').textContent.trim(),
+      source:(c.dataset.chapter?c.dataset.chapter+'｜':'')+c.querySelector('.source').textContent.trim(),
+      topic:c.querySelector('h2').textContent.trim(),
+      context:c.querySelector('.context')?.innerText.trim()||'',
+      stem:c.querySelector('.stem').textContent.trim(),
+      options:[...c.querySelectorAll('.option')].map(o=>`${o.querySelector('.letter').textContent.trim()}　${o.querySelector('span:last-child').textContent.trim()}`),
+      selected:picked?`${picked.value}　${picked.closest('.option').querySelector('span:last-child').textContent.trim()}`:'未作答',
+      answer:c.dataset.answer,
+      explanation:feedback[1]?.innerText.trim()||'',
+      figures:[...c.querySelectorAll('.figure img')].map(i=>({src:i.getAttribute('src').replace(/\.svg$/,'.png'),alt:i.alt})),
+      key:c.querySelector('.key')?.textContent.replace(/^解題關鍵：?/,'').trim()||''
+    };
+  });
+}
+
+const encoder=new TextEncoder();
+function le16(n){return new Uint8Array([n&255,(n>>>8)&255])}
+function le32(n){return new Uint8Array([n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255])}
+function joinBytes(chunks){
+  const out=new Uint8Array(chunks.reduce((sum,c)=>sum+c.length,0));
+  let at=0;for(const c of chunks){out.set(c,at);at+=c.length}return out;
+}
+const crcTable=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(data){let c=0xffffffff;for(const b of data)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+function dosStamp(){const d=new Date(),year=Math.max(1980,d.getFullYear());return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((year-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()}}
+
+function makeDocxZip(files){
+  const locals=[],centrals=[];let offset=0;const stamp=dosStamp();
+  for(const [name,text] of files){
+    const nameBytes=encoder.encode(name),data=text instanceof Uint8Array?text:encoder.encode(text),crc=crc32(data);
+    const local=joinBytes([le32(0x04034b50),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),nameBytes,data]);
+    const central=joinBytes([le32(0x02014b50),le16(20),le16(20),le16(0x0800),le16(0),le16(stamp.time),le16(stamp.date),le32(crc),le32(data.length),le32(data.length),le16(nameBytes.length),le16(0),le16(0),le16(0),le16(0),le32(0),le32(offset),nameBytes]);
+    locals.push(local);centrals.push(central);offset+=local.length;
+  }
+  const centralData=joinBytes(centrals);
+  const end=joinBytes([le32(0x06054b50),le16(0),le16(0),le16(files.length),le16(files.length),le32(centralData.length),le32(offset),le16(0)]);
+  return new Blob([...locals,centralData,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+
+async function loadPng(src){
+  const res=await fetch(src);if(!res.ok)throw new Error(src);
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  const dv=new DataView(bytes.buffer);
+  return {bytes,w:dv.getUint32(16),h:dv.getUint32(20)};
+}
+function imageParagraph(rid,id,w,h,alt){
+  const cx=Math.round(6.2*914400),cy=Math.round(cx*h/w);
+  return `<w:p><w:pPr><w:spacing w:after="80"/><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${id}" name="圖${id}" descr="${xmlEscape(alt)}"/><a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${id}" name="image${id}.png"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="${rid}"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+}
+async function buildMistakeDocx(){
+  const mistakes=collectMistakes();
+  const media=[],relsXml=[],cache={};
+  for(const m of mistakes){
+    m.imgs=[];
+    for(const f of m.figures||[]){
+      try{
+        if(!cache[f.src]){
+          const png=await loadPng(f.src),n=media.length+1;
+          media.push([`word/media/image${n}.png`,png.bytes]);
+          relsXml.push(`<Relationship Id="rImg${n}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/image${n}.png"/>`);
+          cache[f.src]={rid:`rImg${n}`,w:png.w,h:png.h};
+        }
+        m.imgs.push({...cache[f.src],alt:f.alt});
+      }catch(e){console.warn('圖片載入失敗',f.src)}
+    }
+  }
+  let picId=0;
+  let body=wordParagraph('理化 九上第二次段考（仁愛國中 111 學年） 錯題詳解',{bold:true,size:34,color:'17313A',after:180});
+  body+=wordParagraph(`測驗結果：${document.querySelector('#score').textContent}　答錯共 ${mistakes.length} 題`,{bold:true,size:22,color:'0B6B57',after:180});
+  if(!mistakes.length){
+    body+=wordParagraph('本次測驗全部答對，沒有需要訂正的題目。',{size:24,after:140});
+  }else{
+    mistakes.forEach((m,index)=>{
+      if(index)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+      body+=wordParagraph(`${m.number}　${m.source}　${m.topic}`,{bold:true,size:28,color:'17313A',after:140});
+      if(m.context){body+=wordParagraph('題組資料',{bold:true,size:22,after:60});body+=textBlock(m.context,{size:20,color:'455A64',after:70})}
+      m.imgs.forEach(im=>{body+=imageParagraph(im.rid,++picId,im.w,im.h,im.alt)});
+      body+=wordParagraph(m.stem,{bold:true,size:22,after:110});
+      m.options.forEach(option=>body+=wordParagraph(option,{size:21,after:55}));
+      body+=wordParagraph(`學生答案：${m.selected}`,{bold:true,size:22,color:'A33A35',before:90,after:70});
+      body+=wordParagraph(`正確答案：${m.answer}`,{bold:true,size:22,color:'0B6B57',after:100});
+      body+=wordParagraph('詳解',{bold:true,size:22,after:55});
+      body+=textBlock(m.explanation,{size:21,after:90});
+      body+=wordParagraph(`解題關鍵：${m.key}`,{bold:true,size:21,color:'244B5A',before:60,after:100});
+    });
+  }
+  const documentXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="900" w:right="900" w:bottom="900" w:left="900" w:header="450" w:footer="450" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const contentTypes=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`;
+  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`;
+  const docRels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${relsXml.join('')}</Relationships>`;
+  return makeDocxZip([['[Content_Types].xml',contentTypes],['_rels/.rels',rels],['word/document.xml',documentXml],['word/_rels/document.xml.rels',docRels],...media]);
+}
+
+downloadBtn.addEventListener('click',async()=>{
+  if(!graded)return;
+  downloadBtn.disabled=true;
+  let blob;try{blob=await buildMistakeDocx()}finally{downloadBtn.disabled=false}
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='理化 九上第二次段考（仁愛國中 111 學年）_錯題詳解.docx';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+});
+</script><script src="../../shared/moe-dict.js?v=20261116" defer></script>
+<script>
+document.querySelectorAll('.gsteps').forEach(box=>{
+  const steps=JSON.parse(box.dataset.steps);let i=0;
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  function show(){
+    if(i>=steps.length){box.insertAdjacentHTML('beforeend','<div class="gdone">✅ 步驟都想出來了！現在回到下面的選項作答吧。</div>');return}
+    const [ask,ch0,ok0,hint,res]=steps[i];const n=i+1;const ord=ch0.map((_,k)=>k).sort(()=>Math.random()-.5);const ch=ord.map(k=>ch0[k]);const ok=ord.indexOf(ok0);
+    const d=document.createElement('div');d.className='gstep';
+    d.innerHTML=`<div class="ask"><b>步驟 ${n}／${steps.length}</b>　${esc(ask)}</div><div class="gchoices">${ch.map((c,k)=>`<button type="button" data-k="${k}">${esc(c)}</button>`).join('')}</div><div class="ghint" hidden></div>`;
+    box.appendChild(d);
+    d.querySelector('.gchoices').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||d.dataset.done)return;
+      if(+b.dataset.k===ok){b.classList.add('yes');d.dataset.done=1;d.querySelectorAll('.gchoices button').forEach(x=>x.disabled=true);
+        const h=d.querySelector('.ghint');h.hidden=true;
+        d.insertAdjacentHTML('beforeend',`<div class="gres">✏️ ${esc(res)}</div>`);i++;setTimeout(show,250)}
+      else{b.classList.add('no');const h=d.querySelector('.ghint');h.hidden=false;h.textContent='💡 再想想：'+(hint||'回頭看看本章的重點整理表。')}});
+  }
+  show();
+});
+</script></body></html>
+
